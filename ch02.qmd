@@ -1,5 +1,9 @@
 # Chapter 2: Matter, Energy, & Life
 
+![](images/ch02/ch02_opener_curve-billed-thrasher_LorieShaull-CC-BY-2.0.jpg){fig-alt="A curve-billed thrasher, a brown bird with a long down-curved bill and orange eyes, perched on a rock."}
+
+*This curve-billed thrasher in Tucson depends on photosynthesis for its food, like almost every other living thing. (credit: “Curve-billed Thrasher in Tucson, Arizona” by Lorie Shaull, via Wikimedia Commons, CC BY 2.0)*
+
 ## 2.1 Matter
 
 ### Atoms, Molecules, & Compounds
@@ -10,11 +14,9 @@ An **atom** is the smallest component of an element that retains all of the chem
 
 All matter, whether it be a rock or an organism, is made of atoms. Often, these atoms combine to form **molecules**. Molecules are chemicals made from two or more atoms bonded together. Some molecules are very simple, like O2, which is comprised of just two oxygen atoms. Some molecules used by organisms, such as DNA, are made of many millions of atoms. All atoms contain protons, electrons, and neutrons (Figure 1 below). The only exception is the most common form of hydrogen (H), which is made of one proton and one electron and has no neutrons. A **proton** is a positively charged particle that resides in the nucleus (the core of the atom) of an atom and has a mass of 1 and a charge of +1. An **electron** is a negatively charged particle that travels in the space around the nucleus. In other words, it resides outside of the nucleus. It has a negligible mass and has a charge of –1. **Neutrons**, like protons, reside in the nucleus of an atom. They have a mass of 1 and no charge. The positive (protons) and negative (electrons) charges balance each other in a neutral atom, which has a net zero charge.
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-1_fig1_atom_ConceptsBio-2.2.jpg){fig-alt="Diagram of a helium atom: two protons and two neutrons in the central nucleus, with two electrons in a ring around it."}
 
-*Figure to be placed.* *Figure 1. Atoms are comprised of protons and neutrons located within the nucleus, and electrons surrounding the nucleus. The nucleus of an atom should not be confused with the nucleus of a cell.*
-
-:::
+*Figure 1. Atoms are made up of protons and neutrons located within the nucleus, and electrons surrounding the nucleus. The nucleus of an atom should not be confused with the nucleus of a cell. (OpenStax, *Concepts of Biology*, Fig. 2.2. CC BY 4.0. Access for free at openstax.org.)*
 
 Each element contains a different number of protons and neutrons, giving it its own atomic number and mass number. The **atomic number** of an element is equal to the number of protons that element contains. The **mass number** is the number of protons plus the number of neutrons of that element. Therefore, it is possible to determine the number of neutrons by subtracting the atomic number from the mass number.
 
@@ -28,11 +30,9 @@ Carbon-14 (14C) is a naturally occurring radioisotope that is created in the atm
 
 Because the half-life of 14C is long, it is used to age formerly living objects, such as fossils. Using the ratio of the 14C concentration found in an object to the amount of 14C detected in the atmosphere, the amount of the isotope that has not yet decayed can be determined. Based on this amount, the age of the fossil can be calculated to about 50,000 years (Figure 2 below). Isotopes with longer half-lives, such as potassium-40, are used to date the volcanic rock layers above and below older fossils. Through the use of carbon dating, scientists can reconstruct the ecology and biogeography of organisms living within the past 50,000 years.
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-1_fig2_pygmy-mammoth_ConceptsBio-2.4.jpg){fig-alt="Researchers kneel in a dig site beside a measuring grid, uncovering the fossil bones of a pygmy mammoth."}
 
-*Figure to be placed.* *Figure 2. The age of remains that contain carbon and are less than about 50,000 years old, such as this pygmy mammoth, can be determined using carbon dating. (credit: Bill Faulkner/ NPS)*
-
-:::
+*Figure 2. The age of remains that contain carbon and are less than about 50,000 years old, such as this pygmy mammoth, can be determined using carbon dating. (credit: Bill Faulkner/NPS; OpenStax, *Concepts of Biology*, Fig. 2.4. CC BY 4.0. Access for free at openstax.org.)*
 
 ::: {.callout-tip}
 ## Arizona connection: Packrat middens, radiocarbon time capsules
@@ -59,13 +59,9 @@ Covalent bonds come in two varieties: polar and non-polar. A **non-polar covalen
 
 When oxygen and hydrogen bond, for example, the shared electrons are pulled more strongly toward oxygen and thus farther away from hydrogen's nucleus. Because the electrons move farther away from hydrogen, it becomes slightly positively charged (δ+). The oxygen becomes slightly negatively charged as the electrons become closer to it (δ–). If two molecules with polar covalent bonds approach one another, they can interact due to the attraction of opposite electrical charges.  For example, the slight positive charge of hydrogen in a water molecule can be attracted to the slight negative charge of oxygen in a different water molecule (Figure 3). This interaction between two polar molecules is called a **hydrogen bond**. This type of bond is very common in organisms. Notably, hydrogen bonds give water the unique properties that sustain life. If it were not for hydrogen bonding, water would be a gas rather than a liquid at room temperature.
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-1_fig3_hydrogen-bonds_ConceptsBio-2.7.jpg){fig-alt="Three water molecules. Covalent bonds join each oxygen atom to two hydrogen atoms; dashed lines show hydrogen bonds between the hydrogen atoms of two molecules and the oxygen atom of a third."}
 
-*Figure to be placed.* *Figure 3. Hydrogen bonds form between slightly positive (δ+) and slightly negative (δ–) charges of polar covalent molecules, such as water.*
-
-:::
-
-<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Concepts of Biology at openstax.org. -->
+*Figure 3. Hydrogen bonds form between slightly positive (δ+) and slightly negative (δ–) charges of polar covalent molecules, such as water. (OpenStax, *Concepts of Biology*, Fig. 2.7. CC BY 4.0. Access for free at openstax.org.)*
 
 ### WATER IS CRUCIAL TO MAINTAINING LIFE
 
@@ -120,11 +116,9 @@ The **pH** of a solution is a measure of its **acidity** or **alkalinity**. The 
 
 **Acids** are substances that provide hydrogen ions (H+) and lower pH, whereas **bases** provide hydroxide ions (OH–) and raise pH. The stronger the acid, the more readily it donates H+. For example, hydrochloric acid and lemon juice are very acidic and readily give up H+ when added to water. Conversely, bases are those substances that readily donate OH–. The OH– ions combine with H+ to produce water, which raises a substance’s pH. Sodium hydroxide and many household cleaners are very alkaline and give up OH– rapidly when placed in water, thereby raising the pH.
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-1_fig4_ph-scale_ConceptsBio-2.12.jpg){fig-alt="A colored pH scale from 0 to 14 with examples: gastric acid near 1, lemon juice 2, orange juice 3, tomato juice 4, black coffee 5, urine 6, distilled water 7, seawater 8, baking soda 9, milk of magnesia 10, ammonia solution 11, soapy water 12, and bleach 13."}
 
-*Figure to be placed.* *Figure 4. The pH scale measures the amount of hydrogen ions (H+) in a substance. (credit: modification of work by Edward Stevens)*
-
-:::
+*Figure 4. The pH scale measures the amount of hydrogen ions (H^+^) in a substance. (credit: modification of work by Edward Stevens; OpenStax, *Concepts of Biology*, Fig. 2.12. CC BY 4.0. Access for free at openstax.org.)*
 
 How is it that we can ingest or inhale acidic or basic substances and not die? **Buffers** are the key. Buffers readily absorb excess H+ or OH–, keeping the pH of the body carefully maintained in a narrow range (about 7.35 to 7.45 in human blood). Carbon dioxide is part of a prominent buffer system in the human body; it keeps the pH within the proper range. This buffer system involves carbonic acid (H~2~CO~3~) and bicarbonate (HCO~3~–) anion. If too much H+ enters the body, bicarbonate will combine with the H+ to create carbonic acid and limit the decrease in pH. Likewise, if too much OH– is introduced into the system, carbonic acid will combine with it to create bicarbonate and limit the increase in pH. While carbonic acid is an important product in this reaction, its presence is fleeting because the carbonic acid is released from the body as carbon dioxide gas each time we breathe. Without this buffer system, the pH in our bodies would fluctuate too much and we would fail to survive.
 
@@ -149,33 +143,25 @@ It is often said that life is “carbon-based.” This means that carbon atoms, 
 
 Carbon can form four covalent bonds with other atoms or molecules. The simplest organic carbon molecule is methane (CH4), in which four hydrogen atoms bind to a carbon atom (Figure 5). **Carbohydrates** include what are commonly referred to as simple sugars, like glucose, and complex carbohydrates such as starch. While many types of carbohydrates are used for energy, some are used for structure by most organisms, including plants and animals. For example, cellulose is a complex carbohydrate that adds rigidity and strength to the cell walls of plants. The suffix "-ose" denotes a carbohydrate, but note that not all carbohydrates were given that suffix when named (e.g., starch).
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-1_fig5_carbon-bonds_ConceptsBio-2.13.jpg){fig-alt="Ball-and-stick model of methane: one carbon atom in the center bonded to four hydrogen atoms."}
 
-*Figure to be placed.* *Figure 5. Carbon can form four covalent bonds to create an organic molecule. The simplest carbon molecule is methane (CH4), depicted here.*
-
-:::
-
-<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Concepts of Biology at openstax.org. -->
+*Figure 5. Carbon can form four covalent bonds to create an organic molecule. The simplest carbon molecule is methane (CH~4~), depicted here. (OpenStax, *Concepts of Biology*, Fig. 2.13. CC BY 4.0. Access for free at openstax.org.)*
 
 **Lipids** include a diverse group of compounds that are united by a common feature. Lipids are hydrophobic (“water-fearing”), or insoluble in water, because they are non-polar molecules (molecules that contain non-polar covalent bonds) . Lipids perform many different functions in a cell. Cells store energy for long-term use in the form of lipids called fats. Lipids also provide insulation from the environment for plants and animals. For example, they help keep aquatic birds and mammals dry because of their water-repelling nature. Lipids are also the building blocks of many hormones and are an important constituent of cellular membranes. Lipids include fats, oils, waxes, phospholipids, and steroids.
 
 **Proteins** are one of the most abundant organic molecules in living systems and have the most diverse range of functions of all macromolecules. They are all polymers of amino acids. The functions of proteins are very diverse because there are 20 different chemically distinct amino acids that form long chains, and the amino acids can be in any order. Proteins can function as enzymes, hormones, contractile fibers,  cytoskeleton rods, and much more.  **Enzymes** are vital to life because they act as catalysts in biochemical reactions (like digestion). Each enzyme is specific for the substrate (a reactant that binds to an enzyme) upon which it acts. Enzymes can function to break molecular bonds, to rearrange bonds, or to form new bonds.
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-1_fig6_dna-double-helix_ConceptsBio-2.23.jpg){fig-alt="Computer model of a DNA molecule: two strands twisted around each other in a double helix, joined by rungs of paired bases."}
 
-*Figure to be placed.* *Figure 6. The double-helix model shows DNA as two parallel strands of intertwining molecules.*
-
-:::
+*Figure 6. The double-helix model shows DNA as two parallel strands of intertwining molecules. (credit: Jerome Walker, Dennis Myts; OpenStax, *Concepts of Biology*, Fig. 2.23. CC BY 4.0. Access for free at openstax.org.)*
 
 **Nucleic acids** are very large molecules that are important to the continuity of life. They carry the genetic blueprint of a cell and thus the instructions for its functionality. The two main types of nucleic acids are deoxyribonucleic acid (**DNA**) and ribonucleic acid (RNA). DNA is the genetic material found in all organisms, ranging from single-celled bacteria to multicellular mammals. The other type of nucleic acid, **RNA**, is mostly involved in protein synthesis. In eukaryotic cells, DNA stays inside the nucleus (apart from the small amount of DNA in mitochondria and chloroplasts), and RNA carries its instructions to the rest of the cell. Prokaryotic cells have no nucleus. Other types of RNA are also involved in protein synthesis and its regulation. DNA and RNA are made up of small building blocks known as **nucleotides**. The nucleotides combine with each other to form a polynucleotide: DNA or RNA. Each nucleotide is made up of three components: a nitrogenous base, a pentose (five-carbon) sugar, and a phosphate. DNA has a beautiful double-helical structure (Figure 6).
 
 #### Additional Resources:
 
-::: {.figure-placeholder}
+{{< video https://www.youtube.com/watch?v=_lNF3_30lUE title="How Small Is An Atom? Spoiler: Very Small." >}}
 
-*Figure to be placed.* *Figure 7. A video that provides some wicked-awesome information about atoms.*
-
-:::
+*Figure 7. A video about the size of atoms: [“How Small Is An Atom? Spoiler: Very Small.”](https://www.youtube.com/watch?v=_lNF3_30lUE) by Kurzgesagt – In a Nutshell (YouTube).*
 
 #### Attribution
 
@@ -189,13 +175,9 @@ Scientists use the term **bioenergetics** to describe the concept of energy flow
 
 From where, and in what form, does this energy come? How do living cells obtain energy, and how do they use it? This section will discuss different forms of energy and the physical laws that govern energy transfer.
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-2_fig1_energy-from-sun_ConceptsBio-4.2.jpg){fig-alt="Flow diagram: the sun gives light energy to producers (plants), which pass energy to consumers (animals). Producers and consumers both pass energy to decomposers (fungi, bacteria, and worms), and heat is lost at each step."}
 
-*Figure to be placed.* *Figure 1. Ultimately, most life forms get their energy from the sun. Plants use photosynthesis to capture sunlight, and herbivores eat the plants to obtain energy. Carnivores eat the herbivores, and eventual decomposition of plant and animal material contributes to the nutrient pool.*
-
-:::
-
-<!-- IMAGE CHECK: this figure has no credit, so its license cannot be confirmed. Trace its source or replace it with an openly licensed diagram. -->
+*Figure 1. Ultimately, most life forms get their energy from the sun. Plants use photosynthesis to capture sunlight, and herbivores eat the plants to obtain energy. Carnivores eat the herbivores, and eventual decomposition of plant and animal material contributes to the nutrient pool. (OpenStax, *Concepts of Biology*, Fig. 4.2. CC BY 4.0. Access for free at openstax.org.)*
 
 ### Energy
 
@@ -207,13 +189,9 @@ The **first law of thermodynamics** states that the total amount of energy in th
 
 The challenge for all living organisms is to obtain energy from their surroundings in forms that are usable to perform cellular work. Cells have evolved to meet this challenge. Chemical energy stored within organic molecules such as sugars and fats is transferred and transformed through a series of cellular chemical reactions into energy within molecules of ATP (adenosine triphosphate). Energy in ATP molecules is easily accessible to do work. Examples of the types of work that cells need to do include building complex molecules, transporting materials, powering the motion of cilia or flagella, and contracting muscles to create movement.
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-2_fig2_energy-transfer_ConceptsBio-4.4.jpg){fig-alt="Two examples of energy transformation. Left: chemical energy in an ice cream cone becomes kinetic energy as children ride bicycles. Right: light energy from the sun becomes chemical energy in a green leaf."}
 
-*Figure to be placed.* *Figure 2. Shown are some examples of energy transferred and transformed from one system to another and from one form to another. The food we consume provides our cells with the energy required to carry out bodily functions, just as light energy provides plants with the means to create the chemical energy they need. (credit "ice cream": modification of work by D. Sharon Pruitt; credit "kids": modification of work by Max from Providence; credit "leaf": modification of work by Cory Zanker)*
-
-:::
-
-<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Concepts of Biology at openstax.org. -->
+*Figure 2. Shown are some examples of energy transferred and transformed from one system to another and from one form to another. The food we consume provides our cells with the energy required to carry out bodily functions, just as light energy provides plants with the means to create the chemical energy they need. (credit “ice cream”: modification of work by D. Sharon Pruitt; credit “kids”: modification of work by Max from Providence; credit “leaf”: modification of work by Cory Zanker; OpenStax, *Concepts of Biology*, Fig. 4.4. CC BY 4.0. Access for free at openstax.org.)*
 
 A living cell’s primary tasks of obtaining, transforming, and using energy to do work may seem simple. However, the **second law of thermodynamics** explains why these tasks are harder than they appear. All energy transfers and transformations are never completely efficient. In every energy transfer, some amount of energy is lost in a form that is unusable. In most cases, this form is heat energy.
 
@@ -260,11 +238,9 @@ After more than two decades of drought (see Section 7.2), Lake Powell has fallen
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-2_fig3_potential-kinetic-water_ConceptsBio-4.5.jpg){fig-alt="Two photos: a reservoir of still water held behind a dam, and a waterfall tumbling down rocks in a forest."}
 
-*Figure to be placed.* *Figure 3. Still water has potential energy; moving water, such as in a waterfall or a rapidly flowing river, has kinetic energy. (credit "dam": modification of work by "Pascal"/Flickr; credit "waterfall": modification of work by Frank Gualtieri)*
-
-:::
+*Figure 3. Still water has potential energy; moving water, such as in a waterfall or a rapidly flowing river, has kinetic energy. (credit “dam”: modification of work by “Pascal”/Flickr; credit “waterfall”: modification of work by Frank Gualtieri; OpenStax, *Concepts of Biology*, Fig. 4.5. CC BY 4.0. Access for free at openstax.org.)*
 
 Potential energy is not only associated with the location of matter, but also with the structure of matter. Even a spring on the ground has potential energy if it is compressed; so does a rubber band that is pulled taut. On a molecular level, the bonds that hold the atoms of molecules together exist in a particular structure that has potential energy. The fact that energy can be released by the breakdown of certain chemical bonds implies that those bonds have potential energy. In fact, there is potential energy stored within the bonds of all the food molecules we eat, which is harnessed for use. The type of potential energy that exists within chemical bonds, and is released when those bonds are broken, is called **chemical energy**. Chemical energy is responsible for providing living cells with energy from food. The release of energy occurs when the molecular bonds within food molecules are broken.
 
@@ -278,13 +254,9 @@ Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 
 
 Living things are highly organized and structured, following a hierarchy of scale from small to large (Figure 1). The atom is the smallest and most fundamental unit of matter. It consists of a nucleus surrounded by electrons. Atoms combine to form molecules, which are chemical structures consisting of at least two atoms held together by a chemical bond. In plants, animals, and many other types of organisms, molecules come together in specific ways to create structures called organelles. Organelles are small structures that exist within cells and perform specialized functions. As discussed in more detail below, all living things are made of one or more cells.
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-3_fig1_levels-of-organization_ConceptsBio-1.8.png){.tall fig-alt="A ladder of the levels of biological organization, each with a picture and definition: atom, molecule, organelles, cells, tissue, organs and organ systems, organisms, populations and communities, ecosystem, and biosphere."}
 
-*Figure to be placed.* *Figure 1. From an atom to the entire Earth, biology examines all aspects of life. (credit "molecule": modification of work by Jane Whitney; credit "organelles": modification of work by Louisa Howard; credit "cells": modification of work by Bruce Wetzel, Harry Schaefer, National Cancer Institute; credit "tissue": modification of work by "Kilbad"/Wikimedia Commons; credit "organs": modification of work by Mariana Ruiz Villareal, Joaquim Alves Gaspar; credit "organisms": modification of work by Peter Dutton; credit "ecosystem": modification of work by "gigi4791"/Flickr; credit "biosphere": modification of work by NASA)*
-
-:::
-
-<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Concepts of Biology at openstax.org. -->
+*Figure 1. From an atom to the entire Earth, biology examines all aspects of life. (credit “molecule”: modification of work by Jane Whitney; credit “organelles”: modification of work by Louisa Howard; credit “cells”: modification of work by Bruce Wetzel, Harry Schaefer, National Cancer Institute; credit “tissue”: modification of work by “Kilbad”/Wikimedia Commons; credit “organs”: modification of work by Mariana Ruiz Villareal, Joaquim Alves Gaspar; credit “organisms”: modification of work by Peter Dutton; credit “ecosystem”: modification of work by “gigi4791”/Flickr; credit “biosphere”: modification of work by NASA; OpenStax, *Concepts of Biology*, Fig. 1.8. CC BY 4.0. Access for free at openstax.org.)*
 
 In most multicellular organisms, cells combine to make tissues, which are groups of similar cells carrying out the same function. Organs are collections of tissues grouped together based on a common function. Organs are present not only in animals but also in plants. An organ system is a higher level of organization that consists of functionally related organs. For example vertebrate animals have many organ systems, such as the circulatory system that transports blood throughout the body and to and from the lungs; it includes organs such as the heart and blood vessels. Organisms are individual living entities. For example, each tree in a forest is an organism.
 
@@ -327,13 +299,9 @@ All cells share four common components: 1) a plasma membrane, an outer covering 
 
 A **prokaryotic cell** is a simple, single-celled (unicellular) organism that lacks a nucleus, or any other membrane-bound organelle. We will shortly come to see that this is significantly different in eukaryotes. Prokaryotic DNA is found in the central part of the cell: a darkened region called the nucleoid (Figure 2).
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-3_fig2_prokaryotic-cell_ConceptsBio-3.5.jpg){fig-alt="Cutaway diagram of a rod-shaped bacterium labeled with its capsule, cell wall, cell membrane, ribosomes, chromosome (DNA) in the nucleoid region, pili, and a long whip-like flagellum."}
 
-*Figure to be placed.* *Figure 2. This figure shows the generalized structure of a prokaryotic cell.*
-
-:::
-
-<!-- IMAGE CHECK: this figure has no credit, so its license cannot be confirmed. Replace it with the equivalent CC BY figure from OpenStax Concepts of Biology or Biology 2e. -->
+*Figure 2. This figure shows the generalized structure of a prokaryotic cell. (OpenStax, *Concepts of Biology*, Fig. 3.5. CC BY 4.0. Access for free at openstax.org.)*
 
 Unlike Archaea and eukaryotes, bacteria have a cell wall made of peptidoglycan (molecules comprised of sugars and amino acids) and many have a polysaccharide capsule. The cell wall acts as an extra layer of protection, helps the cell maintain its shape, and prevents dehydration. The capsule enables the cell to attach to surfaces in its environment. Some prokaryotes have flagella, pili, or fimbriae. Flagella are used for locomotion. Pili are used to exchange genetic material during a process called conjugation. Conjugation is a form of gene transfer, not reproduction; prokaryotes reproduce by dividing in two. Fimbriae are protein appendages used by bacteria to attach to other cells.
 
@@ -376,31 +344,19 @@ The surface-area-to-volume rule explains why most cells are tiny, but life finds
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-3_fig3_cell-sizes_ConceptsBio-3.6.jpg){fig-alt="A logarithmic scale from 0.1 nanometer to 1 meter showing, in order of size, an atom, lipids, a protein, a flu virus, a mitochondrion, bacteria, animal and plant cells, a human egg, a frog egg, a chicken egg, an ostrich egg, and an adult human. Brackets show the ranges seen with an electron microscope, a light microscope, and the naked eye."}
 
-*Figure to be placed.* *Figure 3. This figure shows the relative sizes of different kinds of cells and cellular components. An adult human is shown for comparison.*
-
-:::
-
-<!-- IMAGE CHECK: this figure has no credit, so its license cannot be confirmed. Replace it with the equivalent CC BY figure from OpenStax Concepts of Biology or Biology 2e. -->
+*Figure 3. This figure shows the relative sizes of different kinds of cells and cellular components. An adult human is shown for comparison. (OpenStax, *Concepts of Biology*, Fig. 3.6. CC BY 4.0. Access for free at openstax.org.)*
 
 ### Animal Cells versus Plant Cells
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-3_fig4_animal-cell_ConceptsBio-3.7a.png){fig-alt="Labeled diagram of an animal cell showing the nucleus, endoplasmic reticulum, Golgi apparatus, mitochondria, lysosome, peroxisome, centrosome, cytoskeleton, vacuole, cytoplasm, and plasma membrane."}
 
-*Figure to be placed.* *Figure 4. An example of a typical animal cell.*
+*Figure 4. An example of a typical animal cell. (OpenStax, *Concepts of Biology*, Fig. 3.7a. CC BY 4.0. Access for free at openstax.org.)*
 
-:::
+![](images/ch02/ch02_2-3_fig5_plant-cell_ConceptsBio-3.7b.png){fig-alt="Labeled diagram of a plant cell showing the cell wall, plasma membrane, large central vacuole, chloroplasts, nucleus, endoplasmic reticulum, Golgi apparatus, mitochondria, ribosomes, plasmodesmata, and cytoskeleton."}
 
-<!-- IMAGE CHECK: this figure has no credit, so its license cannot be confirmed. Replace it with the equivalent CC BY figure from OpenStax Concepts of Biology or Biology 2e. -->
-
-::: {.figure-placeholder}
-
-*Figure to be placed.* *Figure 5. An example of a typical plant cell.*
-
-:::
-
-<!-- IMAGE CHECK: this figure has no credit, so its license cannot be confirmed. Replace it with the equivalent CC BY figure from OpenStax Concepts of Biology or Biology 2e. -->
+*Figure 5. An example of a typical plant cell. (OpenStax, *Concepts of Biology*, Fig. 3.7b. CC BY 4.0. Access for free at openstax.org.)*
 
 Despite their fundamental similarities, there are some striking differences between animal and plant cells (Figures 4 and 5). Animal cells have centrioles, centrosomes, and lysosomes, whereas plant cells do not. Plant cells have a rigid cell wall that is external to the plasma membrane, chloroplasts, plasmodesmata, and plastids used for storage, and a large central vacuole, whereas animal cells do not.
 
@@ -408,13 +364,9 @@ Despite their fundamental similarities, there are some striking differences betw
 
 From an ecological perspective, **chloroplasts** are a particularly important type of organelle because they perform photosynthesis. Photosynthesis forms the foundation of food chains in most ecosystems. Chloroplasts are only found in eukaryotic cells such as plants and algae. Cyanobacteria, which are prokaryotes, carry out photosynthesis without chloroplasts. During photosynthesis, carbon dioxide, water, and light energy are used to make glucose and molecular oxygen. One major difference between algae/plants and animals is that plants/algae are able to make their own food, like glucose, whereas animals must obtain food by consuming other organisms.
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-3_fig6_chloroplast_ConceptsBio-3.15.jpg){fig-alt="Cutaway diagram of a chloroplast showing the outer and inner membranes, the space between them, stacks of disc-shaped thylakoids called grana, and the fluid stroma."}
 
-*Figure to be placed.* *Figure 6. This simplified diagram of a chloroplast shows its structure.*
-
-:::
-
-<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Concepts of Biology at openstax.org. -->
+*Figure 6. This simplified diagram of a chloroplast shows its structure. (OpenStax, *Concepts of Biology*, Fig. 3.15. CC BY 4.0. Access for free at openstax.org.)*
 
 Chloroplasts have outer and inner membranes, but within the space enclosed by a chloroplast’s inner membrane is a set of interconnected and stacked, fluid-filled membrane sacs called thylakoids (Figure 6). Each stack of thylakoids is called a granum (plural = grana). The fluid enclosed by the inner membrane and surrounding the grana is called the stroma. Each structure within the chloroplast has an important function, which is enabled by its particular shape. A common theme in biology is that form and function are interrelated. For example, the membrane-rich stacks of the thylakoids provide ample surface area to embed the proteins and pigments that are vital to photosynthesis.
 
@@ -428,43 +380,31 @@ Cells run on the chemical energy found mainly in carbohydrate molecules, and th
 
 ### Solar Dependence and Food Production
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-4_fig1_photoautotrophs_ConceptsBio-5.2.jpg){fig-alt="Three photos: (a) a green fern frond; (b) a lake surface covered in bright green algae beside a dock; (c) round green colonies of cyanobacteria under a microscope."}
 
-*Figure to be placed.* *Figure 1. (a) Plants, (b) algae, and (c) certain bacteria, called cyanobacteria, are photoautotrophs that can carry out photosynthesis. Algae can grow over enormous areas in water, at times completely covering the surface. (credit a: Steve Hillebrand, U.S. Fish and Wildlife Service; credit b: "eutrophication&amp;hypoxia"/Flickr; credit c: NASA; scale-bar data from Matt Russell)*
-
-:::
+*Figure 1. (a) Plants, (b) algae, and (c) certain bacteria, called cyanobacteria, are photoautotrophs that can carry out photosynthesis. Algae can grow over enormous areas in water, at times completely covering the surface. (credit a: Steve Hillebrand, U.S. Fish and Wildlife Service; credit b: “eutrophication&hypoxia”/Flickr; credit c: NASA; scale-bar data from Matt Russell; OpenStax, *Concepts of Biology*, Fig. 5.2. CC BY 4.0. Access for free at openstax.org.)*
 
 Some organisms can carry out photosynthesis, whereas others cannot. An **autotroph** is an organism that can produce its own food. The Greek roots of the word autotroph mean “self” (auto) “feeder” (troph). Plants are the best-known autotrophs, but others exist, including certain types of bacteria and algae (Figure 1). Oceanic algae contribute enormous quantities of food and oxygen to global food chains. Marine phytoplankton, the microscopic algae and cyanobacteria that drift in sunlit surface waters, carry out about half of all photosynthesis on Earth. More specifically, plants are **photoautotrophs**, a type of autotroph that uses sunlight and carbon from carbon dioxide to synthesize chemical energy in the form of carbohydrates. All organisms carrying out photosynthesis require sunlight.
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-4_fig2_coues-deer-ramsey-canyon_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="A small Coues white-tailed deer stands among fallen oak leaves and tree trunks in a wooded canyon."}
 
-*Figure to be placed.* *Figure 2. The energy stored in carbohydrate molecules from photosynthesis passes through the food chain. The predator that eats these deer is getting energy that originated in the photosynthetic vegetation that the deer consumed. (credit: Steve VanRiper, U.S. Fish and Wildlife Service)*
-
-:::
+*Figure 2. The energy stored in carbohydrate molecules from photosynthesis passes through the food chain. This Coues white-tailed deer in Ramsey Canyon, in the Huachuca Mountains, gets its energy from the plants it eats. A predator that eats the deer is getting energy that originated in that photosynthetic vegetation. (credit: Steve Merkley, November 2020, CC BY-NC 4.0)*
 
 **Heterotrophs** are organisms incapable of photosynthesis that must therefore obtain energy and carbon from food by consuming other organisms. The Greek roots of the word *heterotroph* mean “other” (*hetero*) “feeder” (*troph*), meaning that their food comes from other organisms. Even if the organism being consumed is another animal, it traces its stored energy back to autotrophs and the process of photosynthesis. Humans are heterotrophs, as are all animals and fungi. Heterotrophs depend on autotrophs, either directly or indirectly. For example, a deer obtains energy by eating plants. A wolf eating a deer obtains energy that originally came from the plants eaten by that deer (Figure 2). Using this reasoning, all food eaten by humans can be traced back to autotrophs that carry out photosynthesis.
 
 ### Summary of Photosynthesis
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-4_fig3_photosynthesis_ConceptsBio-5.5.jpg){fig-alt="A tree labeled to show photosynthesis: sunlight and carbon dioxide enter the leaves, water enters through the roots, sugars are made in the leaves, and oxygen is released."}
 
-*Figure to be placed.* *Figure 3. Photosynthesis uses solar energy, carbon dioxide, and water to release oxygen and to produce energy-storing sugar molecules.*
-
-:::
-
-<!-- IMAGE CHECK: this figure has no credit, so its license cannot be confirmed. Replace it with the equivalent CC BY figure from OpenStax Concepts of Biology, or redraw the equation as text. -->
+*Figure 3. Photosynthesis uses solar energy, carbon dioxide, and water to release oxygen and to produce energy-storing sugar molecules. (OpenStax, *Concepts of Biology*, Fig. 5.5. CC BY 4.0. Access for free at openstax.org.)*
 
 **Photosynthesis** requires sunlight, carbon dioxide, and water as starting reactants (Figure 3). After the process is complete, photosynthesis releases oxygen and produces carbohydrate molecules, most commonly glucose. These sugar molecules contain the energy that living things need to survive. The complex reactions of photosynthesis can be summarized by the chemical equation shown in Figure 4 below.
 
 Although the equation looks simple, the many steps that take place during photosynthesis are actually quite complex. In plants, photosynthesis takes place primarily in the chloroplasts of leaves. Chloroplasts have a double (inner and outer) membrane. Within the chloroplast is a third membrane that forms stacked, disc-shaped structures called thylakoids. Embedded in the thylakoid membrane are molecules of **chlorophyll**, a pigment (a molecule that absorbs light) through which the entire process of photosynthesis begins.
 
-::: {.figure-placeholder}
+![](images/ch02/ch02_2-4_fig4_photosynthesis-equation_ConceptsBio-5.6.jpg){fig-alt="The photosynthesis equation: carbon dioxide plus water, with sunlight, yields sugar plus oxygen; in symbols, 6CO2 + 6H2O → C6H12O6 + 6O2."}
 
-*Figure to be placed.* *Figure 4. This equation means that six molecules of carbon dioxide (CO2) combine with six molecules of water (H2O) in the presence of sunlight. This produces one molecule of glucose (C6H12O6) and six molecules of oxygen (O2).*
-
-:::
-
-<!-- IMAGE CHECK: this figure has no credit, so its license cannot be confirmed. Replace it with the equivalent CC BY figure from OpenStax Concepts of Biology, or redraw the equation as text. -->
+*Figure 4. This equation means that six molecules of carbon dioxide (CO~2~) combine with six molecules of water (H~2~O) in the presence of sunlight. This produces one molecule of glucose (C~6~H~12~O~6~) and six molecules of oxygen (O~2~). (OpenStax, *Concepts of Biology*, Fig. 5.6. CC BY 4.0. Access for free at openstax.org.)*
 
 #### The Two Parts of Photosynthesis
 
@@ -866,11 +806,9 @@ Answers to questions 1–10 are in Fisher’s Appendix: 1. B, 2. B, 3. C, 4. B, 
 
 #### Additional Materials:
 
-::: {.figure-placeholder}
+{{< video https://www.youtube.com/watch?v=2XkV6IpV2Y0 title="The History and Future of Everything -- Time" >}}
 
-*Figure to be placed.* *Figure 1. A video that provides some perspective about time, history, life, the universe, and everything.*
-
-:::
+*Figure 1. A video that puts time, history, life, and the universe in perspective: [“The History and Future of Everything -- Time”](https://www.youtube.com/watch?v=2XkV6IpV2Y0) by Kurzgesagt – In a Nutshell (YouTube).*
 
 ### Attributions
 

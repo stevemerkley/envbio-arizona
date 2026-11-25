@@ -13,3 +13,4 @@
 
 /* Keep tall photos and portraits from filling the whole screen */
 main img { max-height: 32rem; width: auto; max-width: 100%; }
+main img.tall { max-height: none; }
