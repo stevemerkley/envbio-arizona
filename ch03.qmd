@@ -1,14 +1,14 @@
 # Chapter 3: Ecosystems and the Biosphere
 
-![](images/ch03/ch03_opener_karner-blue-wild-lupine_ConceptsBio-20.1.jpg){fig-alt="Two photos: (a) a small blue butterfly with orange-spotted wing edges; (b) a spike of purple and white lupine flowers."}
+![](images/ch03/ch03_opener_arizona-checkerspot-san-pedro_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="An orange butterfly with a checkered pattern of black lines and white-spotted wing edges rests with open wings on the deeply lobed green leaves of a native plant."}
 
-*The (a) Karner blue butterfly and (b) wild lupine live in oak-pine barren habitats in North America. (credit a: modification of work by John & Karen Hollingsworth, USFWS; OpenStax, *Concepts of Biology*, Fig. 20.1. CC BY 4.0. Access for free at openstax.org.)*
+*An Arizona checkerspot butterfly rests on a native plant at San Pedro House, in the San Pedro Riparian National Conservation Area, August 31, 2026. Like most butterflies, it depends on plants twice over: its caterpillars eat the leaves of particular host plants, and the adults drink nectar from flowers. (credit: Steve Merkley, CC BY-NC 4.0)*
 
 ## 3.1 Energy Flow through Ecosystems
 
 ![](images/ch03/ch03_3-1_fig1_ecosystem-sizes_ConceptsBio-20.2.jpg){fig-alt="Two photos: (a) a small tide pool among rocks on a shoreline; (b) a vast stretch of green rainforest canopy."}
 
-*Figure 1. A (a) tidal pool ecosystem in Matinicus Island, Maine, is a small ecosystem, while the (b) Amazon rainforest in Brazil is a large ecosystem. (credit a: modification of work by Jim Kuhn; credit b: modification of work by Ivan Mlinaric; OpenStax, *Concepts of Biology*, Fig. 20.2. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 1. A (a) tidal pool ecosystem in Matinicus Island, Maine, is a small ecosystem, while the (b) Amazon rainforest in Brazil is a large ecosystem. (credit a: modification of work by Jim Kuhn; credit b: modification of work by Ivan Mlinaric; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.2. CC BY 4.0. Access for free at openstax.org.)*
 
 An **ecosystem** is a community of organisms and their abiotic (non-living) environment. Ecosystems can be small, such as the tide pools found near the rocky shores of many oceans, or large, such as those found in the tropical rainforest of the Amazon in Brazil (Figure 1).
 
@@ -24,13 +24,13 @@ There are three broad categories of ecosystems based on their general environmen
 
 ![](images/ch03/ch03_3-1_fig2_deserts_ConceptsBio-20.3.jpg){fig-alt="Two desert photos: (a) saguaro cactus and shrubs covering a hillside below rocky mountains in Saguaro National Park; (b) a flat, rocky desert with almost no plants."}
 
-*Figure 2. Desert ecosystems, like all ecosystems, can vary greatly. The desert in (a) Saguaro National Park, Arizona, has abundant plant life, while the rocky desert of (b) Boa Vista island, Cape Verde, Africa, is devoid of plant life. (credit a: modification of work by Jay Galvin; credit b: modification of work by Ingo Wölbern; OpenStax, *Concepts of Biology*, Fig. 20.3. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 2. Desert ecosystems, like all ecosystems, can vary greatly. The desert in (a) Saguaro National Park, Arizona, has abundant plant life, while the rocky desert of (b) Boa Vista island, Cape Verde, Africa, is devoid of plant life. (credit a: modification of work by Jay Galvin; credit b: modification of work by Ingo Wölbern; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.3. CC BY 4.0. Access for free at openstax.org.)*
 
 A **food chain** is a linear sequence of organisms through which nutrients and energy pass as one organism eats another. The levels in the food chain are producers, primary consumers, higher-level consumers, and finally decomposers. These levels are used to describe ecosystem structure and dynamics. There is a single path through a food chain. Each organism in a food chain occupies a specific trophic level (energy level), its position in the food chain or food web.
 
 ![](images/ch03/ch03_3-1_fig3_food-chain_ConceptsBio-20.4.jpg){.tall fig-alt="A four-step food chain from bottom to top: green algae (producer), mollusks (primary consumer), slimy sculpin (secondary consumer), and Chinook salmon (apex consumer)."}
 
-*Figure 3. These are the trophic levels of a food chain in Lake Ontario at the United States–Canada border. Energy and nutrients flow from photosynthetic green algae at the base to the top of the food chain: the Chinook salmon. (credit: modification of work by National Oceanic and Atmospheric Administration/NOAA; OpenStax, *Concepts of Biology*, Fig. 20.4. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 3. These are the trophic levels of a food chain in Lake Ontario at the United States–Canada border. Energy and nutrients flow from photosynthetic green algae at the base to the top of the food chain: the Chinook salmon. (credit: modification of work by National Oceanic and Atmospheric Administration/NOAA; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.4. CC BY 4.0. Access for free at openstax.org.)*
 
 In many ecosystems, the base, or foundation, of the food chain consists of photosynthetic organisms (plants or phytoplankton), which are called **producers**. The organisms that consume the producers are herbivores called **primary consumers**. **Secondary consumers** are usually carnivores that eat the primary consumers. **Tertiary consumers** are carnivores that eat other carnivores. Higher-level consumers feed on the next lower trophic levels, and so on, up to the organisms at the top of the food chain. In the Lake Ontario food chain, shown in Figure 3, the Chinook salmon is the apex consumer at the top of this food chain.
 
@@ -40,7 +40,7 @@ There is one problem when using food chains to describe most ecosystems. Even wh
 
 ![](images/ch03/ch03_3-1_fig4_energy-pyramid_ConceptsBio-20.5.jpg){fig-alt="Bar chart of energy content in kilocalories per square meter per year at Silver Springs: producers about 20,000, primary consumers about 3,400, secondary consumers about 380, and tertiary consumers about 20."}
 
-*Figure 4. The relative energy in trophic levels in a Silver Springs, Florida, ecosystem is shown. Each trophic level has less energy available, and usually, but not always, supports a smaller mass of organisms at the next level. (OpenStax, *Concepts of Biology*, Fig. 20.5. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 4. The relative energy in trophic levels in a Silver Springs, Florida, ecosystem is shown. Each trophic level has less energy available, and usually, but not always, supports a smaller mass of organisms at the next level. (OpenStax, [Concepts of Biology]{.ital}, Fig. 20.5. CC BY 4.0. Access for free at openstax.org.)*
 
 Two general types of food webs are often shown interacting within a single ecosystem. A grazing food web has plants or other photosynthetic organisms at its base, followed by herbivores and various carnivores. A detrital food web consists of a base of organisms that feed on decaying organic matter (dead organisms), including **decomposers** (which break down dead and decaying organisms) and **detritivores** (which consume organic detritus). These organisms are usually bacteria, fungi, and invertebrate animals that recycle organic material back into the biotic part of the ecosystem as they themselves are consumed by other organisms.
 
@@ -69,7 +69,7 @@ Notice that a coyote eating a kangaroo rat is a secondary consumer, but a coyote
 
 ![](images/ch03/ch03_3-1_fig5_food-web_ConceptsBio-20.6.jpg){.tall fig-alt="A food web with plants at the base, arrows leading to herbivores such as a squirrel, mouse, and beetle, then to predators such as a fox, owl, snake, and robin, and arrows from all of them down to decomposers such as mushrooms, mold, earthworms, and bacteria."}
 
-*Figure 5. This food web shows the interactions between organisms across trophic levels. Arrows point from an organism that is consumed to the organism that consumes it. All the producers and consumers eventually become nourishment for the decomposers (fungi, mold, earthworms, and bacteria in the soil). (credit "fox": modification of work by Kevin Bacher, NPS; credit "owl": modification of work by John and Karen Hollingsworth, USFWS; credit "snake": modification of work by Steve Jurvetson; credit "robin": modification of work by Alan Vernon; credit "frog": modification of work by Alessandro Catenazzi; credit "spider": modification of work by "Sanba38"/Wikimedia Commons; credit "centipede": modification of work by "Bauerph"/Wikimedia Commons; credit "squirrel": modification of work by Dawn Huczek; credit "mouse": modification of work by NIGMS, NIH; credit "sparrow": modification of work by David Friel; credit "beetle": modification of work by Scott Bauer, USDA Agricultural Research Service; credit "mushrooms": modification of work by Chris Wee; credit "mold": modification of work by Dr. Lucille Georg, CDC; credit "earthworm": modification of work by Rob Hille; credit "bacteria": modification of work by Don Stalons, CDC; OpenStax, *Concepts of Biology*, Fig. 20.6. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 5. This food web shows the interactions between organisms across trophic levels. Arrows point from an organism that is consumed to the organism that consumes it. All the producers and consumers eventually become nourishment for the decomposers (fungi, mold, earthworms, and bacteria in the soil). (credit "fox": modification of work by Kevin Bacher, NPS; credit "owl": modification of work by John and Karen Hollingsworth, USFWS; credit "snake": modification of work by Steve Jurvetson; credit "robin": modification of work by Alan Vernon; credit "frog": modification of work by Alessandro Catenazzi; credit "spider": modification of work by "Sanba38"/Wikimedia Commons; credit "centipede": modification of work by "Bauerph"/Wikimedia Commons; credit "squirrel": modification of work by Dawn Huczek; credit "mouse": modification of work by NIGMS, NIH; credit "sparrow": modification of work by David Friel; credit "beetle": modification of work by Scott Bauer, USDA Agricultural Research Service; credit "mushrooms": modification of work by Chris Wee; credit "mold": modification of work by Dr. Lucille Georg, CDC; credit "earthworm": modification of work by Rob Hille; credit "bacteria": modification of work by Don Stalons, CDC; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.6. CC BY 4.0. Access for free at openstax.org.)*
 
 ### How Organisms Acquire Energy in a Food Web
 
@@ -83,7 +83,7 @@ Photoautotrophs, such as plants, algae, and photosynthetic bacteria, are the ene
 
 ![](images/ch03/ch03_3-1_fig6_hydrothermal-vent_ConceptsBio-20.7.jpg){fig-alt="A dense bed of dark vent mussels on the deep sea floor, with pale shrimp and squat lobsters crawling over them."}
 
-*Figure 6. Swimming shrimp, a few squat lobsters, and hundreds of vent mussels are seen at a hydrothermal vent at the bottom of the ocean. As no sunlight penetrates to this depth, the ecosystem is supported by chemoautotrophic bacteria and organic material that sinks from the ocean's surface. This picture was taken in 2006 at the submerged NW Eifuku volcano off the coast of Japan by the National Oceanic and Atmospheric Administration (NOAA). The summit of this highly active volcano lies 1535 m below the surface. (OpenStax, *Concepts of Biology*, Fig. 20.7. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 6. Swimming shrimp, a few squat lobsters, and hundreds of vent mussels are seen at a hydrothermal vent at the bottom of the ocean. As no sunlight penetrates to this depth, the ecosystem is supported by chemoautotrophic bacteria and organic material that sinks from the ocean's surface. This picture was taken in 2006 at the submerged NW Eifuku volcano off the coast of Japan by the National Oceanic and Atmospheric Administration (NOAA). The summit of this highly active volcano lies 1535 m below the surface. (OpenStax, [Concepts of Biology]{.ital}, Fig. 20.7. CC BY 4.0. Access for free at openstax.org.)*
 
 Chemoautotrophs are primarily bacteria and archaea that are found in rare ecosystems where sunlight is not available, such as those associated with dark caves or hydrothermal vents at the bottom of the ocean (Figure 6). Many chemoautotrophs in hydrothermal vents use hydrogen sulfide (H~2~S), which is released from the vents, as a source of chemical energy. This allows them to synthesize complex organic molecules, such as glucose, for their own energy and, in turn, supplies energy to the rest of the ecosystem.
 
@@ -100,7 +100,7 @@ The DDT story has a hopeful ending. In 1963, only 417 nesting pairs of bald eagl
 
 ![](images/ch03/ch03_3-1_fig7_pcb-biomagnification_ConceptsBio-20.8.jpg){fig-alt="Graph of total PCB concentration against trophic position (nitrogen-15 enrichment) in Saginaw Bay. PCB levels rise steeply from phytoplankton, zebra mussels, and amphipods at the bottom through white suckers, alewives, yellow perch, and rainbow smelt to walleye at the top, near 5 micrograms per gram."}
 
-*Figure 7. This chart shows the PCB concentrations found at the various trophic levels in the Saginaw Bay ecosystem of Lake Huron. Notice that the fish in the higher trophic levels accumulate more PCBs than those in lower trophic levels. (credit: Patricia Van Hoof, NOAA; OpenStax, *Concepts of Biology*, Fig. 20.8. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 7. This chart shows the PCB concentrations found at the various trophic levels in the Saginaw Bay ecosystem of Lake Huron. Notice that the fish in the higher trophic levels accumulate more PCBs than those in lower trophic levels. (credit: Patricia Van Hoof, NOAA; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.8. CC BY 4.0. Access for free at openstax.org.)*
 
 Another substance that biomagnifies is polychlorinated biphenyl (PCB), which was used as coolant liquids in the United States until its use was banned in 1979. PCB was best studied in aquatic ecosystems where predatory fish species accumulated very high concentrations of the toxin that otherwise exists at low concentrations in the environment. As illustrated in a study performed by the NOAA in the Saginaw Bay of Lake Huron of the North American Great Lakes (Figure 7 below), PCB concentrations increased from the producers of the ecosystem (phytoplankton) through the different trophic levels of fish species. The apex consumer, the walleye, has more than four times the amount of PCBs compared to phytoplankton. Also, research found that birds that eat these fish may have PCB levels that are at least ten times higher than those found in the lake fish.
 
@@ -143,7 +143,7 @@ The various processes that occur during the cycling of water are illustrated in�
 
 ![](images/ch03/ch03_3-2_fig1_water-distribution_ConceptsBio-20.9.jpg){fig-alt="Pie chart: saltwater is 97.5 percent of Earth’s water and freshwater 2.5 percent. A bar breaks the freshwater down into glaciers and permanent snow (68.9 percent), groundwater (30.8 percent), and lakes and rivers (0.3 percent)."}
 
-*Figure 1. Only 2.5 percent of water on Earth is fresh water, and less than 1 percent of fresh water is easily accessible to living things. (OpenStax, *Concepts of Biology*, Fig. 20.9. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 1. Only 2.5 percent of water on Earth is fresh water, and less than 1 percent of fresh water is easily accessible to living things. (OpenStax, [Concepts of Biology]{.ital}, Fig. 20.9. CC BY 4.0. Access for free at openstax.org.)*
 
 - evaporation and sublimation
 
@@ -165,7 +165,7 @@ Rain and surface runoff are major ways in which minerals, including phosphorus a
 
 ![](images/ch03/ch03_3-2_fig2_water-cycle_ConceptsBio-20.10.jpg){fig-alt="Illustration of the water cycle over land and ocean, labeled with evaporation, sublimation, condensation, precipitation, snowmelt runoff, surface runoff, infiltration, groundwater discharge and storage, and evapotranspiration from plants."}
 
-*Figure 2. Water from the land and oceans enters the atmosphere by evaporation or sublimation, where it condenses into clouds and falls as rain or snow. Precipitated water may enter freshwater bodies or infiltrate the soil. The cycle is complete when surface or groundwater reenters the ocean. (credit: modification of work by John M. Evans and Howard Perlman, USGS; OpenStax, *Concepts of Biology*, Fig. 20.10. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 2. Water from the land and oceans enters the atmosphere by evaporation or sublimation, where it condenses into clouds and falls as rain or snow. Precipitated water may enter freshwater bodies or infiltrate the soil. The cycle is complete when surface or groundwater reenters the ocean. (credit: modification of work by John M. Evans and Howard Perlman, USGS; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.10. CC BY 4.0. Access for free at openstax.org.)*
 
 ### The Carbon Cycle
 
@@ -175,7 +175,7 @@ The **carbon cycle** is most easily studied as two interconnected subcycles: one
 
 ![](images/ch03/ch03_3-2_fig3_carbon-cycle_ConceptsBio-20.11.jpg){fig-alt="Illustration of the carbon cycle showing carbon dioxide in the atmosphere, photosynthesis and respiration on land and in the ocean, human emissions, decomposition, fossil fuels, weathering of rocks, ocean sediments, and upwelling."}
 
-*Figure 3. Carbon dioxide gas exists in the atmosphere and is dissolved in water. Photosynthesis converts carbon dioxide gas to organic carbon, and respiration cycles the organic carbon back into carbon dioxide gas. Long-term storage of organic carbon occurs when matter from living organisms is buried deep underground and becomes fossilized. Volcanic activity and, more recently, human emissions bring this stored carbon back into the carbon cycle. (credit: modification of work by John M. Evans and Howard Perlman, USGS; OpenStax, *Concepts of Biology*, Fig. 20.11. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 3. Carbon dioxide gas exists in the atmosphere and is dissolved in water. Photosynthesis converts carbon dioxide gas to organic carbon, and respiration cycles the organic carbon back into carbon dioxide gas. Long-term storage of organic carbon occurs when matter from living organisms is buried deep underground and becomes fossilized. Volcanic activity and, more recently, human emissions bring this stored carbon back into the carbon cycle. (credit: modification of work by John M. Evans and Howard Perlman, USGS; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.11. CC BY 4.0. Access for free at openstax.org.)*
 
 #### The Biological Carbon Cycle
 
@@ -250,13 +250,13 @@ Phosphorus is also reciprocally exchanged between phosphate dissolved in the oce
 
 ![](images/ch03/ch03_3-2_fig5_phosphorus-cycle_ConceptsBio-20.13.png){fig-alt="Illustration of the phosphorus cycle: weathering of rocks and volcanic aerosols release phosphate to soil and water, it moves through land and marine food webs, runs off with fertilizer and leaching, and settles into ocean sediments that eventually become rock."}
 
-*Figure 5. In nature, phosphorus exists as the phosphate ion (PO43-). Weathering of rocks and volcanic activity releases phosphate into the soil, water, and air, where it becomes available to terrestrial food webs. Phosphate enters the oceans in surface runoff, groundwater flow, and river flow. Phosphate dissolved in ocean water cycles into marine food webs. Some phosphate from the marine food webs falls to the ocean floor, where it forms sediment. (credit: modification of work by John M. Evans and Howard Perlman, USGS; OpenStax, *Concepts of Biology*, Fig. 20.13. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 5. In nature, phosphorus exists as the phosphate ion (PO43-). Weathering of rocks and volcanic activity releases phosphate into the soil, water, and air, where it becomes available to terrestrial food webs. Phosphate enters the oceans in surface runoff, groundwater flow, and river flow. Phosphate dissolved in ocean water cycles into marine food webs. Some phosphate from the marine food webs falls to the ocean floor, where it forms sediment. (credit: modification of work by John M. Evans and Howard Perlman, USGS; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.13. CC BY 4.0. Access for free at openstax.org.)*
 
 Excess phosphorus and nitrogen that enter these ecosystems from fertilizer runoff and from sewage cause excessive growth of algae. The subsequent death and decay of these organisms depletes dissolved oxygen, which leads to the death of aquatic organisms such as shellfish and fish. This process is responsible for dead zones in lakes and at the mouths of many major rivers and for massive fish kills, which often occur during the summer months (see Figure 6 below).
 
 ![](images/ch03/ch03_3-2_fig6_dead-zones_ConceptsBio-20.14.jpg){fig-alt="World map with red circles marking dead zones, clustered along the coasts of the eastern United States, the Gulf of Mexico, Europe, and East Asia, where population density is high."}
 
-*Figure 6. Dead zones occur when phosphorus and nitrogen from fertilizers cause excessive growth of microorganisms, which depletes oxygen and kills fauna. Worldwide, large dead zones are found in coastal areas of high population density. (credit: NASA Earth Observatory; OpenStax, *Concepts of Biology*, Fig. 20.14. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 6. Dead zones occur when phosphorus and nitrogen from fertilizers cause excessive growth of microorganisms, which depletes oxygen and kills fauna. Worldwide, large dead zones are found in coastal areas of high population density. (credit: NASA Earth Observatory; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.14. CC BY 4.0. Access for free at openstax.org.)*
 
 A **dead zone** is an area in lakes and oceans near the mouths of rivers where large areas are periodically depleted of their normal flora and fauna. These zones are caused by eutrophication coupled with other factors including oil spills, dumping toxic chemicals, and other human activities. The number of dead zones has increased for several years, from about 400 documented in 2008 to more than 500 coastal sites by 2018. One of the worst dead zones is off the coast of the United States in the Gulf of Mexico: fertilizer runoff from the Mississippi River basin created a record dead zone of 8,776 square miles in 2017. Phosphate and nitrate runoff from fertilizers also negatively affect several lake and bay ecosystems including the Chesapeake Bay in the eastern United States.
 
@@ -275,7 +275,7 @@ Sulfur is an essential element for the molecules of living things. As part of th
 
 ![](images/ch03/ch03_3-2_fig7_sulfur-cycle_ConceptsBio-20.16.jpg){fig-alt="Illustration of the sulfur cycle: sulfur dioxide from volcanoes and human emissions enters the atmosphere, returns to land and sea in precipitation and fallout, moves through land and marine ecosystems, and is stored in soil sulfates and in pyrite in ocean sediments."}
 
-*Figure 7. Sulfur dioxide from the atmosphere becomes available to terrestrial and marine ecosystems when it is dissolved in precipitation as weak sulfuric acid or when it falls directly to Earth as fallout. Weathering of rocks also makes sulfates available to terrestrial ecosystems. Decomposition of living organisms returns sulfates to the ocean, soil, and atmosphere. (credit: modification of work by John M. Evans and Howard Perlman, USGS; OpenStax, *Concepts of Biology*, Fig. 20.16. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 7. Sulfur dioxide from the atmosphere becomes available to terrestrial and marine ecosystems when it is dissolved in precipitation as weak sulfuric acid or when it falls directly to Earth as fallout. Weathering of rocks also makes sulfates available to terrestrial ecosystems. Decomposition of living organisms returns sulfates to the ocean, soil, and atmosphere. (credit: modification of work by John M. Evans and Howard Perlman, USGS; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.16. CC BY 4.0. Access for free at openstax.org.)*
 
 On land, sulfur is deposited in four major ways: precipitation, direct fallout from the atmosphere, rock weathering, and geothermal vents. Atmospheric sulfur is found in the form of sulfur dioxide (SO~2~), and as rain falls through the atmosphere, sulfur is dissolved in the form of weak sulfuric acid (H~2~SO~4~). Sulfur can also fall directly from the atmosphere in a process called fallout. Also, as sulfur-containing rocks weather, sulfur is released into the soil. These rocks originate from ocean sediments that are moved to land by the geologic uplifting of ocean sediments. Terrestrial ecosystems can then make use of these soil sulfates (SO~4~^2-^), which enter the food web by being taken up by plant roots. When these plants decompose and die, sulfur is released back into the atmosphere as hydrogen sulfide (H~2~S) gas.
 
@@ -306,7 +306,7 @@ Biogeochemical Cycles by OpenStax is licensed under CC BY 4.0. Modified from th
 
 ![](images/ch03/ch03_3-3_fig1_biomes-map_ConceptsBio-20.18.jpg){fig-alt="World map color-coded by biome: tropical forest, savanna, desert, chaparral, temperate grassland, temperate forest, boreal forest, tundra, mountains, and polar ice."}
 
-*Figure 1. Each of the world’s eight major biomes is distinguished by characteristic temperatures and amount of precipitation. Polar ice caps and mountains are also shown. (OpenStax, *Concepts of Biology*, Fig. 20.18. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 1. Each of the world’s eight major biomes is distinguished by characteristic temperatures and amount of precipitation. Polar ice caps and mountains are also shown. (OpenStax, [Concepts of Biology]{.ital}, Fig. 20.18. CC BY 4.0. Access for free at openstax.org.)*
 
 There are eight major terrestrial biomes: tropical rainforests, savannas, subtropical deserts, chaparral, temperate grasslands, temperate forests, boreal forests, and Arctic tundra. **Biomes** are large-scale environments that are distinguished by characteristic temperature ranges and amounts of precipitation. These two variables affect the types of vegetation and animal life that can exist in those areas. Because each biome is defined by climate, the same biome can occur in geographically distinct areas with similar climates (Figures 1 and 2).
 
@@ -322,7 +322,7 @@ The annual rainfall in tropical rainforests ranges from 125 to 660 cm (50–200 
 
 ![](images/ch03/ch03_3-3_fig3_tropical-wet-forest_ConceptsBio-20.19.jpg){fig-alt="Dense tropical rainforest rising above the banks of a muddy brown river."}
 
-*Figure 3. Species diversity is very high in tropical wet forests, such as these forests of Madre de Dios, Peru, near the Amazon River. (credit: Roosevelt Garcia; OpenStax, *Concepts of Biology*, Fig. 20.19. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 3. Species diversity is very high in tropical wet forests, such as these forests of Madre de Dios, Peru, near the Amazon River. (credit: Roosevelt Garcia; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.19. CC BY 4.0. Access for free at openstax.org.)*
 
 Tropical rainforests are characterized by vertical layering of vegetation and the formation of distinct habitats for animals within each layer. On the forest floor is a sparse layer of plants and decaying plant matter. Above that is an understory of short, shrubby foliage. A layer of trees rises above this understory and is topped by a closed upper canopy—the uppermost overhead layer of branches and leaves. Some additional trees emerge through this closed upper canopy. These layers provide diverse and complex habitats for the variety of plants, animals, and other organisms. Many species of animals use the variety of plants and the complex structure of the tropical wet forests for food and shelter. Some organisms live several meters above ground, rarely descending to the forest floor.
 
@@ -334,7 +334,7 @@ Tropical rainforests are characterized by vertical layering of vegetation and th
 
 ![](images/ch03/ch03_3-3_fig5_savanna_ConceptsBio-20.20.jpg){fig-alt="Open woodland of scattered thin trees with tall grass growing beneath them."}
 
-*Figure 5. Although savannas are dominated by grasses, small woodlands, such as this one in Mount Archer National Park in Queensland, Australia, may dot the landscape. (credit: "Ethel Aardvark"/Wikimedia Commons; OpenStax, *Concepts of Biology*, Fig. 20.20. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 5. Although savannas are dominated by grasses, small woodlands, such as this one in Mount Archer National Park in Queensland, Australia, may dot the landscape. (credit: "Ethel Aardvark"/Wikimedia Commons; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.20. CC BY 4.0. Access for free at openstax.org.)*
 
 **Subtropical deserts** exist between 15^o^ and 30^o^ north and south latitude and are centered on the Tropic of Cancer and the Tropic of Capricorn (Figure 6 below). Deserts are frequently located on the downwind or lee side of mountain ranges, which create a rain shadow after prevailing winds drop their water content on the mountains. This is typical of the North American deserts, such as the Mojave and Sonoran deserts. Deserts in other regions, such as the Sahara Desert in northern Africa or the Namib Desert in southwestern Africa are dry because of the high-pressure, dry air descending at those latitudes. Subtropical deserts are very dry; evaporation typically exceeds precipitation. Subtropical hot deserts can have daytime soil surface temperatures above 60^o^C (140^o^F) and nighttime temperatures approaching 0^o^C (32^o^F).  Subtropical deserts are characterized by low annual precipitation of fewer than 30 cm (12 in) with little monthly variation and lack of predictability in rainfall. Some years may receive tiny amounts of rainfall, while others receive more. In some cases, the annual rainfall can be as low as 2 cm (0.8 in) in subtropical deserts located in central Australia (“the Outback”) and northern Africa.
 
@@ -365,13 +365,13 @@ Much of the county is actually **semidesert grassland**, a transition between de
 
 ![](images/ch03/ch03_3-3_fig7_desert-plants_ConceptsBio-20.21.jpg){fig-alt="Two photos of ocotillo: (a) leafy green stems after rain; (b) bare, spiny stems standing in dry desert scrub with mountains behind."}
 
-*Figure 7. Many desert plants have tiny leaves or no leaves at all to reduce water loss. The leaves of ocotillo, shown here in the Chihuahuan Desert in Big Bend National Park, Texas, appear only after rainfall and then are shed. (credit “bare ocotillo”: "Leaflet"/Wikimedia Commons; OpenStax, *Concepts of Biology*, Fig. 20.21. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 7. Many desert plants have tiny leaves or no leaves at all to reduce water loss. The leaves of ocotillo, shown here in the Chihuahuan Desert in Big Bend National Park, Texas, appear only after rainfall and then are shed. (credit “bare ocotillo”: "Leaflet"/Wikimedia Commons; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.21. CC BY 4.0. Access for free at openstax.org.)*
 
 The **chaparral** is also called scrub forest and is found in California, along the Mediterranean Sea, and along the southern coast of Australia (Figure 8). The annual rainfall in this biome ranges from 65 cm to 75 cm (25.6–29.5 in) and the majority of the rain falls in the winter. Summers are very dry and many chaparral plants are dormant during the summertime. The chaparral vegetation is dominated by shrubs and is adapted to periodic fires, with some plants producing seeds that germinate only after a hot fire. The ashes left behind after a fire are rich in nutrients like nitrogen and fertilize the soil, promoting plant regrowth. Fire is a natural part of the maintenance of this biome.
 
 ![](images/ch03/ch03_3-3_fig8_chaparral_ConceptsBio-20.22.jpg){fig-alt="Dense, low shrubs covering rolling hills below rocky peaks."}
 
-*Figure 8. The chaparral is dominated by shrubs. (credit: Miguel Vieira; OpenStax, *Concepts of Biology*, Fig. 20.22. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 8. The chaparral is dominated by shrubs. (credit: Miguel Vieira; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.22. CC BY 4.0. Access for free at openstax.org.)*
 
 **Temperate grasslands** are found throughout central North America, where they are also known as prairies, and in Eurasia, where they are known as steppes (Figure 9). Temperate grasslands have pronounced annual fluctuations in temperature with hot summers and cold winters. The annual temperature variation produces specific growing seasons for plants. Plant growth is possible when temperatures are warm enough to sustain plant growth, which occurs in the spring, summer, and fall.
 
@@ -379,7 +379,7 @@ Annual precipitation ranges from 25.4 cm to 88.9 cm (10–35 in). Temperate gras
 
 ![](images/ch03/ch03_3-3_fig9_bison_ConceptsBio-20.23.jpg){fig-alt="A large American bison with a shaggy brown head and shoulders grazing in tall golden grass."}
 
-*Figure 9. The American bison (Bison bison), more commonly called the buffalo, is a grazing mammal that once populated American prairies in huge numbers. (credit: Jack Dykinga, USDA ARS; OpenStax, *Concepts of Biology*, Fig. 20.23. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 9. The American bison ([Bison bison]{.ital}), more commonly called the buffalo, is a grazing mammal that once populated American prairies in huge numbers. (credit: Jack Dykinga, USDA ARS; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.23. CC BY 4.0. Access for free at openstax.org.)*
 
 Fires, which are a natural disturbance in temperate grasslands, can be ignited by lightning strikes. It also appears that the lightning-caused fire regime in North American grasslands was enhanced by intentional burning by humans. When fire is suppressed in temperate grasslands, the vegetation eventually converts to scrub and dense forests. Often, the restoration or management of temperate grasslands requires the use of controlled burns to suppress the growth of trees and maintain the grasses.
 
@@ -400,7 +400,7 @@ The trees of the temperate forests leaf out and shade much of the ground. Howeve
 
 ![](images/ch03/ch03_3-3_fig10_temperate-forest_ConceptsBio-20.24.jpg){fig-alt="A green deciduous forest of tall, straight-trunked trees with a leafy understory."}
 
-*Figure 10. Deciduous trees are the dominant plant in the temperate forest. (credit: Oliver Herold; OpenStax, *Concepts of Biology*, Fig. 20.24. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 10. Deciduous trees are the dominant plant in the temperate forest. (credit: Oliver Herold; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.24. CC BY 4.0. Access for free at openstax.org.)*
 
 The **boreal forest,** also known as **taiga** or **coniferous forest**, is found roughly between 50^o^and 60^o^ north latitude across most of Canada, Alaska, Russia, and northern Europe (Figure 11). Boreal forests are also found above a certain elevation (and below high elevations where trees cannot grow) in mountain ranges throughout the Northern Hemisphere. This biome has cold, dry winters and short, cool, wet summers. The annual precipitation is from 40 cm to 100 cm (15.7–39 in) and usually takes the form of snow; relatively little evaporation occurs because of the cool temperatures.
 
@@ -408,7 +408,7 @@ The long and cold winters in the boreal forest have led to the predominance of c
 
 ![](images/ch03/ch03_3-3_fig11_boreal-forest_ConceptsBio-20.25.jpg){fig-alt="A boreal forest of narrow spruce trees spreading across a valley toward snowcapped mountains."}
 
-*Figure 11. The boreal forest (taiga) has low lying plants and conifer trees. (credit: L.B. Brubaker, NOAA; OpenStax, *Concepts of Biology*, Fig. 20.25. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 11. The boreal forest (taiga) has low lying plants and conifer trees. (credit: L.B. Brubaker, NOAA; OpenStax, [Concepts of Biology]{.ital}, Fig. 20.25. CC BY 4.0. Access for free at openstax.org.)*
 
 The net primary productivity of boreal forests is lower than that of temperate forests and tropical wet forests. The aboveground biomass of boreal forests is high because these slow-growing tree species are long-lived and accumulate standing biomass over time. Species diversity is less than that seen in temperate forests and tropical rainforests. Boreal forests lack the layered forest structure seen in tropical rainforests or, to a lesser degree, temperate forests. The structure of a boreal forest is often only a tree layer and a ground layer. When conifer needles are dropped, they decompose more slowly than broad leaves; therefore, fewer nutrients are returned to the soil to fuel plant growth.
 
@@ -466,7 +466,7 @@ Like terrestrial biomes, **aquatic biomes** are influenced by a series of abioti
 
 ![](images/ch03/ch03_3-4_fig1_ocean-zones_Bio2e-44.21.png){fig-alt="Cross-section of the ocean labeled with the intertidal, neritic, and oceanic zones from shore outward; the photic, aphotic, and abyssal zones by depth (200 m and 4,000 m marked); the continental shelf; and the pelagic and benthic realms."}
 
-*Figure 1. The ocean is divided into different zones based on water depth and distance from the shoreline. (OpenStax, *Biology 2e*, Fig. 44.21. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 1. The ocean is divided into different zones based on water depth and distance from the shoreline. (OpenStax, [Biology 2e]{.ital}, Fig. 44.21. CC BY 4.0. Access for free at openstax.org.)*
 
 The ocean is categorized by several areas or zones (Figure 1). All of the ocean’s open water is referred to as the **pelagic zone**. The benthic zone extends along the ocean bottom from the shoreline to the deepest parts of the ocean floor. Within the pelagic realm is the **photic zone**, which is the portion of the ocean that light can penetrate (approximately 200 m or 650 ft). At depths greater than 200 m, light cannot penetrate; thus, this is referred to as the **aphotic zone**. The majority of the ocean is aphotic and lacks sufficient light for photosynthesis. The deepest part of the ocean, the Challenger Deep (in the Mariana Trench, located in the western Pacific Ocean), is about 11,000 m (about 6.8 mi) deep. To give some perspective on the depth of this trench, the ocean is, on average, about 3,700 m (about 12,100 ft) deep. These zones are relevant to freshwater lakes as well.
 
@@ -482,7 +482,7 @@ The **intertidal zone**, which is the zone between high and low tide, is the oce
 
 ![](images/ch03/ch03_3-4_fig2_intertidal_Bio2e-44.22.jpg){fig-alt="Purple and orange sea stars, sea urchins, and mussel shells clustered on wet rocks."}
 
-*Figure 2. Sea urchins, mussel shells, and starfish are often found in the intertidal zone, shown here in Kachemak Bay, Alaska. (credit: NOAA; OpenStax, *Biology 2e*, Fig. 44.22. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 2. Sea urchins, mussel shells, and starfish are often found in the intertidal zone, shown here in Kachemak Bay, Alaska. (credit: NOAA; OpenStax, [Biology 2e]{.ital}, Fig. 44.22. CC BY 4.0. Access for free at openstax.org.)*
 
 The **neritic zone** (Figure 1) extends from the intertidal zone to depths of about 200 m (or 650 ft) at the edge of the continental shelf. Because light can penetrate this depth, photosynthesis can occur. The water here contains silt and is well-oxygenated, low in pressure, and stable in temperature. Phytoplankton and floating *Sargassum* (a type of free-floating marine seaweed) provide a habitat for some sea life found in the neritic zone. Zooplankton, protists, small fishes, and shrimp are found in the neritic zone and are the base of the food chain for most of the world’s fisheries.
 
@@ -496,7 +496,7 @@ Beneath the water is the **benthic zone** (Figure 1), which is comprised of sa
 
 ![](images/ch03/ch03_3-4_fig3_coral-reef_Bio2e-44.23.jpg){fig-alt="Underwater view of a coral reef with branching and plate-shaped corals and a small fish above them."}
 
-*Figure 3. Coral reefs are formed by the calcium carbonate skeletons of coral organisms, which are marine invertebrates in the phylum Cnidaria. (credit: Terry Hughes; OpenStax, *Biology 2e*, Fig. 44.23. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 3. Coral reefs are formed by the calcium carbonate skeletons of coral organisms, which are marine invertebrates in the phylum Cnidaria. (credit: Terry Hughes; OpenStax, [Biology 2e]{.ital}, Fig. 44.23. CC BY 4.0. Access for free at openstax.org.)*
 
 **Coral reefs** are characterized by high biodiversity and the structures created by invertebrates that live in warm, shallow waters within the photic zone of the ocean. They are mostly found within 30 degrees north and south of the equator. The Great Barrier Reef is a well-known reef system located several miles off the northeastern coast of Australia. The coral organisms (members of phylum Cnidaria) are colonies of saltwater polyps that secrete a calcium carbonate skeleton. These calcium-rich skeletons slowly accumulate, forming the underwater reef (Figure 3). Corals found in shallower waters (at a depth of approximately 60 m or about 200 ft) have a mutualistic relationship with photosynthetic unicellular algae. The relationship provides corals with the majority of the nutrition and the energy they require. The waters in which these corals live are nutritionally poor and, without this mutualism, it would not be possible for large corals to grow. Some corals living in deeper and colder water do not have a mutualistic relationship with algae; these corals attain energy and nutrients using stinging cells on their tentacles to capture prey. It is estimated that more than 4,000 fish species inhabit coral reefs. These fishes can feed on coral, other invertebrates, or the seaweed and algae that are associated with the coral.
 
@@ -543,7 +543,7 @@ Lakes and ponds can range in area from a few square meters to thousands of squar
 
 ![](images/ch03/ch03_3-4_fig4_algal-bloom_Bio2e-44.24.jpg){fig-alt="A misty lake surface almost completely covered by a mat of green algae."}
 
-*Figure 4. The uncontrolled growth of algae in this lake has resulted in an algal bloom. (credit: Jeremy Nettleton; OpenStax, *Biology 2e*, Fig. 44.24. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 4. The uncontrolled growth of algae in this lake has resulted in an algal bloom. (credit: Jeremy Nettleton; OpenStax, [Biology 2e]{.ital}, Fig. 44.24. CC BY 4.0. Access for free at openstax.org.)*
 
 Nitrogen and phosphorus are important limiting nutrients in lakes and ponds. Because of this, they are determining factors in the amount of phytoplankton growth in lakes and ponds. When there is a large input of nitrogen and phosphorus (from sewage and runoff from fertilized lawns and farms, for example), the growth of algae skyrockets, resulting in a large accumulation of algae called an **algal bloom**. Algal blooms (Figure 4) can become so extensive that they reduce light penetration in water. As a result, the lake or pond becomes aphotic and photosynthetic plants rooted in the lake bottom cannot survive. When the algae die and decompose, severe oxygen depletion of the water occurs. Fishes and other organisms that require oxygen are then more likely to die, and resulting dead zones are found across the globe. Lake Erie and the Gulf of Mexico represent freshwater and marine habitats where phosphorus control and storm water runoff pose significant environmental challenges.
 
@@ -574,7 +574,7 @@ Since 1999, The Nature Conservancy and its partners have organized volunteers ea
 
 ![](images/ch03/ch03_3-4_fig5_everglades_Bio2e-44.25.jpg){fig-alt="A white great egret standing in dark water among the swollen trunks of cypress trees draped with air plants."}
 
-*Figure 5. Located in southern Florida, Everglades National Park is a vast array of wetland environments, including sawgrass marshes, cypress swamps, and estuarine mangrove forests. Here, a great egret walks among cypress trees. (credit: NPS; OpenStax, *Biology 2e*, Fig. 44.25. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 5. Located in southern Florida, Everglades National Park is a vast array of wetland environments, including sawgrass marshes, cypress swamps, and estuarine mangrove forests. Here, a great egret walks among cypress trees. (credit: NPS; OpenStax, [Biology 2e]{.ital}, Fig. 44.25. CC BY 4.0. Access for free at openstax.org.)*
 
 **Wetlands** are environments in which the soil is either permanently or periodically saturated with water. Wetlands are different from lakes because wetlands are shallow bodies of water that may periodically dry out. Emergent vegetation consists of wetland plants that are rooted in the soil but have portions of leaves, stems, and flowers extending above the water’s surface. There are several types of wetlands including marshes, swamps, bogs, mudflats, and salt marshes (Figure 5).
 

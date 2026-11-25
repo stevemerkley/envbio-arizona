@@ -45,13 +45,13 @@ The Earth, Humans, and the Environment by Alexandra Geddes is licensed under�
 
 ![](images/ch01/ch01_1-2_fig1_cyanobacteria-stromatolites_ConceptsBio-1.14.jpg){fig-alt="Two photos: (a) round blue-green colonies of cyanobacteria under a light microscope; (b) dome-shaped stromatolites in shallow water along a lakeshore."}
 
-*Figure 1. (a) The cyanobacteria seen through a light microscope are some of Earth’s oldest life forms. These (b) stromatolites along the shores of Lake Thetis in Western Australia are ancient structures formed by the layering of cyanobacteria in shallow waters. (credit a: modification of work by NASA; scale-bar data from Matt Russell; credit b: modification of work by Ruth Ellison; OpenStax, *Concepts of Biology*, Fig. 1.14. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 1. (a) The cyanobacteria seen through a light microscope are some of Earth’s oldest life forms. These (b) stromatolites along the shores of Lake Thetis in Western Australia are ancient structures formed by the layering of cyanobacteria in shallow waters. (credit a: modification of work by NASA; scale-bar data from Matt Russell; credit b: modification of work by Ruth Ellison; OpenStax, [Concepts of Biology]{.ital}, Fig. 1.14. CC BY 4.0. Access for free at openstax.org.)*
 
 Like other natural sciences, environmental science is a science that gathers knowledge about the natural world. The methods of science include careful observation, record keeping, logical and mathematical reasoning, experimentation, and submitting conclusions to the scrutiny of others. Science also requires considerable imagination and creativity; a well-designed experiment is commonly described as elegant or beautiful. Science has considerable practical implications and some science is dedicated to practical applications, such as the prevention of disease (figure 2). Other science proceeds largely motivated by curiosity. Whatever its goal, there is no doubt that science has transformed human existence and will continue to do so.
 
 ![](images/ch01/ch01_1-2_fig2_e-coli_ConceptsBio-1.15.jpg){fig-alt="Colorized scanning electron micrograph of a cluster of rod-shaped E. coli bacteria."}
 
-*Figure 2. Biologists may choose to study* Escherichia coli *(*E. coli*), a bacterium that is a normal resident of our digestive tracts but which is also sometimes responsible for disease outbreaks. In this micrograph, the bacterium is visualized using a scanning electron microscope and digital colorization. (credit: Eric Erbe; digital colorization by Christopher Pooley, USDA-ARS; OpenStax, *Concepts of Biology*, Fig. 1.15. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 2. Biologists may choose to study [Escherichia coli]{.ital} ([E. coli]{.ital}), a bacterium that is a normal resident of our digestive tracts but which is also sometimes responsible for disease outbreaks. In this micrograph, the bacterium is visualized using a scanning electron microscope and digital colorization. (credit: Eric Erbe; digital colorization by Christopher Pooley, USDA-ARS; OpenStax, [Concepts of Biology]{.ital}, Fig. 1.15. CC BY 4.0. Access for free at openstax.org.)*
 
 ### The Nature of Science
 
@@ -96,7 +96,7 @@ Biologists study the living world by posing questions about it and seeking scien
 
 ![](images/ch01/ch01_1-2_fig3_francis-bacon_ConceptsBio-1.17.jpg){fig-alt="Full-length painted portrait of Sir Francis Bacon in dark robes, a tall black hat, and a white ruffled collar."}
 
-*Figure 3. Sir Francis Bacon is often credited with being the first to document the scientific method. (OpenStax, *Concepts of Biology*, Fig. 1.17. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 3. Sir Francis Bacon is often credited with being the first to document the scientific method. (OpenStax, [Concepts of Biology]{.ital}, Fig. 1.17. CC BY 4.0. Access for free at openstax.org.)*
 
 The scientific process typically starts with an observation (often a problem to be solved) that leads to a question. Let’s think about a simple problem that starts with an observation and apply the scientific method to solve the problem. One Monday morning, a student arrives at class and quickly discovers that the classroom is too warm. That is an observation that also describes a problem: the classroom is too warm. The student then asks a question: “Why is the classroom so warm?”
 
@@ -133,7 +133,7 @@ The project is still running. Researchers trap rodents on every plot about once 
 
 ![](images/ch01/ch01_1-2_fig4_scientific-method_ConceptsBio-1.18.png){fig-alt="Flowchart of the scientific method: make an observation, ask a question, form a hypothesis that answers the question, make a prediction based on the hypothesis, do an experiment to test the prediction, and analyze the results. If the hypothesis is supported, report results; if not, try again with a new hypothesis."}
 
-*Figure 4. The scientific method is a series of defined steps that include experiments and careful observation. If a hypothesis is not supported by data, a new hypothesis can be proposed. (OpenStax, *Concepts of Biology*, Fig. 1.18. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 4. The scientific method is a series of defined steps that include experiments and careful observation. If a hypothesis is not supported by data, a new hypothesis can be proposed. (OpenStax, [Concepts of Biology]{.ital}, Fig. 1.18. CC BY 4.0. Access for free at openstax.org.)*
 
 In the example below, the scientific method is used to solve an everyday problem. Which part in the example below is the hypothesis? Which is the prediction? Based on the results of the experiment, is the hypothesis supported? If it is not supported, propose some alternative hypotheses.
 
@@ -167,7 +167,7 @@ Another example of the link between basic and applied research is the Human Geno
 
 ![](images/ch01/ch01_1-2_fig5_human-genome-project_ConceptsBio-1.19.jpg){fig-alt="Human Genome Project logo: a human silhouette wrapped in a DNA double helix, inside a ring naming biology, physics, ethics, informatics, engineering, and chemistry."}
 
-*Figure 5. The Human Genome Project was a 13-year collaborative effort among researchers working in several different fields of science. The project was declared complete in 2003; the last gaps in the sequence were filled in 2022. (credit: the U.S. Department of Energy Genome Programs; OpenStax, *Concepts of Biology*, Fig. 1.19. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 5. The Human Genome Project was a 13-year collaborative effort among researchers working in several different fields of science. The project was declared complete in 2003; the last gaps in the sequence were filled in 2022. (credit: the U.S. Department of Energy Genome Programs; OpenStax, [Concepts of Biology]{.ital}, Fig. 1.19. CC BY 4.0. Access for free at openstax.org.)*
 
 ::: {.callout-note}
 ## Update

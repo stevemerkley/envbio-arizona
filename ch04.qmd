@@ -1,5 +1,9 @@
 # Chapter 4: Community & Population Ecology
 
+![](images/ch04/ch04_opener_asian-carp_ConceptsBio-19.1.jpg){fig-alt="Dozens of silver carp leap out of a river, with an inset photo of a large pile of harvested carp on a boat deck."}
+
+*Asian carp jump out of the water in response to electrofishing. The Asian carp in the inset photograph were harvested from the Little Calumet River in Illinois in May 2010, using rotenone, a toxin often used as an insecticide, in an effort to learn more about the population of the species. (credit main image: modification of work by USGS; credit inset: modification of work by Lt. David French, USCG; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.1. CC BY 4.0. Access for free at openstax.org.)*
+
 ## 4.1 Population Demographics & Dynamics
 
 Imagine sailing down a river in a small motorboat on a weekend afternoon; the water is smooth, and you are enjoying the sunshine and cool breeze when suddenly you are hit in the head by a 20-pound silver carp. This is a risk now on many rivers and canal systems in Illinois and Missouri because of the presence of invasive carp. This fish—actually a group of species including the silver, black, grass, and bighead carp—has been farmed and eaten in China for over 1,000 years. It is one of the most important aquaculture food resources worldwide. In the United States, however, these carp are considered a dangerous invasive species that disrupts ecological community structure to the point of threatening native species. The effects of invasive species (such as invasive carp, kudzu vine, predatory snakehead fish, and zebra mussel) are just one aspect of what ecologists study to understand how populations interact within ecological communities, and what impact natural and human-induced disturbances have on the characteristics of communities.
@@ -21,11 +25,9 @@ Populations are dynamic entities. Their size and composition fluctuate in respon
 
 ### Population Size and Density
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-1_fig1_density-body-size_ConceptsBio-19.2.jpg){fig-alt="Scatter plot of log population density against log body mass for Australian mammals such as quolls, bandicoots, wombats, possums, wallabies, and kangaroos. The points fall along a line sloping downward: larger species live at lower densities."}
 
-*Figure to be placed.* *Figure 1. Australian mammals show a typical inverse relationship between population density and body size. As this graph shows, population density typically decreases with increasing body size. Why do you think this is the case?*
-
-:::
+*Figure 1. Australian mammals show a typical inverse relationship between population density and body size. As this graph shows, population density typically decreases with increasing body size. Why do you think this is the case? (OpenStax, [Concepts of Biology]{.ital}, Fig. 19.2. CC BY 4.0. Access for free at openstax.org.)*
 
 Populations are characterized by their population size (total number of individuals) and their population density (number of individuals per unit area). A population may have a large number of individuals that are distributed densely, or sparsely. There are also populations with small numbers of individuals that may be dense or very sparsely distributed in a local area. Population size can affect potential for adaptation because it affects the amount of genetic variation present in the population. Density can have effects on interactions within a population such as competition for food and the ability of individuals to find a mate. Smaller organisms tend to be more densely distributed than larger organisms (Figure 1).
 
@@ -98,13 +100,9 @@ The pattern is clearest in older, undisturbed stands; young stands and shrubs on
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-1_fig2_distribution-patterns_ConceptsBio-19.3.jpg){fig-alt="Three dot diagrams and photos: (a) random distribution, dandelions scattered in a meadow; (b) clumped distribution, a herd of elephants; (c) uniform distribution, evenly spaced nesting penguins."}
 
-*Figure to be placed.* *Figure 2. Species may have a random, clumped, or uniform distribution. Plants such as (a) dandelions with wind-dispersed seeds tend to be randomly distributed. Animals such as (b) elephants that travel in groups exhibit a clumped distribution. Territorial birds such as (c) penguins tend to have a uniform distribution. (credit a: modification of work by Rosendahl; credit b: modification of work by Rebecca Wood; credit c: modification of work by Ben Tubby)*
-
-:::
-
-<!-- IMAGE FIX NEEDED: In Fisher’s image file the panels run (a) penguins, (b) dandelions, (c) elephants, but this caption lists (a) dandelions, (b) elephants, (c) penguins. Re-letter the caption to match the image (or rebuild the figure, ideally with local examples: creosote bush for uniform, sandhill cranes for clumped). -->
+*Figure 2. Species may have a random, clumped, or uniform distribution. Plants such as (a) dandelions with wind-dispersed seeds tend to be randomly distributed. Animals such as (b) elephants that travel in groups exhibit a clumped distribution. Territorial birds such as (c) penguins tend to have a uniform distribution. (credit a: modification of work by Rosendahl; credit b: modification of work by Rebecca Wood; credit c: modification of work by Ben Tubby; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.3. CC BY 4.0. Access for free at openstax.org.)*
 
 **Life tables** provide important information about the life history of an organism and the life expectancy of individuals at each age. They are modeled after actuarial tables used by the insurance industry for estimating human life expectancy. Life tables may include the probability of each age group dying before their next birthday, the percentage of surviving individuals dying at a particular age interval, their mortality rate, and their life expectancy at each interval. An example of a life table is shown in Table 1 from a study of Dall mountain sheep, a species native to northwestern North America. Notice that the population is divided into age intervals (column A).
 
@@ -144,11 +142,9 @@ Later work added a caveat. Murphy and Whitten (1976) showed that the sheep popul
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-1_fig3_survivorship-curves_ConceptsBio-19.4.jpg){fig-alt="Graph of the number of survivors (log scale) against time with three curves: Type I (humans) stays high and drops late in life, Type II (birds) declines steadily, and Type III (trees) drops sharply early, then levels off."}
 
-*Figure to be placed.* *Figure 3. Survivorship curves show the distribution of individuals in a population according to age. Humans and most mammals have a Type I survivorship curve, because death primarily occurs in the older years. Birds have a Type II survivorship curve, as death at any age is equally probable. Trees have a Type III survivorship curve because very few survive the younger years, but after a certain age, individuals are much more likely to survive.*
-
-:::
+*Figure 3. Survivorship curves show the distribution of individuals in a population according to age. Humans and most mammals have a Type I survivorship curve, because death primarily occurs in the older years. Birds have a Type II survivorship curve, as death at any age is equally probable. Trees have a Type III survivorship curve because very few survive the younger years, but after a certain age, individuals are much more likely to survive. (OpenStax, [Concepts of Biology]{.ital}, Fig. 19.4. CC BY 4.0. Access for free at openstax.org.)*
 
 Another tool used by population ecologists is a **survivorship curve**, which is a graph of the number of individuals surviving at each age interval versus time. These curves allow us to compare the life histories of different populations (Figure 3). There are three types of survivorship curves. In a type I curve, mortality is low in the early and middle years and occurs mostly in older individuals. Organisms exhibiting a type I survivorship typically produce few offspring and provide good care to the offspring increasing the likelihood of their survival. Humans and most mammals exhibit a type I survivorship curve. In type II curves, mortality is relatively constant throughout the entire life span, and mortality is equally likely to occur at any point in the life span. Many bird populations provide examples of an intermediate or type II survivorship curve. In type III survivorship curves, early ages experience the highest mortality with much lower mortality rates for organisms that make it to advanced years. Type III organisms typically produce large numbers of offspring, but provide very little or no care for them. Trees and marine invertebrates exhibit a type III survivorship curve because very few of these organisms survive their younger years, but those that do make it to an old age are more likely to survive for a relatively long period of time.
 
@@ -199,11 +195,9 @@ Extended exponential growth is possible only when infinite natural resources are
 
 #### Carrying Capacity and the Logistic Model
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-2_fig1_exponential-logistic_ConceptsBio-19.5.jpg){fig-alt="Two graphs of population size over time: (a) exponential growth, a J-shaped curve that rises ever more steeply; (b) logistic growth, an S-shaped curve that levels off at a dashed line marking carrying capacity."}
 
-*Figure to be placed.* *Figure 1. When resources are unlimited, populations exhibit (a) exponential growth, shown in a J-shaped curve. When resources are limited, populations exhibit (b) logistic growth. In logistic growth, population expansion decreases as resources become scarce, and it levels off when the carrying capacity of the environment is reached. The logistic growth curve is S-shaped.*
-
-:::
+*Figure 1. When resources are unlimited, populations exhibit (a) exponential growth, shown in a J-shaped curve. When resources are limited, populations exhibit (b) logistic growth. In logistic growth, population expansion decreases as resources become scarce, and it levels off when the carrying capacity of the environment is reached. The logistic growth curve is S-shaped. (OpenStax, [Concepts of Biology]{.ital}, Fig. 19.5. CC BY 4.0. Access for free at openstax.org.)*
 
 In the real world, with its limited resources, exponential growth cannot continue indefinitely. Exponential growth may occur in environments where there are few individuals and plentiful resources, but when the number of individuals gets large enough, resources will be depleted and the growth rate will slow down. Eventually, the growth rate will plateau or level off (Figure 1). This population size, which is determined by the maximum population size that a particular environment can sustain, is called the **carrying capacity**, symbolized as *K*. In real populations, a growing population often overshoots its carrying capacity and the death rate increases beyond the birth rate causing the population size to decline back to the carrying capacity or below it. Most populations usually fluctuate around the carrying capacity in an undulating fashion rather than existing right at it.
 
@@ -213,11 +207,9 @@ A graph of logistic growth yields the S-shaped curve (Figure 1). It is a more r
 
 Yeast, a unicellular fungus used to make bread and alcoholic beverages, exhibits the classical S-shaped curve when grown in a test tube (Figure 2a). Its growth levels off as the population depletes the nutrients that are necessary for its growth. In the real world, however, there are variations to this idealized curve. Examples in wild populations include sheep and harbor seals (Figure 2b). In both examples, the population size exceeds the carrying capacity for short periods of time and then falls below the carrying capacity afterwards. This fluctuation in population size continues to occur as the population oscillates around its carrying capacity. Even with this oscillation, the logistic model still describes the overall pattern.
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-2_fig2_yeast-seals_ConceptsBio-19.6.png){.tall fig-alt="(a) Yeast cells under a microscope and an S-shaped growth curve that levels off at carrying capacity; (b) a harbor seal and a graph of a real seal population that rises and then fluctuates around carrying capacity."}
 
-*Figure to be placed.* *Figure 2. (a) Yeast grown in ideal conditions in a test tube shows a classical S-shaped logistic growth curve, whereas (b) a natural population of seals shows real-world fluctuation. The yeast is visualized using differential interference contrast light micrography. (credit a: scale-bar data from Matt Russell)*
-
-:::
+*Figure 2. (a) Yeast grown in ideal conditions in a test tube shows a classical S-shaped logistic growth curve, whereas (b) a natural population of seals shows real-world fluctuation. The yeast is visualized using differential interference contrast light micrography. (credit a: scale-bar data from Matt Russell; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.6. CC BY 4.0. Access for free at openstax.org.)*
 
 **Population Dynamics and Regulation**
 
@@ -225,11 +217,9 @@ The logistic model of population growth, while valid in many natural populations
 
 #### Why Did the Woolly Mammoth Go Extinct?
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-2_fig3_mammoths_ConceptsBio-19.8.jpg){fig-alt="Three images of woolly mammoths: (a) a painted mural of a mammoth herd in a snowy landscape; (b) a stuffed mammoth in a museum; (c) a frozen baby mammoth on display."}
 
-*Figure to be placed.* *Figure 3. The three images include: (a) 1916 mural of a mammoth herd from the American Museum of Natural History, (b) the only stuffed mammoth in the world is in the Museum of Zoology located in St. Petersburg, Russia, and (c) a one-month-old baby mammoth, named Lyuba, discovered in Siberia in 2007. (credit a: modification of work by Charles R. Knight; credit b: modification of work by “Tanapon”/Flickr; credit c: modification of work by Matt Howry)*
-
-:::
+*Figure 3. The three images include: (a) 1916 mural of a mammoth herd from the American Museum of Natural History, (b) the only stuffed mammoth in the world is in the Museum of Zoology located in St. Petersburg, Russia, and (c) a one-month-old baby mammoth, named Lyuba, discovered in Siberia in 2007. (credit a: modification of work by Charles R. Knight; credit b: modification of work by “Tanapon”/Flickr; credit c: modification of work by Matt Howry; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.8. CC BY 4.0. Access for free at openstax.org.)*
 
 Most populations of woolly mammoths went extinct about 10,000 years ago, after humans had spread across northern Eurasia and into North America (Figure 3). A mammoth population survived on Wrangel Island, in the East Siberian Sea, and was isolated from human contact until about 4,000 years ago (roughly 2000 BC). We know a lot about these animals from carcasses found frozen in the ice of Siberia and other northern regions.
 
@@ -292,11 +282,9 @@ Population Dynamics and Regulation by OpenStax is licensed under CC BY 4.0. Mod
 
 ## 4.3 The Human Population
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-3_fig1_human-population-growth_ConceptsBio-19.9.jpg){fig-alt="Line graph of world population from the year 1000 to the present, nearly flat for centuries and then rising almost straight up after 1800 to about 7 billion."}
 
-*Figure to be placed.* *Figure 1. Human population growth since 1000 AD is exponential.*
-
-:::
+*Figure 1. Human population growth since 1000 AD is exponential. (OpenStax, [Concepts of Biology]{.ital}, Fig. 19.9. CC BY 4.0. Access for free at openstax.org.)*
 
 Concepts of animal population dynamics can be applied to human population growth. Humans are not unique in their ability to alter their environment. For example, beaver dams alter the stream environment where they are built. Humans, however, have the ability to alter their environment to increase its carrying capacity, sometimes to the detriment of other species. Earth’s human population and their use of resources are growing rapidly, to the extent that some worry about the ability of Earth’s environment to sustain its human population. Long-term exponential growth carries with it the potential risks of famine, disease, and large-scale death, as well as social consequences of crowding such as increased crime.
 
@@ -304,13 +292,9 @@ Human technology and particularly our harnessing of the energy contained in foss
 
 ### Human population Growth
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-3_fig2_years-between-billions_UN-data_ArizonaEdition-CC-BY-NC-4.0.png){fig-alt="Bar chart of the years between each billion people: 1 billion in 1804; 2 billion in 1927, 123 years later; 3 billion in 1960, after 33 years; 4 billion in 1974, after 14; 5 billion in 1987, after 13; 6 billion in 1999 and 7 billion in 2011, after 12 each; and 8 billion in 2022, after 11 years."}
 
-*Figure to be placed.* *Figure 2. The time between the addition of each billion human beings to Earth decreases over time. (credit: modification of work by Ryan T. Cragun)*
-
-:::
-
-<!-- IMAGE CHECK: Fisher’s chart predates the 8-billion milestone (reached November 2022). If it stops at 7 billion, replace it with a chart built from current UN World Population Prospects data. -->
+*Figure 2. The time between the addition of each billion human beings to Earth shrank from 123 years to about 12 years during the 20th century and has stayed near that since. The world passed 8 billion in November 2022. (Data: United Nations Population Division. Chart made for the Arizona Edition, CC BY-NC 4.0. It replaces Fisher’s chart, which showed 8 billion as a projection for 2028.)*
 
 The fundamental cause of the acceleration of growth rate for humans in the past 200 years has been the reduced death rate due to changes in public health and sanitation. Clean drinking water and proper disposal of sewage has drastically improved health in developed nations. Also, medical innovations such as the use of antibiotics and vaccines have decreased the ability of infectious disease to limit human population growth. In the past, diseases such as the bubonic plague of the fourteenth century killed between 30 and 60 percent of Europe’s population and reduced the overall world population by as many as one hundred million people. Naturally, infectious disease continues to have an impact on human population growth, especially in poorer nations. For example, life expectancy in sub-Saharan Africa, which had been rising since 1950, stalled and then fell from the late 1980s into the early 2000s, largely as a result of HIV/AIDS mortality. The reduction in life expectancy caused by HIV/AIDS was estimated to be 7 years for 2005. As antiretroviral treatment became widely available, life expectancy in the region rose again, from about 56 years in 2010 to about 61 years in 2023. Technological advances of the industrial age have also supported population growth through urbanization and advances in agriculture. These advances in technology were possible, in part, due to the exploitation of fossil fuels.
 
@@ -337,19 +321,13 @@ Age structure matters for planning: an older population needs more health care a
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-3_fig3_age-structure_ConceptsBio-19.11.png){fig-alt="Four age-structure diagrams with males on the left and females on the right: stage 1 (rapid growth) is a narrow pyramid, stage 2 (slow growth) a broader pyramid, stage 3 (stable) a dome, and stage 4 narrows at the base."}
 
-*Figure to be placed.* *Figure 3. Typical age structure diagrams are shown. The rapid growth diagram narrows to a point, indicating that the number of individuals decreases rapidly with age. In the slow growth model, the number of individuals decreases steadily with age. Stable population diagrams are rounded on the top, showing that the number of individuals per age group decreases gradually, and then increases for the older part of the population.*
+*Figure 3. Typical age structure diagrams are shown. The rapid growth diagram narrows to a point, indicating that the number of individuals decreases rapidly with age. In the slow growth model, the number of individuals decreases steadily with age. Stable population diagrams are rounded on the top, showing that the number of individuals per age group decreases gradually, and then increases for the older part of the population. (OpenStax, [Concepts of Biology]{.ital}, Fig. 19.11. CC BY 4.0. Access for free at openstax.org.)*
 
-:::
+![](images/ch04/ch04_4-3_fig4_population-growth-rate-map-2023_OWID-CC-BY-4.0.png){fig-alt="World map shaded by annual population growth rate in 2023, from shrinking (negative) to more than 3 percent a year. The darkest shades, the fastest growth, are across sub-Saharan Africa; parts of Europe and East Asia, including China, are shrinking."}
 
-::: {.figure-placeholder}
-
-*Figure to be placed.* *Figure 4. The percent growth rate of population in different countries is shown. Notice that the highest growth is occurring in less economically developed countries in Africa and Asia.*
-
-:::
-
-<!-- IMAGE FIX NEEDED: the growth-rate map is undated and more than a decade old. Replace it with a current map (for example, UN World Population Prospects 2024 or the World Bank population growth indicator, both openly licensed). -->
+*Figure 4. Annual population growth rate by country, 2023. The highest growth is in less economically developed countries, especially in sub-Saharan Africa, while populations in parts of Europe and East Asia are now shrinking. (Our World in Data, data from UN World Population Prospects (2024). CC BY 4.0. [ourworldindata.org/grapher/population-growth-rates](https://ourworldindata.org/grapher/population-growth-rates))*
 
 ### Long-Term Consequences of Exponential Human Population Growth
 
@@ -359,11 +337,7 @@ Many dire predictions have been made about the world’s population leading to a
 
 While these predictions obviously didn't bear fruit, the laws of exponential population growth are still in effect, and unchecked human population growth cannot continue indefinitely. Efforts to slow population growth led to the **one-child policy** in China, which from 1980 to 2015 imposed fines on urban couples who had more than one child. Because some couples wanted a male heir, many Chinese couples still had more than one child. The effectiveness of the policy in limiting overall population growth is controversial, as is the policy itself. Moreover, there are stories of female infanticide having occurred in some of the more rural areas of the country. Family planning education programs in other countries have had highly positive effects on limiting population growth rates and increasing standards of living.
 
-::: {.figure-placeholder}
-
-*Figure to be placed.* *Link to Learning: Explore the United Nations’ World Population Prospects (<https://population.un.org/wpp/>) to see how the population of any country has changed since 1950 and is projected to change through 2100.*
-
-:::
+**Link to Learning:** Explore the United Nations’ World Population Prospects (<https://population.un.org/wpp/>) to see how the population of any country has changed since 1950 and is projected to change through 2100.
 
 In spite of population control policies, the human population continues to grow. The United Nations’ most recent projections (World Population Prospects 2024) suggest that the world population, about 8.3 billion in 2026, will peak at about 10.3 billion in the mid-2080s and then decline slightly, to about 10.2 billion by 2100. There is no way to know whether human population growth will moderate to the point where the crisis described by Dr. Ehrlich will be averted. Another consequence of population growth is the change and degradation of the natural environment. Many countries have attempted to reduce the human impact on climate change by limiting their emission of greenhouse gases. In 2015 nearly every nation joined the Paris Agreement, but each country sets its own emission targets and the targets are not legally binding. Many developing countries trying to improve their economic condition may be less likely to agree with such provisions without compensation if it means slowing their economic development. Furthermore, the role of human activity in causing climate change has become a hotly debated socio-political issue in some developed countries, including the United States, despite the overwhelming scientific evidence. The United States left the Paris Agreement in 2020, rejoined in 2021, announced its withdrawal again in January 2025, and formally left in January 2026. Thus, we enter the future with considerable uncertainty about our ability to curb human population growth and protect our environment to maintain the carrying capacity for the human species.
 
@@ -394,11 +368,9 @@ Populations typically do not live in isolation from other species. Populations t
 
 ### Predation and Herbivory
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-4_fig1_hare-lynx-cycles_ConceptsBio-19.13.jpg){fig-alt="Graph of hare and lynx numbers from 1845 to about 1935. Both rise and fall in cycles roughly ten years long, with lynx peaks following hare peaks."}
 
-*Figure to be placed.* *Figure 1. The cycling of snowshoe hare and lynx populations in Northern Ontario is an example of predator-prey dynamics.*
-
-:::
+*Figure 1. The cycling of snowshoe hare and lynx populations in Northern Ontario is an example of predator-prey dynamics. (OpenStax, [Concepts of Biology]{.ital}, Fig. 19.13. CC BY 4.0. Access for free at openstax.org.)*
 
 Perhaps the classical example of species interaction is the predator-prey relationship. The narrowest definition of **predation** describes individuals of one population that kill and then consume the individuals of another population. Population sizes of predators and prey in a community are not constant over time, and they may vary in cycles that appear to be related. The most often cited example of predator-prey population dynamics is seen in the cycling of the lynx (predator) and the snowshoe hare (prey), using 100 years of trapping data from North America (Figure 1). This cycling of predator and prey population sizes has a period of approximately ten years, with the predator population lagging one to two years behind the prey population. An apparent explanation for this pattern is that as the hare numbers increase, there is more food available for the lynx, allowing the lynx population to increase as well. When the lynx population grows to a threshold level, however, they kill so many hares that hare numbers begin to decline, followed by a decline in the lynx population because of scarcity of food. When the lynx population is low, the hare population size begins to increase due, in part, to low predation pressure, starting the cycle anew. Long-term field experiments in Canada’s Yukon later showed that the cycle depends on both predators and the hares’ food supply, so lynx alone do not drive it.
 
@@ -406,43 +378,33 @@ Perhaps the classical example of species interaction is the predator-prey relati
 
 Predation and predator avoidance are strongly influenced by natural selection. Any heritable character that allows an individual of a prey population to better evade its predators will be represented in greater numbers in later generations. Likewise, traits that allow a predator to more efficiently locate and capture its prey will lead to a greater number of offspring and an increase in the commonness of the trait within the population. Such ecological relationships between specific populations lead to adaptations that are driven by reciprocal evolutionary responses in those populations. Species have evolved numerous mechanisms to escape predation (including **herbivory**, the consumption of plants for food). Defenses may be mechanical, chemical, physical, or behavioral.
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-4_fig2_plant-defenses_ConceptsBio-19.14.jpg){fig-alt="Two photos: (a) long, branching thorns on a honey locust tree; (b) tall spikes of purple, bell-shaped foxglove flowers."}
 
-*Figure to be placed.* *Figure 2. The (a) honey locust tree uses thorns, a mechanical defense, against herbivores, while the (b) foxglove uses a chemical defense: toxins produced by the plant can cause nausea, vomiting, hallucinations, convulsions, or death when consumed. (credit a: modification of work by Huw Williams; credit b: modification of work by Philip Jägenstedt)*
-
-:::
+*Figure 2. The (a) honey locust tree uses thorns, a mechanical defense, against herbivores, while the (b) foxglove uses a chemical defense: toxins produced by the plant can cause nausea, vomiting, hallucinations, convulsions, or death when consumed. (credit a: modification of work by Huw Williams; credit b: modification of work by Philip Jägenstedt; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.14. CC BY 4.0. Access for free at openstax.org.)*
 
 Mechanical defenses, such as the presence of armor in animals or thorns in plants, discourage predation and herbivory by discouraging physical contact (Figure 2a). Many animals produce or obtain chemical defenses from plants and store them to prevent predation. Many plant species produce secondary plant compounds that serve no function for the plant except that they are toxic to animals and discourage consumption. For example, the foxglove produces several compounds, including digitalis, that are extremely toxic when eaten (Figure 2b). (Biomedical scientists have repurposed the chemical produced by foxglove as a heart medication, which has saved lives for many decades.)
 
 Many species use their body shape and coloration to avoid being detected by predators. The tropical walking stick is an insect with the coloration and body shape of a twig, which makes it very hard to see when it is stationary against a background of real twigs (Figure 3a). In another example, the chameleon can change its color to match its surroundings (Figure 3b).
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-4_fig3_camouflage_ConceptsBio-19.15.jpg){fig-alt="Two photos: (a) a long, thin walking stick insect that looks like a twig; (b) a green chameleon gripping a branch."}
 
-*Figure to be placed.* *Figure 3. (a) The tropical walking stick and (b) the chameleon use their body shape and/or coloration to prevent detection by predators. (credit a: modification of work by Linda Tanner; credit b: modification of work by Frank Vassen)*
+*Figure 3. (a) The tropical walking stick and (b) the chameleon use their body shape and/or coloration to prevent detection by predators. (credit a: modification of work by Linda Tanner; credit b: modification of work by Frank Vassen; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.15. CC BY 4.0. Access for free at openstax.org.)*
 
-:::
+![](images/ch04/ch04_4-4_fig4_fire-bellied-toad_ConceptsBio-19.16.jpg){fig-alt="A toad floating in water, showing a belly patterned in bright orange and black."}
 
-::: {.figure-placeholder}
-
-*Figure to be placed.* *Figure 4. The fire-bellied toad has bright coloration on its belly that serves to warn potential predators that it is toxic. (credit: modification of work by Roberto Verzo)*
-
-:::
+*Figure 4. The fire-bellied toad has bright coloration on its belly that serves to warn potential predators that it is toxic. (credit: modification of work by Roberto Verzo; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.16. CC BY 4.0. Access for free at openstax.org.)*
 
 Some species use coloration as a way of warning predators that they are distasteful or poisonous. For example, the monarch butterfly caterpillar sequesters poisons from its food (milkweed plants) to make itself poisonous or distasteful to potential predators. The caterpillar is striped in yellow, black, and white to advertise its toxicity. The caterpillar is also able to pass the sequestered toxins on to the adult monarch, which is also dramatically colored orange and black as a warning to potential predators. Fire-bellied toads produce toxins that make them distasteful to their potential predators (Figure 4). They have bright red or orange coloration on their bellies, which they display to a potential predator to advertise their poisonous nature and discourage an attack. Warning coloration only works if a predator uses eyesight to locate prey and can learn—a naïve predator must experience the negative consequences of eating one before it will avoid other similarly colored individuals.
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-4_fig5_wasp-hoverfly-mimicry_ConceptsBio-19.17.jpg){fig-alt="Two photos: (a) a yellow-and-black striped wasp on yellow flowers; (b) a hoverfly with similar yellow and black stripes on a purple thistle."}
 
-*Figure to be placed.* *Figure 5. One form of mimicry is when a harmless species mimics the coloration of a harmful species, as is seen with the (a) wasp (Polistes sp.) and the (b) hoverfly (Syrphus sp.). (credit: modification of work by Tom Ings)*
-
-:::
+*Figure 5. One form of mimicry is when a harmless species mimics the coloration of a harmful species, as is seen with the (a) wasp ([Polistes]{.ital} sp.) and the (b) hoverfly ([Syrphus]{.ital} sp.). (credit: modification of work by Tom Ings; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.17. CC BY 4.0. Access for free at openstax.org.)*
 
 While some predators learn to avoid eating certain potential prey because of their coloration, other species have evolved mechanisms to mimic this coloration to avoid being eaten, even though they themselves may not be unpleasant to eat or contain toxic chemicals. In some cases of **mimicry**, a harmless species imitates the warning coloration of a harmful species. This is called Batesian mimicry. Assuming they share the same predators, this coloration then protects the harmless ones. Many insect species mimic the coloration of wasps, which are stinging, venomous insects, thereby discouraging predation (Figure 5).
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-4_fig6_heliconius-mimicry_ConceptsBio-19.18.jpg){fig-alt="Eight Heliconius butterflies in four pairs; within each pair, two different species share nearly identical orange, black, and yellow wing patterns."}
 
-*Figure to be placed.* *Figure 6. Several unpleasant-tasting Heliconius butterfly species share a similar color pattern with better-tasting varieties, an example of mimicry. (credit: Joron M, Papa R, Beltrán M, Chamberlain N, Mavárez J, et al.)* **CAPTION FIX NEEDED: the caption calls this mimicry between unpleasant-tasting and “better-tasting” species (Batesian), but the text and the Heliconius research describe species that are all distasteful (Müllerian). Suggested caption: “Several unpleasant-tasting Heliconius butterfly species share similar color patterns, an example of Müllerian mimicry.”**
-
-:::
+*Figure 6. Several unpleasant-tasting [Heliconius]{.ital} butterfly species share a similar color pattern with better-tasting varieties, an example of mimicry. (credit: Joron M, Papa R, Beltrán M, Chamberlain N, Mavárez J, et al.)[ ]{.ital}[CAPTION FIX NEEDED: the caption calls this mimicry between unpleasant-tasting and “better-tasting” species (Batesian), but the text and the ]{.ital}Heliconius[ research describe species that are all distasteful (Müllerian). Suggested caption: “Several unpleasant-tasting ]{.ital}Heliconius[ butterfly species share similar color patterns, an example of Müllerian mimicry.”]{.ital} (OpenStax, [Concepts of Biology]{.ital}, Fig. 19.18. CC BY 4.0. Access for free at openstax.org.)*
 
 In other cases of mimicry, multiple species share the same warning coloration, but all of them actually have defenses. This is called Müllerian mimicry. The commonness of the signal improves the compliance of all the potential predators. Figure 6 shows a variety of foul-tasting butterflies with similar coloration.
 
@@ -467,11 +429,7 @@ Every defense described above can be found within a short drive of campus.
 
 :::
 
-::: {.figure-placeholder}
-
-*Figure to be placed.* *Link to Learning: See examples of Batesian, Müllerian, and other kinds of mimicry in Encyclopaedia Britannica’s article on mimicry (<https://www.britannica.com/science/mimicry)>.*
-
-:::
+**Link to Learning:** See examples of Batesian, Müllerian, and other kinds of mimicry in Encyclopaedia Britannica’s article on mimicry (<https://www.britannica.com/science/mimicry>).
 
 ### Competitive Exclusion Principle
 
@@ -492,21 +450,17 @@ The experiment shows both sides of competition: the kangaroo rats had been holdi
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-4_fig7_paramecium-competition_ConceptsBio-19.19.jpg){fig-alt="Three graphs of cell number over 16 days: (a) P. aurelia alone rises to about 250; (b) P. caudatum alone rises to about 65; (c) grown together, P. aurelia rises to about 220 while P. caudatum falls to nearly zero."}
 
-*Figure to be placed.* *Figure 7. Paramecium aurelia and Paramecium caudatum grow well individually, but when they compete for the same resources, the P. aurelia outcompetes the P. caudatum.*
-
-:::
+*Figure 7. [Paramecium aurelia]{.ital} and [Paramecium caudatum]{.ital} grow well individually, but when they compete for the same resources, the [P. aurelia]{.ital} outcompetes the [P. caudatum]{.ital}. (OpenStax, [Concepts of Biology]{.ital}, Fig. 19.19. CC BY 4.0. Access for free at openstax.org.)*
 
 ### Symbiosis
 
 **Symbiotic relationships** are close, long-term interactions between individuals of different species. Symbioses may be commensal, in which one species benefits while the other is neither harmed nor benefited; mutualistic, in which both species benefit; or parasitic, in which the interaction harms one species and benefits the other.
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-4_fig8_masked-weaver_ConceptsBio-19.20.jpg){fig-alt="A bright yellow weaver bird hanging beneath a round nest of woven grass in a tree."}
 
-*Figure to be placed.* *Figure 8. The southern masked-weaver is starting to make a nest in a tree in Zambezi Valley, Zambia. This is an example of a commensal relationship, in which one species (the bird) benefits, while the other (the tree) neither benefits nor is harmed. (credit: “Hanay”/Wikimedia Commons)*
-
-:::
+*Figure 8. The southern masked-weaver is starting to make a nest in a tree in Zambezi Valley, Zambia. This is an example of a commensal relationship, in which one species (the bird) benefits, while the other (the tree) neither benefits nor is harmed. (credit: “Hanay”/Wikimedia Commons; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.20. CC BY 4.0. Access for free at openstax.org.)*
 
 **Commensalism** occurs when one species benefits from a close prolonged interaction, while the other neither benefits nor is harmed. Birds nesting in trees provide an example of a commensal relationship (Figure 8). The tree is not harmed by the presence of the nest among its branches. The nests are light and produce little strain on the structural integrity of the branch, and most of the leaves, which the tree uses to get energy by photosynthesis, are above the nest so they are unaffected. The bird, on the other hand, benefits greatly. If the bird had to nest in the open, its eggs and young would be vulnerable to predators. Many potential commensal relationships are difficult to identify because it is difficult to prove that one partner does not derive some benefit from the presence of the other.
 
@@ -527,27 +481,19 @@ A second type of symbiotic relationship is called **mutualism**, in which two sp
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-4_fig9_termites-lichen_ConceptsBio-19.21.jpg){fig-alt="Two photos: (a) a group of pale termites; (b) gray-green lichen covering a tree trunk."}
 
-*Figure to be placed.* *Figure 9. (a) Termites form a mutualistic relationship with symbiotic protozoa in their guts, which allow both organisms to obtain energy from the cellulose the termite consumes. (b) Lichen is a fungus that has symbiotic photosynthetic algae living in close association. (credit a: modification of work by Scott Bauer, USDA; credit b: modification of work by Cory Zanker)*
-
-:::
+*Figure 9. (a) Termites form a mutualistic relationship with symbiotic protozoa in their guts, which allow both organisms to obtain energy from the cellulose the termite consumes. (b) Lichen is a fungus that has symbiotic photosynthetic algae living in close association. (credit a: modification of work by Scott Bauer, USDA; credit b: modification of work by Cory Zanker; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.21. CC BY 4.0. Access for free at openstax.org.)*
 
 A parasite is an organism that feeds off another without immediately killing the organism it is feeding on. In **parasitism**, the parasite benefits, but the organism being fed upon, the host, is harmed. The host is usually weakened by the parasite as it siphons resources the host would normally use to maintain itself. Parasites may kill their hosts, but there is usually selection to slow down this process to allow the parasite time to complete its reproductive cycle before it or its offspring are able to spread to another host. Parasitism is a form of predation.
 
-::: {.figure-placeholder}
-
-*Figure to be placed.* *Link to Learning: To learn more about “Symbiosis in the Sea,” watch this webisode of Jonathan Bird’s Blue World.*
-
-:::
+**Link to Learning:** To learn more about symbiosis in the ocean, watch [“Symbiosis in the Sea,”](https://openstax.org/l/symbiosis) a webisode of Jonathan Bird’s Blue World.
 
 The reproductive cycles of parasites are often very complex, sometimes requiring more than one host species. A tapeworm causes disease in humans when contaminated and under-cooked meat such as pork, fish, or beef is consumed (Figure 10). The tapeworm can live inside the intestine of the host for several years, benefiting from the host’s food, and it may grow to be over 50 feet long by adding segments. The parasite moves from one host species to a second host species in order to complete its life cycle.
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-4_fig10_tapeworm-life-cycle_ConceptsBio-19.22.jpg){fig-alt="Diagram of the tapeworm life cycle: eggs in human feces are eaten by pigs, larvae form cysts in pig muscle, people eat undercooked pork, and the tapeworm attaches to the human intestine and produces more eggs."}
 
-*Figure to be placed.* *Figure 10. This diagram shows the life cycle of the tapeworm, a human worm parasite. (credit: modification of work by CDC)*
-
-:::
+*Figure 10. This diagram shows the life cycle of the tapeworm, a human worm parasite. (credit: modification of work by CDC; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.22. CC BY 4.0. Access for free at openstax.org.)*
 
 **Characteristics of Communities**
 
@@ -555,21 +501,17 @@ Communities are complex systems that can be characterized by their structure (th
 
 Ecologists have extensively studied one of the fundamental characteristics of communities: **biodiversity**. One measure of biodiversity used by ecologists is the number of different species in a particular area and their relative abundance. The area in question could be a habitat, a biome, or the entire biosphere. **Species richness** is the term used to describe the number of species living in a habitat or other unit. Species richness varies across the globe (Figure 11). Species richness is related to latitude: the greatest species richness occurs near the equator and the lowest richness occurs near the poles. The exact reasons for this are not clearly understood.  Other factors besides latitude influence species richness as well. For example, ecologists studying islands found that biodiversity varies with island size and distance from the mainland.
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-4_fig11_mammal-species-richness_ConceptsBio-19.23.jpg){fig-alt="Map of North and South America shaded by the number of mammal species, lightest in the far north and darkest in the tropics of Central and South America."}
 
-*Figure to be placed.* *Figure 11. The greatest species richness for mammals in North America is found at the lowest (southernmost) latitudes. (credit: modification of work by NASA, CIESIN, Columbia University)*
-
-:::
+*Figure 11. The greatest species richness for mammals in North America is found at the lowest (southernmost) latitudes. (credit: modification of work by NASA, CIESIN, Columbia University; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.23. CC BY 4.0. Access for free at openstax.org.)*
 
 **Relative abundance** is the number of individuals in a species relative to the total number of individuals in all species within a system. Foundation species, described below, often have the highest relative abundance of species.
 
 **Foundation species** are considered the “base” or “bedrock” of a community, having the greatest influence on its overall structure. They are often primary producers, and they are typically an abundant organism. For example, kelp, a species of brown algae, is a foundation species that forms the basis of the kelp forests off the coast of California.
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-4_fig12_coral_ConceptsBio-19.24.jpg){fig-alt="A colorful coral reef in clear, shallow water, with pink, purple, and tan corals."}
 
-*Figure to be placed.* *Figure 12. Coral is the foundation species of coral reef ecosystems. (credit: Jim E. Maragos, USFWS)*
-
-:::
+*Figure 12. Coral is the foundation species of coral reef ecosystems. (credit: Jim E. Maragos, USFWS; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.24. CC BY 4.0. Access for free at openstax.org.)*
 
 Foundation species may physically modify the environment to produce and maintain habitats that benefit the other organisms that use them. Examples include the kelp described above or tree species found in a forest. The photosynthetic corals of the coral reef also provide structure by physically modifying the environment (Figure 12). The exoskeletons of living and dead coral make up most of the reef structure, which protects many other species from waves and ocean currents.
 
@@ -603,11 +545,9 @@ The die-off became a real-world keystone experiment. Sunflower sea stars eat sea
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-4_fig13_sea-star_ConceptsBio-19.25.jpg){fig-alt="A large purple ochre sea star on rocks among mussels."}
 
-*Figure to be placed.* *Figure 13. Sea stars are keystone species of the intertidal zone.*
-
-:::
+*Figure 13. Sea stars are keystone species of the intertidal zone. (OpenStax, [Concepts of Biology]{.ital}, Fig. 19.25. CC BY 4.0. Access for free at openstax.org.)*
 
 #### BIOLOGY IN ACTION
 
@@ -640,11 +580,9 @@ The **Chiricahua leopard frog**, listed as threatened in 2002, has disappeared f
 
 #### Primary Succession and Pioneer Species
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-4_fig14_primary-succession_ConceptsBio-19.26.jpg){fig-alt="Small, bright green succulent plants growing out of dark, rough lava rock."}
 
-*Figure to be placed.* *Figure 14. During primary succession in lava on Maui, Hawaii, succulent plants are the pioneer species. (credit: Forest and Kim Starr)*
-
-:::
+*Figure 14. During primary succession in lava on Maui, Hawaii, succulent plants are the pioneer species. (credit: Forest and Kim Starr; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.26. CC BY 4.0. Access for free at openstax.org.)*
 
 **Primary succession** occurs when new land is formed, or when the soil and all life is removed from pre-existing land. An example of the former is the eruption of volcanoes on the Big Island of Hawaii, which results in lava that flows into the ocean and continually forms new land. The 1983–2018 Puʻu ʻŌʻō eruption added about 440 acres of new land to the Big Island, and the 2018 eruption in the lower East Rift Zone added about 875 acres more in only four months. An example of pre-existing soil being removed is through the activity of glaciers. The massive weight of the glacier scours the landscape down to the bedrock as the glacier moves. This removes any original soil and leaves exposed rock once the glacier melts and retreats.
 
@@ -671,11 +609,9 @@ This is secondary succession, but it may not lead back to the “climax” fores
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch04/ch04_4-4_fig15_secondary-succession_ConceptsBio-19.27.jpg){fig-alt="Three panels of the same site after a fire: pioneer annual plants and grasses, then shrubs, pines, and young oaks and hickories, then a mature oak and hickory forest."}
 
-*Figure to be placed.* *Figure 15. Secondary succession is seen in an oak and hickory forest after a forest fire. A sequence of the community present at three successive times at the same location is depicted.*
-
-:::
+*Figure 15. Secondary succession is seen in an oak and hickory forest after a forest fire. A sequence of the community present at three successive times at the same location is depicted. (OpenStax, [Concepts of Biology]{.ital}, Fig. 19.27. CC BY 4.0. Access for free at openstax.org.)*
 
 #### Attribution
 

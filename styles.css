@@ -14,3 +14,7 @@
 /* Keep tall photos and portraits from filling the whole screen */
 main img { max-height: 32rem; width: auto; max-width: 100%; }
 main img.tall { max-height: none; }
+
+/* Titles and scientific names inside italic captions switch back to upright type */
+.ital { font-style: italic; }
+em .ital { font-style: normal; }
