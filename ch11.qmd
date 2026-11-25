@@ -1,0 +1,864 @@
+# Chapter 11: Conventional & Sustainable Energy
+
+## 11.1 Challenges and Impacts of Energy Use
+
+Energy for lighting, heating and cooling our buildings, manufacturing products, and powering our transportation systems comes from a variety of natural sources. The earth’s core provides geothermal energy. The gravitational pull of moon and sun create tides. The sun emits light (electromagnetic radiation), which creates wind, powers the water (hydrologic) cycle, and enables photosynthesis. Plants, algae, and cyanobacteria utilize solar energy to grow and create biomass that can be burned and used for **biofuels**, such as wood, biodiesel, bioethanol. Over the course of millions of years, biomass from photosynthetic organisms can create energy-rich **fossil fuels** through the geologic process of burial and transformation through heat and pressure.
+
+Each of these types of energy can be defined as **renewable** or **non-renewable.** Renewable energy sources can be replenished within human lifespans. Examples include solar, wind, and biomass energy. Non-renewable energy is finite and cannot be replenished within a human timescale. Examples include nuclear energy and fossil fuels, which take millions of years to form. All energy sources have some environmental and health costs, and energy resources are not equally distributed among nations.
+
+### Environmental and Health Challenges of Energy Use
+
+The environmental impacts of energy use on humans and the planet can happen anywhere during the life cycle of the energy source. The impacts begin with the extraction of the resource. They continue with the processing, purification or manufacture of the source; its transportation to place of energy generation, and ends with the disposal of waste generated during use.
+
+::: {.callout-tip}
+## Arizona connection: The energy transition runs on copper
+
+Fisher points out that the impacts of energy begin with extraction. That is true of clean energy too. Electric vehicles can contain up to four times as much copper as gasoline cars, and wind turbines, solar farms, batteries, and power lines all need large amounts of copper. Arizona produced about **70% of the copper mined in the United States** in 2025, mostly from huge open-pit mines such as Morenci.
+
+Cochise County knows both sides of mining. Bisbee’s Copper Queen mines and the Lavender Pit produced copper from 1880 until 1975, building the town but leaving behind a pit, waste rock, and polluted water that are still being managed today. A proposed new mine near Superior, Resolution Copper, could supply nearly a quarter of current U.S. production, but the San Carlos Apache Tribe and others have fought it in court for years because it would destroy Oak Flat (Chi’chil Biłdagoteel), a sacred site.
+
+**Think about it.** If clean energy needs more mining, how should we weigh the climate benefits against the local impacts of new mines? Who should have a say?
+
+*Sources: U.S. Geological Survey, Mineral Commodity Summaries 2026: Copper, and “Copper mining, critical minerals, and long-term drought in the Southwest United States”; World Resources Institute, “The U.S. copper industry needs strategy, not contradiction” (2025); Freeport-McMoRan, U.S. operations; Bisbee Mining & Historical Museum.*
+
+:::
+
+Extraction of fossil fuels can be used as a case study because its use has significant impacts on the environment. As we mine deeper into mountains, farther out at sea, or farther into pristine habitats, we risk damaging fragile environments, and the results of accidents or natural disasters during extraction processes can be devastating. Fossil fuels are often located far from where they are utilized so they need to be transported by pipeline, tankers, rail or trucks. These all present the potential for accidents, leakage and spills. When transported by rail or truck energy must be expended and pollutants are generated. Processing of petroleum, gas and coal generates various types of emissions and wastes, as well as utilizes water resources. Production of energy at power plants results in air, water, and, often, waste emissions. Power plants are highly regulated in the United States by federal and state law under the Clean Air and Clean Water Acts, while nuclear power plants are regulated by the Nuclear Regulatory Commission.
+
+::: {.callout-tip}
+## Arizona connection: Where Cochise County’s energy comes from
+
+**Gasoline and diesel.** Arizona has no oil refineries. Almost all of its gasoline, diesel, and jet fuel arrives by pipeline: Kinder Morgan’s West Line from Los Angeles-area refineries to Phoenix, and its East Line from El Paso, Texas, to Tucson, the line that supplies southern Arizona. When the East Line ruptured in 2003, Phoenix gas stations ran dry. Because several California refineries are closing, pipeline companies are now expanding the East Line and planning new pipelines from Texas.
+
+**Electricity.** The **Apache Generating Station**, near the town of Cochise between Willcox and Benson, has generated power since the 1960s. It is run by the Arizona Electric Power Cooperative (AEPCO), which supplies rural electric co-ops including Sulphur Springs Valley Electric Cooperative (SSVEC). One of its steam units was converted from coal to natural gas in 2018, and new gas turbines and a large solar-and-battery project have been added. The plant’s last coal unit is the only one left in southern Arizona. AEPCO had planned to stop burning coal by 2027, but in October 2026 the U.S. Department of Energy awarded \$21 million to modernize that unit and keep it running.
+
+**Try it.** Look at your electric bill or your utility’s website. Who supplies your power, and what share comes from natural gas, coal, nuclear, and renewable sources?
+
+*Sources: EIA, Arizona State Energy Profile; Argus Media, “Arizona line expansions eyed ahead of Calif closures” (Sept. 17, 2025); Arizona Daily Star (2023) on Apache Solar and AEPCO; KOLD News, “Department of Energy awards \$21 million to southern Arizona coal plant” (Oct. 6, 2026); USDA Rural Development, Apache GT5 and GT6 environmental assessment (2025).*
+
+:::
+
+### Geopolitical Challenges of Fossil Fuels
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Sources of United States Net Petroleum Imports, 2009 Figure illustrates that the United States imported over half of the crude oil and refined petroleum products that it consumed during 2009. Source: U.S. Energy Information Administration, Petroleum Supply Annual, 2009, preliminary data.*
+
+:::
+
+<!-- IMAGE FLAG: Figures 2–4 use 2009–2010 data and are out of date. Replace them with current EIA charts (public domain), for example U.S. petroleum imports and exports by country and U.S. energy consumption by source. Note also that 11.1 has no Figure 1; renumber the figures during the Quarto conversion. -->
+
+The use of fossil fuels has allowed much of the global population to reach a higher standard of living. However, this dependence on fossil fuels results in many significant impacts on society. Our modern technologies and services, such as transportation and plastics depend in many ways on fossil fuels. If supplies become limited or extremely costly, our economies are vulnerable. If countries do not have fossil fuel reserves of their own, they incur even more risk. For decades after U.S. oil production peaked in 1970, the United States became more and more dependent on foreign oil, and in 2009 it imported over half of the crude oil and refined petroleum products it consumed (Figure 2). Since then, horizontal drilling and hydraulic fracturing (“fracking”) of shale rock have reversed that trend (see Section 11.2). The United States has been the world’s largest oil producer since 2018, set new production records in 2023, 2024, and 2025, and has exported more petroleum than it imported every year since 2020. It still imports crude oil, mostly from Canada, because many U.S. refineries are designed to process heavier oil than U.S. shale wells produce.
+
+::: {.callout-note}
+## Update: U.S. energy by the numbers
+
+- **Production.** U.S. crude oil production averaged a record 13.6 million barrels per day in 2025, about 40% more than Russia or Saudi Arabia; nearly half came from the Permian Basin of Texas and New Mexico. The United States has also been the world’s largest natural gas producer since 2011. Since 2019 the country has produced more energy than it uses.
+
+- **Consumption.** Americans used about 96 quadrillion Btu of energy in 2025. Petroleum supplied about 38%, natural gas 36%, and renewables, coal, and nuclear about 9% each, so fossil fuels still provided 82% of the total.
+
+- **Electricity.** In 2025, U.S. electricity came from natural gas (about 41%), renewables (24%), nuclear (18%), and coal (17%). Sections 11.2 and 11.3 look at each of these sources.
+
+*Sources: EIA, Today in Energy, “The United States produced more crude oil than any other country in 2025” (July 9, 2026), “The United States set record energy production in 2025, again” (May 11, 2026), and “The 250-year history of U.S. energy consumption” (June 30, 2026); EIA, Electricity in the United States.*
+
+:::
+
+The major holder of oil reserves is the **Organization of Petroleum Exporting Countries,** (OPEC) (Figure 3). OPEC had 15 member countries in 2018, but Qatar (2019), Ecuador (2020), and Angola (2024) have since left, and the United Arab Emirates announced that it would leave in May 2026. The remaining members are Algeria, Congo, Equatorial Guinea, Gabon, Iran, Iraq, Kuwait, Libya, Nigeria, Saudi Arabia, and Venezuela. OPEC attempts to influence the amount of oil available to the world by assigning production quotas to most of its members. Since 2016, it has also coordinated production with Russia and several other non-members in a larger group known as OPEC+.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Proven Oil Reserves Holders Pie chart shows proven oil reserves holders. Source: C. Klein-Banai using data from BP Statistical Review of World Energy (2010)*
+
+:::
+
+<!-- IMAGE FLAG: 2010 BP data (the BP Statistical Review is now published by the Energy Institute). Replace with a current reserves chart from the Energy Institute or EIA, and check its license. -->
+
+Overall compliance with these quotas is mixed since the individual countries make the actual production decisions. All of these countries have a national oil company but also allow international oil companies to operate within their borders. They can restrict the amounts of production by those oil companies. Therefore, the OPEC countries have a large influence on how much of world demand is met by OPEC and non-OPEC supply. A recent example of this is the price increases that occurred during the year 2011 after multiple popular uprisings in Arab countries, including Libya. More recent examples are the price spike after Russia invaded Ukraine in 2022 and the 2026 war with Iran (see the blue box below).
+
+::: {.callout-note}
+## Update: Oil and geopolitics in 2026
+
+About one-fifth of the world’s oil and liquefied natural gas normally passes through the **Strait of Hormuz**, the narrow channel between Iran and the Arabian Peninsula. After the United States and Israel went to war with Iran on February 28, 2026, shipping through the strait nearly stopped. Brent crude, the international benchmark, rose about 65% in March, which the World Bank called the largest oil market shock in history, and briefly reached \$126 a barrel at the end of April, its highest level since 2022. A June agreement to end the war did not hold, and attacks on shipping continued into November, when Brent was still around \$90 a barrel, compared with about \$72 before the war.
+
+Even though the United States now exports more petroleum than it imports, Americans paid more at the pump, because oil is traded on a global market and U.S. prices follow world prices. Meanwhile, the United Arab Emirates, one of OPEC’s largest producers, left the group in May 2026.
+
+**Think about it.** Why doesn’t producing more oil at home fully protect a country from oil price shocks? How might electric vehicles or other energy sources change that?
+
+*Sources: World Bank Data Blog, “Strait of Hormuz disruption sends oil prices surging” (2026); Euronews, “Oil temporarily surges above \$126 per barrel” (Apr. 30, 2026); Al Jazeera, “Oil prices rise as attacks dent hopes for Strait of Hormuz reopening” (Aug. 12, 2026); Reuters/Khaleej Times, “Oil steadies as Hormuz attacks blunt hopes for Iran truce” (Nov. 11, 2026); Business Today, “UAE exits OPEC” (Apr. 30, 2026). This box describes an ongoing conflict; update it before class.*
+
+:::
+
+This pressure has led the United States to develop policies that would reduce reliance on foreign oil such as developing additional domestic sources and obtaining it from non-Middle Eastern countries such as Canada, Mexico, Venezuela, and Nigeria. However, since fossil fuel reserves create jobs and provide dividends to investors, a lot is at stake in a nation that has oil reserves. Oil wealth may be shared with the country’s inhabitants or retained by the oil companies and dictatorships, such as in Nigeria prior to the 1990s.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. Fuel Type and Carbon Emissions The two charts show the relationship between fuel type and carbon emissions for U.S. energy consumption in 2010. Source: U.S. Energy Information Administration*
+
+:::
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 11.2 Non-Renewable Energy Sources
+
+### Fossil Fuels
+
+**Fossil fuels** come from the organic matter of plants, algae, and cyanobacteria that was buried, heated, and compressed under high pressure over millions of years. The process transformed the biomass of those organisms into the three types of fossil fuels: oil, coal, and natural gas.
+
+### Petroleum (oil)
+
+Oil supplies about 30% of the world’s energy and about 38% of U.S. energy consumption. Scientists and policy-makers often discuss the question of when the world will reach **peak oil production**, the point at which oil production is at its greatest and then declines. Predictions of a peak in oil production have repeatedly been pushed back, because new technologies such as hydraulic fracturing keep making more oil recoverable. Today the debate centers on when the world’s demand for oil will peak (see the blue box below). World proven reserves of crude oil were estimated at about 1.57 trillion barrels at the end of 2023, enough for roughly 40 to 50 years at current production, although reserve estimates rise and fall with technology and prices.
+
+::: {.callout-note}
+## Update: Peak oil demand?
+
+- **Oil use is still growing.** The world used a record 103 million barrels of oil a day in 2025, and fossil fuels still supplied 86% of global energy.
+
+- **Experts disagree about the peak.** In its 2025 World Energy Outlook, the International Energy Agency (IEA) projected that under the policies governments have actually adopted, oil demand would keep rising to about 113 million barrels a day by 2050. If governments carry out the policies they have announced, demand would level off around 2030. The difference depends largely on how fast electric vehicles spread.
+
+- **Electric cars are the wild card.** More than 20 million electric cars were sold worldwide in 2025, about one in four new cars, and in China more than half of new cars were electric. The IEA estimates that electric vehicles already displace about 1.7 million barrels of oil a day. In the United States, electric car sales fell from about 10.5% of new cars in the third quarter of 2025 to 5.8% in the fourth, after the \$7,500 federal tax credit ended on September 30, 2025. The 2026 oil price shock then renewed interest, and the IEA expects electric cars to make up close to 30% of global car sales in 2026.
+
+*Sources: Energy Institute, Statistical Review of World Energy 2026; IEA, World Energy Outlook 2025 (Nov. 2025) and Global EV Outlook 2026; Kelley Blue Book / Cox Automotive, “EV sales crashed as 2025 ended”; EIA, Today in Energy (2026) on the expiration of EV tax credits; OPEC Annual Statistical Bulletin 2024 (reserves cited in the text).*
+
+:::
+
+#### Environmental Impacts of Oil Extraction and Refining
+
+**Oil** is usually found one to two miles (1.6 – 3.2 km) below the Earth's surface, whether that is on land or ocean.  Once oil is found and extracted it must be refined, which separates and prepares the mix of crude oil into the different types for gas, diesel, tar, and asphalt. Oil refining is one of top sources of air pollution in the United States for volatile organic hydrocarbons and toxic emissions, and the single largest source of carcinogenic benzene. When petroleum is burned as gasoline or diesel, or to make electricity or to power boilers for heat, it produces a number of emissions that have a detrimental effect on the environment and human health:
+
+- Carbon dioxide (CO~2~) is a greenhouse gas and a source of climate change.
+
+- Sulfur dioxide (SO~2~) causes acid rain, which damages plants and animals that live in water, and it increases or causes respiratory illnesses and heart diseases, particularly in vulnerable populations like children and the elderly.
+
+- Nitrogen oxides (NO~x~) and volatile organic compounds (VOCs) contribute to ozone at ground level, which is an irritant and causes damage to the lungs.
+
+- Particulate Matter (PM) produces hazy conditions in cities and scenic areas, and combines with ozone to contribute to asthma and chronic bronchitis, especially in children and the elderly. Very small, or “fine PM,” is also thought to penetrate the respiratory system more deeply and cause emphysema and lung cancer.
+
+- Lead can have severe health impacts, especially for children. Lead was removed from U.S. car gasoline by 1996, but it is still added to the fuel used by many small piston-engine airplanes (see Section 10.1).
+
+There are also unconventional sources of oil, which are harder and more expensive to extract than conventional oil. These include **tar sands** – deposits of moist sand and clay with 1-2 percent bitumen (thick and heavy petroleum rich in carbon and poor in hydrogen). These are removed by strip mining (see section below on coal). Most of the world’s tar sands (also called oil sands) are in Alberta, Canada, the largest source of U.S. oil imports. Today about half of Alberta’s bitumen is extracted by strip mining and the rest by injecting steam underground to make the bitumen flow to wells. Another source is **oil shale,** which is sedimentary rock filled with organic matter that can be processed to produce liquid petroleum. Extracted by strip mining or creating subsurface mines, oil shale can be burned directly like coal or baked in the presence of hydrogen to extract liquid petroleum. However, the net energy values are low and they are expensive to extract and process. Both of these resources have severe environmental impacts due to strip mining, carbon dioxide, methane and other air pollutants similar to other fossil fuels. Oil shale should not be confused with shale oil, also called tight oil, which is liquid oil trapped in shale rock and released by hydraulic fracturing (fracking; see Natural Gas below). Tight oil from places such as the Permian Basin of Texas and New Mexico now makes up most U.S. oil production, while oil shale remains largely undeveloped.
+
+As oil companies drill in deeper water and more remote places, the environmental risks increase. The largest United States oil spill to date began in April 2010 when an explosion occurred on Deepwater Horizon Oil Rig killing 11 employees and spilling about 134 million gallons (3.19 million barrels) of oil before the resulting leak could be stopped. Wildlife, ecosystems, and people’s livelihood were adversely affected. A lot of money and huge amounts of energy were expended on immediate clean-up efforts. In 2011, the National Commission on the Deepwater Horizon Oil Spill and Offshore Drilling concluded that the disaster grew out of systemic failures by the companies involved and by government regulators, not a single mistake. In 2016, BP agreed to pay up to \$20.8 billion, the largest environmental settlement in U.S. history, much of it for restoring Gulf ecosystems. Studies have documented long-lasting harm, including a loss of up to about half of the bottlenose dolphins in Louisiana’s Barataria Bay, and restoration projects funded by the settlement will continue into the 2030s.
+
+#### The Global Dependence of Transportation on Oil
+
+Two-thirds of oil consumption is devoted to transportation, providing fuel for cars, trucks, trains and airplanes. For the United States and most developed societies, transportation is woven into the fabric of our lives, a necessity as central to daily operations as food or shelter. The concentration of oil reserves in a few regions or the world makes much of the world dependent on imported energy for transportation.  Because oil is traded on a global market, price spikes such as those in 2008, 2022, and 2026 make transportation an economic as well as an energy issue. Around 2008, the United States was spending more than \$350 billion a year on imported oil. Today it exports more petroleum than it imports, but American drivers still pay world prices (see Section 11.1). Electric vehicles are beginning to change this picture (see the blue box above).
+
+### Coal
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Historic U.S. Coal Production Graph shows U.S. Coal Production from 1950-2010. Source: U.S. Energy Information Administration*
+
+:::
+
+<!-- IMAGE FLAG: data end in 2010, just after the 2008 peak. Replace with a current EIA chart (public domain) showing U.S. coal production from 1950 to 2025. -->
+
+Unlike oil, **coal** is a solid. Due to its relatively low cost and abundance, coal once generated about half of the electricity consumed in the United States, but by 2025 its share had fallen to about 17%. Natural gas has been the largest domestically produced source of energy since 2011. U.S. coal production more than doubled between 1950 and its peak in 2008 (Figure 1), but by 2025 it had fallen by more than half, to about 533 million short tons. The United States still has the world’s largest coal reserves, more than a fifth of the world total. It is a major fuel resource that the United States controls domestically.
+
+Coal is plentiful and inexpensive, when looking only at the market cost relative to the cost of other sources of electricity, but its extraction, transportation, and use produces a multitude of environmental impacts that the market cost does not truly represent. Coal emits sulfur dioxide, nitrogen oxide, and mercury, which have been linked to acid rain, smog, and health issues.  Burning of coal emits higher amounts of carbon dioxide per unit of energy than the use of oil or natural gas. Coal accounted for about 35% of U.S. carbon dioxide emissions in 2010, a share that fell to less than one-fifth by the mid-2020s as many coal plants closed. Ash generated from combustion contributes to water contamination. Coal ash is stored in ponds and landfills, and failures can be catastrophic: in 2008, a dike at the Kingston Fossil Plant in Tennessee collapsed and released more than a billion gallons of ash slurry, burying homes and fouling rivers. Some coal mining has a negative impact on ecosystems and water quality, and alters landscapes and scenic views (such as with mountaintop mining).
+
+::: {.callout-note}
+## Update: Coal’s long decline, and an effort to slow it
+
+- **The decline.** U.S. coal use for electricity peaked in 2008 at just over 1 billion short tons. As cheap natural gas from fracking and falling prices for wind and solar made coal plants expensive to run, hundreds of coal units closed, and coal’s share of U.S. electricity fell to a low of about 15% in 2024.
+
+- **A short-term rebound.** In 2025, coal generation rose about 12% and its share of electricity rose to 17%, because natural gas prices jumped and electricity demand grew, partly from new data centers.
+
+- **Federal support.** In April 2025, executive orders directed agencies to “reinvigorate” the coal industry. The Department of Energy used emergency powers under the Federal Power Act, rarely used since the 1940s, to order at least five coal plants to stay open past their planned retirement dates, beginning with the J. H. Campbell plant in Michigan in May 2025. It also announced \$625 million in coal funding in September 2025, and in October 2026 it awarded \$21 million to keep the coal unit at Cochise County’s Apache Generating Station running (see Section 11.1). The EIA still projects coal use for electricity to decline in 2026 and 2027.
+
+- **Worldwide,** coal remains the largest single source of electricity, about a third of global generation in 2025, and China uses roughly half of the world’s coal.
+
+*Sources: EIA, Short-Term Energy Outlook and Today in Energy (2025–2026); Inside Climate News, “Unpacking Trump’s use of emergency powers to prop up coal” (Apr. 9, 2026); U.S. Department of Energy coal fact sheet (2025); Energy Institute, Statistical Review of World Energy 2026; IEA, World Energy Outlook 2025.*
+
+:::
+
+There are also significant health effects and risks to coal miners and those living in the vicinity of coal mines. Traditional underground mining is risky to mine workers due to the risk of entrapment or death. Over the last 15 years, the U.S. Mine Safety and Health Administration has published the number of mine worker fatalities and it has varied from 18-48 per year. Twenty-nine miners died on April 6, 2010 in an explosion at the Upper Big Branch coal mine in West Virginia, contributing to the uptick in deaths between 2009 and 2010. In other countries, with less safety regulations, accidents occur more frequently. In May 2011, for example, three people died and 11 were trapped in a coalmine in Mexico for several days. There is also risk of getting **black lung disease** (pneumoconiosis). This is a disease of the lungs caused by the inhalation of coal dust over a long period of time**.** It causes coughing and shortness of breath. Black lung cannot be cured. Stopping exposure can keep milder cases from getting worse, but the complicated form, called progressive massive fibrosis, can keep progressing and is often fatal.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Mountaintop Removal Coal Mining in Martin County, Kentucky Photograph shows mountaintop coal removal mining in Martin County, Kentucky. Source: Flashdark.*
+
+:::
+
+<!-- IMAGE FLAG: the credit (“Source: Flashdark”) gives no license. Confirm the license or replace with a public-domain image (for example, from EPA or USGS). -->
+
+**Mountaintop mining** (MTM), while less hazardous to workers, has particularly detrimental effects on land resources. MTM is a surface mining practice involving the removal of mountaintops to expose coal seams, and disposing of the associated mining waste in adjacent valleys. This form of mining is very damaging to the environment because it literally removes the tops  of mountains, destroying the existing habitat. Additionally, the debris from MTM is dumped into valleys burying streams and other important habitat. By the early 2000s, these “valley fills” had buried roughly 2,000 miles of headwater streams in Appalachia.
+
+::: {.callout-tip}
+## Arizona connection: Arizona’s coal plants and the communities that depended on them
+
+For decades, much of the Southwest’s electricity came from coal mined on **Black Mesa**, in the Navajo Nation and Hopi Reservation of northeastern Arizona. Peabody Energy’s Kayenta Mine fed the **Navajo Generating Station** near Page, a 2,250-megawatt plant that was the largest coal-fired power plant in the West. Its power pumped Colorado River water uphill to Phoenix and Tucson through the Central Arizona Project. Another Black Mesa mine sent crushed coal mixed with groundwater through a 273-mile slurry pipeline to a power plant in Nevada until 2005, drawing heavily on an aquifer that Navajo and Hopi communities depend on for drinking water.
+
+Coal power became more expensive than natural gas and renewables, and despite efforts by the federal government and the tribes to keep it open, the Kayenta Mine closed in August 2019 and the Navajo Generating Station in November 2019. About 700 jobs, mostly held by Native Americans, disappeared. The Navajo Nation lost an estimated \$30 million to \$50 million a year, and the Hopi Tribe lost roughly \$12 million to \$14 million, about 80% of its general budget. The tribes are still seeking transition help from the plant’s former owners.
+
+APS closed its Cholla plant near Joseph City in 2025. That leaves three coal plants in Arizona: Springerville and Coronado in the east and the Apache Generating Station in Cochise County.
+
+**Think about it.** Closing a coal plant cuts air pollution and greenhouse gases, but it can devastate the communities that depended on it. What would a fair transition for those communities look like?
+
+*Sources: Associated Press / Salt Lake Tribune, “Long-running coal plant on Navajo reservation nears its end” (Nov. 2, 2019); KNAU, “The Navajo Generating Station has permanently shut down” (Nov. 18, 2019); IEEFA, “Coal economy collapses, imminent public budget crisis confronts Hopi, Navajo tribes” (2019); NPR/KJZZ, “Hopi look to tourism, ranching for income after coal power plant closure” (Jan. 14, 2020); Arizona Republic (2023) on transition assistance; KOLD News (Oct. 6, 2026) on Arizona’s remaining coal plants.*
+
+:::
+
+### Natural Gas
+
+Natural gas meets about a quarter of world energy needs and about 36% of U.S. energy needs. **Natural gas** is mainly composed of methane (CH~4~) and is a very potent greenhouse gas. There are two types of natural gas. **Biogenic gas** is found at shallow depths and arises from anaerobic decay of organic matter by bacteria, like landfill gas. **Thermogenic gas** comes from the compression of organic matter and deep heat underground. They are found with petroleum in reservoir rocks and with coal deposits, and these fossil fuels are extracted together.
+
+Natural gas is released into the atmosphere from coal mines, oil and gas wells, and natural gas storage tanks, pipelines, and processing plants. The oil and gas industry is the largest industrial source of U.S. methane emissions, responsible for roughly a quarter to a third of the total. Measurements from aircraft and satellites suggest that leaks are larger than official inventories show; one major 2018 study estimated that about 2.3% of all the gas produced in the United States leaks before it is used. When natural gas is produced but cannot be captured and transported economically, it is "flared," or burned at well sites, which converts it to CO~2~. This is considered to be safer and better than releasing methane into the atmosphere because CO~2~ is a less potent greenhouse gas than methane.
+
+Since the mid-2000s, a huge new source of natural gas has been tapped: shale resources. The United States possesses 2,552 trillion cubic feet (Tcf) (72.27 trillion cubic meters) of potential natural gas resources, with shale resources accounting for 827 Tcf (23.42 tcm). As natural gas prices increased it has become more economical to extract the gas from shale. Figure 3 shows the past and forecasted U.S. natural gas production and the various sources. U.S. natural gas production more than doubled between 2006 and 2025, reaching a record of about 43 Tcf (marketed production) in 2025, and most of it now comes from shale. The EIA estimates that U.S. technically recoverable resources would last close to 90 years at current rates of consumption.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. U.S. Natural Gas Supply, 1990-2035 Graph shows U.S. historic and projected natural gas production from various sources. Source: U.S. Energy Information Administration*
+
+:::
+
+<!-- IMAGE FLAG: 2010 projections; actual shale gas production far exceeded them. Replace with a current EIA chart (public domain) of U.S. natural gas production by source. -->
+
+Natural gas is a preferred fossil fuel when considering its environmental impacts. Specifically, when burned, much less carbon dioxide (CO~2~), nitrogen oxides, and sulfur dioxide are emitted than from the combustion of coal or oil. It also produces almost no ash and far less mercury and other toxic air pollutants. However, methane that leaks before the gas is burned can erase much of its climate advantage over coal, because methane traps about 80 times as much heat as CO₂ over 20 years.
+
+Natural gas production can result in the production of large volumes of contaminated water. This water has to be properly handled, stored, and treated so that it does not pollute land and water supplies. Extraction of shale gas is more problematic than traditional sources due to a process nicknamed **fracking,** or fracturing of wells, since it requires large amounts of water (Figure 4). The technique uses high-pressure fluids to fracture the normally hard shale deposits and release gas and oil trapped inside the rock. To promote the flow of gas out of the rock, small particles of solids are included in the fracturing liquids to lodge in the shale cracks and keep them open after the liquids are depressurized. The considerable use of water may affect the availability of water for other uses in some regions and this can affect aquatic habitats. If mismanaged, hydraulic fracturing fluid can be released by spills, leaks, or various other exposure pathways. The fluid contains potentially hazardous chemicals such as hydrochloric acid, glutaraldehyde, petroleum distillate, and ethylene glycol. The risks of fracking have been highlighted in popular culture in the documentary, Gasland (2010). Injecting fracking wastewater deep underground can also trigger earthquakes; Oklahoma went from about two magnitude 3 or larger earthquakes a year before 2009 to more than 900 in 2015, until regulators limited wastewater injection.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. Graphic illustrates the process of hydraulic fracturing. Source: Al Granberg, ProPublica.*
+
+:::
+
+<!-- IMAGE FLAG: ProPublica graphics are licensed CC BY-NC-ND, which does not allow the adaptations this book makes (see publishing-plan.md). Replace with a public-domain diagram, for example from the EPA or USGS. -->
+
+The raw gas from a well may contain many other compounds besides the methane that is being sought, including hydrogen sulfide, a very toxic gas. Natural gas with high concentrations of hydrogen sulfide is usually flared which produces CO~2~, carbon monoxide, sulfur dioxide, nitrogen oxides, and many other compounds. Natural gas wells and pipelines often have engines to run equipment and compressors, which produce additional air pollutants and noise.
+
+### Contributions of Coal and Natural Gas to Electricity Generation
+
+In 2010, U.S. electricity came mostly from coal (44%) and natural gas (23%). By 2025 the order had flipped: natural gas generated about 41% of U.S. electricity and coal about 17%, while petroleum accounted for less than 1%. Coal electricity traces its origins to the early 20th Century, when it was the natural fuel for steam engines given its abundance, high energy density and low cost. Natural Gas is a later addition to the fossil electricity mix, arriving in significant quantities after World War II and with its greatest growth since 1990. Of the two fuels, coal emits almost twice the carbon dioxide as natural gas for the same heat output, making it significantly greater contributor to global warming and climate change.
+
+### The Future of Natural Gas and Coal
+
+The future development of coal and natural gas depend on the degree of public and regulatory concern for carbon emissions, and the relative price and supply of the two fuels. Supplies of coal are abundant in the United States, and the transportation chain from mines to power plants is well established. The primary unknown factor is the degree of public and regulatory pressure that will be placed on carbon emissions. Strong regulatory pressure on carbon emissions would favor retirement of coal and addition of natural gas power plants. This trend is reinforced by the recent dramatic expansion of shale gas reserves in the United States due to advances in drilling technology. Shale gas production increased 48% a year from 2006 to 2010 and kept climbing. As predicted, the United States became a net exporter of natural gas in 2017, and since 2023 it has been the world’s largest exporter of liquefied natural gas (LNG), shipped in tankers mainly to Europe and Asia. Meanwhile, federal limits on power plant carbon emissions have been rolled back (see the climate policy box in Section 10.4).
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 5. Global Carbon Cycle, 1990s The global carbon cycle for the 1990s, showing the main annual fluxes in GtC yr–1: pre-industrial ‘natural’ fluxes in black and ‘anthropogenic’ fluxes in red. Source: Climate Change 2007: The Physical Science Basis: Contribution of Working Group I to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change, Cambridge University Press, figure 7.3*
+
+:::
+
+### Nuclear Power
+
+**Nuclear power** is energy released by splitting the nuclei of heavy atoms such as uranium-235, a process called nuclear fission, which releases enormous amounts of energy as heat. Nuclear power plants produce no carbon dioxide while operating and, therefore, are often considered an **alternative fuel** (fuels other than fossil fuels)**.** More than 400 reactors in over 30 countries produced roughly 10% of the world’s electricity in 2025. The United States has the most reactors, about 94, and nuclear power provides about 18% of U.S. electricity and about 9% of total U.S. energy consumption (Figure 7).
+
+There are environmental challenges with nuclear power. Mining and refining uranium ore and making reactor fuel demands a lot of energy. Also, nuclear power plants are very expensive and require large amounts of metal, concrete, and energy to build. The main environmental challenge for nuclear power is the wastes including uranium mill tailings, spent (used) reactor fuel, and other radioactive wastes. These materials have long radioactive half-lives and thus remain a threat to human health for thousands of years. The **half life** of a radioactive element is the time it takes for 50% of the material to radioactively decay. The U.S. Nuclear Regulatory Commission regulates the operation of nuclear power plants and the handling, transportation, storage, and disposal of radioactive materials to protect human health and the environment.
+
+::: {.callout-tip}
+## Arizona connection: Palo Verde, a nuclear plant in the desert
+
+Arizona is home to the largest power plant in the United States by electricity produced: the **Palo Verde Generating Station**, about 50 miles west of Phoenix. Its three reactors generate about 32 million megawatt-hours a year, roughly a third of all the electricity produced in Arizona and about two-thirds of the state’s carbon-free electricity. Utilities across the Southwest own shares of it.
+
+Palo Verde is the only large nuclear plant in the world that is not on a lake, river, or ocean. Instead, it cools its reactors with more than 20 billion gallons a year of **treated wastewater** from Phoenix-area cities, piped to the plant, cleaned again, and evaporated in cooling towers (see the water chapter, Chapter 7). Its licenses now run to 2045–2047, and its owner has said it will seek another 20-year extension.
+
+**Think about it.** Palo Verde makes carbon-free electricity but uses a large amount of water and produces radioactive waste that is stored on site. How would you weigh these trade-offs for a desert state?
+
+*Sources: Arizona Public Service, Palo Verde Generating Station fact sheet and nuclear generation page; Arizona Department of Water Resources, “Power trip” (2016) and news (2017); World Nuclear News, “APS to seek fresh Palo Verde life extension.”*
+
+:::
+
+By volume**,** the waste produced from mining uranium, called **uranium mill tailings,** is the largest waste and contains the radioactive element radium, which decays to produce radon, a radioactive gas. **High-level radioactive waste** consists of used nuclear reactor fuel. This fuel is in a solid form consisting of small fuel pellets in long metal tubes and must be stored and handled with multiple containment, first cooled by water and later in special outdoor concrete or steel containers that are cooled by air. There is no long-term storage facility for this fuel in the United States. More than 90,000 metric tons of spent fuel are stored at about 75 sites across the country, most of them at the power plants that produced it. Congress chose Yucca Mountain, Nevada, as the national repository in 1987, but the project was halted in 2010 and has not been revived.
+
+::: {.callout-tip}
+## Arizona connection: The uranium legacy of the Colorado Plateau
+
+Fisher notes that uranium mill tailings are the largest nuclear waste by volume. On the Colorado Plateau, that waste has a human history. During the Cold War, about 30 million tons of uranium ore were mined on the Navajo Nation, mostly for nuclear weapons. More than 500 abandoned uranium mines remain on and near Navajo land, many with radiation levels above federal safety limits, and Navajo miners and families who lived near the mines suffered high rates of lung cancer and kidney disease. In 1979, a tailings dam at Church Rock, New Mexico, broke and released more radioactivity than the Three Mile Island accident the same year. The Navajo Nation banned uranium mining and processing on its lands in 2005.
+
+Today, uranium mining near the Grand Canyon is controversial. In 2023, a new national monument, Baaj Nwaavjo I’tah Kukveni (Ancestral Footprints of the Grand Canyon), blocked new mining claims on nearly a million acres, but the Pinyon Plain Mine, a few miles south of Grand Canyon National Park, kept its existing rights and began removing ore in early 2024. The Havasupai Tribe, whose village sits deep in the canyon, worries the mine could contaminate the groundwater that feeds its springs.
+
+**Think about it.** If the United States expands nuclear power, where should the uranium come from, and who should decide?
+
+*Sources: U.S. Environmental Protection Agency, Abandoned Mines Cleanup on the Navajo Nation; NPR / KNAU, “The Navajo Nation is raising concerns about mining near the Grand Canyon” (Aug. 24, 2024); Grand Canyon Trust, “Uranium policies put Grand Canyon region at risk” (2026); Bloomberg, “Uranium hunters in U.S. West face partial ban, pollution fears” (2023); Navajo Nation Diné Natural Resources Protection Act (2005).*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 7. U.S. Energy Consumption by Energy Source, 2009 Renewable energy makes up 8% of U.S. energy consumption. Source: U.S. Energy Information Administration*
+
+:::
+
+<!-- IMAGE FLAG: 2009 data (renewables are now about 9% of U.S. energy). Replace with the current EIA chart. Note also that 11.2 skips Figure 6; renumber during the Quarto conversion. -->
+
+There are many other regulatory precautions governing permitting, construction, operation, and decommissioning of nuclear power plants due to risks from an uncontrolled nuclear reaction. The potential for contamination of air, water and food is high should an uncontrolled reaction occur. Even when planning for worst-case scenarios, there are always risks of unexpected events. For example, the March 2011 earthquake and subsequent tsunami that hit Japan resulted in reactor meltdowns at the Fukushima Daiichi Nuclear Power Station, causing massive damage to the surrounding area. More than 150,000 people were evacuated. Japan shut down all of its reactors after the accident but has since restarted more than a dozen, and in 2023 it began gradually releasing treated, diluted cooling water from the site into the Pacific.
+
+### Debating Nuclear Energy
+
+From a sustainability perspective, nuclear electricity presents an interesting dilemma. On the one hand, nuclear electricity produces no carbon emissions, a major sustainable advantage in a world facing anthropogenic climate change. On the other hand, nuclear electricity produces dangerous waste that i) must be stored out of the environment for thousands of years, ii) can produce bomb-grade plutonium and uranium that could be diverted by terrorists or others to destroy cities and poison the environment, and iii) threatens the natural and built environment through accidental leaks of long-lived radiation. Thoughtful scientists, policy makers, and citizens must weigh the benefit of this source of carbon-free electricity against the environmental risk of storing spent fuel, the societal risk of nuclear proliferation, and the impact of accidental or deliberate release of radiation. There are very few examples of humans having the power to permanently change the dynamics of the earth. Global climate change from carbon emissions is one example, and radiation from the explosion of a sufficient number of nuclear weapons is another. Nuclear electricity touches both of these opportunities, on the positive side for reducing carbon emissions and on the negative side for the risk of nuclear proliferation.
+
+Nuclear electricity came on the energy scene remarkably quickly. Following the development of nuclear technology at the end of World War II for military ends, nuclear energy quickly acquired a new peacetime path for inexpensive production of electricity. Eleven years after the end of World War II, a very short time in energy terms, the first commercial nuclear reactor produced electricity at Calder Hall in Sellafield, England. The number of nuclear reactors grew steadily to more than 400 by 1990, four years after the Chernobyl disaster in 1986 and eleven years following Three Mile Island in 1979. Since 1990, the number of operating reactors has remained roughly flat, with new construction balancing closures. That may now be changing: about 60 reactors were under construction worldwide in 2025, more than half of them in China (see the blue box below).
+
+The outcome of this debate will determine whether the world experiences a nuclear renaissance that has been in the making for several years. The global discussion has been strongly impacted by the unlikely nuclear accident in Fukushima, Japan in March 2011. The Fukushima nuclear disaster was caused by an earthquake and tsunami that disabled the cooling system for a nuclear energy complex consisting of operating nuclear reactors and storage pools for underwater storage of spent nuclear fuel ultimately causing a partial meltdown of some of the reactor cores and release of significant radiation. This event, 25 years after Chernobyl, reminds us that safety and public confidence are especially important in nuclear energy; without them expansion of nuclear energy will not happen.
+
+::: {.callout-note}
+## Update: A nuclear revival?
+
+- **New reactors.** Units 3 and 4 at Plant Vogtle in Georgia, which entered service in 2023 and 2024, were the first new reactors built from scratch in the United States in decades, but they finished years late and billions of dollars over budget.
+
+- **Restarts.** Rising electricity demand, much of it from data centers, has led companies to bring closed reactors back. The Palisades plant in Michigan, the Crane Clean Energy Center in Pennsylvania (on the site of the 1979 Three Mile Island accident, backed by a 20-year agreement to supply Microsoft), and the Duane Arnold plant in Iowa (backed by Google) are all being prepared to restart with federal loans.
+
+- **Policy.** In May 2025, executive orders set a goal of quadrupling U.S. nuclear capacity from about 100 to 400 gigawatts by 2050 and ordered faster reviews by the Nuclear Regulatory Commission. Several companies are developing **small modular reactors**, designed to be built in factories and shipped to sites.
+
+- **Worldwide.** About 60 reactors were under construction in 2025, more than half of them in China.
+
+*Sources: U.S. Department of Energy, “One year after executive orders, U.S. nuclear energy renaissance in full swing” (2026); World Nuclear Association, World Nuclear Outlook Report: United States (2026); American Nuclear Society, Nuclear News (2026) on Palisades and Crane; IAEA Power Reactor Information System.*
+
+:::
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 11.3 Renewable Energy Sources
+
+### Hydropower
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Hoover Power Plant View of Hoover Power Plant on the Colorado River as seen from above. Source: U.S. Department of the Interior*
+
+:::
+
+**Hydropower** (hydroelectric) relies on water to spin turbines and create electricity. It is considered a clean and renewable source of energy because it does not directly produce pollutants and because the source of power is regenerated. However, reservoirs can release methane as flooded plants and soils decay, especially in warm, tropical climates. Hydropower generated about 5.6% of U.S. electricity in 2025, roughly a quarter of the country’s renewable electricity. It was the largest source of renewable electricity in the United States until 2019, when wind passed it, and solar has since passed it as well.
+
+Hydropower dams and the reservoirs they create can have environmental impacts. For example, migration of fish to their upstream spawning areas can be obstructed by dams. In areas where salmon must travel upstream to spawn, such as along the Columbia River in Washington and Oregon, the dams block their way. This problem can be partially alleviated by using “fish ladders” that help salmon get around the dams. Fish traveling downstream, however, can get killed or injured as water moves through turbines in the dam.  Reservoirs and operation of dams can also affect aquatic habitats due to changes in water temperatures, water depth, chemistry, flow characteristics, and sediment loads, all of which can lead to significant changes in the ecology and physical characteristics of the river both upstream and downstream. As reservoirs fill with water it may cause natural areas, farms, cities, and archeological sites to be inundated and force populations to relocate. Many U.S. dams are now decades old, and some have been removed to restore rivers (see the blue box below).
+
+### Small hydropower systems
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Microhydropower system. Although there are several ways to harness the moving water to produce energy, run-of-the-river systems, which do not require large storage reservoirs, are often used for microhydro, and sometimes for small-scale hydro, projects. For run-of-the-river hydro projects, a portion of a river’s water is diverted to a channel, pipeline, or pressurized pipeline (penstock) that delivers it to a waterwheel or turbine. The moving water rotates the wheel or turbine, which spins a shaft. The motion of the shaft can be used for mechanical processes, such as pumping water, or it can be used to power an alternator or generator to generate electricity.*
+
+:::
+
+Large-scale dam hydropower projects are often criticized for their impacts on wildlife habitat, fish migration, and water flow and quality. However, small **run-of- the-river projects** are free from many of the environmental problems associated with their large-scale relatives because they use the natural flow of the river, and thus produce relatively little change in the stream channel and flow. The dams built for some run-of-the-river projects are very small and impound little water, and many projects do not require a dam at all. Thus, effects such as oxygen depletion, increased temperature, decreased flow, and impeded upstream migration are not problems for many run-of-the-river projects.
+
+::: {.callout-note}
+## Update: Taking dams down
+
+Many U.S. dams were built more than 50 years ago, and some now produce little power while blocking fish and trapping sediment. More than 2,000 U.S. dams have been removed, most of them in the past 30 years. On Washington’s **Elwha River**, two dams were removed from 2011 to 2014, and salmon quickly returned to the upper river.
+
+In 2024, four hydroelectric dams on the **Klamath River** in Oregon and California were removed, the largest dam removal project in history, reopening more than 400 miles (640 km) of salmon habitat. Chinook salmon moved into the newly opened reaches right away: about 7,700 swam past the old dam sites in 2024 and about 13,300 in 2025, almost a fifth of all the salmon returning to the river. The removal was pushed for decades by the Karuk, Yurok, and other tribes whose cultures center on the river’s salmon.
+
+*Sources: U.S. Geological Survey, “Rewilding the upper Klamath River Basin: Rapid recolonization of Chinook salmon following the world’s largest dam removal” (Aug. 27, 2026); American Rivers, dam removal database; National Park Service, Elwha River Restoration.*
+
+:::
+
+Small hydropower projects offer emissions-free power solutions for many remote communities throughout the world, such as those in Nepal, India, China, and Peru, as well as for highly industrialized countries like the United States. **Small hydropower systems** are those that generate between .01 to 30 MW of electricity. Hydropower systems that generate up to 100 kilowatts (kW) of electricity are often called **micro hydropower** systems (Figure 2). Most of the systems used by home and small business owners would qualify as microhydropower systems. In fact, a 10 kW system generally can provide enough power for a large home, a small resort, or a hobby farm.
+
+### Municipal Solid Waste
+
+**Municipal solid waste** (MSW) is commonly known as garbage and can create electricity by burning it directly or by burning the methane produced as it decays. Waste to energy processes are gaining renewed interest as they can solve two problems at once: disposal of waste and production of energy from a renewable resource. Many of the environmental impacts are similar to those of a coal plant: air pollution, ash generation, etc. Because the fuel source is less standardized than coal and hazardous materials may be present in MSW, incinerators and waste-to-energy power plants need to clean the gases of harmful materials. The U.S. EPA regulates these plants very strictly and requires anti-pollution devices to be installed. Also, while incinerating at high temperature many of the toxic chemicals may break down into less harmful compounds. The ash from these plants may contain high concentrations of various metals that were present in the original waste. If ash is clean enough it can be “recycled” as an MSW landfill cover or to build roads, cement blocks, and artificial reefs.
+
+### Biofuel
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Woodchips Photograph shows a pile of woodchips, which are a type of biomass. Source: Ulrichulrich*
+
+:::
+
+<!-- IMAGE FLAG: credited only to “Ulrichulrich” with no license. Check the original (probably Wikimedia Commons) for its license, or replace it. -->
+
+**Biomass** refers to material made by organisms, such as cells and tissues. In terms of energy production, biomass is almost always derived from plants, and to a lesser extent, algae. For biomass to be a sustainable option, it usually needs to come from waste material, such as lumber mill sawdust, paper mill sludge, yard waste, or oat hulls from an oatmeal processing plant, material that would otherwise just rot. Livestock manure and human waste could also be considered biomass. The use of biomass can help mitigate climate change because when burned it adds no new carbon to the atmosphere. Thinking back to the carbon cycle (chapter 3), you will recall that photosynthesis removes CO~2~ through the process of carbon fixation. When biomass is burnt, CO~2~ is created, but this is equal to the amount of CO~2~ captured during carbon fixation.  Thus, biomass is a **carbon neutral** energy source because it doesn't add new CO~2~ to the carbon cycle. In practice, biomass is carbon neutral only if the plants that were burned are regrown, and it can take decades for a forest to recapture the carbon released when its trees are burned. Harvesting, processing, and transporting biomass also use fossil fuels. Each type of biomass must be evaluated for its environmental and social impact in order to determine if it is really advancing sustainability and reducing environmental impacts. For example, cutting down large swaths of forests just for energy production is not a sustainable option because our energy demands are so great that we would quickly deforest the world, destroying critical habitat.
+
+### Burning Wood
+
+Using wood, and charcoal made from wood, for heating and cooking can replace fossil fuels and may result in lower CO~2~ emissions. If wood is harvested from forests or woodlots that have to be thinned or from urban trees that fall down or need to be cut down anyway, then using it for biomass does not impact those ecosystems. However, wood smoke contains harmful pollutants like carbon monoxide and particulate matter. For home heating, it is most efficient and least polluting when using a modern wood stove or fireplace insert that are designed to release small amounts of particulates. However, in places where wood and charcoal are major cooking and heating fuels such as in many developing countries, the wood may be harvested faster than trees can grow, resulting in deforestation. Worldwide, about 2.1 billion people still cook with wood, charcoal, dung, or other polluting fuels, and the smoke is a leading cause of illness and death (see Section 10.1).
+
+Biomass can be used in small power plants. For instance, Colgate University has had a wood-burning boiler since the mid-1980’s and in one year it processed approximately 20,000 tons of locally and sustainably harvested wood chips, the equivalent of 1.17 million gallons (4.43 million liters) of fuel oil, avoiding 13,757 tons of emissions and saving the university over \$1.8 million in heating costs. The University’s steam-generating wood-burning facility now satisfies more than 75% of the campus's heat and domestic hot water needs.
+
+::: {.callout-tip}
+## Arizona connection: Turning forest thinning into power
+
+Arizona’s ponderosa pine forests are much denser than they were before a century of fire suppression, which helps explain why wildfires such as the 2011 Wallow and Horseshoe 2 fires burned so hot (see Section 4.4). Thinning these forests produces hundreds of thousands of tons of small trees, branches, and slash each year that have little value as lumber.
+
+Some of that wood goes to **Novo BioPower** in Snowflake, a 27-megawatt plant that is Arizona’s only biomass power plant. APS and the Salt River Project have agreed to buy its electricity through 2033, even though it costs more than solar or natural gas power, because the plant gives forest thinning projects a place to send their waste. Without it, much of the slash would be burned in open piles, sending smoke into nearby towns.
+
+Closer to home, many Cochise County households burn mesquite or oak in wood stoves or fireplaces. An EPA-certified stove and dry, seasoned wood produce far less smoke.
+
+**Think about it.** Is burning wood from forest thinning a good use of biomass? What are the trade-offs compared with leaving it in the forest or burning it in piles?
+
+*Sources: Arizona Corporation Commission, “Chairman Myers visits state’s only biomass energy facility” (July 7, 2026); Timber Harvesting, “Novo BioPower gets some breathing room” and Wood Bioenergy, “Novo BioPower extends key Arizona power contracts”; U.S. Forest Service, Four Forest Restoration Initiative; EPA Burn Wise program.*
+
+:::
+
+### Landfill Gas or Biogas
+
+Landfill gas (**biogas**) is a sort of man-made “biogenic” gas as discussed above. Methane is formed as a result of biological processes in sewage treatment plants, waste landfills, anaerobic composting, and livestock manure management systems. This gas is captured and burned to produce heat or electricity. The electricity may replace electricity produced by burning fossil fuels and result in a net reduction in CO~2~ emissions. Capturing landfill gas also keeps methane, a powerful greenhouse gas, out of the atmosphere. This matters because landfills are the third-largest source of human-caused methane in the United States, and many still leak much of the methane they produce. Burning landfill gas does release carbon dioxide and some air pollutants.
+
+### Bioethanol and Biodiesel
+
+**Bioethanol** and **biodiesel** are liquid biofuels manufactured from plants, typically crops. Bioethanol can be easily fermented from sugar cane juice, as is done in Brazil. Bioethanol can also be fermented from broken down corn starch, as is mainly done in the United States. The United States is the world’s largest biofuel producer. Roughly 35% to 40% of the U.S. corn crop is used to make ethanol, most of which is blended into gasoline as E10 (10% ethanol) under the federal Renewable Fuel Standard. The economic and social effects of growing plants for fuels need to be considered, since the land, fertilizers, and energy used to grow biofuel crops could be used to grow food crops instead. The competition of land for fuel vs. food can increase the price of food, which has a negative effect on society. It could also decrease the food supply increasing malnutrition and starvation globally. Also, in some parts of the world, large areas of natural vegetation and forests have been cut down to grow sugar cane for bioethanol and soybeans and palm-oil trees to make biodiesel. This is not sustainable land use. Biofuels may be derived from parts of plants not used for food, such as stalks, thus reducing that impact. Whether corn ethanol actually reduces greenhouse gas emissions is debated. Fertilizer, farm fuel, and the plowing of grasslands to grow more corn all add emissions, and a 2022 study concluded that corn ethanol is likely at least as carbon-intensive as gasoline, a finding the ethanol industry disputes. Biodiesel can be made from used vegetable oil and has been produced on a very local basis. Compared to petroleum diesel, biodiesel combustion produces less sulfur oxides, particulate matter, carbon monoxide, and unburned and other hydrocarbons, but it produces more nitrogen oxide.
+
+Liquid biofuels typically replace petroleum and are used to power vehicles. Although ethanol-gasoline mixtures burn cleaner than pure gasoline, they also are more volatile and thus have higher "evaporative emissions" from fuel tanks and dispensing equipment. These emissions contribute to the formation of harmful, ground level ozone and smog. Gasoline requires extra processing to reduce evaporative emissions before it is blended with ethanol.
+
+### Geothermal Energy
+
+A small but steady share of U.S. energy comes from **geothermal energy:** using the heat of Earth's subsurface to provide endless energy. Geothermal heat pumps (also called ground-source heat pumps) for homes and buildings use a heat-exchange system that runs in the subsurface about 20 feet (6 meters) below the surface where the ground is at a constant temperature. The system uses the earth as a heat source (in the winter) or a heat sink (in the summer). This reduces the energy consumption required to generate heat from gas, steam, hot water, and conventional electric air-conditioning systems.The environmental impact of geothermal energy depends on how it is being used. Direct use and heating applications have almost no negative impact on the environment. Geothermal power plants, by contrast, use steam or hot water from much deeper underground to generate electricity. In the United States they are found mainly in California and Nevada and supply only about 0.4% of the nation’s electricity.
+
+Geothermal power plants do not burn fuel to generate electricity so their emission levels are very low. They release less than 1% of the carbon dioxide emissions of a fossil fuel plant. Geothermal plants use scrubber systems to clean the air of hydrogen sulfide that is naturally found in the steam and hot water. They emit 97% less acid rain-causing sulfur compounds than are emitted by fossil fuel plants. After the steam and water from a geothermal reservoir have been used, they are injected back into the earth. New “enhanced geothermal” systems borrow drilling and fracturing techniques from the oil and gas industry to create hot-water reservoirs in hot, dry rock, which could make geothermal power possible in many more places. The first large commercial project, Fervo Energy’s Cape Station in Utah, was scheduled to begin delivering power in 2026.
+
+### Solar Energy
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. Rooftop Solar Installations Rooftop solar installation on Douglas Hall at the University of Illinois at Chicago has no effect on land resources, while producing electricity with zero emissions. Source: Office of Sustainability, UIC*
+
+:::
+
+<!-- IMAGE FLAG: “Office of Sustainability, UIC” gives no license. Confirm the license or replace with a public-domain image (for example, NREL or DOE), ideally of an Arizona installation. -->
+
+**Solar power** converts the energy of light into electrical energy and has minimal impact on the environment, depending on where it is placed. In 2009, solar power supplied only about 1% of U.S. renewable electricity, and renewables supplied about 8% of all U.S. electricity. By 2025, solar generated about 9% of all U.S. electricity (counting rooftop systems), renewables supplied about a quarter, and solar was the fastest-growing source of new power (see the blue box below). The manufacturing of **photovoltaic** (PV) cells generates some hazardous waste from the chemicals and solvents used in processing. Often solar arrays are placed on roofs of buildings or over parking lots or integrated into construction in other ways. However, large systems may be placed on land and particularly in deserts where those fragile ecosystems could be damaged if care is not taken. Some solar thermal systems use potentially hazardous fluids (to transfer heat) that require proper handling and disposal. Concentrated solar systems may need to be cleaned regularly with water, which is also needed for cooling the turbine-generator. Using water from underground wells may affect the ecosystem in some arid locations.
+
+::: {.callout-tip}
+## Arizona connection: Arizona’s solar boom
+
+With more than 300 sunny days a year in many places, Arizona is one of the best places in the world for solar power. By 2026 solar supplied about 18% of the electricity generated in the state, Arizona ranked fourth in the nation for installed solar capacity, and it ranked near the top for **battery storage**, which stores midday solar power for use in the evening when demand peaks.
+
+Arizona has also been a testing ground. The Solana plant near Gila Bend (2013) uses mirrors to concentrate sunlight and stores the heat in molten salt so it can generate electricity after dark, and the Agua Caliente plant in Yuma County (2014) was briefly the largest solar photovoltaic plant in the world. At the University of Arizona’s Biosphere 2 and in Tucson, researchers have shown that growing crops in the partial shade of solar panels, called **agrivoltaics**, can cut the water plants need and keep panels cooler and more efficient. But large solar farms can also clear thousands of acres of desert habitat, and debates continue over how much utilities should pay homeowners for rooftop solar power.
+
+**Try it.** Use NREL’s free PVWatts calculator to estimate how much electricity solar panels on your home or a campus building would produce in a year. Compare it with your household’s annual electricity use.
+
+*Sources: Solar Energy Industries Association, Arizona Solar State Spotlight (2026); Arizona Corporation Commission news releases on battery storage (2025); S&P Global (2026) on Arizona clean energy capacity; Barron-Gafford et al., “Agrivoltaics provide mutual benefits across the food–energy–water nexus in drylands,” Nature Sustainability 2:848 (2019); NREL PVWatts.*
+
+:::
+
+### Wind
+
+**Wind energy** is a renewable energy source that is clean and has very few environmental challenges. Wind turbines are becoming a more prominent sight across the United States, even in regions that are considered to have less wind potential. Wind turbines (often called windmills) do not release emissions that pollute the air or water (with rare exceptions), and they do not require water for cooling. U.S. wind capacity grew from about 40,000 megawatts (MW) at the end of 2010 to about 170,000 MW by 2025, and wind generated about 11% of U.S. electricity in 2025, more than any other renewable source. Texas, Iowa, and Oklahoma produce the most wind power, and in Iowa and South Dakota wind supplies more than half of all electricity.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 5. Twin Groves Wind Farm, Illinois Wind power is becoming a more popular source of energy in the United States. Source: Office of Sustainability, UIC*
+
+:::
+
+Because a wind turbine has a small physical footprint relative to the amount of electricity it produces, many wind farms are located on crop and pasture land. They contribute to economic sustainability by providing extra income to farmers and ranchers, allowing them to stay in business and keep their property from being developed for other uses. For example, energy can be produced by installing wind turbines in the Appalachian mountains of the United States instead of engaging in mountain top removal for coal mining. Offshore wind turbines on lakes or the ocean may have smaller environmental impacts than turbines on land.
+
+::: {.callout-tip}
+## Arizona connection: Wind from New Mexico, through the San Pedro Valley
+
+Arizona has only modest wind resources, but it now receives a large share of wind power from next door. In June 2026, the **SunZia** project became fully operational: 916 wind turbines in central New Mexico, together able to produce about 3,650 megawatts, the largest wind project in the country and more than the Hoover Dam can generate. Their power travels west on a 550-mile high-voltage direct current line to a substation in Pinal County, Arizona, enough electricity for about a million homes in Arizona and California. New Mexico’s winds often blow hardest in the evening, just as solar power fades.
+
+The line took almost 20 years to approve and build, partly because its route runs through the lower **San Pedro River Valley**, including the area around Cascabel in Cochise County. The Tohono O’odham Nation, the San Carlos Apache Tribe, archaeologists, and conservation groups argued that it would harm sacred and cultural sites and one of the last relatively wild river valleys in the Southwest. In 2023, federal land managers temporarily halted construction on a 50-mile segment to consult further with tribes before work resumed.
+
+**Think about it.** Clean energy often has to travel long distances from where it is made to where it is used. How should the benefits of a new power line be weighed against its impacts on the places it passes through?
+
+*Sources: Pattern Energy, “SunZia comes online” (June 18, 2026); EIA, Today in Energy (2026) on the SunZia Wind Project; California ISO, “New SunZia transmission line is a plus for reliability and affordability” (2026); Renewable Energy World (2023) on the federal suspension of work along a 50-mile segment.*
+
+:::
+
+Wind turbines do have a few environmental challenges. There are aesthetic concerns to some people when they see them on the landscape. A few wind turbines have caught on fire, and some have leaked lubricating fluids, though this is relatively rare. Some people do not like the sound that wind turbine blades make. Turbines have been found to cause bird and bat deaths particularly if they are located along their migratory path. This is of particular concern if these are threatened or endangered species. There are ways to mitigate that impact and it is currently being researched. Bats appear to be killed in larger numbers than birds; stopping turbines on low-wind nights during bat migration can cut bat deaths substantially with little loss of power. There are some small impacts from the construction of wind projects or farms, such as the construction of service roads, the production of the turbines themselves, and the concrete for the foundations. However, overall analysis has found that turbines make much more energy than the amount used to make and install them.
+
+::: {.callout-note}
+## Update: Solar, wind, and batteries today
+
+- **Worldwide.** In 2025, renewables generated more than a third of the world’s electricity and, for the first time, more than coal. Solar generation rose 30% in one year, and new wind and solar together met almost all of the growth in global electricity demand. China accounted for more than half of the world’s new solar, and battery prices fell about 45%.
+
+- **In the United States.** Wind and solar generated about 19% of U.S. electricity in 2025, more than coal or nuclear. Utilities added about 28,000 MW of large solar farms, 6,000 MW of rooftop and other small solar, and nearly 16,000 MW of batteries, and the EIA expected even more in 2026.
+
+- **Policy shifts.** A July 2025 federal law ends tax credits for new wind and solar projects unless they begin construction by July 4, 2026, or start operating by the end of 2027 (batteries keep their credits longer). In December 2025, the Interior Department ordered work stopped on five offshore wind farms under construction, citing national security, and the developers and several states sued.
+
+*Sources: Ember, Global Electricity Review 2026 (Apr. 21, 2026); EIA, Today in Energy, “Wind and solar generated a record 17% of U.S. electricity in 2025” (Mar. 20, 2026) and Electric Power Monthly; World Resources Institute, clean energy progress in the United States (2026); Industrial Info Resources (Mar. 10, 2026) on the One Big Beautiful Bill Act and offshore wind stop-work orders.*
+
+:::
+
+### Interest in Renewable Energy
+
+Strong interest in renewable energy in the modern era arose in response to the oil shocks of the 1970s, when the Organization of Petroleum Exporting Countries (OPEC) imposed oil embargos and raised prices in pursuit of geopolitical objectives. The shortages of oil, especially gasoline for transportation, and the eventual rise in the price of oil by a factor of approximately 10 from 1973 to 1981 disrupted the social and economic operation of many developed countries and emphasized their precarious dependence on foreign energy supplies. The reaction in the United States was a shift away from oil and gas to plentiful domestic coal for electricity production and the imposition of fuel economy standards for vehicles to reduce consumption of oil for transportation. Other developed countries without large fossil reserves, such as France and Japan, chose to emphasize nuclear (France to the 80% level and Japan to 30%) or to develop domestic renewable resources such as hydropower and wind (Scandinavia), geothermal (Iceland), solar, biomass and for electricity and heat. As oil prices collapsed in the late 1980s interest in renewables, such as wind and solar that faced significant technical and cost barriers, declined in many countries, while other renewables, such as hydropower and biomass, continued to experience growth.
+
+The increasing price and volatility of oil prices since 1998, and the increasing dependence of many developed countries on foreign oil (60% of United States and 97% of Japanese oil was imported in 2008) spurred renewed interest in renewable alternatives to ensure energy security. A new concern, not known in previous oil crises, added further motivation: our knowledge of the emission of greenhouse gases and their growing contribution to climate change. An additional economic motivation, the high cost of foreign oil payments to supplier countries (approximately \$350 billion/year for the United States at 2011 prices), grew increasingly important as developed countries struggled to recover from the economic recession of 2008. These energy security, carbon emission, and climate change concerns drive significant increases in fuel economy standards, fuel switching of transportation from uncertain and volatile foreign oil to domestic electricity and biofuels, and production of electricity from low carbon sources. Since then, the reasons have shifted again: wind and solar have become among the cheapest sources of new electricity in much of the world, and in 2025, for the first time, renewables generated more of the world’s electricity than coal.
+
+### Physical Origin of Renewable Energy
+
+Although renewable energy is often classified as hydro, solar, wind, biomass, geothermal, wave and tide, all forms of renewable energy arise from only three sources: the light of the sun, the heat of the earth’s crust, and the gravitational attraction of the moon and sun. Sunlight provides by far the largest contribution to renewable energy. The sun provides the heat that drives the weather, including the formation of high- and low-pressure areas in the atmosphere that make wind. The sun also generates the heat required for vaporization of ocean water that ultimately falls over land creating rivers that drive hydropower, and the sun is the energy source for photosynthesis, which creates biomass. Solar energy can be directly captured for water and space heating, for driving conventional turbines that generate electricity, and as excitation energy for electrons in semiconductors that drive photovoltaics. The sun is also responsible for the energy of fossil fuels, created from the organic remains of plants and sea organisms compressed and heated in the absence of oxygen in the earth’s crust for tens to hundreds of millions of years. The time scale for fossil fuel regeneration, however, is too long to consider them renewable in human terms.
+
+Geothermal energy originates from heat rising to the surface from earth’s molten iron core created during the formation and compression of the early earth as well as from heat produced continuously by radioactive decay of uranium, thorium and potassium in the earth’s crust. Tidal energy arises from the gravitational attraction of the moon and the more distant sun on the earth’s oceans, combined with rotation of the earth. These three sources – sunlight, the heat trapped in earth’s core and continuously generated in its crust, and gravitational force of the moon and sun on the oceans – account for all renewable energy.
+
+### Capacity and Geographical Distribution
+
+Although renewable energies such as wind and solar have experienced strong growth in recent years, they still make up a small fraction of the world’s total energy needs. The largest share comes from traditional biomass, mostly fuel wood gathered in traditional societies for household cooking and heating, often without regard for sustainable replacement. Hydropower is the next largest contributor, an established technology that experienced significant growth in the 20th Century. The other contributors are more recent and smaller in contribution: water and space heating by biomass combustion or harvesting solar and geothermal heat, biofuels derived from corn or sugar cane, and electricity generated from wind, solar and geothermal energy. Wind and solar electricity, despite their large capacity and significant recent growth, still contributed less than 1% of total energy in 2008. By 2025, solar and wind together generated about a sixth of the world’s electricity, and all renewables, including hydropower, generated more than a third (see the blue box above).
+
+The potential of renewable energy resources varies dramatically. Solar energy is by far the most plentiful, delivered to the surface of the earth at a rate of 120,000 Terawatts (TW), compared with total human energy use of roughly 19 TW. To put this in perspective, covering 100 × 100 km of desert with 10% efficient solar cells would produce about 0.29 TW of power, about 8% of today’s global electricity demand (about 3.6 TW). Supplying all of the world’s electricity would require about 12 such squares, an area about the size of Pennsylvania (less than 0.1% of Earth’s land area). Modern solar panels are about twice that efficient, which would cut the area roughly in half. The world’s conventional oil reserves are estimated at three trillion barrels, including all the oil that has already been recovered and that remain for future recovery. The solar energy equivalent of these oil reserves is delivered to the earth by the sun in 1.5 days.
+
+The geographical distribution of useable renewable energy is quite uneven. Sunlight, often thought to be relatively evenly distributed, is concentrated in deserts where cloud cover is rare. Winds are up to 50% stronger and steadier offshore than on land. Hydroelectric potential is concentrated in mountainous regions with high rainfall and snowmelt. Biomass requires available land that does not compete with food production, and adequate sun and rain to support growth.
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 11.4 Chapter Resources
+
+### Summary
+
+We derive our energy from a multitude of resources that have varying environmental challenges related to air and water pollution, land use, carbon dioxide emissions, resource extraction and supply, as well as related safety and health issues. Each resource needs to be evaluated within the sustainability paradigm. Natural gas (about 41 percent of U.S. electricity in 2025) and coal (about 17 percent) are the two primary fossil fuels for electricity production in the United States. Coal combustion produces nearly twice the carbon emissions of gas combustion. Cheap natural gas from fracking, falling prices for wind and solar power, and regulations to lower emissions have shifted electricity generation away from coal, although federal policy since 2025 has sought to slow that shift. Oil for transportation and electricity generation are the two biggest users of primary energy and producers of carbon emissions in the United States. Transportation still depends mostly on oil and internal combustion engines for its energy. Electric vehicles are beginning to change that: they made up about a quarter of new cars sold worldwide in 2025. The concentration of oil in a few regions of the world creates a transportation energy security issue. The 2026 disruption of shipping through the Strait of Hormuz showed how quickly that risk can raise prices everywhere. Nuclear electricity offers the sustainable benefit of low carbon electricity at the cost of storing spent fuel out of the environment for up to hundreds of thousands of years. Reprocessing spent fuel offers the advantages of higher energy efficiency and reduced spent fuel storage requirements with the disadvantage of higher risk of weapons proliferation through diversion of the reprocessed fuel stream.
+
+Strong interest in renewable energy arose in the 1970s as a response to the shortage and high price of imported oil, which disrupted the orderly operation of the economies and societies of many developed countries. Today there are new motivations, including the realization that growing greenhouse gas emission accelerates global warming and threatens climate change, the growing dependence of many countries on foreign oil, and the economic drain of foreign oil payments that slow economic growth and job creation. There are three ultimate sources of all renewable and fossil energies: sunlight, the heat in the earth’s core and crust, and the gravitational pull of the moon and sun on the oceans. Renewable energies are relatively recently developed and typically operate at lower efficiencies than mature fossil technologies. Like early fossil technologies, however, renewables can be expected to improve their efficiency and lower their cost over time, promoting their economic competitiveness and widespread deployment. That prediction has come true: the costs of solar panels, wind turbines, and batteries have fallen sharply, and in 2025 renewables generated more of the world’s electricity than coal for the first time. The future deployment of renewable energies depends on many factors, including the availability of suitable land, the technological cost of conversion to electricity or other uses, the costs of competing energy technologies, and the future need for energy.
+
+::: {.callout-note}
+## Update: Key corrections and updates in this chapter
+
+- The United States has been the world’s largest oil producer since 2018 and has exported more petroleum than it imported every year since 2020, but it still pays world prices, as the 2026 Strait of Hormuz crisis showed. OPEC has shrunk to 11 members after the departures of Qatar, Ecuador, Angola, and the United Arab Emirates (Section 11.1).
+
+- Oil supplies about 30% of the world’s energy, and the debate has shifted from peak oil production to peak oil demand as electric cars spread. Coal’s share of U.S. electricity fell from about half to 17%, even as federal policy since 2025 has tried to keep coal plants open. Natural gas now makes 41% of U.S. electricity, and the United States is the world’s largest LNG exporter. Nuclear power comes from fission, supplies about 18% of U.S. electricity, and may be reviving through reactor restarts and new designs (Section 11.2).
+
+- Hydropower supplies about 6% of U.S. electricity and has been passed by wind and solar; dam removals such as the Klamath’s are restoring salmon runs. Biomass is carbon neutral only if it is regrown, and the climate benefit of corn ethanol is debated. Wind and solar generated about 19% of U.S. electricity in 2025, and renewables overtook coal as the world’s largest source of electricity (Section 11.3).
+
+:::
+
+::: {.callout-tip}
+## Summary of local connections
+
+Arizona has no oil refineries; Cochise County’s gasoline arrives by pipeline from El Paso. Its electricity comes partly from the Apache Generating Station near Willcox, home to the last coal unit in southern Arizona, which a 2026 federal grant is keeping open. Arizona mines about 70% of U.S. copper, the metal that clean energy depends on, from Morenci to the historic pits at Bisbee.
+
+The state’s energy history is written across its landscapes and communities: the closure of the Navajo Generating Station and Kayenta Mine in 2019, which cost the Navajo and Hopi nations jobs and revenue; the uranium legacy of the Colorado Plateau and the Grand Canyon; and Palo Verde, the nation’s largest power plant, cooled with Phoenix’s treated wastewater.
+
+Renewable energy is reshaping the region too. Lake Powell’s record low threatens hydropower at Glen Canyon Dam (see Section 2.2). Arizona now gets about 18% of its electricity from the sun and ranks near the top in battery storage, and the SunZia line, carrying New Mexico wind power through the San Pedro Valley, shows both the promise and the local costs of the energy transition.
+
+:::
+
+### Review Questions
+
+1\. Which one of the following is not a renewable source of energy?
+
+A\. Nuclear
+
+B\. Wind
+
+C\. Solar
+
+D\. Hydropower
+
+E\. Geothermal
+
+2\. Coal, oil, and natural gas are created \_\_\_\_\_\_\_ and contain the remains of\_\_\_\_\_\_\_\_\_\_.
+
+A\. over millions of years; algae and plants
+
+B\. over millions of years; dinosaurs and other animals
+
+C\. over hundreds of years; algae and plants
+
+D\. over hundreds of years; dinosaurs and other animals
+
+E\. instantaneously; comet fragments
+
+3\. Which one of the following is a consortium of oil-producing countries that hold a significant portion of the world’s oil reserves (and thus influence global oil prices)?
+
+A\. UAE
+
+B\. OPEC
+
+C\. UN
+
+D\. CITES
+
+E\. UNESCO
+
+4\. About 17% of U.S. electricity came from \_\_\_\_\_\_\_\_\_ in 2025, down from about 44% in 2010. It produces about twice as much CO~2~ as an equivalent amount of \_\_\_\_\_\_\_.
+
+A\. Burning natural gas; coal
+
+B\. Hydropower; solar
+
+C\. Natural gas; Geothermal
+
+D\. Hydropower; geothermal
+
+E\. Burning coal; natural gas
+
+5\. Which one of the following is not true regarding nuclear power?
+
+A\. Energy is released by splitting (fissioning) uranium atoms
+
+B\. Nuclear power is considered an alternative fuel
+
+C\. Radioactive wastes must be stored 2-5 years before disposal
+
+D\. No CO2 is directly produced in nuclear power plants
+
+E\. Nuclear power is used to produce electricity
+
+6\. Which one of the following directly produces CO~2~ but is considered carbon neutral?
+
+A\. Wind
+
+B\. Biodiesel
+
+C\. Oil
+
+D\. Coal
+
+E\. Hydropower
+
+7\. The original source of energy that powers both wind energy and hydropower is…
+
+A\. Precipitation
+
+B\. Rotation of the Earth
+
+C\. The sun
+
+D\. Gravity
+
+E\. Radioactive decay within the Earth’s mantle
+
+8\. Burning sawdust that is leftover from lumber production and using it to generate electricity would be an example of which one of the following?
+
+A\. Municipal solid waste
+
+B\. Biofuel
+
+C\. Biogas
+
+D\. Bioethanol
+
+E\. Biofission
+
+9\. In the process of fracking, how are gas and oil extracted?
+
+A\. Layers of earth are stripped away from the surface, exposing the fossil fuels
+
+B\. Mining tunnels are created and the fossil fuels are extracted by teams working below ground
+
+C\. Ocean sediments are mined and the fossil fuels are chemically extracted
+
+D\. High-pressure fluids are injected underground to force out the fossil fuels
+
+E\. Offshore drilling pads tap into pre-existing cracks in the Earth’s crust
+
+10\. What fundamental similarity is shared between the following energy sources: biogas and municipal solid waste?
+
+A\. Both burn waste to generate CO2, which itself is burned to create electricity
+
+B\. Both chemically transform waste into oil
+
+C\. Both trap the heat generated from decaying waste and use it to generate energy
+
+D\. Both rely on the generation and combustion of methane
+
+E\. Both produce no CO~2~
+
+11\. (Section 11.1) Arizona has no oil refineries. Most of the gasoline sold in Cochise County arrives…
+
+A\. By truck from Mexico
+
+B\. By rail from Alaska
+
+C\. By pipeline from refineries in Texas and California
+
+D\. By barge up the Colorado River
+
+E\. From ethanol made from local crops
+
+12\. (Section 11.1) Why did U.S. gasoline prices rise during the 2026 disruption of shipping through the Strait of Hormuz, even though the United States exports more petroleum than it imports?
+
+A\. Oil is traded on a global market, so U.S. prices follow world prices
+
+B\. The United States stopped producing oil during the crisis
+
+C\. All U.S. oil passes through the Strait of Hormuz
+
+D\. OPEC sets U.S. gasoline prices by law
+
+E\. U.S. gasoline is made only from Iranian oil
+
+13\. (Section 11.1) Arizona produces about 70% of the newly mined U.S. supply of which metal, which is used heavily in electric vehicles, wind turbines, and power lines?
+
+A\. Lithium
+
+B\. Uranium
+
+C\. Gold
+
+D\. Silver
+
+E\. Copper
+
+14\. (Section 11.2) Which energy source replaced coal as the leading source of U.S. electricity?
+
+A\. Hydropower
+
+B\. Natural gas
+
+C\. Nuclear power
+
+D\. Oil
+
+E\. Geothermal energy
+
+15\. (Section 11.2) Which statement about black lung disease is correct?
+
+A\. It is caused by breathing diesel exhaust in cities
+
+B\. Stopping exposure always cures it
+
+C\. It affects only people who live near power plants
+
+D\. It is caused by breathing coal dust over many years, and it cannot be cured
+
+E\. It spreads from person to person
+
+16\. (Section 11.2) Why did the 2019 closure of the Navajo Generating Station and the Kayenta Mine hit the Hopi Tribe especially hard?
+
+A\. Coal royalties had provided about 80% of the tribe’s general budget
+
+B\. The tribe owned the power plant and had to pay to demolish it
+
+C\. The closure flooded the tribe’s farmland
+
+D\. The tribe was forced to relocate
+
+E\. The tribe lost all of its electricity
+
+17\. (Section 11.2) What makes the Palo Verde Generating Station unusual among the world’s large nuclear plants?
+
+A\. It burns both coal and uranium
+
+B\. It is the largest solar power plant in the United States
+
+C\. It is cooled with treated wastewater from Phoenix-area cities instead of water from a lake, river, or ocean
+
+D\. It sits on the bank of the Colorado River
+
+E\. It was closed in 2019
+
+18\. (Section 11.2) Nuclear power plants produce electricity by…
+
+A\. Burning uranium with oxygen
+
+B\. Collecting the heat from stored radioactive waste
+
+C\. Mixing uranium with water to create a chemical reaction
+
+D\. Fusing hydrogen atoms together, as the sun does
+
+E\. Splitting uranium-235 nuclei (fission), which releases heat that turns water into steam
+
+19\. (Section 11.2) Methane leaking from oil and gas wells and pipelines is a climate concern because methane…
+
+A\. Is not a greenhouse gas
+
+B\. Traps about 80 times as much heat as carbon dioxide over 20 years
+
+C\. Directly destroys the stratospheric ozone layer
+
+D\. Is the main cause of acid rain
+
+E\. Stays in the atmosphere for thousands of years
+
+20\. (Section 11.3) Hydropower is considered clean, but large dams can still harm rivers because they…
+
+A\. Burn coal to start their turbines
+
+B\. Release radioactive waste into the water
+
+C\. Make river water too salty to drink
+
+D\. Block fish migration, and fish passing through the turbines can be killed or injured
+
+E\. Produce more carbon dioxide than coal plants
+
+21\. (Section 11.3) Why is hydropower not completely free of greenhouse gas emissions?
+
+A\. Its turbines run on natural gas
+
+B\. Falling water gives off carbon dioxide
+
+C\. Dams are cooled with water heated by coal
+
+D\. Fish ladders release methane
+
+E\. Reservoirs can release methane as flooded plants and soils decay
+
+22\. (Section 11.3) What happened after four dams were removed from the Klamath River in 2024?
+
+A\. Thousands of Chinook salmon swam into the newly reopened river reaches within two years
+
+B\. The river dried up
+
+C\. Hydropower production on the river increased
+
+D\. Salmon disappeared from the river
+
+E\. New, larger dams were built in their place
+
+23\. (Section 11.3) Arizona’s only biomass power plant, Novo BioPower in Snowflake, burns mainly…
+
+A\. Coal
+
+B\. Household garbage
+
+C\. Corn stalks
+
+D\. Wood from forest thinning projects
+
+E\. Natural gas
+
+24\. (Section 11.3) The SunZia project became controversial in Cochise County mainly because…
+
+A\. It placed wind turbines on the San Pedro River
+
+B\. It stored nuclear waste near Benson
+
+C\. Its 550-mile power line runs through the lower San Pedro River Valley, near sacred and cultural sites
+
+D\. It reopened a coal mine
+
+E\. It built a dam on the San Pedro River
+
+25\. (Section 11.3) “Agrivoltaics,” studied at the University of Arizona, means…
+
+A\. Burning crop waste to make electricity
+
+B\. Growing crops in the partial shade of solar panels, which can save water and keep panels cooler
+
+C\. Using wind turbines to pump irrigation water
+
+D\. Making biofuel from cactus
+
+E\. Installing solar panels on cattle feedlots
+
+*See Appendix for answers*
+
+::: {.callout-tip collapse="true"}
+## Answers to review questions 11–25
+
+11\. C   12. A   13. E   14. B   15. D   16. A   17. C   18. E   19. B   20. D   21. E   22. A   23. D   24. C   25. B
+
+Answers to questions 1–10 are in Fisher’s Appendix: 1. A, 2. A, 3. B, 4. E, 5. C, 6. B, 7. C, 8. B, 9. D, 10. D. All ten remain correct.
+
+**Notes on Fisher’s questions:** Question 4 now gives coal’s 2025 share (about 17%) as well as the 2010 figure (44%); the answer is still E. In question 5, option A originally said nuclear energy comes from “radioactive decay,” which is also false (it comes from fission), so the question had two correct answers; option A has been reworded so that C is the only false statement.
+
+:::
+
+::: {.callout-tip}
+## Apply it locally
+
+- **Read your electric bill.** Find your utility’s power mix on its website or bill. What share comes from natural gas, coal, nuclear, solar, and wind? How does it compare with the U.S. mix in Section 11.1?
+
+- **Watch the pump.** For four weeks, record the price of regular gasoline at a station you pass often, and look up the price of Brent crude oil on the same days. Do the two move together? How long does it take?
+
+- **Map your power plants.** Use the EIA’s U.S. Energy Atlas to find the power plants nearest your home. How far is the Apache Generating Station? Palo Verde? The nearest solar farm?
+
+- **Count the panels.** Walk or drive one mile of a neighborhood street and count the homes with rooftop solar. Then use NREL’s PVWatts calculator to estimate how much electricity your own roof could produce.
+
+- **Check the river.** Look up the current elevation of Lake Powell on the Bureau of Reclamation website. How many feet is it above the 3,490-foot minimum power pool (see Section 2.2)? How has it changed since you started this course?
+
+:::
+
+### Attributions
+
+EEA. (2013). *Combined heat and power.* Retrieved from <https://www.eea.europa.eu/ds_resolveuid/7513300f4db81aa0988a28e6ec51fdb9>. Available under Creative Commons Attribution License 3.0 (CC BY 3.0). Modified from original.
+
+Theis, T. & Tomkin, J. (Eds.). (2015). *Sustainability: A comprehensive foundation.* Retrieved from <https://open.umn.edu/opentextbooks/textbooks/sustainability-a-comprehensive-foundation>. Available under Creative Commons Attribution 4.0 International License. (CC BY 4.0). Modified from original.
+
+Page attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher. "Review Questions" is licensed under CC BY 4.0 by Matthew R. Fisher.

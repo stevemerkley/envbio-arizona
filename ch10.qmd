@@ -1,0 +1,922 @@
+# Chapter 10: Air Pollution, Climate Change, & Ozone Depletion
+
+## 10.1 Atmospheric Pollution
+
+**Air pollution** occurs in many forms but can generally be thought of as gaseous and particulate contaminants that are present in the earth’s atmosphere. Chemicals discharged into the air that have a direct impact on the environment are called **primary pollutants**. These primary pollutants sometimes react with other chemicals in the air to produce **secondary pollutants**.
+
+Air pollution  is typically separated into two categories: outdoor air pollution and indoor air pollution. **Outdoor air pollution** involves exposures that take place outside of the built environment. Examples include fine particles produced by the burning of coal, noxious gases such as sulfur dioxide, nitrogen oxides and carbon monoxide; ground-level ozone and tobacco smoke. **Indoor air pollution** involves exposures to particulates, carbon oxides, and other pollutants carried by indoor air or dust. Examples include household products and chemicals, out-gassing of building materials, allergens (cockroach and mouse dropping, mold, pollen), and tobacco smoke.
+
+::: {.callout-note}
+## Update: Air pollution’s toll today
+
+- **Worldwide.** Air pollution was linked to about **7.9 million deaths** in 2023, about 1 in 8 deaths worldwide, making it the second-largest risk factor for early death after high blood pressure. Outdoor fine particles (PM₂.₅) caused about 4.9 million of those deaths, smoke from household cooking and heating fuels about 2.8 million (see Section 6.2), and ground-level ozone about 470,000. India and China each had more than 2 million deaths.
+
+- **Not just lungs.** Most of these deaths come from heart disease, stroke, lung disease, and diabetes. In 2023 air pollution was also linked for the first time to more than 600,000 deaths from dementia.
+
+- **U.S. progress.** Between 1970 and 2024, U.S. emissions of the six common pollutants fell by 79%, even as the economy, population, and miles driven grew. Still, the American Lung Association’s 2025 report found that about 156 million Americans, 46% of the population, live where ozone or particle pollution earns a failing grade, 25 million more than the year before, largely because of wildfire smoke and extreme heat.
+
+*Sources: Health Effects Institute, State of Global Air 2025 (Oct. 2025); EPA, Our Nation’s Air: Status and Trends Through 2024 (2025); American Lung Association, State of the Air 2025.*
+
+:::
+
+### Sources of Air Pollution
+
+A **stationary source** of air pollution refers to an emission source that does not move, also known as a point source. Stationary sources include factories, power plants, and dry cleaners. The term **area source** is used to describe many small sources of air pollution located together whose individual emissions may be below thresholds of concern, but whose collective emissions can be significant. Residential wood burners are a good example of a small source, but when combined with many other small sources, they can contribute to local and regional air pollution levels. Area sources can also be thought of as non-point sources, such as construction of housing developments, dry lake beds (such as the Willcox Playa; see Section 7.1), and landfills. A **mobile source** of air pollution refers to a source that is capable of moving under its own power. In general, mobile sources imply "on-road" transportation, which includes vehicles such as cars, sport utility vehicles, and buses. In addition, there is also a "non-road" or "off-road" category that includes gas-powered lawn tools and mowers, farm and construction equipment, recreational vehicles, boats, planes, and trains. **Agricultural sources** arise from operations that raise animals and grow crops, which can generate emissions of gases and particulate matter. For example, animals confined to a barn or restricted area produce large amounts of manure. Manure emits various gases, particularly ammonia into the air. This ammonia can be emitted from the animal houses, manure storage areas, or from the land after the manure is applied. In crop production, the misapplication of fertilizers, herbicides, and pesticides can potentially result in aerial drift of these materials and harm may be caused. Unlike the above mentioned sources of air pollution, air pollution caused by **natural sources** is not caused by people or their activities. An erupting volcano emits particulate matter and gases, forest and prairie fires can emit large quantities of "pollutants", dust storms can create large amounts of particulate matter, and plants and trees naturally emit volatile organic compounds which can form aerosols that can cause a natural blue haze. Wild animals in their natural habitat are also considered natural sources of "pollution".
+
+::: {.callout-tip}
+## Arizona connection: Douglas on the EPA’s air quality map
+
+Under the Clean Air Act, places that do not meet a national air quality standard are labeled **nonattainment areas** and must make a plan to clean up. Douglas has been on that list twice.
+
+**Sulfur dioxide.** The Phelps Dodge copper smelter in Douglas, a major source of sulfur dioxide, gave the area its first nonattainment label in the late 1970s (see the “Gray Triangle” in Section 1.5). The smelter closed in **1987**, and in 2006 EPA redesignated the Douglas area as meeting the SO₂ standard.
+
+**Particles.** Since 1990, about 220 square miles around **Paul Spur and Douglas**, home to about 17,500 people, have been a **PM₁₀ nonattainment area**, with dust from unpaved roads and disturbed land among the concerns. EPA found in 2012 that monitors there had met the standard, but the area is still officially listed as nonattainment, and the Arizona Department of Environmental Quality is working on a cleanup plan.
+
+**Try it.** Look up today’s air quality for Douglas or Sierra Vista on AirNow.gov or ADEQ’s air quality site. Which pollutant has the highest index today?
+
+*Sources: Arizona Department of Environmental Quality, Paul Spur/Douglas PM10 Nonattainment Area (revised Apr. 8, 2026); EPA, Determination of Attainment for the Paul Spur/Douglas PM10 Nonattainment Area, 77 FR 45965 (Aug. 2, 2012); EPA, Approval of Douglas SO₂ maintenance plan and redesignation, 71 FR 9941 (2006); EPA Green Book.*
+
+:::
+
+### Six Common Air Pollutants
+
+The most commonly found air pollutants are *particulate matter*, *ground-level ozone*, *carbon monoxide,* *sulfur oxides*, *nitrogen oxides*, and *lead*. These pollutants can harm health and the environment, and cause property damage. Of the six pollutants, particle pollution and ground-level ozone are the most widespread health threats. The U.S. Environmental Protection Agency (EPA) regulates them by developing criteria based on considerations of human and environmental health.
+
+**Ground-levelozone** is not emitted directly into the air, but is created by chemical reactions between oxides of nitrogen (NOx) and volatile organic compounds (VOC) in the presence of sunlight. Emissions from industrial facilities and electric utilities, motor vehicle exhaust, gasoline vapors, and chemical solvents are some of the major sources of NOx and VOC. Breathing ozone can trigger a variety of health problems, particularly for children, the elderly, and people of all ages who have lung diseases such as asthma. Ground level ozone can also have harmful effects on sensitive vegetation and ecosystems. (Ground-level ozone should not be confused with the ozone layer, which is high in the atmosphere and protects Earth from ultraviolet light; ground-level ozone provides no such protection).
+
+**Particulate matter**, also known as particle pollution, is a complex mixture of extremely small particles and liquid droplets. Particle pollution is made up of a number of components, including acids (such as nitrates and sulfates), organic chemicals, metals, and soil or dust particles. The size of particles is directly linked to their potential for causing health problems. EPA is concerned about particles that are 10 micrometers in diameter or smaller because those are the particles that generally pass through the throat and nose and enter the lungs. Fine particles 2.5 micrometers or smaller (PM₂.₅), about one-thirtieth the width of a human hair, are the most dangerous because they reach deep into the lungs and can even enter the bloodstream. Once inhaled, these particles can affect the heart and lungs and cause serious health effects.
+
+::: {.callout-note}
+## Update: How clean is clean enough?
+
+Scientists have found health effects from fine particles even at low levels, so standards keep getting tighter. In 2021 the World Health Organization lowered its recommended limit for long-term PM₂.₅ exposure to **5 micrograms per cubic meter**. In 2024 EPA lowered the U.S. annual standard from 12 to **9 micrograms per cubic meter**, estimating that this would prevent up to 4,500 early deaths a year. In 2025 EPA reversed course and asked a federal court to throw out the new standard, but in June 2026 the U.S. Court of Appeals for the D.C. Circuit upheld it, and a federal court ordered EPA to decide which areas do not meet it by February 2027. The federal government has asked the U.S. Supreme Court to review the standard.
+
+**Think about it.** Who benefits, and who pays, when an air quality standard is tightened?
+
+*Sources: Harvard Environmental & Energy Law Program, “D.C. Circuit Upholds EPA’s 2024 Fine Particulate Matter Standard” (July 8, 2026); EPA press release on PM₂.₅ designations (Oct. 2, 2026); Eos, “EPA to abandon stricter PM2.5 air pollution limits” (2025); WHO Global Air Quality Guidelines (2021).*
+
+:::
+
+**Carbon monoxide** (CO) is a colorless, odorless gas emitted from combustion processes.  Nationally and, particularly in urban areas, the majority of CO emissions to ambient air come from mobile sources.  CO can cause harmful health effects by reducing oxygen delivery to the body's organs (like the heart and brain) and tissues. At extremely high levels, CO can cause death.
+
+**Nitrogen dioxide** (NO~2~) is one of a group of highly reactive gases known as "oxides of nitrogen," or nitrogen oxides (NOx). Other nitrogen oxides include nitrous acid and nitric acid. EPA’s National Ambient Air Quality Standard uses NO~2~ as the indicator for the larger group of nitrogen oxides. NO2 forms quickly from emissions from cars, trucks and buses, power plants, and off-road equipment. In addition to contributing to the formation of ground-level ozone, and fine particle pollution, NO2 is linked with a number of adverse effects on the respiratory system.
+
+**Sulfur dioxide** (SO~2~) is one of a group of highly reactive gases known as “oxides of sulfur.”  The largest sources of SO~2~ emissions are from fossil fuel combustion at power plants and other industrial facilities. U.S. sulfur dioxide emissions have fallen by more than 90% since 1990 as coal-fired power plants installed scrubbers or closed (see Section 10.3).  Smaller sources of SO~2~ emissions include industrial processes such as extracting metal from ore, and the burning of high sulfur containing fuels by locomotives, large ships, and non-road equipment. SO~2~ is linked with a number of adverse effects on the respiratory system.
+
+**Lead** is a metal found naturally in the environment as well as in manufactured products. The major sources of lead emissions have historically been from fuels in on-road motor vehicles (such as cars and trucks) and industrial sources.  As a result of regulatory efforts in the U.S. to remove lead from on-road motor vehicle gasoline, emissions of lead from the transportation sector dramatically declined by 95 percent between 1980 and 1999, and levels of lead in the air decreased by 94 percent between 1980 and 1999. Today, the highest levels of lead in air are usually found near lead smelters. The major sources of lead emissions to the air today are ore and metals processing and piston-engine aircraft operating on leaded aviation gasoline. Leaded aviation fuel is now the largest source of lead in U.S. air. In 2023 EPA found that these emissions endanger public health, and the aviation industry aims to switch to unleaded fuel by the end of 2030 (see Section 6.3).
+
+### Indoor Air Pollution (Major concerns in developed countries)
+
+Most people spend approximately 90 percent of their time indoors. However, the indoor air we breathe in homes and other buildings can be more polluted than outdoor air and can increase the risk of illness. There are many sources of indoor air pollution in homes. They include biological contaminants such as bacteria, molds and pollen, burning of fuels and environmental tobacco smoke, building materials and furnishings, household products, central heating and cooling systems, and outdoor sources. Outdoor air pollution can enter buildings and become a source of indoor air pollution.
+
+**Sick building syndrome** is a term used to describe situations in which building occupants have health symptoms that are associated only with spending time in that building. Causes of sick building syndrome are believed to include inadequate ventilation, indoor air pollution, and biological contaminants. Usually indoor air quality problems only cause discomfort. Most people feel better as soon as they remove the source of the pollution. Making sure that your building is well-ventilated and getting rid of pollutants can improve the quality of your indoor air.
+
+| **Secondhand Smoke (Environmental Tobacco Smoke)** |
+|---|
+| Secondhand smoke is the combination of smoke that comes from a cigarette and smoke breathed out by a smoker. When a non-smoker is around someone smoking, they breathe in secondhand smoke.<br>Secondhand smoke is dangerous to anyone who breathes it in. There is no safe amount of secondhand smoke. It contains over 7,000 harmful chemicals, at least 250 of which are known to damage human health. It can also stay in the air for several hours after somebody smokes. Even breathing secondhand smoke for a short amount of time can hurt your body.<br>Over time, secondhand smoke can cause serious health issues in non-smokers. The only way to fully protect non-smokers from the dangers of secondhand smoke is to not allow smoking indoors. Separating smokers from nonsmokers (like “no smoking” sections in restaurants)‚ cleaning the air‚ and airing out buildings does not completely get rid of secondhand smoke.<br>Source: Smokefree.gov |
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 10.2 Ozone Depletion
+
+### The Ozone Layer
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. The ozone molecule is comprised of three oxygen atoms covalently bonded. "Ozone" by UCAR (Randy Russell)  is licensed under CC BY-SA.*
+
+:::
+
+**Ozone** (O~3~) is a gaseous molecule that occurs in different parts of the atmosphere (Figure 1). It is very reactive chemically and is dangerous to plant and animal life when present in the lower portions of the atmosphere. This type of ozone, called **ground-level ozone**, is a significant hazard to human health and is associated with pollution from vehicle exhaust and other anthropogenic emissions (see section 10.1). Ozone that occurs in the upper atmosphere is naturally occurring and beneficial to life due to its role in blocking harmful radiation from the sun. This type of ozone is called **stratospheric ozone**. Ozone in the stratosphere (Figure 2) forms when the two oxygen atoms in an O~2~ molecule are broken apart by the energy of sunlight. Each lone oxygen atom can then combine with a different O~2~ molecule to form O~3~, ozone. The **ozone layer** is the portion of the stratosphere where ozone molecules are present, mixed in among the other gases that comprise the atmosphere (Figure 2).
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. The ozone layer occurs in the region of the atmosphere called the stratosphere. This Photo by NC Climate Office is licensed under CC BY-SA.*
+
+:::
+
+Radiation from the sun is also called electromagnetic radiation, or simply referred to as light. The sun emits different types of light including but not limited to x-rays, visible light, microwaves, and ultraviolet light. The various types of light are distinguished by their different wavelengths. As wavelength decreases, the amount of energy in that light increases. **Ultraviolet light**, for example, has shorter wavelengths than visible light and is thus more energetic. Ozone molecules absorb ultraviolet (UV) light, which is advantageous for life on Earth because UV light can break down important biomolecules such as DNA, which can lead to cell death and mutations. **Ozone Depletion** Unfortunately, the ozone layer that protects life on Earth from harmful UV light has been depleted due to human activities. The ozone depletion process begins when **CFCs** (chlorofluorocarbons) and other **ozone-depleting substances** (ODS) are emitted into the atmosphere. CFCs were used by industry as refrigerants, degreasing solvents, and propellants. In the lower atmosphere, CFC molecules are extremely stable chemically and do not dissolve in rain, and thus can linger for long periods. After several years, ODS molecules eventually reach the ozone layer in the stratosphere, which begins about 10 to 15 kilometers above Earth’s surface; most of the ozone lies between about 15 and 35 kilometers up.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. CFCs destroy ozone (O3) when a chlorine atom breaks loose from the CFC and interacts with the oxygen atoms in the ozone molecule. This Photo by UCAR is licensed under CC BY-SA-NC.*
+
+:::
+
+<!-- IMAGE FLAG: “CC BY-SA-NC” is not a standard license name (probably CC BY-NC-SA). A noncommercial image must be replaced before any commercial use; check the source. -->
+
+Once in the stratosphere, CFCs and other ODS destroy ozone molecules. In the case of CFCs, UV light in the stratosphere knocks loose a chlorine atom from the molecule, which can then destroy numerous ozone molecules, as shown in Figure 3. In effect, ODS are removing ozone faster than it is created by natural processes (as described above), and this leads to a thinning of the ozone layer. This thinning represents a reduction in concentration of ozone molecules in a particular portion of the stratosphere. Areas where the ozone layer has thinned are commonly referred to as holes, although this is not entirely accurate because ozone is still present, it just exists at concentrations much lower than normal.
+
+### Policies to Reduce Ozone Destruction
+
+Tackling the issue of ozone layer destruction is an example of global cooperation that produced meaningful action on a large-scale environmental problem. In 1974, chemists Mario Molina and F. Sherwood Rowland first calculated that CFCs could reach the stratosphere and destroy ozone. Based only on their calculations, the United States and most Scandinavian countries banned CFCs in spray cans in 1978. But more confirmation that CFCs break down ozone was needed before additional action was taken. In 1985, members of the British Antarctic Survey reported that a 50% reduction in the ozone layer had been found over Antarctica in the previous three springs, a very important finding. Two years after that seminal British Antarctic Survey report, an agreement titled the "Montreal Protocol on Substances that Deplete the Ozone Layer" was signed in 1987. In 2009 it became the first treaty in United Nations history to be ratified by every country. The **Montreal Protocol,** as it is commonly called, now controls the production of nearly 100 chemicals that damage the ozone layer. As a result, CFCs have been mostly phased out since 1995, although they were used in developing nations until 2010. Some of the less hazardous substances will not be phased out until 2030. The Montreal Protocol also requires that wealthier nations donate money to develop technologies that will replace these chemicals.
+
+::: {.callout-note}
+## Update: Saving the ozone layer also protects the climate
+
+- **Nobel recognition.** Molina, Rowland, and Paul Crutzen shared the 1995 Nobel Prize in Chemistry for explaining how ozone forms and breaks down. Molina was the first Mexican-born scientist to win a Nobel Prize in science.
+
+- **A climate treaty in disguise.** CFCs are also powerful greenhouse gases. One study estimated that without the Montreal Protocol, CFCs and the damage that extra UV light would do to plants could have added about 2.5 °C of warming by the end of this century.
+
+- **The next step: HFCs.** Many CFC replacements, called hydrofluorocarbons (HFCs), do not harm ozone but trap heat hundreds to thousands of times more strongly than carbon dioxide. The **Kigali Amendment** (2016) to the Montreal Protocol phases down HFCs by about 80–85% by the late 2040s, which could avoid about 0.3–0.5 °C of warming by 2100. The United States ratified it in 2022, and the 2020 AIM Act requires the U.S. to cut HFC production and imports by 85% by 2036. Newer refrigerants include carbon dioxide, propane, and compounds called HFOs.
+
+*Sources: Nobel Prize in Chemistry 1995 (nobelprize.org); Young et al., “The Montreal Protocol protects the terrestrial carbon sink,” Nature 596:384 (2021); WMO/UNEP, Scientific Assessment of Ozone Depletion: 2022 (2023); EPA, Phasedown of Hydrofluorocarbons (AIM Act).*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. Ozone levels over North America decreased between 1974 and 2009. Models of the future predict what ozone levels would have been if CFCs were not being phased out. Warmer colors indicate more ozone.*
+
+:::
+
+The Montreal Protocol was a success and scientists have found that the ozone layer is recovering and the size of the ozone “holes” are shrinking, thanks to a drastic reduction in emission of ODS like CFCs. The recovery process is slow, however, because CFCs take many years to reach the stratosphere and can survive there a long time before they break down and are rendered harmless. Thus, it will take many more decades for the ozone layer to fully recover. Constant vigilance and monitoring are needed, however, as illegal production and emission of CFCs and other ODS threaten recovery efforts. In 2018, scientists from the US National Oceanic and Atmospheric Administration reported that emissions of a particular type of CFC had increased 25% since 2012. Follow-up studies traced about half of the increase to eastern China, where CFC-11 was being made illegally and used to produce insulating foam. After the discovery was publicized and Chinese authorities cracked down, emissions fell back to earlier levels by 2019, so the ozone layer’s recovery was not significantly delayed.
+
+::: {.callout-note}
+## Update: The ozone layer today
+
+- **A small hole in 2025.** The 2025 Antarctic ozone hole averaged about 18.7 million square kilometers (7.2 million square miles), roughly twice the size of the continental United States, from September 7 to October 13. That made it the fifth-smallest since 1992, when the Montreal Protocol began to take effect. It also broke up early, closing on December 1.
+
+- **Chlorine is falling.** Levels of ozone-depleting substances over Antarctica have dropped by about a third since peaking around 2000.
+
+- **On track, but slow.** The 2022 WMO/UNEP Scientific Assessment of Ozone Depletion projected that ozone will return to 1980 levels around 2040 over most of the world, around 2045 over the Arctic, and around 2066 over Antarctica. A new assessment is due in 2026.
+
+- **Natural ups and downs.** The size of the hole still varies from year to year with polar weather. Large volcanic eruptions, such as the 2022 Hunga Tonga–Hunga Haʻapai eruption, and smoke from huge wildfires, such as Australia’s in 2019–2020, can temporarily increase ozone loss.
+
+*Sources: NASA and NOAA, “NASA, NOAA Rank 2025 Ozone Hole as 5th Smallest Since 1992” (Nov. 2025); WMO, “Small and short-lived 2025 ozone hole confirms long-term recovery trend” (Dec. 12, 2025); WMO Ozone Bulletin (Sept. 16, 2026); WMO/UNEP, Scientific Assessment of Ozone Depletion: 2022.*
+
+:::
+
+### Health and Environmental Effects of Ozone Layer Depletion
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 5. The ozone layer absorbs UV-B and UV-C light, protecting life on Earth from its harmful effects. This Photo by NASA is licensed under CC0 Public Domain.*
+
+:::
+
+There are three types of UV light, each distinguished by their wavelengths: UV-A, UV-B, and UV-C. Stratospheric ozone molecules absorb all of the sun’s UV-C light and most of its UV-B light (Figure 5). Reductions in stratospheric ozone levels led to higher levels of UV-B reaching the Earth's surface, which is a serious hazard to human health. Studies have shown that in the Antarctic the amount of UV-B measured at the surface can double due to thinning of the ozone layer. UV-B is harmful to cells because it can interact with biomolecules like DNA and damage it. This can lead to mutations and cell death. UV-B cannot penetrate multicellular organisms very far and thus tends to only affect cells near the surface, such as in the skin of animals. Microbes like bacteria, however, are composed of only one cell and can therefore be killed by UV-B. Laboratory and epidemiological studies demonstrate that UV-B causes certain types of skin cancers in humans and plays a major role in development of malignant melanoma (a particularly dangerous form of skin cancer). In addition, UV-B causes cataracts, a clouding of the lens in the eye that can lead to poor vision or even blindness. It is important to note that all sunlight contains some UV-B light, even with normal stratospheric ozone levels. Therefore, it is important to protect your skin and eyes from the sun. Ozone layer depletion increases the amount of UV-B and the risk of health effects.
+
+::: {.callout-tip}
+## Arizona connection: Sun, altitude, and skin cancer in Arizona
+
+Arizona combines three things that raise UV exposure: a low latitude, where the sun is high overhead; high elevation; and sunny weather all year. In summer the **UV Index** in southern Arizona often reaches 11 or higher, the “extreme” category. UV radiation also increases by roughly 10% for every 1,000 meters of elevation, so people in Sierra Vista (about 1,400 m) or Bisbee (about 1,650 m) receive noticeably more UV than people in low-desert cities such as Yuma.
+
+Arizona’s melanoma rate was 28.9 cases per 100,000 people in 2016–2020, compared with 22.5 nationally; only six states were higher. Researchers have also found that Arizona melanoma cases were badly underreported in the past, so the true rate may be higher. A University of Arizona registry that tracked all types of skin cancer in southeastern Arizona from 1985 to 1998, the only one of its kind in the country, suggested that Arizona has the highest skin cancer rates of any state.
+
+When the UV Index is 3 or higher, health officials recommend seeking shade, wearing a hat, sunglasses, and clothing that covers the arms and legs, and using broad-spectrum sunscreen. Clouds do not block all UV, so sunburns are possible on monsoon afternoons too.
+
+**Try it.** Check today’s UV Index for your ZIP code using EPA’s UV Index app or website. At what time of day is it highest?
+
+*Sources: University of Arizona Cancer Center, Skin Cancer Institute, “Skin cancer in Arizona”; Axios Phoenix, “Arizona has one of the nation’s highest melanoma rates” (June 20, 2024), citing National Cancer Institute data; Arizona Department of Health Services, Director’s Blog on skin cancer prevention; WHO, Global Solar UV Index: A Practical Guide.*
+
+:::
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Substantially modified from the original by Matthew R. Fisher.
+
+## 10.3 Acid Rain
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Processes involved in acid deposition.*
+
+:::
+
+Acid rain is a term referring to a mixture of wet and dry deposition (deposited material) from the atmosphere containing higher than normal amounts of nitric and sulfuric acids. The precursors, or chemical forerunners, of acid rain formation result from both natural sources, such as volcanoes and decaying vegetation, and man-made sources, primarily emissions of sulfur dioxide (SO~2~) and nitrogen oxides (NO~x~) resulting from fossil fuel combustion. Acid rain occurs when these gases react in the atmosphere with water, oxygen, and other chemicals to form various acidic compounds. The result is a mild solution of sulfuric acid and nitric acid. When sulfur dioxide and nitrogen oxides are released from power plants and other sources, prevailing winds blow these compounds across state and national borders, sometimes over hundreds of miles.
+
+::: {.callout-tip}
+## Arizona connection: Copper smelters and acid rain in the Southwest
+
+Fisher notes that winds can carry sulfur dioxide hundreds of miles. In the Southwest, the main source was not power plants but **copper smelters**, which roast sulfide ores and release the sulfur. In the 1960s, smelters produced about 90% of the sulfur emissions in Arizona, New Mexico, Utah, and Nevada.
+
+Two “natural experiments” showed how far that sulfur traveled. During a nationwide copper strike from July 1967 to April 1968, the smelters shut down and sulfate particles in the air dropped across the region; a later study found that deaths dropped slightly too. And as smelter output rose and fell between 1980 and 1984, a 1985 study in *Science* found that sulfate in rain and snow in the Rocky Mountains rose and fell with it, meaning the sulfur had traveled more than 1,000 kilometers.
+
+Closer to home, the Douglas smelter and a new smelter at Nacozari, Sonora, formed the “Gray Triangle” (see Section 1.5). In 1987 the United States and Mexico added an annex on copper smelters to the La Paz Agreement, the Nacozari smelter was required to control its emissions, and the Douglas smelter closed.
+
+**Think about it.** Why are strikes and plant closures useful to scientists studying air pollution?
+
+*Sources: Oppenheimer, Epstein & Yuhnke, “Acid deposition, smelter emissions, and the linearity issue in the western United States,” Science 229:859 (1985); Epstein & Oppenheimer, Nature 323:245 (1986); Pope, Rodermund & Gee, “Mortality effects of a copper smelter strike and reduced ambient sulfate particulate matter air pollution,” Environmental Health Perspectives 115:679 (2007); La Paz Agreement, Annex IV (1987).*
+
+:::
+
+Acid rain is measured using a scale called “pH.” The lower a substance's pH, the more acidic it is. Pure water has a pH of 7.0. However, normal rain is slightly acidic because carbon dioxide (CO~2~) dissolves into it forming weak carbonic acid, giving the resulting mixture a pH of approximately 5.6 at typical atmospheric concentrations of CO~2~. In 2000, the most acidic rain falling in the United States had a pH of about 4.3. Since then, rain in the eastern United States has become much less acidic as sulfur dioxide emissions have fallen (see the acid rain box in Section 3.2), although it is still more acidic than unpolluted rain.
+
+::: {.callout-note}
+## Update: Acid rain’s second act: nitrogen
+
+- **Sulfur is way down.** Total sulfur deposition in the United States fell by about 88% between 1989–1991 and 2014–2016. In the Northeast and Mid-Atlantic, sulfate in rain fell another 77% between 2000–2002 and 2019–2021.
+
+- **Nitrogen is the bigger story now.** Nitrogen oxides from vehicles and power plants have also declined, but **ammonia**, released mostly by fertilizer and livestock, has not. In the eastern United States, deposition of nitrogen from ammonia rose by about 38% between 2000–2002 and 2018–2020, and ammonia levels in the air are rising across most of the country. Extra nitrogen both acidifies soils and over-fertilizes ecosystems, feeding algae in lakes and the ocean (see Sections 3.2 and 9.3).
+
+- **Acid rain moves with industry.** As the United States and Europe cut their emissions, acid rain became a bigger problem in fast-growing parts of Asia. China cut its sulfur dioxide emissions sharply after the mid-2000s by adding scrubbers to coal plants, and India is now one of the world’s largest emitters.
+
+*Sources: EPA, Power Sector Programs Progress Reports: Acid Deposition (2018, 2021, and latest); EPA CASTNET Factsheet (2018), citing Butler et al. (2016) on rising ammonia.*
+
+:::
+
+### Effects of Acid Rain
+
+Acid rain causes **acidification** of lakes and streams and contributes to the damage of trees at high elevations (for example, red spruce trees above 2,000 feet in the Appalachian Mountains, which have begun to recover as acid deposition has declined) and many sensitive forest soils. In addition, acid rain accelerates the decay of building materials and paints, including irreplaceable buildings, statues, and sculptures that are part of our nation's cultural heritage. Prior to falling to the earth, sulfur dioxide (SO~2~) and nitrogen oxide (NO~x~) gases and their particulate matter derivatives—sulfates and nitrates—contribute to visibility degradation and harm public health.
+
+The ecological effects of acid rain are most clearly seen in the aquatic, or water, environments, such as streams, lakes, and marshes. Most lakes and streams have a pH between 6 and 8, although some lakes are naturally acidic even without the effects of acid rain. Acid rain primarily affects sensitive bodies of water, which are located in watersheds whose soils have a limited ability to neutralize acidic compounds (called “buffering capacity”). Lakes and streams become acidic (i.e., the pH value goes down) when the water itself and its surrounding soil cannot buffer the acid rain enough to neutralize it. In areas where buffering capacity is low, acid rain releases aluminum from soils into lakes and streams; aluminum is highly toxic to many species of aquatic organisms. Acid rain causes slower growth, injury, or death of **forests**. Of course, acid rain is not the only cause of such conditions. Other factors contribute to the overall stress of these areas, including air pollutants, insects, disease, drought, or very cold weather. In most cases, in fact, the impacts of acid rain on trees are due to the combined effects of acid rain and these other environmental stressors.
+
+::: {.callout-tip}
+## Arizona connection: Watching the air at Chiricahua National Park
+
+**Chiricahua National Park**, a national monument from 1924 until Congress made it Arizona’s fourth national park in October 2026, is a **Class I area** under the Clean Air Act, a category that gets the highest level of air quality protection, including protection of its views. Since 1989 an air quality station in the park, about 1,570 meters (5,150 feet) up, has been part of EPA’s **Clean Air Status and Trends Network (CASTNET)** and the **National Atmospheric Deposition Program**. It measures ozone, sulfur and nitrogen compounds in the air, the chemistry of rain and snow, and visibility. Because the park is close to the border, its data also help track pollution blown in from Mexico.
+
+Why hasn’t acid rain damaged southeastern Arizona the way it damaged lakes in New England? Our soils have a high **buffering capacity**. They are full of calcium carbonate, including caliche (see Section 9.1), and windblown desert dust rich in calcium neutralizes much of the acid before it can lower the pH of soils and streams. Nitrogen is a different matter: from 2017 to 2019, about 3.5 to 3.8 kilograms of nitrogen per hectare fell on the park each year, and the National Park Service rates its ecosystems as highly sensitive to nitrogen enrichment, which can favor fast-growing grasses and weeds over native plants.
+
+**Try it.** Search for “CASTNET CHA467” to find the station’s data page. How has sulfur deposition there changed since the 1990s?
+
+*Sources: EPA, CASTNET site page CHA467 (EPA still lists the site as “Chiricahua NM”); National Park Service, Chiricahua National Park air quality page and Park Air Profiles: Chiricahua; U.S. Department of the Interior, “Chiricahua National Monument Becomes America’s Newest National Park” (Oct. 21, 2026).*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. A gargoyle that has been damaged by acid rain.*
+
+:::
+
+Acid rain and the dry deposition of acidic particles contribute to the corrosion of **metals** (such as bronze) and the deterioration of paint and stone (such as marble and limestone). These effects significantly reduce the societal value of buildings, bridges, cultural objects (such as statues, monuments, and tombstones), and cars (Figure 2).
+
+Sulfates and nitrates that form in the atmosphere from sulfur dioxide (SO~2~) and nitrogen oxides (NO~x~) emissions contribute to **visibility impairment,** meaning we cannot see as far or as clearly through the air. The pollutants that cause acid rain—sulfur dioxide (SO~2~) and nitrogen oxides (NO~x~)—damage **human health**. These gases interact in the atmosphere to form fine sulfate and nitrate particles that can be transported long distances by winds and inhaled deep into people's lungs. Fine particles can also penetrate indoors. Many scientific studies have identified a relationship between elevated levels of fine particles and increased illness and premature death from heart and lung disorders, such as asthma and bronchitis.
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 10.4 Global Climate Change
+
+### Earth’s Temperature is a Balancing Act
+
+Earth’s temperature depends on the balance between energy entering and leaving the planet. When incoming energy from the sun is absorbed, Earth warms. When the sun’s energy is reflected back into space, Earth avoids warming. When energy is released from Earth into space, the planet cools. Many factors, both natural and human, can cause changes in Earth’s energy balance, including:
+
+- Changes in the greenhouse effect, which affects the amount of heat retained by Earth’s atmosphere;
+
+- Variations in the sun’s energy reaching Earth;
+
+- Changes in the reflectivity of Earth’s atmosphere and surface.
+
+Scientists have pieced together a picture of Earth’s climate, dating back hundreds of thousands of years, by analyzing a number of indirect measures of climate such as ice cores, tree rings, glacier size, pollen counts, and ocean sediments. Scientists have also studied changes in Earth’s orbit around the sun and the activity of the sun itself.
+
+::: {.callout-tip}
+## Arizona connection: Reading Arizona’s past climate in tree rings
+
+One of the tools Fisher mentions for reconstructing past climate, tree-ring dating, was developed in Arizona. In the early 1900s, **A. E. Douglass**, an astronomer at the University of Arizona, noticed that wide and narrow rings in Southwestern trees lined up in the same pattern from tree to tree. A wide ring meant a wet year and a narrow ring meant a dry one, because water is what limits tree growth here. By matching patterns from living trees, old timbers, and ancient roof beams, he built a year-by-year calendar stretching back centuries. In 1937 he founded the **Laboratory of Tree-Ring Research** in Tucson, the oldest tree-ring laboratory in the world.
+
+Tree rings now let scientists compare today’s droughts with those of the past. A 2022 study in *Nature Climate Change* used them to reconstruct soil moisture in the Southwest back to the year 800. It found that **2000–2021 was the driest 22-year period in at least 1,200 years**, and that human-caused warming made the drought about 42% more severe, mainly because hotter air pulls more water out of soil and plants. (Packrat middens, another Arizona record of past climate, are described in Section 2.1.)
+
+**Think about it. The 2022 study found that warming made the drought worse even in years when rainfall was about normal. Using what you know about evaporation, explain how that can happen.**
+
+*Sources: University of Arizona Laboratory of Tree-Ring Research, “Lab History” and University of Arizona News, “Bear Down 100: Reading time in wood” (Mar. 13, 2026); Williams, Cook & Smerdon, “Rapid intensification of the emerging southwestern North American megadrought in 2020–2021,” Nature Climate Change 12:232 (2022).*
+
+:::
+
+The historical record shows that the climate varies naturally over a wide range of time scales. In general, climate changes prior to the Industrial Revolution in the 1700s can be explained by natural causes, such as changes in solar energy, volcanic eruptions, and natural changes in greenhouse gas (GHG) concentrations. Recent changes in climate**,** however, cannot be explained by natural causes alone. The most recent assessment by the Intergovernmental Panel on Climate Change (IPCC), released in 2021, concluded that it is “unequivocal” that human influence has warmed the atmosphere, ocean, and land. Its best estimate is that human activities, especially the burning of fossil fuels, caused essentially all of the roughly 1.1 °C of warming between the late 1800s and the 2010s. The scientific consensus is clear: through alterations of the carbon cycle, humans are changing the global climate by increasing the effects of something known as the greenhouse effect.
+
+### The Greenhouse Effect Causes the Atmosphere to Retain Heat
+
+Gardeners that live in moderate or cool environments use greenhouses because they trap heat and create an environment that is warmer than outside temperatures. This is great for plants that like heat, or are sensitive to cold temperatures, such as tomato and pepper plants. Greenhouses contain glass or plastic that allow visible light from the sun to pass. This light, which is a form of energy, is absorbed by plants, soil, and surfaces and heats them. Some of that heat energy is then radiated outwards in the form of infrared radiation, a different form of energy. Unlike with visible light, the glass of the greenhouse blocks the infrared radiation, thereby trapping the heat energy, causing the temperature within the greenhouse to increase.
+
+The same phenomenon happens inside a car on a sunny day. Have you ever noticed how much hotter a car can get compared to the outside temperature? Light energy from the sun passes through the windows and is absorbed by the surfaces in the car such as seats and the dashboard. Those warm surfaces then radiate infrared radiation, which cannot pass through the glass. This trapped infrared energy causes the air temperatures in the car to increase. This process is commonly known as the **greenhouse effect**. The greenhouse effect also happens with the entire Earth. Of course, our planet is not surrounded by glass windows. Instead, the Earth is wrapped with an atmosphere that contains **greenhouse gases** (GHGs). Much like the glass in a greenhouse, GHGs allow incoming visible light energy from the sun to pass, but they block infrared radiation that is radiated from the Earth towards space (Figure 1). In this way, they help trap heat energy that subsequently raises air temperature. Being a greenhouse gas is a physical property of certain types of gases; because of their molecular structure they absorb wavelengths of infrared radiation, but are transparent to visible light. Some notable greenhouse gases are water vapor (H~2~O), carbon dioxide (CO~2~), and methane (CH~4~). GHGs act like a blanket, making Earth significantly warmer than it would otherwise be. Scientists estimate that average temperature on Earth would be -18º C without naturally-occurring GHGs. That is about 0 °F, compared with the roughly 15 °C (59 °F) average we actually have. (The name “greenhouse effect” is a loose comparison. Real greenhouses and parked cars stay warm mainly because the glass keeps the warm air inside from mixing with cooler outside air. The atmosphere works differently: greenhouse gases absorb infrared energy and send part of it back toward the surface.)
+
+| **What is Global Warming?** |
+|---|
+| Global warming refers to the recent and ongoing rise in global average temperature near Earth's surface. It is caused mostly by increasing concentrations of greenhouse gases in the atmosphere. Global warming is causing climate patterns to change. However, global warming itself represents only one aspect of climate change.<br>**What is Climate Change?**<br>Climate change refers to any significant change in the measures of climate lasting for an extended period of time. In other words, climate change includes major changes in temperature, precipitation, or wind patterns, among other effects, that occur over several decades or longer. |
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Enhanced Greenhouse Effect*
+
+:::
+
+#### The Main Greenhouse Gases
+
+The most important GHGs directly emitted by humans include CO~2~ along with methane, nitrous oxide (N₂O), and fluorinated gases such as HFCs (see the blue box on ozone and climate in Section 10.2). **Carbon dioxide** (CO~2~) is the primary greenhouse gas that is contributing to recent global climate change. CO~2~ is a natural component of the carbon cycle, involved in such activities as photosynthesis, respiration, volcanic eruptions, and ocean-atmosphere exchange. Human activities, primarily the burning of fossil fuels and changes in land use, release very large amounts of CO~2~ to the atmosphere, causing its concentration in the atmosphere to rise.
+
+Atmospheric CO~2~ concentrations have increased by more than 50% since pre-industrial times, from approximately 280 parts per million (ppm) in the 18th century to a global average of 426.8 ppm in 2025. At Mauna Loa Observatory in Hawaiʻi, the monthly average reached a record 432 ppm in May 2026. The current CO~2~ level is higher than it has been in at least 800,000 years, based on evidence from ice cores that preserve ancient atmospheric gases. Human activities currently release about 42 billion metric tons of CO~2~ into the atmosphere every year: in 2025, about 38 billion tons from burning fossil fuels and making cement, plus about 4 billion tons from land-use change such as deforestation.  While some volcanic eruptions released large quantities of CO~2~ in the distant past, the U.S. Geological Survey (USGS) reports that human activities now emit more than 135 times as much CO~2~ as volcanoes each year. This human-caused build-up of CO~2~ in the atmosphere is like a tub filling with water, where more water flows from the faucet than the drain can take away.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. This graph, based on the comparison of atmospheric samples contained in ice cores and more recent direct measurements, provides evidence that atmospheric CO2 has increased since the Industrial Revolution. (Credit: Vostok ice core data/J.R. Petit et al.; NOAA Mauna Loa CO2 record.)*
+
+:::
+
+**Methane** (CH~4~) is produced through both natural and human activities. For example, wetlands, agricultural activities, and fossil fuel extraction and transport all emit CH~4~. Methane is more abundant in Earth’s atmosphere now than at any time in at least the past 800,000 years.  Due to human activities, CH~4~ concentrations increased sharply during most of the 20th century. They leveled off from about 1999 to 2006 but have climbed again since then, reaching a record 1,948 parts per billion in 2025, about 2.7 times pre-industrial levels. From 2020 to 2022, methane rose faster than at any time since measurements began (see the blue box below).
+
+::: {.callout-note}
+## Update: Greenhouse gases today
+
+- **Carbon dioxide.** The global average reached a record 426.8 ppm in 2025, 153% of the 1750 level. When Charles David Keeling began measuring CO₂ on Mauna Loa in 1958, the reading was 313 ppm. Since 2020, CO₂ has risen by about 2.6 ppm a year, and the jump in 2024 (about 3.5 ppm) was the largest on record. (Section 5.4 gives the 2024 value of 423.9 ppm.)
+
+- **Emissions.** Fossil fuel CO₂ emissions reached a record of about 38.1 billion metric tons in 2025, up 1.1% from 2024. Emissions from deforestation fell, so total human emissions (about 42.2 billion tons) were roughly flat. The Global Carbon Project estimates that only about 170 billion tons can still be emitted if warming is to stay at 1.5 °C, about four more years at the current rate.
+
+- **Methane.** Methane reached 1,948 parts per billion (ppb) in 2025, 267% of the pre-industrial level. Its growth hit a record of roughly 15–16 ppb a year from 2020 to 2022. Chemical “fingerprints” (carbon isotopes) show the extra methane came mostly from **microbes** in wetlands, livestock, and landfills rather than from fossil fuels. Unusually wet La Niña years in the tropics and a temporary drop in the chemicals that break methane down in the air both played a part. Growth slowed to about 8–9 ppb a year by 2023. Scientists worry that warming could make wetlands release still more methane, a **positive feedback**.
+
+- **Nitrous oxide.** N₂O reached 339.1 ppb in 2025, 126% of the pre-industrial level, mainly from nitrogen fertilizer and manure (see the nitrogen cycle in Section 3.2 and fertilizer use in Section 9.3).
+
+*Sources: World Meteorological Organization, Greenhouse Gas Bulletin No. 22 (Oct. 2026); Scripps Institution of Oceanography and NOAA Global Monitoring Laboratory, Mauna Loa CO₂ releases (June 2025 and June 2026); Copernicus Climate Change Service, greenhouse gas concentrations indicator; Friedlingstein et al., Global Carbon Budget 2025 (Nov. 13, 2025); Basu et al., Proceedings of the National Academy of Sciences (2024), on microbial sources of the 2020–2022 methane surge.*
+
+:::
+
+#### Other Greenhouse Gases
+
+Water vapor is the most abundant greenhouse gas and also the most important in terms of its contribution to the natural greenhouse effect, despite having a short atmospheric lifetime. Some human activities can influence local water vapor levels. However, on a global scale, the concentration of water vapor is controlled by temperature, which influences overall rates of evaporation and precipitation.  Therefore, the global concentration of water vapor is not substantially affected by direct human emissions.
+
+Ground-level ozone (O~3~), which also has a short atmospheric lifetime, is a potent greenhouse gas. Chemical reactions create ozone from emissions of nitrogen oxides and volatile organic compounds from automobiles, power plants, and other industrial and commercial sources in the presence of sunlight (as discussed in section 10.1). In addition to trapping heat, ozone is a pollutant that can cause respiratory health problems and damage crops and ecosystems.
+
+### Changes in the Sun’s Energy Affect how Much Energy Reaches Earth
+
+Climate can be influenced by natural changes that affect how much solar energy reaches Earth. These changes include changes within the sun and changes in Earth’s orbit. Changes occurring in the sun itself can affect the intensity of the sunlight that reaches Earth’s surface. The intensity of the sunlight can cause either warming (during periods of stronger solar intensity) or cooling (during periods of weaker solar intensity). The sun follows a natural 11-year cycle of small ups and downs in intensity, but the effect on Earth’s climate is small. Changes in the shape of Earth’s orbit as well as the tilt and position of Earth’s axis can also affect the amount of sunlight reaching Earth’s surface.
+
+Changes in the sun’s intensity have influenced Earth’s climate in the past. For example, the so-called “**Little Ice Age**” between the 17th and 19th centuries may have been partially caused by a low solar activity phase from 1645 to 1715, which coincided with cooler temperatures. The Little Ice Age refers to a slight cooling of North America, Europe, and probably other areas around the globe. Changes in Earth’s orbit have had a big impact on climate over tens of thousands of years. These changes appear to be the primary cause of past cycles of ice ages, in which Earth has experienced long periods of cold temperatures (ice ages), as well as shorter interglacial periods (periods between ice ages) of relatively warmer temperatures.
+
+Changes in solar energy continue to affect climate. However, solar activity has been relatively constant, aside from the 11-year cycle, since the mid-20th century and therefore does not explain the recent warming of Earth. Similarly, changes in the shape of Earth’s orbit as well as the tilt and position of Earth’s axis affect temperature on relatively long timescales (tens of thousands of years), and therefore cannot explain the recent warming.
+
+### Changes in Reflectivity Affect How Much Energy Enters Earth’s System
+
+When sunlight energy reaches Earth it can be reflected or absorbed. The amount that is reflected or absorbed depends on Earth’s surface and atmosphere. Light-colored objects and surfaces, like snow and clouds, tend to reflect most sunlight, while darker objects and surfaces, like the ocean and forests, tend to absorb more sunlight. The term **albedo** refers to the amount of solar radiation reflected from an object or surface, often expressed as a percentage. Earth as a whole has an albedo of about 30%, meaning that 70% of the sunlight that reaches the planet is absorbed.  Sunlight that is absorbed warms Earth’s land, water, and atmosphere.
+
+Albedo is also affected by aerosols. **Aerosols** are small particles or liquid droplets in the atmosphere that can absorb or reflect sunlight. Unlike greenhouse gases (GHGs), the climate effects of aerosols vary depending on what they are made of and where they are emitted. Those aerosols that reflect sunlight, such as particles from volcanic eruptions or sulfur emissions from burning coal, have a cooling effect. Those that absorb sunlight, such as black carbon (a part of soot), have a warming effect. Because some aerosols cool the planet, cleaning up air pollution can reveal warming that the pollution was hiding. For example, a 2020 international rule cut the sulfur allowed in most ship fuel from 3.5% to 0.5%. That reduced the bright, polluted clouds that formed along shipping lanes, and scientists are still working out how much this added to the record heat of 2023 and 2024.
+
+Natural changes in albedo, like the melting of sea ice or increases in cloud cover, have contributed to climate change in the past, often acting as feedbacks to other processes. Volcanoes have played a noticeable role in climate. Volcanic particles that reach the upper atmosphere can reflect enough sunlight back to space to cool the surface of the planet by a few tenths of a degree for several years.  Volcanic particles from a single eruption do not produce long-term change because they remain in the atmosphere for a much shorter time than GHGs.
+
+**Human changes** in land use and land cover have changed Earth’s albedo. Processes such as deforestation, reforestation, desertification, and urbanization often contribute to changes in climate in the places they occur. These effects may be significant regionally, but are smaller when averaged over the entire globe.
+
+::: {.callout-tip}
+## Arizona connection: Changing the surface, changing the heat
+
+Fisher notes that urbanization changes albedo. Dark asphalt and roofs absorb sunlight during the day and release the heat at night, so cities stay hotter than the surrounding desert, a pattern called the **urban heat island**. In the Phoenix area, paved surfaces cover about 40% of urban land and can reach 180 °F on a summer afternoon. The heat island is strongest at night, when warm pavement keeps temperatures from dropping, which matters for health because people need cool nights to recover from hot days (see extreme heat in Section 6.2).
+
+Since 2020, Phoenix has coated more than 140 miles of streets with a lighter, more reflective “cool pavement.” Arizona State University scientists found these streets were about 10.5–12 °F cooler at the surface at midday and about 2.4 °F cooler at sunrise. The air above them was only slightly cooler at night (about 0.5 °F), and pedestrians at noon actually felt more heat, because more sunlight bounced back up at them. Trees and shade help pedestrians more, but they need water.
+
+**Try it.** On a sunny afternoon, carefully compare the surface temperature of asphalt, concrete, bare soil, and a shaded lawn on campus, using your hand held just above each one or an infrared thermometer if one is available. Which surfaces have the lowest albedo?
+
+*Sources: City of Phoenix Street Transportation Department, Cool Pavement Program; Arizona State University Global Institute of Sustainability and Innovation, Cool Pavement Pilot Program reports (2021 and Oct. 2024); ASU News, “Trying to cool off neighborhoods with a new kind of road surface” (Sept. 21, 2021).*
+
+:::
+
+### Scientific Consensus: Global Climate Change is Real
+
+The **Intergovernmental Panel on Climate Change** (IPCC) was created in 1988 by the United Nations Environment Programme and the World Meteorological Organization. It is charged with the task of evaluating and synthesizing the scientific evidence surrounding global climate change. The IPCC uses this information to evaluate current impacts and future risks, in addition to providing policymakers with assessments. These assessments are released about once every six to eight years. The most recent, the Sixth Assessment Report (AR6), was released in parts from 2021 to 2023, and work on the Seventh (AR7) is under way. Hundreds of leading scientists from around the world are chosen to author these reports. Over the history of the IPCC, these scientists have reviewed thousands of peer-reviewed, publicly available studies. The scientific consensus is clear: global climate change is real, and AR6 concluded that it is “unequivocal” that humans are causing it.
+
+Additionally, the major scientific agencies of the United States, including the National Aeronautics and Space Administration (NASA) and the National Oceanic and Atmospheric Administration (NOAA), also agree that climate change is occurring and that humans are driving it. In 2010, the US National Research Council concluded that "Climate change is occurring, is very likely caused by human activities, and poses significant risks for a broad range of human and natural systems". Many independent scientific organizations have released similar statements, both in the United States and abroad. This doesn't necessarily mean that every scientist sees eye to eye on each component of the climate change problem, but broad agreement exists that climate change is happening and is primarily caused by excess greenhouse gases from human activities. Some critics suggest to the public that there is no scientific consensus on global climate change. That claim is false. Studies of the published research have found that more than 97% of climate papers that take a position agree that humans are causing recent warming, and a 2021 review of more than 88,000 papers put the figure above 99%.
+
+::: {.callout-note}
+## Update: The scientific consensus, 2021–2026
+
+- **IPCC AR6 (2021–2023).** The physical science report, released in August 2021, called human-caused warming “unequivocal.” Human activity accounted for about 1.07 °C of the 1.09 °C of warming between 1850–1900 and 2011–2020, meaning essentially all of it. The report’s best estimate is that doubling CO₂ would eventually warm Earth by about 3 °C (likely range 2.5–4 °C).
+
+- **National Academies (2025).** In September 2025, the U.S. National Academies of Sciences, Engineering, and Medicine reviewed the research published since 2009. It concluded that the evidence that human-caused greenhouse gases harm Americans’ health and welfare is “beyond scientific dispute.” The report was written in response to an EPA proposal to repeal its 2009 “endangerment finding” (covered later in this section).
+
+- **The IPCC without the United States.** In January 2026 the United States announced it was withdrawing from 66 international organizations, including the IPCC and the UN Framework Convention on Climate Change. The IPCC’s work continues: the first draft of the AR7 physical science report went out for expert review in July 2026, although governments had not yet agreed on when the AR7 reports will be released.
+
+- **What scientists still debate.** Scientists argue about details, not about whether humans are warming the planet. Open questions include how strongly clouds will amplify warming, how fast the ice sheets will melt, and how rainfall patterns such as the North American monsoon will change.
+
+*Sources: IPCC, Climate Change 2021: The Physical Science Basis, Summary for Policymakers; Lynas, Houlton & Perry, Environmental Research Letters 16:114005 (2021) and Cook et al., Environmental Research Letters 8:024024 (2013) (consensus studies cited in the text); National Academies of Sciences, Engineering, and Medicine, Effects of Human-Caused Greenhouse Gas Emissions on U.S. Climate, Health, and Welfare (2025), doi:10.17226/29239; Columbia Sabin Center for Climate Change Law, “White House and State Department Announce Withdrawals from International Organizations” (Jan. 2026); IPCC, Working Group I AR7 First Order Draft expert review announcement (July 6, 2026).*
+
+:::
+
+### Current Status of Global Climate Change and Future Changes
+
+Greenhouse gas concentrations in the atmosphere will continue to increase unless the billions of tons of anthropogenic emissions each year decrease substantially. Increased concentrations are expected to:
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Ice at the Russian Vostok station in East Antarctica was laid down over the course of 420,000 years and reached a depth of over 3,000 m. By measuring the amount of CO2 trapped in the ice, scientists have determined past atmospheric CO2 concentrations. Temperatures relative to modern day were determined from the amount of deuterium (an isotope of hydrogen) present.*
+
+:::
+
+Increase Earth's average temperature,
+
+- Influence the patterns and amounts of precipitation,
+
+- Reduce ice and snow cover, as well as permafrost,
+
+- Raise sea level,
+
+- Increase the acidity of the oceans.
+
+These changes will impact our food supply, water resources, infrastructure, ecosystems, and even our own health. The magnitude and rate of future climate change will primarily depend on the following factors:
+
+- The rate at which levels of greenhouse gas concentrations in our atmosphere continue to increase,
+
+- How strongly features of the climate (e.g., temperature, precipitation, and sea level) respond to the expected increase in greenhouse gas concentrations,
+
+- Natural influences on climate (e.g., from volcanic activity and changes in the sun's intensity) and natural processes within the climate system (e.g., changes in ocean circulation patterns).
+
+### Past and Present-day GHG Emissions Will Affect Climate Far into the Future
+
+Many greenhouse gases stay in the atmosphere for long periods of time. As a result, even if emissions stopped increasing, atmospheric greenhouse gas concentrations would continue to remain elevated for hundreds of years. Moreover, if we stabilized concentrations and the composition of today's atmosphere remained steady (which would require a dramatic reduction in current greenhouse gas emissions), surface air temperatures would continue to warm. This is because the oceans, which store heat, take many decades to fully respond to higher greenhouse gas concentrations. The ocean's response to higher greenhouse gas concentrations and higher temperatures will continue to impact climate over the next several decades to hundreds of years.
+
+#### Future Temperature Changes
+
+Climate models project the following key temperature-related changes:
+
+*Key Global Projections*
+
+By 2081–2100, global average temperatures are projected to be about 1.4 °C to 4.4 °C (2.5 °F to 7.9 °F) warmer than in the late 1800s, depending mainly on how much greenhouse gas we emit. (These are the IPCC’s best estimates for its lowest- and highest-emission scenarios.)
+
+- In every scenario the IPCC assessed, long-term warming reaches about 1.5 °C in the early 2030s. Only rapid, deep cuts in emissions would keep warming close to that level by 2100.
+
+- Ground-level air temperatures are expected to continue to warm more rapidly over land than oceans.
+
+- Some parts of the world are projected to see larger temperature increases than the global average.
+
+::: {.callout-note}
+## Update: Where the climate stands in 2026
+
+- **Temperature.** 2024 was the warmest year on record, about 1.55 °C above the 1850–1900 average and the first calendar year above 1.5 °C (see Section 5.4). 2025 was the second or third warmest, at about 1.44 °C, even though it began and ended with a cooling La Niña. The 11 years from 2015 to 2025 are the 11 warmest on record. The Paris Agreement’s 1.5 °C goal refers to warming averaged over about 20 years, so one year above 1.5 °C does not mean the goal has been missed, but long-term warming is now about 1.4 °C and still climbing.
+
+- **Energy imbalance.** In 2026, the World Meteorological Organization added Earth’s **energy imbalance**, the difference between the energy arriving from the sun and the energy leaving as infrared radiation, to its key climate indicators. The imbalance is the highest in its 65-year record, and about 90% of the extra heat goes into the ocean.
+
+- **Ice and sea.** Arctic sea ice in 2025 had its smallest winter maximum on record. Sea level rose a record 0.59 cm in 2024 but only 0.08 cm in 2025, when heavy La Niña rains stored extra water on land in places such as the Amazon basin. Short-term ups and downs like this are normal; the long-term trend is still accelerating.
+
+*Sources: World Meteorological Organization, “WMO confirms 2025 was one of warmest years on record” (Jan. 14, 2026) and State of the Global Climate 2025 (Mar. 23, 2026); NASA, “NASA Analysis Shows La Niña Limited Sea Level Rise in 2025”; NSIDC and NOAA Arctic Report Card 2025; Hamlington et al., Communications Earth & Environment 5:601 (2024), on the doubling of the rate of sea level rise.*
+
+:::
+
+### Future Precipitation and Storm Events
+
+Patterns of precipitation and storm events, including both rain and snowfall are likely to change. However, some of these changes are less certain than the changes associated with temperature. Projections show that future precipitation and storm changes will vary by season and region. Some regions may have less precipitation, some may have more precipitation, and some may have little or no change. The amount of rain falling in heavy precipitation events is likely to increase in most regions, while storm tracks are projected to shift towards the poles. Climate models project the following precipitation and storm changes:
+
+Global average annual precipitation through the end of the century is expected to increase, although changes in the amount and intensity of precipitation will vary by region.
+
+The intensity of precipitation events will likely increase on average. This will be particularly pronounced in tropical and high-latitude regions, which are also expected to experience overall increases in precipitation.
+
+The strength of the winds associated with tropical storms is likely to increase. The amount of precipitation falling in tropical storms is also likely to increase.
+
+Annual average precipitation is projected to increase in some areas and decrease in others.
+
+::: {.callout-tip}
+## Arizona connection: Southeastern Arizona is heating up
+
+Arizona’s average temperature has risen about **2.5 °F since the early 1900s**, and the first 25 years of this century were the warmest on record for the state. Heat records keep falling: in 2024 Phoenix had its hottest summer ever and a record **113 days in a row at or above 100 °F**, shattering the old record of 76 days set in 1993. Our higher elevations keep Cochise County cooler than Phoenix, but the statewide warming trend includes our region too (see extreme heat in Section 6.2).
+
+How much hotter it gets depends on emissions. By the end of this century, NOAA projects Arizona will warm by roughly another 2 to 7 °F under a lower-emissions pathway and 8 to 17 °F under a higher one.
+
+Rain is harder to predict than temperature. Climate models suggest heavier downpours when storms do occur, but scientists are less certain how the **summer monsoon** will change. What is clear is that hotter air pulls more water out of soil, plants, and reservoirs, so the same amount of rain goes less far. That is why the 2000–2021 megadrought was so severe (see the tree-ring box earlier in this section) and why warming adds to the pressure on our groundwater (see Chapter 7).
+
+**Try it.** NOAA’s “Climate at a Glance” website lets you graph average temperature for Cochise County back to 1895. How much warmer is the most recent decade than the 1900s? Are summers or winters warming faster?
+
+*Sources: NOAA National Centers for Environmental Information, State Climate Summaries: Arizona (Frankson & Kunkel 2022, updated online); National Weather Service Phoenix, 2024 Year in Review; NOAA Climate at a Glance (county time series).*
+
+:::
+
+### Future Ice, Snowpack, and Permafrost
+
+Arctic sea ice is already declining drastically. The 20 lowest late-summer (September) minimums in the satellite record have all occurred in the past 20 years (2007–2026), the winter maximum in March 2025 was the smallest ever recorded, and almost none of the thick ice older than four years remains. Antarctic sea ice, which grew slightly until 2014, set a record low in 2023.  The area of snow cover in the Northern Hemisphere has decreased since 1970. Permafrost temperature has increased over the last century, making it more susceptible to thawing. Over the next century, it is expected that sea ice will continue to decline, glaciers will continue to shrink, snow cover will continue to decrease, and permafrost will continue to thaw.
+
+For every 2°F of warming, models project about a 15% decrease in the extent of annually averaged sea ice and a 25% decrease in September Arctic sea ice. The coastal sections of the Greenland and Antarctic ice sheets are expected to continue to melt or slide into the ocean. If the rate of this ice melting increases in the 21st century, the ice sheets could add significantly to global sea level rise.  Glaciers are expected to continue to decrease in size. The rate of melting is expected to continue to increase, which will contribute to sea level rise.
+
+### Future Sea Level Change
+
+Warming temperatures contribute to sea level rise by expanding ocean water, melting mountain glaciers and ice caps, and causing portions of the Greenland and Antarctic ice sheets to melt or flow into the ocean. Since 1880, global sea level has risen by about 8–9 inches (21–24 cm), and about 4 inches of that has come since 1993. The rate of rise has more than doubled over that time, from about 2.1 mm per year in 1993 to about 4.5 mm per year by 2023. Estimates of future sea level rise vary for different regions, but global sea level for the next century is expected to rise at a greater rate than during the past 50 years. The contribution of thermal expansion, ice caps, and small glaciers to sea level rise is relatively well-studied, but the impacts of climate change on ice sheets are less understood and represent an active area of research. Thus, it is more difficult to predict how much changes in ice sheets will contribute to sea level rise.  The IPCC projects about 1 to 3 feet (0.3 to 1 meter) of global sea level rise by 2100, depending on emissions, and it cannot rule out more if parts of the Antarctic ice sheet become unstable. Along U.S. coasts, sea level is expected to rise 10 to 12 inches between 2020 and 2050, about as much as it rose in the entire previous century.
+
+Regional and local factors will influence future relative sea level rise for specific coastlines around the world. For example, relative sea level rise depends on land elevation changes that occur as a result of subsidence (sinking) or uplift (rising), in addition to things such as local currents, winds, salinity, water temperatures, and proximity to thinning ice sheets. Assuming that these historical geological forces continue, a 2-foot rise in global sea level by 2100 would result in the following relative sea level rise:
+
+- 2.3 feet at New York City
+
+- 2.9 feet at Hampton Roads, Virginia
+
+- 3.5 feet at Galveston, Texas
+
+- 1 foot at Neah Bay in Washington state
+
+### Future Ocean Acidification
+
+**Ocean acidification** is the process of ocean waters decreasing in pH. Oceans become more acidic as carbon dioxide (CO~2~) emissions in the atmosphere dissolve in the ocean. This change is measured on the pH scale, with lower values being more acidic. The pH of the ocean surface has dropped by about 0.1 pH units since pre-industrial times (from about 8.2 to about 8.1). Because the pH scale is logarithmic, that small-looking change means the ocean is roughly 30% more acidic. In 2025, scientists concluded for the first time that ocean acidification had crossed its “planetary boundary,” the level they consider safe for marine ecosystems. The pH level of the oceans is projected to decrease even more by the end of the century as CO~2~ concentrations are expected to increase for the foreseeable future. Ocean acidification adversely affects many marine species, including plankton, mollusks, shellfish, and corals. As ocean acidification increases, the availability of calcium carbonate will decline. Calcium carbonate is a key building block for the shells and skeletons of many marine organisms. If atmospheric CO~2~ concentrations double, coral calcification rates are projected to decline by more than 30%. If CO~2~ concentrations continue to rise at their current rate, corals could become rare on tropical and subtropical reefs by 2050. Warming is an even more immediate threat to corals: the fourth global coral bleaching event, which began in 2023, has affected most of the world’s reefs (see Sections 3.4 and 5.4).
+
+### Spread of Disease
+
+This rise in global temperatures will increase the range of disease-carrying insects and the viruses and pathogenic parasites they harbor. Thus, diseases will spread to new regions of the globe. This spread has already been documented with dengue fever, a disease that infects an estimated 100 million to 400 million people each year, according to the World Health Organization. In 2024, a record of more than 14 million dengue cases were reported worldwide, about twice the previous record set in 2023. Colder temperatures typically limit the distribution of certain species, such as the mosquitoes that transmit malaria, because freezing temperatures destroy their eggs. Not only will the range of some disease-causing insects expand, the increasing temperatures will also accelerate their lifecycles, which allows them to breed and multiply quicker, and perhaps evolve pesticide resistance faster. In addition to dengue fever, other diseases are expected to spread to new portions of the world as the global climate warms. These include malaria, yellow fever, West Nile virus, zika virus, and chikungunya.
+
+### Climate change affects everyone
+
+Our lives are connected to the climate**.** Human societies have adapted to the relatively stable climate we have enjoyed since the last ice age, which ended about 11,700 years ago. A warming climate will bring changes that can affect our water supplies, agriculture, power and transportation systems, the natural environment, and even our own health and safety.
+
+::: {.callout-tip}
+## Arizona connection: The escalator to nowhere on our Sky Islands
+
+As the climate warms, many species shift uphill to stay within the temperatures they can tolerate. On a Sky Island this is sometimes called the **escalator effect**: species near the top of a mountain have nowhere higher to go, and the desert “sea” around the mountain keeps them from moving to another range. At the end of the last ice age, woodlands could retreat upslope over thousands of years, as packrat middens show (Section 2.1). Today’s warming is happening in decades, on mountains whose tops are already occupied.
+
+The **Mount Graham red squirrel**, found only in the high spruce-fir forest of the Pinaleño Mountains, shows how this plays out. Drought, warmer temperatures, insect outbreaks, and decades of fire suppression weakened the forest, and the 2017 Frye Fire left only about 35 squirrels in the wild. The December 2025 survey estimated 232 squirrels, about the same as the year before despite a very dry year. But nearly ten years after the fire, many burned areas are not growing back as conifer forest, and biologists say they are no longer squirrel habitat.
+
+In the Chiricahuas, the 2011 Horseshoe 2 Fire burned about 223,000 acres, including nearly all of what is now Chiricahua National Park. Where it burned hottest, pine-oak forest has turned into oak shrubland (see the Horseshoe 2 box in Section 4.4). Hotter, drier conditions make it more likely that severe fires will convert more mountain forests in the same way.
+
+**Think about it.** Why are species on mountaintops and isolated Sky Islands especially vulnerable to climate change? What could land managers do to help them?
+
+*Sources: Arizona Game and Fish Department, “Endangered squirrel holding steady” (Dec. 22, 2025); WBUR Here & Now, “Endangered squirrel clings to life high atop Arizona mountain” (Feb. 19, 2026); U.S. Fish and Wildlife Service, Mount Graham red squirrel species profile; Barton & Poulos, “Pine vs. oaks revisited: conversion of Madrean pine-oak forest to oak shrubland after high-severity wildfire in the Sky Islands of Arizona,” Forest Ecology and Management 414:28 (2018).*
+
+:::
+
+Much of the carbon dioxide we emit stays in the atmosphere for centuries, and 15% to 40% of it will still be there 2,000 years from now, so Earth will continue to warm in the coming decades. The warmer it gets, the greater the risk for more severe changes to the climate and Earth's system. Although it's difficult to predict the exact impacts of climate change, what's clear is that the climate we are accustomed to is no longer a reliable guide for what to expect in the future.
+
+We can reduce the risks we will face from climate change**.** By making choices that reduce greenhouse gas pollution, and preparing for the changes that are already underway, we can reduce risks from climate change. Our decisions today will shape the world our children and grandchildren will live in.
+
+::: {.callout-note}
+## Update: Climate policy, 2015–2026
+
+- **The Paris Agreement (2015).** Nearly every country agreed to hold warming “well below” 2 °C and to try to limit it to 1.5 °C. Each country sets its own emission targets, which are not legally binding. The United States left the agreement in 2020, rejoined in 2021, announced its withdrawal again in January 2025, and formally left on January 27, 2026.
+
+- **Leaving the climate treaty.** On January 7, 2026, the United States announced it would withdraw from 66 international organizations, including the UN Framework Convention on Climate Change (UNFCCC), the 1992 treaty under which all international climate negotiations take place, and the IPCC. Under the treaty’s rules, withdrawal takes effect one year after formal notice.
+
+- **The endangerment finding.** In 2009, after the Supreme Court ruled in *Massachusetts v. EPA* (2007) that greenhouse gases are air pollutants under the Clean Air Act, the EPA found that they endanger public health and welfare. That finding was the legal basis for federal limits on greenhouse gases from vehicles. The EPA repealed it on February 12, 2026 (effective April 20, 2026), arguing that the Clean Air Act does not cover global climate change rather than disputing the science. Health and environmental groups, a group of young people, and 24 states and a dozen cities and counties have challenged the repeal in the U.S. Court of Appeals for the D.C. Circuit, and the case is likely to reach the Supreme Court.
+
+- **Emissions.** U.S. fossil fuel emissions rose about 1.9% in 2025 after years of decline, and the United States produces about 13% of global emissions. Many states, cities, utilities, and companies continue to set their own targets.
+
+*Sources: UNFCCC, Paris Agreement (2015) and Convention Article 25; White House Fact Sheet and Presidential Memorandum on withdrawal from international organizations (Jan. 7, 2026; 91 Fed. Reg. 2281); EPA, final rule rescinding the 2009 endangerment finding (Feb. 12, 2026; 91 Fed. Reg. 7686); Harvard Environmental and Energy Law Program, Greenhouse Gas Endangerment Finding tracker; Massachusetts v. EPA, 549 U.S. 497 (2007); Global Carbon Budget 2025.*
+
+:::
+
+### You Can Take Action
+
+You can take steps at home, on the road, and in your office to reduce greenhouse gas emissions and the risks associated with climate change. Many of these steps can save you money. Some, such as walking or biking to work, can even improve your health! You can also get involved on a local or state level to support energy efficiency, clean energy programs, or other climate programs.
+
+#### Suggested Supplementary Reading:
+
+Intergovernmental Panel on Climate Change. 2023. AR6 Synthesis Report: Climate Change 2023, Summary for Policymakers. \<https://www.ipcc.ch/report/ar6/syr/\>
+
+NASA. Climate Change. Website. \<https://science.nasa.gov/climate-change/\>
+
+*This website by NASA provides a multi-media smorgasbord of engaging content.  Learn about climate change using data collected by NASA satellites and more.*
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 10.5 Chapter Resources
+
+### Summary
+
+Air pollution can be thought of as gaseous and particulate contaminants that are present in the earth’s atmosphere. Chemicals discharged into the air that have a direct impact on the environment are called primary pollutants. These primary pollutants sometimes react with other chemicals in the air to produce secondary pollutants. The commonly found air pollutants, known as criteria pollutants, are particle pollution, ground-level ozone, carbon monoxide, sulfur oxides, nitrogen oxides, and lead. These pollutants can harm health and the environment, and cause property damage. The historical record shows that the climate system varies naturally over a wide range of time scales. In general, climate changes prior to the Industrial Revolution in the 1700s can be explained by natural causes, such as changes in solar energy, volcanic eruptions, and natural changes in greenhouse gas concentrations. Recent climate changes, however, cannot be explained by natural causes alone. The IPCC has concluded that it is “unequivocal” that human activities, mainly the burning of fossil fuels, have caused essentially all of the warming since the late 1800s.
+
+The primary human activity affecting the amount and rate of climate change is greenhouse gas emissions from the burning of fossil fuels. Greenhouse gas concentrations in the atmosphere will continue to increase unless the billions of tons of our annual emissions decrease substantially. Increased concentrations are expected to increase Earth's average temperature, influence the patterns and amounts of precipitation, reduce ice and snow cover, as well as permafrost, raise sea level and increase the acidity of the oceans. These changes will impact our food supply, water resources, infrastructure, ecosystems, and even our own health. Acid rain is a term referring to a mixture of wet and dry deposition from the atmosphere containing higher than normal amounts of nitric and sulfuric acids. The precursors of acid rain formation result from both natural sources, such as volcanoes and decaying vegetation, and man-made sources, primarily emissions of sulfur dioxide (SO~2~) and nitrogen oxides (NOx) resulting from fossil fuel combustion. Acid rain acidifies lakes and streams and damages trees and sensitive forest soils. In addition, acid rain accelerates the decay of building materials and paints, contributes to the corrosion of metals and damages human health. The ozone depletion process begins when CFCs and other ozone-depleting substances (ODS) are emitted into the atmosphere. Reductions in stratospheric ozone levels lead to higher levels of UVB reaching the Earth's surface. The sun's output of UVB does not change; rather, less ozone means less protection, and hence more UVB reaches the Earth. Ozone layer depletion increases the amount of UVB reaching the surface, which leads to negative health and environmental effects. Thanks to the Montreal Protocol, the ozone layer is now slowly recovering.
+
+::: {.callout-note}
+## Update: Key corrections and updates in this chapter
+
+- Air pollution caused about 7.9 million deaths worldwide in 2023, about 1 in 8 deaths. In the United States, emissions of the six common pollutants fell 79% from 1970 to 2024, and the EPA tightened the fine-particle (PM₂.₅) standard to 9 µg/m³ in 2024, a standard a federal appeals court upheld in 2026. Leaded aviation fuel is now the largest source of airborne lead (Section 10.1).
+
+- Molina and Rowland warned about CFCs in 1974. The 1987 Montreal Protocol has been ratified by every country, and the ozone layer is on track to recover by about 2040 over most of the world and about 2066 over Antarctica. The 2016 Kigali Amendment phases down HFCs, which are powerful greenhouse gases (Section 10.2).
+
+- Sulfur deposition in the United States has fallen by almost 90% since about 1990, but nitrogen from ammonia (fertilizer and livestock) is now the bigger problem (Section 10.3).
+
+- In 2025, CO₂ reached 426.8 ppm, methane 1,948 ppb, and nitrous oxide 339.1 ppb, all records, and fossil fuel emissions hit a record 38.1 billion tons. 2024 was the warmest year on record (about 1.55 °C above pre-industrial) and 2025 the second or third warmest. The IPCC calls human-caused warming “unequivocal.” Sea level rise has doubled in speed since 1993, and the ocean is about 30% more acidic. In 2026 the United States left the Paris Agreement, announced it would leave the UN climate treaty, and repealed the EPA’s 2009 endangerment finding (Section 10.4).
+
+:::
+
+::: {.callout-tip}
+## Summary of local connections
+
+Air quality in southeastern Arizona is shaped by dust and by our mining history. The Douglas area was once in violation of the federal sulfur dioxide standard because of its copper smelter and is still a nonattainment area for coarse dust (PM₁₀). In the 1960s, Southwest copper smelters produced about 90% of the region’s sulfur pollution, enough to raise the acidity of rain and snow in the Rocky Mountains. Today an air-monitoring station in Chiricahua National Park tracks ozone, sulfur, nitrogen, and visibility, and our carbonate-rich soils and dust protect us from most acid damage.
+
+Our sunshine is both a hazard and a resource. UV radiation is extreme in summer and stronger at our higher elevations, and Arizona has one of the highest melanoma rates in the nation. Southeastern Arizona also has some of the best solar energy resources in the country (see Chapter 11).
+
+Arizona scientists helped invent the tools for reading past climates: tree rings (the Laboratory of Tree-Ring Research, founded in Tucson in 1937) and packrat middens (Section 2.1). They show that 2000–2021 was the driest period in at least 1,200 years. Arizona has warmed about 2.5 °F since the early 1900s, Phoenix endured 113 straight days at or above 100 °F in 2024, and Sky Island species such as the Mount Graham red squirrel are running out of mountain.
+
+:::
+
+### Review Questions
+
+1\. Ground-level ozone…
+
+A\. Protects us from radiation
+
+B\. Is a primary pollutant
+
+C\. Is a secondary pollutant
+
+D\. Reduces visibility but is mostly harmless to human health
+
+E\. Is emitted from motor vehicles
+
+2\. Secondary pollutants are pollutants…
+
+A\. Emitted from non-point sources
+
+B\. That are created from the reaction of primary pollutants and other chemicals
+
+C\. That are less hazardous than primary pollutants
+
+D\. That have reduced ability to stay aloft in the atmosphere
+
+E\. Emitted by Class 2 polluters
+
+3\. Depletion of the stratospheric ozone layer occurs when molecules of ozone are destroyed by chemicals such as…
+
+A\. CFC
+
+B\. DDT
+
+C\. O~3~
+
+D\. PCB
+
+E\. CH~4~
+
+4\. What is the function of the stratospheric ozone layer?
+
+A\. Provides the biosphere with a source of elemental oxygen
+
+B\. Protects against ultraviolet light
+
+C\. Shields the Earth from high-energy cosmic rays
+
+D\. Protects organisms from infrared radiation
+
+E\. Creates UVB radiation for vitamin D synthesis
+
+5\. Anthropogenic causes of acid rain are primarily due to which one of the following?
+
+A\. Destruction of the ozone layer
+
+B\. Emissions of sulfur dioxide and nitrogen oxides from the combustion of fossil fuels
+
+C\. Emissions of carbon dioxide from the combustion of fossil fuels
+
+D\. Industrial emissions of acids
+
+E\. Acids formed in the contrails of airplanes
+
+6\. The scientific consensus regarding global climate change is that these changes are…
+
+A\. Caused by natural, Earth-based phenomena such as volcanoes
+
+B\. Poorly understood and no scientific conclusions can be made at this time
+
+C\. Primarily caused by human activities
+
+D\. Caused by eccentricity in Earth’s orbit and by changes in solar intensity
+
+E\. No greater or different than changes seen in the medieval times
+
+7\. Greenhouse gases are known to raise air temperatures by…
+
+A\. absorbing infrared radiation
+
+B\. creating heat through chemical reactions with atmospheric pollutants
+
+C\. absorbing incoming visible light from the sun
+
+D\. trapping high energy molecules and atomic particles
+
+E\. releasing heat stored in high-altitude catalytic cycles
+
+8\. Changes in reflectivity of visible light affect how much energy enters Earth’s system. What term is used by scientists to describe the reflectivity of a surface?
+
+A\. Contrastivity
+
+B\. Emissivity
+
+C\. Mirror-effect
+
+D\. Alluvium
+
+E\. Albedo
+
+9\. What is the primary cause of ocean acidification?
+
+A\. Atmospheric CO2 dissolving in ocean water
+
+B\. Increases in acid rain
+
+C\. Increased erosion of acid-containing rocks
+
+D\. Water draining into the ocean has a higher pH from industrial pollutants
+
+E\. All of the above
+
+10\. Which one of the following is not a predicted consequence of global climate change?
+
+A\. Spread of diseases carried by insects, such as malaria
+
+B\. Rise in sea levels
+
+C\. Increases in the global average air and ocean temperatures
+
+D\. Intensity of precipitation events will likely increase on average.
+
+E\. None of the above; all of these are predicted consequences
+
+11\. (Section 10.1) Why was the Douglas area first labeled a nonattainment area for sulfur dioxide?
+
+A\. Traffic at the border crossing
+
+B\. Sulfur dioxide from the Phelps Dodge copper smelter
+
+C\. Smoke from wildfires in the Chiricahua Mountains
+
+D\. Dust blowing off the Willcox Playa
+
+E\. A coal-fired power plant in Douglas
+
+12\. (Section 10.1) Why are fine particles (PM₂.₅) a special health concern?
+
+A\. They are large enough to be seen as dust clouds
+
+B\. They come only from volcanic eruptions
+
+C\. They are too large to be inhaled
+
+D\. They are small enough to reach deep into the lungs and even enter the bloodstream
+
+E\. They are harmless gases that only reduce visibility
+
+13\. (Section 10.1) Which of the following is now the largest source of lead released into the air in the United States?
+
+A\. Leaded fuel used in small piston-engine aircraft
+
+B\. Leaded gasoline in cars
+
+C\. Copper smelters
+
+D\. Lead-based house paint
+
+E\. Coal-fired power plants
+
+14\. (Section 10.2) Why is the Montreal Protocol considered one of the most successful environmental treaties?
+
+A\. It banned the use of all fossil fuels
+
+B\. The ozone hole closed permanently in 2000
+
+C\. The United States was the only country that refused to sign it
+
+D\. It applies only to countries in Europe
+
+E\. Every country has ratified it, levels of ozone-depleting substances are falling, and the ozone layer is expected to recover around the middle of this century
+
+15\. (Section 10.2) The 2016 Kigali Amendment phases down HFCs mainly because HFCs…
+
+A\. Destroy ozone faster than CFCs
+
+B\. Are highly toxic to breathe
+
+C\. Do not harm the ozone layer but are powerful greenhouse gases
+
+D\. Are the main cause of acid rain
+
+E\. Are the main ingredient in smog
+
+16\. (Section 10.2) Compared with someone in Yuma, a person in Bisbee (about 1,650 meters, or 5,400 feet, above sea level) on a clear summer day receives…
+
+A\. More UV radiation, because there is less atmosphere above them to absorb it
+
+B\. Less UV radiation, because higher elevations are cooler
+
+C\. Exactly the same UV radiation
+
+D\. No UVB radiation at all
+
+E\. More UV radiation, but only in winter
+
+17\. (Section 10.3) In the 1960s, the main source of sulfur dioxide pollution in Arizona, New Mexico, Utah, and Nevada was…
+
+A\. Coal-fired power plants
+
+B\. Volcanoes
+
+C\. Cars and trucks
+
+D\. Copper smelters
+
+E\. Cattle feedlots
+
+18\. (Section 10.3) Why has acid deposition done relatively little damage to soils and streams in southeastern Arizona?
+
+A\. It never rains in southeastern Arizona
+
+B\. Soils rich in calcium carbonate, including caliche, and calcium-rich desert dust neutralize much of the acid
+
+C\. Arizona was never downwind of any pollution source
+
+D\. The acids all flow south into Mexico
+
+E\. High elevations destroy acids before they reach the ground
+
+19\. (Section 10.3) As sulfur pollution has declined, which pollutant has become a growing share of acid and nitrogen deposition in the United States?
+
+A\. Sulfur dioxide from power plants
+
+B\. CFCs
+
+C\. Ammonia released mostly by fertilizer and livestock
+
+D\. Carbon dioxide
+
+E\. Lead
+
+20\. (Section 10.4) Tree-ring records show that the years 2000–2021 in the Southwest were…
+
+A\. Wetter than average
+
+B\. A normal dry spell that happens about once a decade
+
+C\. Dry only in California
+
+D\. Unusually cool
+
+E\. The driest 22-year period in at least 1,200 years, made worse by human-caused warming
+
+21\. (Section 10.4) Tree-ring dating works especially well in the Southwest because…
+
+A\. Water limits tree growth, so wet years make wide rings and dry years make narrow ones
+
+B\. Southwestern trees grow two rings every year
+
+C\. Southwestern trees never die of drought
+
+D\. Rings record temperature but not rainfall
+
+E\. Each ring records one month of growth
+
+22\. (Section 10.4) Carbon isotope “fingerprints” show that the record rise in atmospheric methane from 2020 to 2022 came mostly from…
+
+A\. Volcanic eruptions
+
+B\. Leaking natural gas pipelines
+
+C\. Microbes in wetlands, livestock, and landfills
+
+D\. Melting ice sheets
+
+E\. Evaporation from the oceans
+
+23\. (Section 10.4) Phoenix’s reflective “cool pavement” lowered road surface temperatures by 10–12 °F at midday. What trade-off did researchers find?
+
+A\. Nighttime air temperatures rose by 10 °F
+
+B\. The coating melted in the summer heat
+
+C\. The roads became darker over time and absorbed more heat
+
+D\. It increased the city’s carbon dioxide emissions
+
+E\. People walking on the streets at noon felt more heat, because more sunlight bounced back up at them
+
+24\. (Section 10.4) On Sky Islands such as the Pinaleño Mountains, the “escalator effect” refers to…
+
+A\. Species moving downhill into the desert as the climate warms
+
+B\. Species shifting upslope as the climate warms until they run out of mountain
+
+C\. Sea level rising faster each year
+
+D\. Carbon dioxide levels climbing each year
+
+E\. Ocean acidity increasing with depth
+
+25\. (Section 10.4) Ocean surface pH has dropped by about 0.1 units since pre-industrial times. Because the pH scale is logarithmic, this means the ocean is…
+
+A\. About 0.1% more acidic
+
+B\. About 1% more acidic
+
+C\. About 10% less acidic
+
+D\. About 30% more acidic
+
+E\. Now acidic, with a pH below 7
+
+*See Appendix for answers*
+
+::: {.callout-tip collapse="true"}
+## Answers to review questions 11–25
+
+11\. B   12. D   13. A   14. E   15. C   16. A   17. D   18. B   19. C   20. E   21. A   22. C   23. E   24. B   25. D
+
+Answers to questions 1–10 are in Fisher’s Appendix: 1. C, 2. B, 3. A, 4. B, 5. B, 6. C, 7. A, 8. E, 9. A, 10. E. All ten are correct.
+
+**Note on question 10:** Fisher’s option E read “All of the above,” which does not make sense for a “which is not…” question; it has been reworded to “None of the above; all of these are predicted consequences,” so E remains the correct answer.
+
+:::
+
+::: {.callout-tip}
+## Apply it locally
+
+- **Check the air.** Look up today’s Air Quality Index for your town on AirNow or the ADEQ website. Which pollutant is highest? Check again on a windy spring day or during a monsoon dust storm. What changes?
+
+- **Track the UV.** Use the EPA’s UV Index app to compare the forecast for Sierra Vista or Bisbee with Phoenix or Yuma on the same day. When is the UV Index above 3 where you live, and what does that mean for when you need sun protection?
+
+- **Read a tree.** Find a freshly cut stump or log (or visit the Laboratory of Tree-Ring Research during its public open house). Count the rings and look for very narrow ones. Can you match narrow rings to known drought years such as 2002 or 2021?
+
+- **Your carbon footprint.** Use a household carbon footprint calculator to estimate your emissions. Pick one change you could make this semester, and estimate how much CO₂ it would save in a year.
+
+:::
+
+### Attributions
+
+CK12. (2015). *Reducing ozone destruction*. Accessed August 31, 2015 at <https://www.ck12.org> (original page no longer online). Available under Creative Commons Attribution-NonCommercial 3.0 Unported License (CC BY-NC 3.0). Modified from Original.
+
+EPA. (n.d.). *Climate change.* Accessed August 31, 2015 at <https://www.epa.gov/climate-change>. Modified from original.
+
+University of California College Prep. (2012). *AP environmental science.* Retrieved from <https://archive.org/details/cnx-org-col10548> (OpenStax archive copy). Available under Creative Commons Attribution 4.0 International License. (CC BY 4.0). Modified from original.
+
+Page attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher. "Review Questions" is licensed under CC BY 4.0 by Matthew R. Fisher.

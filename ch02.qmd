@@ -1,0 +1,883 @@
+# Chapter 2: Matter, Energy, & Life
+
+## 2.1 Matter
+
+### Atoms, Molecules, & Compounds
+
+At its most fundamental level, life is made of **matter**. Matter is something that occupies space and has mass. All matter is composed of **elements**, substances that cannot be broken down or transformed chemically into other substances. Each element is made of atoms, each with a constant number of protons and unique properties. All 118 known elements have been confirmed; about 92 occur naturally in more than trace amounts, and fewer than 30 are found in living cells. The rest have been made only in laboratories, and the heaviest are so unstable that they last only fractions of a second. Each element is designated by its chemical symbol (such as H, N, O, C, and Na), and possesses unique properties. These unique properties allow elements to combine and to bond with each other in specific ways.
+
+An **atom** is the smallest component of an element that retains all of the chemical properties of that element. For example, one hydrogen atom has all of the properties of the element hydrogen, such as it exists as a gas at room temperature and it bonds with oxygen to create a water molecule. Hydrogen atoms cannot be broken down into anything smaller while still retaining the properties of hydrogen. If a hydrogen atom were broken down into subatomic particles, it would no longer have the properties of hydrogen. At the most basic level, all organisms are made of a combination of elements. They contain atoms that combine together to form molecules. In multicellular organisms, such as animals, molecules can interact to form cells that combine to form tissues, which make up organs. These combinations continue until entire multicellular organisms are formed.
+
+All matter, whether it be a rock or an organism, is made of atoms. Often, these atoms combine to form **molecules**. Molecules are chemicals made from two or more atoms bonded together. Some molecules are very simple, like O2, which is comprised of just two oxygen atoms. Some molecules used by organisms, such as DNA, are made of many millions of atoms. All atoms contain protons, electrons, and neutrons (Figure 1 below). The only exception is the most common form of hydrogen (H), which is made of one proton and one electron and has no neutrons. A **proton** is a positively charged particle that resides in the nucleus (the core of the atom) of an atom and has a mass of 1 and a charge of +1. An **electron** is a negatively charged particle that travels in the space around the nucleus. In other words, it resides outside of the nucleus. It has a negligible mass and has a charge of –1. **Neutrons**, like protons, reside in the nucleus of an atom. They have a mass of 1 and no charge. The positive (protons) and negative (electrons) charges balance each other in a neutral atom, which has a net zero charge.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Atoms are comprised of protons and neutrons located within the nucleus, and electrons surrounding the nucleus. The nucleus of an atom should not be confused with the nucleus of a cell.*
+
+:::
+
+Each element contains a different number of protons and neutrons, giving it its own atomic number and mass number. The **atomic number** of an element is equal to the number of protons that element contains. The **mass number** is the number of protons plus the number of neutrons of that element. Therefore, it is possible to determine the number of neutrons by subtracting the atomic number from the mass number.
+
+**Isotopes** are different forms of the same element that have the same number of protons, but a different number of neutrons. Some elements, such as carbon, potassium, and uranium, have naturally occurring isotopes. Carbon 12, the most common isotope of carbon, contains six protons and six neutrons. Therefore, it has a mass number of 12 (six protons and six neutrons) and an atomic number of 6 (which makes it carbon). Carbon 14 contains six protons and eight neutrons. Therefore, it has a mass number of 14 (six protons and eight neutrons) and an atomic number of 6, meaning it is still the element carbon. These two alternate forms of carbon are isotopes. Some isotopes are unstable and will lose protons, other subatomic particles, or energy to form more stable elements. These are called **radioactive isotopes** or radioisotopes.
+
+**EVOLUTION IN ACTION**
+
+**Carbon dating**
+
+Carbon-14 (14C) is a naturally occurring radioisotope that is created in the atmosphere by cosmic rays. This is a continuous process, so more 14C is always being created. As a living organism develops, the relative level of 14C in its body is equal to the concentration of 14C in the atmosphere. When an organism dies, it is no longer ingesting 14C, so the ratio will decline. 14C decays to 14N by a process called beta decay; it gives off energy in this slow process. After approximately 5,730 years, only one-half of the starting concentration of 14C will have been converted to 14N. The time it takes for half of the original concentration of an isotope to decay to its more stable form is called its half-life.
+
+Because the half-life of 14C is long, it is used to age formerly living objects, such as fossils. Using the ratio of the 14C concentration found in an object to the amount of 14C detected in the atmosphere, the amount of the isotope that has not yet decayed can be determined. Based on this amount, the age of the fossil can be calculated to about 50,000 years (Figure 2 below). Isotopes with longer half-lives, such as potassium-40, are used to date the volcanic rock layers above and below older fossils. Through the use of carbon dating, scientists can reconstruct the ecology and biogeography of organisms living within the past 50,000 years.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. The age of remains that contain carbon and are less than about 50,000 years old, such as this pygmy mammoth, can be determined using carbon dating. (credit: Bill Faulkner/ NPS)*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: Packrat middens, radiocarbon time capsules
+
+Some of the best records of Ice Age plant life in the desert Southwest were built by rodents. Packrats (woodrats, genus *Neotoma*) collect twigs, leaves, seeds, and bones within about 100 meters of their dens in rock crevices and caves. They cement the piles with their urine, which hardens into an amber-like substance. Sheltered from rain, these **middens** can survive for more than 40,000 years.
+
+Scientists pull plant fragments from a midden, identify the species, and date them with carbon-14. In the Peloncillo Mountains of eastern Cochise County, researchers dated 55 middens spanning about 36,000 years. During the last Ice Age, the rocky slopes that now support desert grassland and shrubs held juniper and oak woodland. A new radiocarbon technique developed at the University of Arizona in the 1980s, accelerator mass spectrometry, made it possible to date single seeds or twigs.
+
+Radiocarbon dating also dates the charcoal and bone at the Murray Springs Clovis site (Section 1.3), about 13,000 years old.
+
+**Think about it.** Carbon-14 dating works only up to about 50,000 years. Why can’t it be used to date a dinosaur bone?
+
+*Sources: Holmgren, C. A., et al. (2006), A 36,000-yr vegetation history from the Peloncillo Mountains, southeastern Arizona, USA, Palaeogeography, Palaeoclimatology, Palaeoecology 240:405–422; Betancourt, J. L., Van Devender, T. R., & Martin, P. S. (eds.) (1990), Packrat Middens: The Last 40,000 Years of Biotic Change (University of Arizona Press); Van Devender, T. R., et al. (1985), Nature 317:610–613.*
+
+:::
+
+### Chemical Bonds
+
+How elements interact with one another depends on the number of electrons and how they are arranged.  When an atom does not contain equal numbers of protons and electrons it is called an **ion**. Because the number of electrons does not equal the number of protons, each ion has a net **charge**. For example, if sodium loses an electron, it now has 11 protons and only 10 electrons, leaving it with an overall charge of +1. Positive ions are formed by losing electrons and are called **cations**. Negative ions are formed by gaining electrons and are called **anions**. Elemental anionic names are changed to end in -ide. As an example, when chlorine becomes an ion it is referred to as chloride.
+
+Ionic and covalent bonds are strong bonds formed between two atoms.  These bonds hold atoms together in a relatively stable state. **Ionic bonds** are formed between two oppositely charged ions (an anion and a cation).  Because positive and negative charges attract, these ions are held together much like two oppositely charged magnets would stick together.  **Covalent bonds** form when electrons are shared between two atoms.  Each atom shares one of their electrons, which then orbits the nuclei of both atoms, holding the two atoms together.  Covalent bonds are the strongest and most common form of chemical bond in organisms. Unlike most ionic bonds, covalent bonds do not dissociate in water.
+
+Covalent bonds come in two varieties: polar and non-polar. A **non-polar covalent bond** occurs when electrons are shared equally between the two atoms. **Polar covalent bonds** form when the electrons are shared unequally. Why does this occur? Each element has a known **electronegativity**: a measure of their affinity for electrons. Some elements, such as oxygen, are very electronegative because they strongly attract electrons from other atoms. Hydrogen, meanwhile, has low electronegativity and thus weakly attracts electrons, in comparison.  Polar covalent bonds form when the two atoms involved have significantly different electronegativities.  In biological systems, this occurs when oxygen bonds with hydrogen and when nitrogen (also quite electronegative) bonds with hydrogen.
+
+When oxygen and hydrogen bond, for example, the shared electrons are pulled more strongly toward oxygen and thus farther away from hydrogen's nucleus. Because the electrons move farther away from hydrogen, it becomes slightly positively charged (δ+). The oxygen becomes slightly negatively charged as the electrons become closer to it (δ–). If two molecules with polar covalent bonds approach one another, they can interact due to the attraction of opposite electrical charges.  For example, the slight positive charge of hydrogen in a water molecule can be attracted to the slight negative charge of oxygen in a different water molecule (Figure 3). This interaction between two polar molecules is called a **hydrogen bond**. This type of bond is very common in organisms. Notably, hydrogen bonds give water the unique properties that sustain life. If it were not for hydrogen bonding, water would be a gas rather than a liquid at room temperature.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Hydrogen bonds form between slightly positive (δ+) and slightly negative (δ–) charges of polar covalent molecules, such as water.*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Concepts of Biology at openstax.org. -->
+
+### WATER IS CRUCIAL TO MAINTAINING LIFE
+
+Do you ever wonder why scientists spend time looking for water on other planets? It is because water is essential to life; even minute traces of it on another planet can indicate that life could or did exist on that planet. Water is one of the more abundant molecules in living cells and the one most critical to life as we know it. Approximately 60–70 percent of your body is made up of water. Without it, life simply would not exist.
+
+::: {.callout-tip}
+## Arizona connection: Arizona’s asteroid mission
+
+The search for water and life’s ingredients beyond Earth has a strong Arizona connection. NASA’s OSIRIS-REx mission, led by the University of Arizona, collected about 121 grams of rock and dust from the asteroid Bennu and returned it to Earth in September 2023. Studies published in 2025 found that the samples contain 14 of the 20 amino acids that life on Earth uses to build proteins, all five of the bases used in DNA and RNA, and salts that formed when salty water (brine) evaporated on Bennu’s parent body about 4.5 billion years ago.
+
+These findings do not mean Bennu ever had life. They show that the chemical building blocks of life, and liquid water, existed early in the solar system and may have been delivered to the young Earth by asteroids.
+
+*Sources: Glavin, D. P., et al. (2025), Nature Astronomy; McCoy, T. J., et al. (2025), Nature; NASA Goddard Space Flight Center science summary (Mar. 2025); Eos (2025), “Life’s building blocks found in Bennu samples.”*
+
+:::
+
+- **Water is polar.** The hydrogen and oxygen atoms within water molecules form polar covalent bonds. The shared electrons spend more time associated with the oxygen atom than they do with hydrogen atoms. There is no overall charge to a water molecule, but there is a slight positive charge on each hydrogen atom and a slight negative charge on the oxygen atom. Two pairs of unshared electrons on the oxygen atom push the two hydrogen atoms toward one side, giving the molecule a bent shape (an angle of about 104.5°). Each water molecule attracts other water molecules because of the positive and negative charges in the different parts of the molecule. Water also attracts other polar molecules (such as sugars) that can dissolve in water and are referred to as hydrophilic (“water-loving”).
+
+- **Water stabilizes temperature.** The hydrogen bonds in water allow it to absorb and release heat energy more slowly than many other substances. Temperature is a measure of the motion (kinetic energy) of molecules. As the motion increases, energy is higher and thus temperature is higher. Water absorbs a great deal of energy before its temperature rises. Increased energy disrupts the hydrogen bonds between water molecules. Because these bonds can be created and disrupted rapidly, water absorbs an increase in energy and temperature changes only minimally. This means that water moderates temperature changes within organisms and in their environments.
+
+::: {.callout-tip}
+## Arizona connection: Why desert nights get cold
+
+You can feel water’s ability to stabilize temperature every day in Cochise County. In the dry months before the monsoon, Sierra Vista’s afternoon high and overnight low often differ by 25 to 30 °F. In coastal San Diego, where the air is humid and the ocean absorbs and releases heat slowly, the daily range is often less than 10 °F.
+
+Dry desert soil and air hold little water, so they heat up quickly in the sun and lose heat quickly after dark. Water vapor also absorbs infrared radiation leaving the ground at night, acting like a blanket. When the monsoon arrives in July, humid air, clouds, and wet soils shrink the daily temperature swing.
+
+**Try it.** Look up a week of daily highs and lows for Sierra Vista in June and again in August. How does the daily range change once the monsoon begins?
+
+*Sources: NOAA National Centers for Environmental Information, U.S. climate normals 1991–2020 (Sierra Vista, AZ, and San Diego, CA); National Weather Service Tucson, monsoon climatology.*
+
+:::
+
+- **Water is an excellent solvent.** Because water is polar, with slight positive and negative charges, ionic compounds and polar molecules can readily dissolve in it. Water is, therefore, what is referred to as a solvent—a substance capable of dissolving another substance. The charged particles will form hydrogen bonds with a surrounding layer of water molecules.
+
+- **Water is cohesive.** Have you ever filled up a glass of water to the very top and then slowly added a few more drops? Before it overflows, the water actually forms a dome-like shape above the rim of the glass. This water can stay above the glass because of the property of cohesion. In cohesion, water molecules are attracted to each other (because of hydrogen bonding), keeping the molecules together at the liquid-air (gas) interface, although there is no more room in the glass. Cohesion gives rise to surface tension, the capacity of a substance to withstand rupture when placed under tension or stress. When you drop a small scrap  of paper onto a droplet of water, the paper floats on top of the water droplet, although the object is denser (heavier) than the water. This occurs because of the surface tension that is created by the water molecules. Cohesion and surface tension keep the water molecules intact and the item floating on the top. It is even possible to “float” a steel needle on top of a glass of water if you place it gently, without breaking the surface tension. These cohesive forces are also related to the water’s property of adhesion, or the attraction between water molecules and other molecules. This is observed when water “climbs” up a straw placed in a glass of water. You will notice that the water appears to be higher on the sides of the straw than in the middle. This is because the water molecules are attracted to the straw and therefore adhere to it. Cohesive and adhesive forces are important for sustaining life. For example, because of these forces, water can flow up from the roots to the tops of plants to feed the plant.
+
+::: {.callout-tip}
+## Arizona connection: Cottonwoods and the water table
+
+Cohesion and adhesion help a 60-foot Fremont cottonwood along the San Pedro River lift water from its roots to its highest leaves. As water evaporates from the leaves, it pulls an unbroken column of water molecules, held together by hydrogen bonds, up through the tree.
+
+But cottonwoods and willows can pull water only from a shallow water table. Research on the San Pedro found that cottonwood–willow forests persist where groundwater lies within roughly 2.6 meters (about 8.5 feet) of the surface and the river flows most of the year. Where pumping lowers the water table below that depth, these trees die back and drought-tolerant shrubs take over. That is why falling groundwater levels (see Section 7.6) matter so much for the river’s forest and the birds that depend on it.
+
+*Source: Lite, S. J., & Stromberg, J. C. (2005), Surface water and ground-water thresholds for maintaining Populus–Salix forests, San Pedro River, Arizona, Biological Conservation 125:153–167.*
+
+:::
+
+### Buffers, pH, Acids, and Bases
+
+The **pH** of a solution is a measure of its **acidity** or **alkalinity**. The pH scale ranges from 0 to 14. A change of one unit on the pH scale represents a change in the concentration of hydrogen ions by a factor of 10, a change in two units represents a change in the concentration of hydrogen ions by a factor of 100. Thus, small changes in pH represent large changes in the concentrations of hydrogen ions. Pure water is neutral. It is neither acidic nor basic and has a pH of 7.0. Anything below 7.0 (ranging from 0.0 to 6.9) is acidic, and anything above 7.0 (from 7.1 to 14.0) is alkaline. The blood in your veins is slightly alkaline (pH = 7.4). The environment in your stomach is highly acidic (pH = 1 to 2). Orange juice is mildly acidic (pH = approximately 3.5), whereas baking soda is basic (pH = 9.0).
+
+**Acids** are substances that provide hydrogen ions (H+) and lower pH, whereas **bases** provide hydroxide ions (OH–) and raise pH. The stronger the acid, the more readily it donates H+. For example, hydrochloric acid and lemon juice are very acidic and readily give up H+ when added to water. Conversely, bases are those substances that readily donate OH–. The OH– ions combine with H+ to produce water, which raises a substance’s pH. Sodium hydroxide and many household cleaners are very alkaline and give up OH– rapidly when placed in water, thereby raising the pH.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. The pH scale measures the amount of hydrogen ions (H+) in a substance. (credit: modification of work by Edward Stevens)*
+
+:::
+
+How is it that we can ingest or inhale acidic or basic substances and not die? **Buffers** are the key. Buffers readily absorb excess H+ or OH–, keeping the pH of the body carefully maintained in a narrow range (about 7.35 to 7.45 in human blood). Carbon dioxide is part of a prominent buffer system in the human body; it keeps the pH within the proper range. This buffer system involves carbonic acid (H~2~CO~3~) and bicarbonate (HCO~3~–) anion. If too much H+ enters the body, bicarbonate will combine with the H+ to create carbonic acid and limit the decrease in pH. Likewise, if too much OH– is introduced into the system, carbonic acid will combine with it to create bicarbonate and limit the increase in pH. While carbonic acid is an important product in this reaction, its presence is fleeting because the carbonic acid is released from the body as carbon dioxide gas each time we breathe. Without this buffer system, the pH in our bodies would fluctuate too much and we would fail to survive.
+
+::: {.callout-tip}
+## Arizona connection: Acids, bases, and a living cave
+
+At Kartchner Caverns State Park near Benson, you can see acid–base chemistry at work. Rainwater absorbs carbon dioxide from the air and soil, forming weak **carbonic acid** (H₂CO₃), the same molecule as in your blood’s buffer system. As this slightly acidic water seeps through cracks in limestone (calcium carbonate), it slowly dissolves the rock. Over hundreds of thousands of years, this carved out the caverns in the Whetstone Mountains.
+
+When the water drips into the cave’s air, it releases carbon dioxide and deposits calcium carbonate again, building stalactites, stalagmites, and columns such as “Kubla Khan,” 58 feet tall. Discovered in 1974 by cavers Gary Tenen and Randy Tufts, who kept it secret for 14 years to protect it, Kartchner opened as a state park in 1999. It is a “living” cave: its formations are still growing.
+
+Soils show the same chemistry. Many Cochise County soils are alkaline (pH about 7.5 to 8.5) and contain a hard calcium carbonate layer called caliche. In contrast, water draining old mines near Bisbee can be strongly acidic (see Section 7.3).
+
+*Sources: Arizona State Parks, Kartchner Caverns park history and “What is conservation?”; USDA Natural Resources Conservation Service, soil surveys of Cochise County.*
+
+:::
+
+### Biological Molecules
+
+Besides water, the molecules necessary for life are organic. **Organic molecules** are those that contain carbon covalently bonded to hydrogen. In addition, they may contain oxygen, nitrogen, phosphorus, sulfur, and additional elements.There are four major classes of organic molecules: **carbohydrates**, **lipids**, **proteins**, and **nucleic acids.**  Each is an important component of the cell and performs a wide array of functions.
+
+It is often said that life is “carbon-based.” This means that carbon atoms, bonded to other carbon atoms or other elements, form the fundamental components of many of the molecules found uniquely in living things. Other elements play important roles in biological molecules, but carbon certainly qualifies as the “foundation” element for molecules in living things. It is the bonding properties of carbon atoms that are responsible for its important role.
+
+Carbon can form four covalent bonds with other atoms or molecules. The simplest organic carbon molecule is methane (CH4), in which four hydrogen atoms bind to a carbon atom (Figure 5). **Carbohydrates** include what are commonly referred to as simple sugars, like glucose, and complex carbohydrates such as starch. While many types of carbohydrates are used for energy, some are used for structure by most organisms, including plants and animals. For example, cellulose is a complex carbohydrate that adds rigidity and strength to the cell walls of plants. The suffix "-ose" denotes a carbohydrate, but note that not all carbohydrates were given that suffix when named (e.g., starch).
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 5. Carbon can form four covalent bonds to create an organic molecule. The simplest carbon molecule is methane (CH4), depicted here.*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Concepts of Biology at openstax.org. -->
+
+**Lipids** include a diverse group of compounds that are united by a common feature. Lipids are hydrophobic (“water-fearing”), or insoluble in water, because they are non-polar molecules (molecules that contain non-polar covalent bonds) . Lipids perform many different functions in a cell. Cells store energy for long-term use in the form of lipids called fats. Lipids also provide insulation from the environment for plants and animals. For example, they help keep aquatic birds and mammals dry because of their water-repelling nature. Lipids are also the building blocks of many hormones and are an important constituent of cellular membranes. Lipids include fats, oils, waxes, phospholipids, and steroids.
+
+**Proteins** are one of the most abundant organic molecules in living systems and have the most diverse range of functions of all macromolecules. They are all polymers of amino acids. The functions of proteins are very diverse because there are 20 different chemically distinct amino acids that form long chains, and the amino acids can be in any order. Proteins can function as enzymes, hormones, contractile fibers,  cytoskeleton rods, and much more.  **Enzymes** are vital to life because they act as catalysts in biochemical reactions (like digestion). Each enzyme is specific for the substrate (a reactant that binds to an enzyme) upon which it acts. Enzymes can function to break molecular bonds, to rearrange bonds, or to form new bonds.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 6. The double-helix model shows DNA as two parallel strands of intertwining molecules.*
+
+:::
+
+**Nucleic acids** are very large molecules that are important to the continuity of life. They carry the genetic blueprint of a cell and thus the instructions for its functionality. The two main types of nucleic acids are deoxyribonucleic acid (**DNA**) and ribonucleic acid (RNA). DNA is the genetic material found in all organisms, ranging from single-celled bacteria to multicellular mammals. The other type of nucleic acid, **RNA**, is mostly involved in protein synthesis. In eukaryotic cells, DNA stays inside the nucleus (apart from the small amount of DNA in mitochondria and chloroplasts), and RNA carries its instructions to the rest of the cell. Prokaryotic cells have no nucleus. Other types of RNA are also involved in protein synthesis and its regulation. DNA and RNA are made up of small building blocks known as **nucleotides**. The nucleotides combine with each other to form a polynucleotide: DNA or RNA. Each nucleotide is made up of three components: a nitrogenous base, a pentose (five-carbon) sugar, and a phosphate. DNA has a beautiful double-helical structure (Figure 6).
+
+#### Additional Resources:
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 7. A video that provides some wicked-awesome information about atoms.*
+
+:::
+
+#### Attribution
+
+Concepts of Biology by OpenStax is licensed under CC BY 4.0. Modified from original by Matthew R. Fisher.
+
+## 2.2 Energy
+
+Virtually every task performed by living organisms requires energy. Nutrients and other molecules are imported into the cell to meet these energy demands. For example, energy is required for the synthesis and breakdown of molecules, as well as the transport of molecules into and out of cells. In addition, processes such as ingesting and breaking down food, exporting wastes and toxins, and movement of the cell all require energy.
+
+Scientists use the term **bioenergetics** to describe the concept of energy flow through living systems, such as cells. Cellular processes such as the building and breaking down of complex molecules occur through step-wise chemical reactions. Some of these chemical reactions are spontaneous and release energy, whereas others require energy to proceed. Together, all of the chemical reactions that take place inside cells, including those that consume or generate energy, are referred to as the cell’s **metabolism**.
+
+From where, and in what form, does this energy come? How do living cells obtain energy, and how do they use it? This section will discuss different forms of energy and the physical laws that govern energy transfer.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Ultimately, most life forms get their energy from the sun. Plants use photosynthesis to capture sunlight, and herbivores eat the plants to obtain energy. Carnivores eat the herbivores, and eventual decomposition of plant and animal material contributes to the nutrient pool.*
+
+:::
+
+<!-- IMAGE CHECK: this figure has no credit, so its license cannot be confirmed. Trace its source or replace it with an openly licensed diagram. -->
+
+### Energy
+
+**Thermodynamics** refers to the study of energy and energy transfer involving physical matter. The matter relevant to a particular case of energy transfer is called a system, and everything outside of that matter is called the surroundings. For instance, when heating a pot of water on the stove, the system includes the stove, the pot, and the water. Energy is transferred within the system (between the stove, pot, and water). There are three types of systems: open, closed, and isolated. In an **open system**, both energy and matter can be exchanged with its surroundings. The stovetop system is open because heat and steam can escape into the air. A **closed system** can exchange energy, but not matter, with its surroundings; a tightly sealed jar of water warming in the sun is an example. An isolated system can exchange neither energy nor matter. Truly isolated systems are rare, although the universe as a whole is one.
+
+Biological organisms are open systems. Energy is exchanged between them and their surroundings as they use energy from the sun to perform photosynthesis or consume energy-storing molecules and release energy to the environment by doing work and releasing heat. Like all things in the physical world, energy is subject to physical laws. The laws of thermodynamics govern the transfer of energy in and among all systems in the universe. In general, **energy** is defined as the ability to do work, or to create some kind of change. Energy exists in different forms: electrical energy, light energy, mechanical energy, and heat energy are all different types of energy. To appreciate the way energy flows into and out of biological systems, it is important to understand two of the physical laws that govern energy.
+
+The **first law of thermodynamics** states that the total amount of energy in the universe is constant and conserved. In other words, there has always been, and always will be, exactly the same amount of energy in the universe. Energy exists in many different forms. According to the first law of thermodynamics, energy may be transferred from place to place or transformed into different forms, but it cannot be created or destroyed. The transfers and transformations of energy take place around us all the time. Light bulbs transform electrical energy into light and heat energy. Gas stoves transform chemical energy from natural gas into heat energy. Plants perform one of the most biologically useful energy transformations on earth: that of converting the energy of sunlight to chemical energy stored within organic molecules (Figure 2 below).
+
+The challenge for all living organisms is to obtain energy from their surroundings in forms that are usable to perform cellular work. Cells have evolved to meet this challenge. Chemical energy stored within organic molecules such as sugars and fats is transferred and transformed through a series of cellular chemical reactions into energy within molecules of ATP (adenosine triphosphate). Energy in ATP molecules is easily accessible to do work. Examples of the types of work that cells need to do include building complex molecules, transporting materials, powering the motion of cilia or flagella, and contracting muscles to create movement.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Shown are some examples of energy transferred and transformed from one system to another and from one form to another. The food we consume provides our cells with the energy required to carry out bodily functions, just as light energy provides plants with the means to create the chemical energy they need. (credit "ice cream": modification of work by D. Sharon Pruitt; credit "kids": modification of work by Max from Providence; credit "leaf": modification of work by Cory Zanker)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Concepts of Biology at openstax.org. -->
+
+A living cell’s primary tasks of obtaining, transforming, and using energy to do work may seem simple. However, the **second law of thermodynamics** explains why these tasks are harder than they appear. All energy transfers and transformations are never completely efficient. In every energy transfer, some amount of energy is lost in a form that is unusable. In most cases, this form is heat energy.
+
+Thermodynamically, **heat energy** is defined as the energy transferred from one system to another that is not work. For example, when a light bulb is turned on, some of the energy being converted from electrical energy into light energy is lost as heat energy. Likewise, some energy is lost as heat energy during cellular metabolic reactions.
+
+::: {.callout-note}
+## Update: Light bulbs and the second law
+
+Fisher’s light-bulb example shows the second law of thermodynamics clearly. An old-fashioned incandescent bulb turns only about 10% of the electrical energy it uses into light; the rest becomes heat. LED bulbs waste much less energy as heat: they use at least 75% less energy than incandescent bulbs for the same amount of light and can last up to 25 times longer. A federal efficiency standard that took full effect in 2023 ended sales of most ordinary incandescent bulbs in the United States.
+
+*Sources: U.S. Department of Energy, “LED Lighting” (energy.gov); U.S. Department of Energy, general service lamp efficiency standard (final rule, 2022; enforcement 2023).*
+
+:::
+
+An important concept in physical systems is that of order and disorder. The more energy that is lost by a system to its surroundings, the less ordered and more random the system is. Scientists refer to the measure of randomness or disorder within a system as **entropy**. High entropy means high disorder, with less of the energy available to do useful work. Molecules and chemical reactions have varying entropy as well. For example, entropy increases as molecules at a high concentration in one place diffuse and spread out. The second law of thermodynamics says that energy will always be lost as heat in energy transfers or transformations. Living things are highly ordered, requiring constant energy input to be maintained in a state of low entropy.
+
+::: {.callout-tip}
+## Arizona connection: Sunlight to sugar vs. sunlight to electricity
+
+Southern Arizona receives some of the strongest sunshine in the United States, and people and plants both put it to work. Because of the second law of thermodynamics, neither does so perfectly. Even under ideal conditions, photosynthesis can store at most about 4.6% of the energy in sunlight as sugar in most plants (C3 plants) and about 6% in C4 plants such as corn and many desert grasses (see Section 2.4). Real crops over a full growing season usually capture about 1% or less. Most of the rest is reflected, lost as heat, or used by the plant itself.
+
+Commercial solar panels convert roughly 20% of sunlight into electricity. In 2014, Fort Huachuca broke ground on a solar array of about 17 megawatts, owned and operated by Tucson Electric Power. When it opened, it was the largest on any U.S. military installation and supplied about a quarter of the base’s electricity.
+
+**Think about it.** If solar panels are more efficient than leaves, why do we still depend on plants for energy?
+
+*Sources: Zhu, X.-G., Long, S. P., & Ort, D. R. (2008), What is the maximum efficiency with which photosynthesis can convert solar energy into biomass?, Current Opinion in Biotechnology 19:153–159; Tucson Electric Power, Fort Huachuca solar array dedication (Feb. 2015); Army.mil (Apr. 2014).*
+
+:::
+
+### Potential and Kinetic Energy
+
+When an object is in motion, there is energy associated with that object. Think of a wrecking ball. Even a slow-moving wrecking ball can do a great deal of damage to other objects. Energy associated with objects in motion is called **kinetic energy**. A speeding bullet, a walking person, and the rapid movement of molecules in the air all have kinetic energy. Now what if that same motionless wrecking ball is lifted two stories above ground with a crane? If the suspended wrecking ball is not moving, is there energy associated with it? The answer is yes. The energy that was required to lift the wrecking ball did not disappear, but is now stored in the wrecking ball by virtue of its position and the force of gravity acting on it. This type of energy is called **potential energy** (Figure 3 below). If the ball were to fall, the potential energy would be transformed into kinetic energy until all of the potential energy was exhausted when the ball rested on the ground. Wrecking balls also swing like a pendulum; through the swing, there is a constant change of potential energy (highest at the top of the swing) to kinetic energy (highest at the bottom of the swing). Other examples of potential energy include the energy of water held behind a dam or a person about to skydive out of an airplane.
+
+::: {.callout-tip}
+## Arizona connection: Potential energy and a shrinking Lake Powell
+
+Fisher’s example of water held behind a dam has become front-page news in Arizona. Glen Canyon Dam, near Page, holds back Lake Powell on the Colorado River. The higher the water stands behind the dam, the more potential energy each gallon has as it falls through the dam’s turbines. At its peak, the dam can generate about 1,320 megawatts of electricity, power marketed to utilities serving millions of people across the Southwest.
+
+After more than two decades of drought (see Section 7.2), Lake Powell has fallen far below its full level of 3,700 feet above sea level. In September 2026 it set a modern record low of about 3,516.6 feet, less than 30 feet above the **minimum power pool** of 3,490 feet. Below that level, water can no longer be sent through the turbines safely, and the dam would stop producing electricity. Even before that point, lower water means less potential energy and less power.
+
+**Think about it.** Use Fisher’s wrecking-ball example to explain why the same volume of water produces less electricity when the lake is lower.
+
+*Sources: U.S. Bureau of Reclamation, 24-month study projections and Glen Canyon Dam facts; Nature World News (Sept. 29, 2026); ABC News (July 13, 2026); KTAR News (2026).*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Still water has potential energy; moving water, such as in a waterfall or a rapidly flowing river, has kinetic energy. (credit "dam": modification of work by "Pascal"/Flickr; credit "waterfall": modification of work by Frank Gualtieri)*
+
+:::
+
+Potential energy is not only associated with the location of matter, but also with the structure of matter. Even a spring on the ground has potential energy if it is compressed; so does a rubber band that is pulled taut. On a molecular level, the bonds that hold the atoms of molecules together exist in a particular structure that has potential energy. The fact that energy can be released by the breakdown of certain chemical bonds implies that those bonds have potential energy. In fact, there is potential energy stored within the bonds of all the food molecules we eat, which is harnessed for use. The type of potential energy that exists within chemical bonds, and is released when those bonds are broken, is called **chemical energy**. Chemical energy is responsible for providing living cells with energy from food. The release of energy occurs when the molecular bonds within food molecules are broken.
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 2.3 A Cell is the Smallest Unit of Life
+
+### Levels of Biological Organization
+
+Living things are highly organized and structured, following a hierarchy of scale from small to large (Figure 1). The atom is the smallest and most fundamental unit of matter. It consists of a nucleus surrounded by electrons. Atoms combine to form molecules, which are chemical structures consisting of at least two atoms held together by a chemical bond. In plants, animals, and many other types of organisms, molecules come together in specific ways to create structures called organelles. Organelles are small structures that exist within cells and perform specialized functions. As discussed in more detail below, all living things are made of one or more cells.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. From an atom to the entire Earth, biology examines all aspects of life. (credit "molecule": modification of work by Jane Whitney; credit "organelles": modification of work by Louisa Howard; credit "cells": modification of work by Bruce Wetzel, Harry Schaefer, National Cancer Institute; credit "tissue": modification of work by "Kilbad"/Wikimedia Commons; credit "organs": modification of work by Mariana Ruiz Villareal, Joaquim Alves Gaspar; credit "organisms": modification of work by Peter Dutton; credit "ecosystem": modification of work by "gigi4791"/Flickr; credit "biosphere": modification of work by NASA)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Concepts of Biology at openstax.org. -->
+
+In most multicellular organisms, cells combine to make tissues, which are groups of similar cells carrying out the same function. Organs are collections of tissues grouped together based on a common function. Organs are present not only in animals but also in plants. An organ system is a higher level of organization that consists of functionally related organs. For example vertebrate animals have many organ systems, such as the circulatory system that transports blood throughout the body and to and from the lungs; it includes organs such as the heart and blood vessels. Organisms are individual living entities. For example, each tree in a forest is an organism.
+
+All the individuals of a species living within a specific area are collectively called a population. A community is the set of different populations inhabiting a common area. For instance, all of the trees, flowers, insects, and other populations in a forest form the forest’s community. The forest itself is an ecosystem. An ecosystem consists of all the living things in a particular area together with the abiotic, or non-living, parts of that environment such as nitrogen in the soil or rainwater. At the highest level of organization, the biosphere is the collection of all ecosystems, and it represents the zones of life on Earth. It includes land, water, and portions of the atmosphere.
+
+::: {.callout-tip}
+## Arizona connection: Levels of organization along the San Pedro
+
+Instead of Central Park, picture the San Pedro Riparian National Conservation Area east of Sierra Vista, created by Congress in 1988 to protect about 40 miles of the upper San Pedro River.
+
+- **Cell and tissue:** water-conducting xylem cells, joined into xylem tissue, run from a Fremont cottonwood’s roots to its leaves (see the box on cottonwoods in Section 2.1).
+
+- **Organ and organism:** a leaf is an organ; the whole tree is an organism.
+
+- **Population:** all the Fremont cottonwoods along the river.
+
+- **Community:** cottonwoods and willows together with beavers (reintroduced to the river starting in 1999), the endangered southwestern willow flycatcher, the threatened western yellow-billed cuckoo, and hundreds of other species of birds, fish, insects, and microbes.
+
+- **Ecosystem:** that community plus the river, the shallow groundwater, the soil, and the monsoon rains that recharge them.
+
+- **Biosphere:** many of the birds that nest here migrate to Mexico and Central America each winter, linking the San Pedro to ecosystems across the hemisphere.
+
+**Think about it.** Choose another organism you can find in Cochise County and describe each level of organization, from cell to biosphere, for it.
+
+*Sources: Bureau of Land Management, San Pedro Riparian National Conservation Area; Arizona Game and Fish Department, beaver reintroduction on the San Pedro River; U.S. Fish and Wildlife Service species listings.*
+
+:::
+
+### Cell Theory
+
+Close your eyes and picture a brick wall. What is the basic building block of that wall? It is a single brick, of course. Like a brick wall, your body is composed of basic building blocks and the building blocks of your body are cells. Your body has many kinds of cells, each specialized for a specific purpose. Just as a home is made from a variety of building materials, the human body is constructed from many cell types. For example, bone cells help to support and protect the body. Cells of the immune system fight invading bacteria. And red blood cells carry oxygen throughout the body. Each of these cell types plays a vital role during the growth, development, and day-to-day maintenance of the body. In spite of their enormous variety, however, all cells share certain fundamental characteristics.
+
+The microscopes we use today are far more complex than those used in the 1600s by Antony van Leeuwenhoek, a Dutch shopkeeper who had great skill in crafting lenses. Despite the limitations of his now-ancient lenses, van Leeuwenhoek observed the movements of single-celled organism and sperm, which he collectively termed “animalcules.” In a 1665 publication called *Micrographia*, experimental scientist Robert Hooke coined the term “cell” (from the Latin *cella*, meaning “small room”) for the box-like structures he observed when viewing cork tissue through a lens. In the 1670s, van Leeuwenhoek discovered bacteria and protozoa. Later advances in lenses and microscope construction enabled other scientists to see different components inside cells.
+
+By the late 1830s, botanist Matthias Schleiden and zoologist Theodor Schwann were studying tissues and proposed the unified **cell theory**, which states that all living things are composed of one or more cells, that the cell is the basic unit of life, and that all new cells arise from existing cells. These principles still stand today. There are many types of cells, and all are grouped into one of two broad categories: prokaryotic and eukaryotic. Animal, plant, fungal, and protist cells are classified as eukaryotic, whereas bacteria and archaea cells are classified as prokaryotic.
+
+All cells share four common components: 1) a plasma membrane, an outer covering that separates the cell’s interior from its surrounding environment; 2) cytoplasm, consisting of a jelly-like region within the cell in which other cellular components are found; 3) DNA, the genetic material of the cell; and 4) ribosomes, particles that synthesize proteins. However, prokaryotes differ from eukaryotic cells in several ways.
+
+### Components of Prokaryotic Cells
+
+A **prokaryotic cell** is a simple, single-celled (unicellular) organism that lacks a nucleus, or any other membrane-bound organelle. We will shortly come to see that this is significantly different in eukaryotes. Prokaryotic DNA is found in the central part of the cell: a darkened region called the nucleoid (Figure 2).
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. This figure shows the generalized structure of a prokaryotic cell.*
+
+:::
+
+<!-- IMAGE CHECK: this figure has no credit, so its license cannot be confirmed. Replace it with the equivalent CC BY figure from OpenStax Concepts of Biology or Biology 2e. -->
+
+Unlike Archaea and eukaryotes, bacteria have a cell wall made of peptidoglycan (molecules comprised of sugars and amino acids) and many have a polysaccharide capsule. The cell wall acts as an extra layer of protection, helps the cell maintain its shape, and prevents dehydration. The capsule enables the cell to attach to surfaces in its environment. Some prokaryotes have flagella, pili, or fimbriae. Flagella are used for locomotion. Pili are used to exchange genetic material during a process called conjugation. Conjugation is a form of gene transfer, not reproduction; prokaryotes reproduce by dividing in two. Fimbriae are protein appendages used by bacteria to attach to other cells.
+
+::: {.callout-tip}
+## Arizona connection: The living skin of the desert
+
+Prokaryotes are not just inside us or in distant oceans; they cover the ground in Cochise County. In open spaces between desert shrubs and grass clumps, the soil surface is often bound together by a dark, bumpy **biological soil crust**. Its main builders are cyanobacteria, photosynthetic prokaryotes that grow long, sticky filaments. The filaments glue sand and silt grains together, which reduces erosion by wind and water. Many cyanobacteria also take nitrogen gas from the air and convert it into forms plants can use (see Section 3.2). Lichens and mosses join the crust over time.
+
+Crusts are fragile. A single footstep, tire track, or passing cow can crush them. Damaged cyanobacteria crusts can take years to decades to recover, and the lichens and mosses can take far longer. That is why land managers across the Southwest ask visitors to stay on trails: “Don’t bust the crust.”
+
+*Sources: Belnap, J., & Lange, O. L. (eds.) (2003), Biological Soil Crusts: Structure, Function, and Management (Springer); U.S. Geological Survey, Canyonlands Research Station, “Biological soil crusts.”*
+
+:::
+
+### Eukaryotic Cells
+
+A **eukaryotic cell** is a cell that has a membrane-bound nucleus and other membrane-bound compartments called **organelles.** There are many different types of organelles, each with a highly specialized function (see Figures 4 and 5). The word eukaryotic means “true kernel” or “true nucleus,” alluding to the presence of the membrane-bound nucleus in these cells. The word “organelle” means “little organ,” and, as already mentioned, organelles have specialized cellular functions, just as the organs of your body have specialized functions.
+
+::: {.callout-note}
+## Update: Where did eukaryotic cells come from?
+
+**Endosymbiosis.** Mitochondria and chloroplasts were once free-living bacteria. More than a billion years ago, an ancestral cell engulfed bacteria that, instead of being digested, survived and became permanent partners: mitochondria descend from a group of oxygen-using bacteria, and chloroplasts from cyanobacteria. The evidence is strong. Both organelles have their own circular DNA, bacteria-like ribosomes, and double membranes, and both divide on their own much as bacteria do. Biologist Lynn Margulis championed this idea in 1967; it is now accepted.
+
+**Asgard archaea.** The host cell that engulfed those bacteria appears to have been an archaeon. Since 2015, scientists have discovered a group of archaea, named the Asgard archaea after the realm of the Norse gods, that carry many genes once thought to exist only in eukaryotes. A large 2023 study placed eukaryotes on a branch within the Asgard archaea. Many biologists therefore now describe a tree of life with two primary domains, Bacteria and Archaea, with eukaryotes emerging from within the archaea.
+
+*Sources: Sagan (Margulis), L. (1967), On the origin of mitosing cells, Journal of Theoretical Biology 14:225–274; Eme, L., et al. (2023), Inference and reconstruction of the heimdallarchaeial ancestry of eukaryotes, Nature 618:992–999; Williams, T. A., et al. (2020), Phylogenomics provides robust support for a two-domains tree of life, Nature Ecology & Evolution 4:138–147.*
+
+:::
+
+### Cell Size
+
+At 0.1–5.0 µm in diameter, most prokaryotic cells are significantly smaller than eukaryotic cells, which have diameters ranging from 10–100 µm (Figure 3). The small size of prokaryotes allows ions and organic molecules that enter them to quickly spread to other parts of the cell. Similarly, any wastes produced within a prokaryotic cell can quickly move out. However, larger eukaryotic cells have evolved different structural adaptations to enhance cellular transport. Indeed, the large size of these cells would not be possible without these adaptations. In general, cell size is limited because volume increases much more quickly than does cell surface area. As a cell becomes larger, it becomes more and more difficult for the cell to acquire sufficient materials to support the processes inside the cell, because the relative size of the surface area through which materials must be transported declines.
+
+::: {.callout-note}
+## Update: A bacterium you can see without a microscope
+
+The surface-area-to-volume rule explains why most cells are tiny, but life finds exceptions. In 2022, scientists described *Thiomargarita magnifica*, a bacterium found on sunken mangrove leaves in the Caribbean. Its single, thread-like cells reach about 1 to 2 centimeters long, visible to the naked eye and thousands of times larger than typical bacteria. Unlike most prokaryotes, it keeps its DNA inside membrane-bound sacs, blurring the classic line between prokaryotic and eukaryotic cells.
+
+*Source: Volland, J.-M., et al. (2022), A centimeter-long bacterium with DNA contained in metabolically active, membrane-bound organelles, Science 376:1453–1458.*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. This figure shows the relative sizes of different kinds of cells and cellular components. An adult human is shown for comparison.*
+
+:::
+
+<!-- IMAGE CHECK: this figure has no credit, so its license cannot be confirmed. Replace it with the equivalent CC BY figure from OpenStax Concepts of Biology or Biology 2e. -->
+
+### Animal Cells versus Plant Cells
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. An example of a typical animal cell.*
+
+:::
+
+<!-- IMAGE CHECK: this figure has no credit, so its license cannot be confirmed. Replace it with the equivalent CC BY figure from OpenStax Concepts of Biology or Biology 2e. -->
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 5. An example of a typical plant cell.*
+
+:::
+
+<!-- IMAGE CHECK: this figure has no credit, so its license cannot be confirmed. Replace it with the equivalent CC BY figure from OpenStax Concepts of Biology or Biology 2e. -->
+
+Despite their fundamental similarities, there are some striking differences between animal and plant cells (Figures 4 and 5). Animal cells have centrioles, centrosomes, and lysosomes, whereas plant cells do not. Plant cells have a rigid cell wall that is external to the plasma membrane, chloroplasts, plasmodesmata, and plastids used for storage, and a large central vacuole, whereas animal cells do not.
+
+#### Chloroplasts
+
+From an ecological perspective, **chloroplasts** are a particularly important type of organelle because they perform photosynthesis. Photosynthesis forms the foundation of food chains in most ecosystems. Chloroplasts are only found in eukaryotic cells such as plants and algae. Cyanobacteria, which are prokaryotes, carry out photosynthesis without chloroplasts. During photosynthesis, carbon dioxide, water, and light energy are used to make glucose and molecular oxygen. One major difference between algae/plants and animals is that plants/algae are able to make their own food, like glucose, whereas animals must obtain food by consuming other organisms.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 6. This simplified diagram of a chloroplast shows its structure.*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Concepts of Biology at openstax.org. -->
+
+Chloroplasts have outer and inner membranes, but within the space enclosed by a chloroplast’s inner membrane is a set of interconnected and stacked, fluid-filled membrane sacs called thylakoids (Figure 6). Each stack of thylakoids is called a granum (plural = grana). The fluid enclosed by the inner membrane and surrounding the grana is called the stroma. Each structure within the chloroplast has an important function, which is enabled by its particular shape. A common theme in biology is that form and function are interrelated. For example, the membrane-rich stacks of the thylakoids provide ample surface area to embed the proteins and pigments that are vital to photosynthesis.
+
+#### Attribution
+
+"Essentials of Environmental Science"  by Kamala Doršner is licensed under CC BY 4.0. "Levels of Organization of Living Things" by Open Stax is licensed under CC BY 4.0. Modified from the originals by Matthew R. Fisher.
+
+## 2.4 Energy Enters Ecosystems Through Photosynthesis
+
+Cells run on the chemical energy found mainly in carbohydrate molecules, and the majority of these molecules are produced by one process: photosynthesis. Through photosynthesis, certain organisms convert solar energy (sunlight) into chemical energy, which is then used to build carbohydrate molecules. The energy stored in the bonds to hold these molecules together is released when an organism breaks down food. Cells then use this energy to perform work, such as movement. The energy that is harnessed from photosynthesis enters the ecosystems of our planet continuously and is transferred from one organism to another. Therefore, directly or indirectly, the process of photosynthesis provides most of the energy required by living things on Earth. Photosynthesis also results in the release of oxygen into the atmosphere. In short, to eat and breathe humans depend almost entirely on the organisms that carry out photosynthesis.
+
+### Solar Dependence and Food Production
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. (a) Plants, (b) algae, and (c) certain bacteria, called cyanobacteria, are photoautotrophs that can carry out photosynthesis. Algae can grow over enormous areas in water, at times completely covering the surface. (credit a: Steve Hillebrand, U.S. Fish and Wildlife Service; credit b: "eutrophication&amp;hypoxia"/Flickr; credit c: NASA; scale-bar data from Matt Russell)*
+
+:::
+
+Some organisms can carry out photosynthesis, whereas others cannot. An **autotroph** is an organism that can produce its own food. The Greek roots of the word autotroph mean “self” (auto) “feeder” (troph). Plants are the best-known autotrophs, but others exist, including certain types of bacteria and algae (Figure 1). Oceanic algae contribute enormous quantities of food and oxygen to global food chains. Marine phytoplankton, the microscopic algae and cyanobacteria that drift in sunlit surface waters, carry out about half of all photosynthesis on Earth. More specifically, plants are **photoautotrophs**, a type of autotroph that uses sunlight and carbon from carbon dioxide to synthesize chemical energy in the form of carbohydrates. All organisms carrying out photosynthesis require sunlight.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. The energy stored in carbohydrate molecules from photosynthesis passes through the food chain. The predator that eats these deer is getting energy that originated in the photosynthetic vegetation that the deer consumed. (credit: Steve VanRiper, U.S. Fish and Wildlife Service)*
+
+:::
+
+**Heterotrophs** are organisms incapable of photosynthesis that must therefore obtain energy and carbon from food by consuming other organisms. The Greek roots of the word *heterotroph* mean “other” (*hetero*) “feeder” (*troph*), meaning that their food comes from other organisms. Even if the organism being consumed is another animal, it traces its stored energy back to autotrophs and the process of photosynthesis. Humans are heterotrophs, as are all animals and fungi. Heterotrophs depend on autotrophs, either directly or indirectly. For example, a deer obtains energy by eating plants. A wolf eating a deer obtains energy that originally came from the plants eaten by that deer (Figure 2). Using this reasoning, all food eaten by humans can be traced back to autotrophs that carry out photosynthesis.
+
+### Summary of Photosynthesis
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Photosynthesis uses solar energy, carbon dioxide, and water to release oxygen and to produce energy-storing sugar molecules.*
+
+:::
+
+<!-- IMAGE CHECK: this figure has no credit, so its license cannot be confirmed. Replace it with the equivalent CC BY figure from OpenStax Concepts of Biology, or redraw the equation as text. -->
+
+**Photosynthesis** requires sunlight, carbon dioxide, and water as starting reactants (Figure 3). After the process is complete, photosynthesis releases oxygen and produces carbohydrate molecules, most commonly glucose. These sugar molecules contain the energy that living things need to survive. The complex reactions of photosynthesis can be summarized by the chemical equation shown in Figure 4 below.
+
+Although the equation looks simple, the many steps that take place during photosynthesis are actually quite complex. In plants, photosynthesis takes place primarily in the chloroplasts of leaves. Chloroplasts have a double (inner and outer) membrane. Within the chloroplast is a third membrane that forms stacked, disc-shaped structures called thylakoids. Embedded in the thylakoid membrane are molecules of **chlorophyll**, a pigment (a molecule that absorbs light) through which the entire process of photosynthesis begins.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. This equation means that six molecules of carbon dioxide (CO2) combine with six molecules of water (H2O) in the presence of sunlight. This produces one molecule of glucose (C6H12O6) and six molecules of oxygen (O2).*
+
+:::
+
+<!-- IMAGE CHECK: this figure has no credit, so its license cannot be confirmed. Replace it with the equivalent CC BY figure from OpenStax Concepts of Biology, or redraw the equation as text. -->
+
+#### The Two Parts of Photosynthesis
+
+Photosynthesis takes place in two stages: the light-dependent reactions and the Calvin cycle**.** In the **light-dependent reactions** chlorophyll absorbs energy from sunlight and then converts it into chemical energy with the aid of water. The light-dependent reactions release **oxygen** as a byproduct from the splitting of water. In the **Calvin cycle**, the chemical energy derived from the light-dependent reactions drives both the capture of carbon in **carbon dioxide** molecules and the subsequent assembly of sugar molecules.
+
+::: {.callout-tip}
+## Arizona connection: Photosynthesis in the desert: C4 grasses and CAM plants
+
+Photosynthesis has a built-in problem in hot, dry places. To take in carbon dioxide, a leaf must open tiny pores called **stomata**, and every open pore lets water escape. Most plants use the basic pathway described above, called **C3 photosynthesis**. Two other pathways help many Cochise County plants make sugar while saving water.
+
+**C4 plants**, including the grama grasses (blue, sideoats, and black grama) that dominate our desert grasslands, first capture carbon dioxide in one set of cells and then pump it into specialized cells where the Calvin cycle takes place. This concentrates carbon dioxide inside the leaf, so the plant can keep its stomata partly closed in the heat. C4 grasses grow mainly in warm weather and turn the valleys green within days of the first monsoon storms. Worldwide, C4 plants make up only about 3% of plant species but carry out roughly a quarter of all photosynthesis on land.
+
+**CAM plants** (crassulacean acid metabolism), such as agaves and prickly pear cacti, take a different approach: they open their stomata only at night, when it is cool and humid, and store the carbon dioxide as an acid. During the day, with stomata closed, they release that carbon dioxide inside the leaf and run the Calvin cycle using sunlight. CAM plants lose far less water than C3 plants, but they usually grow slowly. An agave may grow for 10 to 30 years before it sends up a single tall flower stalk and dies, and its nectar feeds migrating bats (see Chapter 5).
+
+**Try it.** After the first big monsoon storm, walk past a grassy area every few days. How long does it take for the grama grasses to green up?
+
+*Sources: Sage, R. F. (2004), The evolution of C4 photosynthesis, New Phytologist 161:341–370; Still, C. J., et al. (2003), Global distribution of C3 and C4 vegetation, Global Biogeochemical Cycles 17:1006; Arizona-Sonora Desert Museum, A Natural History of the Sonoran Desert.*
+
+:::
+
+### The Global Significance of Photosynthesis
+
+The process of photosynthesis is crucially important to the biosphere for the following reasons:
+
+1. It creates O~2~, which is important for two reasons. The molecular oxygen in Earth's atmosphere was created by photosynthetic organisms; without photosynthesis there would be no O~2~ to support cellular respiration (see chapter 3.2) needed by complex, multicellular life.  Bacteria were the first organisms to perform photosynthesis. Simpler forms that do not release oxygen probably appeared more than 3 billion years ago, and cyanobacteria were producing oxygen by at least about 2.7 to 3 billion years ago. Oxygen began to build up in the atmosphere about 2.4 billion years ago, in what geologists call the Great Oxidation Event. Thanks to their activity, and a diversity of present-day photosynthesizing organisms, Earth's atmosphere is currently about 21% O~2~. Also, this O~2~ is vital for the creation of the ozone layer (see chapter 10.2), which protects life from harmful ultraviolet radiation emitted by the sun. Ozone (O~3~) is created from the breakdown and reassembly of O~2~.
+
+1. It provides energy for nearly all ecosystems.  By transforming light energy into chemical energy, photosynthesis provides the energy used by organisms, whether those organisms are plants, grasshoppers, wolves, or fungi. The only exceptions are found in very rare and isolated ecosystems, such as near deep sea hydrothermal vents where organisms get energy that originally came from minerals, not the sun.
+
+1. It provides the carbon needed  for organic molecules. Organisms are primarily made of two things: water and organic molecules, the latter being carbon based.  Through the process of **carbon fixation,** photosynthesis takes carbon from CO~2~ and converts it into sugars (which are organic). Carbon in these sugars can be re-purposed to create the other types of organic molecules that organisms need, such as lipids, proteins, and nucleic acids. For example, the carbon used to make your DNA was once CO~2~ used by photosynthetic organisms (see section 3.1 for more information on food webs).
+
+::: {.callout-note}
+## Update: Watching the planet breathe
+
+Photosynthesis is visible in the atmosphere itself. Since 1958, scientists have measured carbon dioxide at Mauna Loa Observatory in Hawaii, producing a record known as the Keeling Curve. Each year, carbon dioxide falls by several parts per million during the Northern Hemisphere’s spring and summer, as forests and crops take it up through photosynthesis, and rises again in fall and winter, as plants lose their leaves and decomposers release carbon. Underneath this yearly “breathing,” the overall level keeps climbing because of burning fossil fuels: from about 315 parts per million in 1958 to an annual average above 424 in 2024, with monthly peaks above 430 in 2025 (see Section 10.4).
+
+*Sources: NOAA Global Monitoring Laboratory, Trends in atmospheric carbon dioxide (Mauna Loa); Scripps Institution of Oceanography, The Keeling Curve.*
+
+:::
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 2.5 Chapter Resources
+
+### Summary
+
+Matter is anything that occupies space and has mass. It is made up of atoms of different elements. Elements that occur naturally have unique qualities that allow them to combine in various ways to create compounds or molecules. Atoms, which consist of protons, neutrons, and electrons, are the smallest units of an element that retain all of the properties of that element. Electrons can be donated or shared between atoms to create bonds, including ionic, covalent, and hydrogen bonds. The pH of a solution is a measure of the concentration of hydrogen ions in the solution.  Living things are carbon-based because carbon plays such a prominent role in the chemistry of living things.
+
+A cell is the smallest unit of life. Most cells are so small that they cannot be viewed with the naked eye. The unified cell theory states that all organisms are composed of one or more cells, the cell is the basic unit of life, and new cells arise from existing cells. Each cell runs on the chemical energy found mainly in carbohydrate molecules (food), and the majority of these molecules are produced by one process: photosynthesis. Through photosynthesis, certain organisms convert solar energy (sunlight) into chemical energy, which is then used to build carbohydrate molecules. Directly or indirectly, the process of photosynthesis provides most of the energy required by living things on earth. Photosynthesis also results in the release of oxygen into the atmosphere. In short, to eat and breathe, humans depend almost entirely on the organisms that carry out photosynthesis.
+
+::: {.callout-note}
+## Update: Key corrections and updates in this chapter
+
+- All 118 known elements have now been confirmed (Section 2.1).
+
+- Systems are open (exchange energy and matter), closed (exchange energy only), or isolated (exchange neither) (Section 2.2).
+
+- Eukaryotic cells arose when an archaeal cell, related to today’s Asgard archaea, took in bacteria that became mitochondria; chloroplasts came from cyanobacteria (Section 2.3).
+
+- Oxygen-producing photosynthesis began at least 2.7 to 3 billion years ago, and marine phytoplankton carry out about half of Earth’s photosynthesis today (Section 2.4).
+
+:::
+
+::: {.callout-tip}
+## Summary of local connections
+
+The chemistry of life is on display in Cochise County. Carbon-14 dates packrat middens that record 36,000 years of plant history in the Peloncillo Mountains, and the University of Arizona–led OSIRIS-REx mission found life’s building blocks in samples from the asteroid Bennu. Water’s properties explain cold desert nights and how San Pedro cottonwoods lift water from a shallow water table, while carbonic acid carved Kartchner Caverns.
+
+Energy laws apply here too: a falling Lake Powell holds less potential energy for Glen Canyon Dam, and neither leaves nor Fort Huachuca’s solar panels escape the second law of thermodynamics. Along the San Pedro, every level of biological organization can be seen from a single cottonwood cell to a migratory bird linking ecosystems across the hemisphere, and cyanobacteria in soil crusts hold the desert together. Finally, C4 grama grasses and CAM agaves and prickly pear show how plants adapt photosynthesis to heat and drought.
+
+:::
+
+### Review Questions
+
+1\. You analyze a sample of carbon and determine that 6% of the carbon atoms in your sample have a mass number greater than 12 (12 is the mass number of ordinary carbon). Based on these results, which of the following can you reasonably conclude?
+
+A\. 6% of the carbon sample is a different element
+
+B\. 6% of the sample is comprised of carbon isotopes
+
+C\. 6% of the sample is comprised of carbon ions
+
+D\. 94% of the sample is comprised of carbon radioisotopes
+
+E\. 94% of the sample contains covalent bonds
+
+2\. An atom that has an electrical charge due to having a number of electrons unequal to the number of protons is considered a(n)…
+
+A\. Isotope
+
+B\. Ion
+
+C\. Element
+
+D\. Molecule
+
+E\. Acid
+
+3\. The atomic number for the element fluorine is 9 and its mass number is 19. How many neutrons does a normal atom of fluorine have?
+
+A\. 0
+
+B\. 9
+
+C\. 10
+
+D\. 19
+
+E\. Impossible to determine with the information given
+
+4\. Which one of the following is not one of the four major classes of organic compounds?
+
+A\. Nucleic acids
+
+B\. Water
+
+C\. Proteins
+
+D\. Carbohydrates
+
+E\. Lipids
+
+5\. You are working as an astrobiologist for NASA and are asked to analyze the first ever samples returned to Earth from Mars. How would you recognize if organic molecules were present in the samples?
+
+A\. Test for isotopes of carbon
+
+B\. Look for the presence of hydrogen bonds
+
+C\. Search for chemicals with carbon to hydrogen bonds
+
+D\. Analyze the percentage of molecules with covalent bonds
+
+E\. Measure the pH of the samples
+
+6\. A micro-organism is viewed through a microscope and is determined to be made of a single cell that lacks organelles. From this information, which of the following can you conclude?
+
+A\. The organism belongs to Domain Bacteria
+
+B\. The organism belongs to Domain Eukarya
+
+C\. The organism belongs to Domain Archaea
+
+D\. The cell is prokaryotic
+
+E\. The cell is eukaryotic
+
+7\. Which one of the following terms describes the complete set of chemical reactions that occur within cells?
+
+A\. Metabolism
+
+B\. Cellular respiration
+
+C\. Calvin Cycle
+
+D\. Bioenergetics
+
+E\. Thermodynamics
+
+8\. Which one of the following is most strongly associated with kinetic energy?
+
+A\. Atomic force
+
+B\. Static position in a gravitational field
+
+C\. Chemical energy
+
+D\. Movement
+
+E\. Covalent bonds
+
+9\. Which one of the following would help remove more CO2 from the atmosphere?
+
+A\. Planting more trees
+
+B\. Burning less fossil fuels
+
+C\. Increase the number of heterotrophs
+
+D\. Decrease the number of autotrophs
+
+E\. All of the above.
+
+10\. Water is essential to life because it has many special properties. Which one of the following is a special property of water?
+
+A\. It is able to covalently bond to other water molecules
+
+B\. It is good at dissolving other substances
+
+C\. It easily heats up.
+
+D\. It easily cools.
+
+E\. It has a low surface tension
+
+11\. (Section 2.1) Scientists determined the ages of packrat middens in the Peloncillo Mountains by measuring…
+
+A\. The amount of potassium-40 in the plant fragments
+
+B\. How much carbon-14 remains in the plant fragments
+
+C\. The pH of the dried packrat urine
+
+D\. The number of neutrons in oxygen atoms
+
+E\. The thickness of nearby caliche layers
+
+12\. (Section 2.1) Kartchner Caverns near Benson formed mainly because…
+
+A\. Volcanic eruptions melted the rock
+
+B\. Earthquakes split the mountains apart
+
+C\. Miners dug tunnels in search of copper
+
+D\. Rainwater containing carbonic acid slowly dissolved limestone
+
+E\. Wind carried away loose sand
+
+13\. (Section 2.1) Before the monsoon, Sierra Vista’s daily high and low temperatures often differ by 25 to 30 °F. The best explanation is that…
+
+A\. Dry air and soil hold little water, so they heat up and cool down quickly
+
+B\. The town is at a high latitude
+
+C\. Water has a low capacity to absorb heat
+
+D\. The Sun is closer to Earth in June
+
+E\. Desert plants release heat at night
+
+14\. (Section 2.1) Cottonwoods along the San Pedro River die back when groundwater pumping lowers the water table because…
+
+A\. Cottonwoods cannot carry out photosynthesis in dry air
+
+B\. Lower water tables make the soil too acidic
+
+C\. Cohesion stops working in desert heat
+
+D\. Cottonwoods are CAM plants that need standing water
+
+E\. Their roots can no longer reach water to supply the column of water held together by cohesion
+
+15\. (Section 2.1) Samples returned from the asteroid Bennu by the University of Arizona–led OSIRIS-REx mission contained…
+
+A\. Living bacteria
+
+B\. Fossils of early plants
+
+C\. Amino acids, all five DNA and RNA bases, and salts left by ancient salty water
+
+D\. Pure liquid water
+
+E\. Chlorophyll
+
+16\. (Section 2.2) A tightly sealed jar of water warming in the sun can absorb heat but cannot gain or lose matter. It is an example of a(n)…
+
+A\. Open system
+
+B\. Closed system
+
+C\. Isolated system
+
+D\. Biological system
+
+E\. System with zero entropy
+
+17\. (Section 2.2) When Lake Powell drops, Glen Canyon Dam generates less electricity from the same volume of water mainly because…
+
+A\. The water has less potential energy when it is stored at a lower height
+
+B\. The water becomes warmer
+
+C\. Kinetic energy is destroyed in the turbines
+
+D\. The first law of thermodynamics no longer applies
+
+E\. The water contains more dissolved salts
+
+18\. (Section 2.2) Even under ideal conditions, photosynthesis stores at most about 5% of the energy in sunlight, and solar panels convert about 20%. Neither comes close to 100% because…
+
+A\. Sunlight contains no usable energy
+
+B\. Energy is created during the conversion
+
+C\. Plants and panels both break the first law of thermodynamics
+
+D\. Energy can be converted only once
+
+E\. Every energy transformation loses some energy as unusable heat, as the second law of thermodynamics describes
+
+19\. (Section 2.2) LED bulbs use far less electricity than incandescent bulbs for the same amount of light because…
+
+A\. LEDs create energy
+
+B\. LEDs do not obey the laws of thermodynamics
+
+C\. Incandescent bulbs turn most of their energy into light
+
+D\. LEDs convert a larger share of electrical energy into light and lose less as heat
+
+E\. LEDs absorb energy from the room
+
+20\. (Section 2.3) Which sequence correctly orders levels of organization along the San Pedro River, from smallest to largest?
+
+A\. Population → organism → community → ecosystem → cell
+
+B\. Cell → organism → tissue → population → ecosystem
+
+C\. Cell → tissue → organ → organism → population → community → ecosystem
+
+D\. Organism → cell → community → population → ecosystem
+
+E\. Ecosystem → community → population → organism → cell
+
+21\. (Section 2.3) The dark biological soil crusts that hold desert soils together in Cochise County are built mainly by…
+
+A\. Cyanobacteria, which are photosynthetic prokaryotes
+
+B\. Earthworms
+
+C\. Fungi that cannot photosynthesize
+
+D\. Viruses
+
+E\. Plant roots alone
+
+22\. (Section 2.3) Which observation supports the idea that mitochondria descended from bacteria that were engulfed by another cell?
+
+A\. Mitochondria are found only in plant cells
+
+B\. Mitochondria make glucose from sunlight
+
+C\. Mitochondria lack membranes
+
+D\. Mitochondria are larger than most eukaryotic cells
+
+E\. Mitochondria have their own circular DNA and bacteria-like ribosomes
+
+23\. (Section 2.3) In prokaryotes, conjugation is best described as…
+
+A\. A type of reproduction that produces two daughter cells
+
+B\. The transfer of genetic material from one cell to another
+
+C\. The process of photosynthesis
+
+D\. The formation of a nucleus
+
+E\. A way of attaching to surfaces using a capsule
+
+24\. (Section 2.4) Grama grasses turn Cochise County’s valleys green within days of the first monsoon storms. These grasses use which photosynthetic pathway, which concentrates carbon dioxide inside the leaf?
+
+A\. CAM
+
+B\. C3
+
+C\. Chemosynthesis
+
+D\. C4
+
+E\. Anoxygenic photosynthesis
+
+25\. (Section 2.4) CAM plants such as agaves and prickly pear save water by…
+
+A\. Growing only in winter
+
+B\. Having no stomata at all
+
+C\. Opening their stomata at night and storing carbon dioxide for use during the day
+
+D\. Absorbing water through their spines
+
+E\. Releasing oxygen only at night
+
+*See Appendix for answers*
+
+::: {.callout-tip collapse="true"}
+## Answers to review questions 11–25
+
+11\. B   12. D   13. A   14. E   15. C   16. B   17. A   18. E   19. D   20. C   21. A   22. E   23. B   24. D   25. C
+
+Answers to questions 1–10 are in Fisher’s Appendix: 1. B, 2. B, 3. C, 4. B, 5. C, 6. D, 7. A, 8. D, 9. A, 10. B.
+
+:::
+
+::: {.callout-tip}
+## Apply it locally
+
+- **Test the pH.** Use pH paper or a test kit to measure rainwater, tap water, and a slurry of local soil mixed with distilled water. Which is most alkaline? Relate your results to caliche and to Kartchner Caverns.
+
+- **Track the monsoon temperature swing.** Record the daily high and low temperature for one week in June and one week in August. Calculate the average daily range for each week and explain the difference using water’s properties.
+
+- **Read the river.** Visit the San Pedro River (for example, at San Pedro House east of Sierra Vista) and describe one example of each level of biological organization you can observe.
+
+- **Spot the pathway.** Find one C3 plant, one C4 grass, and one CAM plant near your home or campus. Describe how each one’s shape or behavior helps it save water.
+
+:::
+
+#### Additional Materials:
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. A video that provides some perspective about time, history, life, the universe, and everything.*
+
+:::
+
+### Attributions
+
+CK12. (2014). *Biology*. Retrieved from <https://www.ck12.org> (original page no longer online). Available under Creative Commons Attribution-NonCommercial 3.0 Unported License. (CC BY-NC 3.0). Modified from Original.
+
+CK12. (2014). *Photosynthesis*. Retrieved from <https://www.ck12.org> (original page no longer online). Available under Creative Commons Attribution-NonCommercial 3.0 Unported License. (CC BY-NC 3.0). Modified from Original.
+
+OpenStax College. (2013). *Concepts of biology*. Retrieved from <https://openstax.org/details/books/concepts-biology>. Available under Creative Commons Attribution 4.0 International License (CC BY 4.0). Modified from Original.
+
+Page attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original with help from Alexandra Geddes. "Review Questions" is licensed under CC BY 4.0 by Matthew R. Fisher.

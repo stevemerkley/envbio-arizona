@@ -1,0 +1,31 @@
+# Preface {.unnumbered}
+
+## About the Arizona Edition
+
+*Environmental Biology: Arizona Edition* is a localized, annually updated version of Matthew R. Fisher's open textbook *Environmental Biology* (Open Oregon Educational Resources). It is edited by Steve Merkley for Bio 105 at Cochise College.
+
+Fisher's text is kept wherever it is still accurate. This edition corrects errors, updates facts and figures, and adds examples from southeastern Arizona and Cochise County, so that the ideas in each chapter connect to places students can visit and things they can see for themselves.
+
+Data and sources are current as of November 25, 2026.
+
+## How to read the boxes
+
+::: {.callout-note}
+## Update
+
+Blue boxes update facts and figures from Fisher's original text.
+:::
+
+::: {.callout-tip}
+## Arizona connection
+
+Green boxes add local examples from southeastern Arizona and Cochise County.
+:::
+
+Each chapter ends with Fisher's review questions (1–10) followed by new Arizona Edition review questions, an answer key, and "Apply it locally" activities. A full list of changes from Fisher's original, chapter by chapter, is in the appendix, [Changes from Fisher's original](changes.qmd).
+
+## License and attribution
+
+This edition is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). You may share and adapt it for noncommercial purposes, as long as you give credit and indicate any changes.
+
+It is adapted from *Environmental Biology* by Matthew R. Fisher, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([openoregon.pressbooks.pub/envirobiology](https://openoregon.pressbooks.pub/envirobiology/)). Fisher's book itself draws on *Essentials of Environmental Science* by Kamala Doršner, OpenStax *Biology* and *Concepts of Biology*, and other open sources, credited at the end of each section. Images keep the licenses given in their credit lines.

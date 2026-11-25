@@ -1,0 +1,1050 @@
+# Chapter 3: Ecosystems and the Biosphere
+
+## 3.1 Energy Flow through Ecosystems
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. A (a) tidal pool ecosystem in Matinicus Island, Maine, is a small ecosystem, while the (b) Amazon rainforest in Brazil is a large ecosystem. (credit a: modification of work by Jim Kuhn; credit b: modification of work by Ivan Mlinaric)*
+
+:::
+
+An **ecosystem** is a community of organisms and their abiotic (non-living) environment. Ecosystems can be small, such as the tide pools found near the rocky shores of many oceans, or large, such as those found in the tropical rainforest of the Amazon in Brazil (Figure 1).
+
+There are three broad categories of ecosystems based on their general environment: freshwater, marine, and terrestrial. Within these three categories are individual ecosystem types based on the environmental habitat and organisms present.
+
+**Freshwater ecosystems** are the least common, occurring on only 1.8 percent of Earth's surface. These systems comprise lakes, rivers, streams, and springs; they are quite diverse and support a variety of animals, plants, fungi, protists and prokaryotes.
+
+**Marine ecosystems** are the most common, comprising about 71 percent of Earth's surface and consisting of three basic types: shallow ocean, deep ocean water, and deep ocean bottom. Shallow ocean ecosystems include extremely biodiverse coral reef ecosystems. Small photosynthetic organisms suspended in ocean waters, collectively known as **phytoplankton,** perform roughly half of all photosynthesis on Earth. Deep ocean bottom ecosystems contain a wide variety of marine organisms. These ecosystems are so deep that light is unable to reach them.
+
+**Terrestrial ecosystems**, also known for their diversity, are grouped into large categories called biomes. A **biome** is a large-scale community of organisms, primarily defined on land by the dominant plant types that exist in geographic regions of the planet with similar climatic conditions. Examples of biomes include tropical rainforests, savannas, deserts, grasslands, temperate forests, and tundras. Grouping these ecosystems into just a few biome categories obscures the great diversity of the individual ecosystems within them. For example, the saguaro cacti (*Carnegiea gigantea*) and other plant life in the Sonoran Desert, in the United States, are relatively diverse compared with the desolate rocky desert of Boa Vista, an island off the coast of Western Africa (Figure 2).
+
+### Food Chains and Food Webs
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Desert ecosystems, like all ecosystems, can vary greatly. The desert in (a) Saguaro National Park, Arizona, has abundant plant life, while the rocky desert of (b) Boa Vista island, Cape Verde, Africa, is devoid of plant life. (credit a: modification of work by Jay Galvin; credit b: modification of work by Ingo Wölbern)*
+
+:::
+
+A **food chain** is a linear sequence of organisms through which nutrients and energy pass as one organism eats another. The levels in the food chain are producers, primary consumers, higher-level consumers, and finally decomposers. These levels are used to describe ecosystem structure and dynamics. There is a single path through a food chain. Each organism in a food chain occupies a specific trophic level (energy level), its position in the food chain or food web.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. These are the trophic levels of a food chain in Lake Ontario at the United States–Canada border. Energy and nutrients flow from photosynthetic green algae at the base to the top of the food chain: the Chinook salmon. (credit: modification of work by National Oceanic and Atmospheric Administration/NOAA)*
+
+:::
+
+In many ecosystems, the base, or foundation, of the food chain consists of photosynthetic organisms (plants or phytoplankton), which are called **producers**. The organisms that consume the producers are herbivores called **primary consumers**. **Secondary consumers** are usually carnivores that eat the primary consumers. **Tertiary consumers** are carnivores that eat other carnivores. Higher-level consumers feed on the next lower trophic levels, and so on, up to the organisms at the top of the food chain. In the Lake Ontario food chain, shown in Figure 3, the Chinook salmon is the apex consumer at the top of this food chain.
+
+One major factor that limits the number of steps in a food chain is energy. Energy is lost at each trophic level and between trophic levels as heat and in the transfer to decomposers (Figure 4 below). Thus, after a limited number of trophic energy transfers, the amount of energy remaining in the food chain may not be great enough to support viable populations at higher trophic levels.
+
+There is one problem when using food chains to describe most ecosystems. Even when all organisms are grouped into appropriate trophic levels, some of these organisms can feed at more than one trophic level. In addition, species feed on and are eaten by more than one species. In other words, the linear model of ecosystems, the food chain, is a hypothetical and overly simplistic representation of ecosystem structure. A holistic model—which includes all the interactions between different species and their complex interconnected relationships with each other and with the environment—is a more accurate and descriptive model for ecosystems. A **food web** is a concept that accounts for the multiple trophic (feeding) interactions between each species (Figure 5 below).
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. The relative energy in trophic levels in a Silver Springs, Florida, ecosystem is shown. Each trophic level has less energy available, and usually, but not always, supports a smaller mass of organisms at the next level.*
+
+:::
+
+Two general types of food webs are often shown interacting within a single ecosystem. A grazing food web has plants or other photosynthetic organisms at its base, followed by herbivores and various carnivores. A detrital food web consists of a base of organisms that feed on decaying organic matter (dead organisms), including **decomposers** (which break down dead and decaying organisms) and **detritivores** (which consume organic detritus). These organisms are usually bacteria, fungi, and invertebrate animals that recycle organic material back into the biotic part of the ecosystem as they themselves are consumed by other organisms.
+
+::: {.callout-tip}
+## Arizona connection: A grassland food web in Cochise County
+
+The semidesert grasslands of the Sulphur Springs and San Rafael valleys support a food web you can see on a drive across the county.
+
+- **Producers:** grama grasses, mesquite, yuccas, and summer wildflowers that green up with the monsoon.
+
+- **Primary consumers:** grasshoppers, harvester ants, banner-tailed kangaroo rats (see the Portal Project, Section 1.2), black-tailed jackrabbits, and pronghorn.
+
+- **Secondary consumers:** horned lizards that eat harvester ants, grasshopper mice, burrowing owls, and Swainson’s hawks, which feed heavily on grasshoppers before migrating to Argentina for the winter.
+
+- **Tertiary consumers:** coyotes, bobcats, and golden eagles, which eat both herbivores and smaller predators.
+
+- **Decomposers and detritivores:** dung beetles, termites, fungi, and soil bacteria, including the cyanobacteria in biological soil crusts (Section 2.3).
+
+Notice that a coyote eating a kangaroo rat is a secondary consumer, but a coyote eating a burrowing owl is a tertiary consumer. That is why a food web describes this grassland better than a single food chain.
+
+**Think about it.** If drought killed most of the grasshoppers one summer, which other species in this web would be affected, and how?
+
+*Sources: Arizona-Sonora Desert Museum, A Natural History of the Sonoran Desert; Audubon Arizona and the Appleton-Whittell Research Ranch; Arizona Game and Fish Department species accounts.*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 5. This food web shows the interactions between organisms across trophic levels. Arrows point from an organism that is consumed to the organism that consumes it. All the producers and consumers eventually become nourishment for the decomposers (fungi, mold, earthworms, and bacteria in the soil). (credit "fox": modification of work by Kevin Bacher, NPS; credit "owl": modification of work by John and Karen Hollingsworth, USFWS; credit "snake": modification of work by Steve Jurvetson; credit "robin": modification of work by Alan Vernon; credit "frog": modification of work by Alessandro Catenazzi; credit "spider": modification of work by "Sanba38"/Wikimedia Commons; credit "centipede": modification of work by "Bauerph"/Wikimedia Commons; credit "squirrel": modification of work by Dawn Huczek; credit "mouse": modification of work by NIGMS, NIH; credit "sparrow": modification of work by David Friel; credit "beetle": modification of work by Scott Bauer, USDA Agricultural Research Service; credit "mushrooms": modification of work by Chris Wee; credit "mold": modification of work by Dr. Lucille Georg, CDC; credit "earthworm": modification of work by Rob Hille; credit "bacteria": modification of work by Don Stalons, CDC)*
+
+:::
+
+### How Organisms Acquire Energy in a Food Web
+
+All living things require energy in one form or another. At the cellular level, energy is used in most metabolic pathways (usually in the form of ATP), especially those responsible for building large molecules from smaller compounds. Living organisms would not be able to assemble complex organic molecules (proteins, lipids, nucleic acids, and  carbohydrates) without a constant energy input.
+
+Food-web diagrams illustrate how energy flows directionally through ecosystems. They can also indicate how efficiently organisms acquire energy, use it, and how much remains for use by other organisms of the food web. Energy is acquired by living things in two ways: autotrophs harness light or chemical energy and heterotrophs acquire energy through the consumption and digestion of other living or previously living organisms.
+
+Photosynthetic and chemosynthetic organisms are autotrophs, which are organisms capable of synthesizing their own food (more specifically, capable of using inorganic carbon as a carbon source). Photosynthetic autotrophs (**photoautotrophs**) use sunlight as an energy source, and chemosynthetic autotrophs (**chemoautotrophs**) use inorganic molecules as an energy source. Autotrophs are critical for ecosystems because they occupy the trophic level containing producers. Without these organisms, energy would not be available to other living organisms, and life would not be possible.
+
+Photoautotrophs, such as plants, algae, and photosynthetic bacteria, are the energy source for a majority of the world's ecosystems. Photoautotrophs harness the Sun's solar energy by converting it to chemical energy. The rate at which photosynthetic producers incorporate energy from the Sun is called **gross primary productivity**. However, not all of the energy incorporated by producers is available to the other organisms in the food web because producers must also grow and reproduce, which consumes energy. **Net primary productivity** is the energy that remains in the producers after accounting for these organisms' metabolism and heat loss. The net productivity is then available to the primary consumers at the next trophic level.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 6. Swimming shrimp, a few squat lobsters, and hundreds of vent mussels are seen at a hydrothermal vent at the bottom of the ocean. As no sunlight penetrates to this depth, the ecosystem is supported by chemoautotrophic bacteria and organic material that sinks from the ocean's surface. This picture was taken in 2006 at the submerged NW Eifuku volcano off the coast of Japan by the National Oceanic and Atmospheric Administration (NOAA). The summit of this highly active volcano lies 1535 m below the surface.*
+
+:::
+
+Chemoautotrophs are primarily bacteria and archaea that are found in rare ecosystems where sunlight is not available, such as those associated with dark caves or hydrothermal vents at the bottom of the ocean (Figure 6). Many chemoautotrophs in hydrothermal vents use hydrogen sulfide (H~2~S), which is released from the vents, as a source of chemical energy. This allows them to synthesize complex organic molecules, such as glucose, for their own energy and, in turn, supplies energy to the rest of the ecosystem.
+
+One of the most important consequences of ecosystem dynamics in terms of human impact is biomagnification. **Biomagnification** is the increasing concentration of persistent, toxic substances in organisms at each successive trophic level. These are substances that are lipid soluble and are stored in the fat reserves of each organism. Many substances have been shown to biomagnify, including classical studies with the pesticide dichlorodiphenyltrichloroethane (DDT), which were described in the 1960s bestseller *Silent Spring* by Rachel Carson. DDT was a commonly used pesticide before its dangers to apex consumers, such as the bald eagle, became known. DDT and other toxins are taken in by producers and passed on to successive levels of consumers at increasingly higher rates.  As bald eagles feed on contaminated  fish, their DDT levels rise. It was discovered that DDT caused the eggshells of birds to become fragile, which contributed to the bald eagle being listed as an endangered species under U.S. law. The use of DDT was banned in the United States in 1972.
+
+::: {.callout-note}
+## Update: The bald eagle’s comeback
+
+The DDT story has a hopeful ending. In 1963, only 417 nesting pairs of bald eagles were known in the lower 48 states. After DDT was banned and the eagle was protected under the Endangered Species Act, numbers rose so much that the bald eagle was removed from the endangered species list in 2007. Using surveys from 2018 and 2019, the U.S. Fish and Wildlife Service estimated about 316,700 bald eagles in the lower 48 states, including about 71,400 breeding pairs. The species is still protected by the Bald and Golden Eagle Protection Act and the Migratory Bird Treaty Act.
+
+*Source: U.S. Fish and Wildlife Service (2021), Bald Eagle Population Size: 2020 Update; U.S. Fish and Wildlife Service, bald eagle recovery history.*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 7. This chart shows the PCB concentrations found at the various trophic levels in the Saginaw Bay ecosystem of Lake Huron. Notice that the fish in the higher trophic levels accumulate more PCBs than those in lower trophic levels. (credit: Patricia Van Hoof, NOAA)*
+
+:::
+
+Another substance that biomagnifies is polychlorinated biphenyl (PCB), which was used as coolant liquids in the United States until its use was banned in 1979. PCB was best studied in aquatic ecosystems where predatory fish species accumulated very high concentrations of the toxin that otherwise exists at low concentrations in the environment. As illustrated in a study performed by the NOAA in the Saginaw Bay of Lake Huron of the North American Great Lakes (Figure 7 below), PCB concentrations increased from the producers of the ecosystem (phytoplankton) through the different trophic levels of fish species. The apex consumer, the walleye, has more than four times the amount of PCBs compared to phytoplankton. Also, research found that birds that eat these fish may have PCB levels that are at least ten times higher than those found in the lake fish.
+
+Other concerns have been raised by the biomagnification of heavy metals, such as mercury and cadmium, in certain types of seafood. The United States Environmental Protection Agency recommends that pregnant women and young children should avoid the seven kinds of fish with the highest mercury levels: king mackerel, marlin, orange roughy, shark, swordfish, tilefish from the Gulf of Mexico, and bigeye tuna. These individuals are advised to eat fish low in mercury: salmon, shrimp, pollock, and catfish. Biomagnification is a good example of how ecosystem dynamics can affect our everyday lives, even influencing the food we eat.
+
+::: {.callout-tip}
+## Arizona connection: Mercury in a mountain lake
+
+Biomagnification is not just a Great Lakes problem. Parker Canyon Lake, a popular fishing lake in the Huachuca Mountains of Cochise County, is one of several southern Arizona lakes, along with Peña Blanca and Arivaca lakes, where the Arizona Department of Environmental Quality (ADEQ) and Arizona Game and Fish Department have issued fish consumption advisories because of mercury.
+
+Mercury reaches lakes mostly from the air, from coal burning and natural sources such as volcanoes, and in some places from old mines. Bacteria in low-oxygen lake sediments convert it to methylmercury, the form that is absorbed by living things and biomagnifies. Long-lived predators such as largemouth bass and catfish build up the most. In contrast, stocked trout are on the state’s “Green Light” list of fish that can be eaten without limits, partly because they are caught young, before mercury accumulates. ADEQ now also tests fish for PFAS “forever chemicals” (see Section 7.4).
+
+**Think about it.** Use trophic levels and the age of a fish to explain why a large bass from Parker Canyon Lake carries more mercury than a recently stocked trout.
+
+*Sources: Arizona Department of Environmental Quality, Fish Consumption Advisories and Green Light Fisheries program; Arizona Game and Fish Department, Fish Consumption Advisories for Arizona Waters; KGUN 9 (2022).*
+
+:::
+
+#### Suggested Supplementary Reading
+
+Canales, M. et al. 2018. 6 Things that Make Life on Earth Possible \[Infographic\]. *National Geographic*. March.
+
+#### Attribution
+
+Energy Flow through Ecosystems by OpenStax is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 3.2 Biogeochemical Cycles
+
+Energy flows directionally through ecosystems, entering as sunlight (or inorganic molecules for chemoautotrophs) and leaving as heat during energy transformation between trophic levels. Rather than flowing through an ecosystem, the matter that makes up organisms is conserved and recycled. The six most common elements associated with organic molecules—carbon, nitrogen, hydrogen, oxygen, phosphorus, and sulfur—take a variety of chemical forms and may exist for long periods in the atmosphere, on land, in water, or beneath Earth’s surface. Geologic processes, such as weathering, erosion, water drainage, and the subduction of tectonic plates, all play a role in the cycling of elements on Earth. Because geology and chemistry have major roles in the study of these processes, the recycling of inorganic matter between living organisms and their nonliving environment are called **biogeochemical cycles**.
+
+The six aforementioned elements are used by organisms in a variety of ways. Hydrogen and oxygen are found in water and organic molecules, both of which are essential to life. Carbon is found in all organic molecules, whereas nitrogen is an important component of nucleic acids and proteins. Phosphorus is used to make nucleic acids and the phospholipids that comprise biological membranes. Lastly, sulfur is critical to the three-dimensional shape of proteins.
+
+The cycling of these elements is interconnected. For example, the movement of water is critical for the leaching of sulfur and phosphorus into rivers, lakes, and oceans. Minerals cycle through the biosphere between the biotic and abiotic components and from one organism to another.
+
+### The Water Cycle
+
+The **hydrosphere** is the area of Earth where water movement and storage occurs: as liquid water on the surface (rivers, lakes, oceans) and beneath the surface (groundwater) or ice, (polar ice caps and glaciers), and as water vapor in the atmosphere.The human body is about 60 percent water and human cells are more than 70 percent water. Of the stores of water on Earth, 97.5 percent is salt water (see Figure 1 below). Of the remaining water, more than 99 percent is groundwater or ice. Thus, less than one percent of freshwater is present in lakes and rivers. Many organisms are dependent on this small percentage, a lack of which can have negative effects on ecosystems. Humans, of course, have developed technologies to increase water availability, such as digging wells to harvest groundwater, storing rainwater, and using desalination to obtain drinkable water from the ocean. Although this pursuit of drinkable water has been ongoing throughout human history, the supply of fresh water continues to be a major issue in modern times.
+
+The various processes that occur during the cycling of water are illustrated in Figure 2 below. The processes include the following:
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Only 2.5 percent of water on Earth is fresh water, and less than 1 percent of fresh water is easily accessible to living things.*
+
+:::
+
+- evaporation and sublimation
+
+- condensation and precipitation
+
+- subsurface water flow
+
+- surface runoff and snowmelt
+
+- streamflow
+
+The **water cycle** is driven by the Sun’s energy as it warms the oceans and other surface waters. This leads to **evaporation** (liquid water to water vapor) of liquid surface water and **sublimation** (ice to water vapor) of frozen water, thus moving large amounts of water into the atmosphere as water vapor. Over time, this water vapor condenses into clouds as liquid or frozen droplets and eventually leads to **precipitation** (rain, snow, hail), which returns water to Earth’s surface. Rain reaching Earth’s surface may evaporate again, flow over the surface, or percolate into the ground. Most easily observed is **surface runoff**: the flow of freshwater over land either from rain or melting ice. Runoff can make its way through streams and lakes to the oceans.
+
+In most natural terrestrial environments rain encounters vegetation before it reaches the soil surface. A significant percentage of water evaporates immediately from the surfaces of plants. What is left reaches the soil and begins to move down. Surface runoff will occur only if the soil becomes saturated with water in a heavy rainfall. Water in the soil can be taken up by plant roots. The plant will use some of this water for its own metabolism and some of that will find its way into animals that eat the plants, but much of it will be lost back to the atmosphere through a process known as **transpiration:** water enters the vascular system of plants through the roots and evaporates, or transpires, through the stomata (microscopic openings) of the leaves. Ecologists combine transpiration and evaporation into a single term that describes water returned to the atmosphere: **evapotranspiration**. Water in the soil that is not taken up by a plant and that does not evaporate is able to percolate into the subsoil and bedrock where it forms groundwater.
+
+**Groundwater** is a significant, subsurface reservoir of fresh water. It exists in the pores between particles in dirt, sand, and gravel or in the fissures in rocks. Groundwater can flow slowly through these pores and fissures and eventually finds its way to a stream or lake where it becomes part of the surface water again. Many streams flow not because they are replenished from rainwater directly but because they receive a constant inflow from the groundwater below. Some groundwater is found very deep in the bedrock and can persist there for millennia. Most groundwater reservoirs, or **aquifers**, are the source of drinking or irrigation water drawn up through wells. In many cases these aquifers are being depleted faster than they are being replenished by water percolating down from above.
+
+Rain and surface runoff are major ways in which minerals, including phosphorus and sulfur, are cycled from land to water. The environmental effects of runoff will be discussed later as these cycles are described.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Water from the land and oceans enters the atmosphere by evaporation or sublimation, where it condenses into clouds and falls as rain or snow. Precipitated water may enter freshwater bodies or infiltrate the soil. The cycle is complete when surface or groundwater reenters the ocean. (credit: modification of work by John M. Evans and Howard Perlman, USGS)*
+
+:::
+
+### The Carbon Cycle
+
+Carbon is the second most abundant element in organisms, by mass. Carbon is present in all organic molecules (and some molecules that are not organic such as CO~2~), and its role in the structure of biomolecules is of primary importance. Carbon compounds contain energy, and many of these compounds from dead plants and algae have fossilized over millions of years and are known as **fossil fuels**. Since the 1800s, the use of fossil fuels has accelerated. Since the beginning of the Industrial Revolution the demand for Earth’s limited fossil fuel supplies has risen, causing the amount of carbon dioxide in our atmosphere to drastically increase.  This increase in carbon dioxide is associated with climate change and is a major environmental concern worldwide.
+
+The **carbon cycle** is most easily studied as two interconnected subcycles: one dealing with rapid carbon exchange among living organisms and the other dealing with the long-term cycling of carbon through geologic processes. The entire carbon cycle is shown in Figure 3 below.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Carbon dioxide gas exists in the atmosphere and is dissolved in water. Photosynthesis converts carbon dioxide gas to organic carbon, and respiration cycles the organic carbon back into carbon dioxide gas. Long-term storage of organic carbon occurs when matter from living organisms is buried deep underground and becomes fossilized. Volcanic activity and, more recently, human emissions bring this stored carbon back into the carbon cycle. (credit: modification of work by John M. Evans and Howard Perlman, USGS)*
+
+:::
+
+#### The Biological Carbon Cycle
+
+Organisms are connected in many ways, even among different ecosystems. A good example of this connection is the exchange of carbon between heterotrophs and autotrophs by way of atmospheric carbon dioxide. Carbon dioxide (CO~2~) is the basic building block that autotrophs use to build high-energy compounds such as glucose. The energy harnessed from the Sun is used by these organisms to form the covalent bonds that link carbon atoms together. These chemical bonds store this energy for later use in the process of respiration. Most terrestrial autotrophs obtain their carbon dioxide directly from the atmosphere, while marine autotrophs acquire it in the dissolved form (bicarbonate, HCO~3~^–^).
+
+Carbon is passed from producers to higher trophic levels through consumption. For example, when a cow (primary consumer) eats grass (producer), it obtains some of the organic molecules originally made by the plant's photosynthesis.  Those organic compounds can then be passed to higher trophic levels, such as humans, when we eat the cow.  At each level, however, organisms are performing **respiration**, a process in which organic molecules are broken  down to release energy. As these organic molecules are broken down, carbon is removed from food molecules to form CO~2~, a gas that enters the atmosphere. Thus, CO~2~ is a byproduct of respiration.  Recall that CO~2~ is consumed by producers during photosynthesis to make organic molecules. As these molecules are broken down during respiration, the carbon once again enters the atmosphere as CO~2~.  Carbon exchange like this potentially connects all organisms on Earth. Think about this: the carbon in your DNA was once part of plant; millions of years ago perhaps it was part of dinosaur.
+
+#### The Biogeochemical Carbon Cycle
+
+The movement of carbon through land, water, and air is complex, and, in many cases, it occurs much more slowly than the movement between organisms. Carbon is stored for long periods in what are known as carbon reservoirs, which include the atmosphere, bodies of liquid water (mostly oceans), ocean sediment, soil, rocks (including fossil fuels), and Earth’s interior.
+
+As stated, the atmosphere is a major reservoir of carbon in the form of carbon dioxide that is essential to the process of photosynthesis. The level of carbon dioxide in the atmosphere is greatly influenced by the reservoir of carbon in the oceans. The exchange of carbon between the atmosphere and water reservoirs influences how much carbon is found in each. Carbon dioxide (CO~2~) from the atmosphere dissolves in water and reacts with water molecules to form ionic compounds. Some of these ions combine with calcium ions in the seawater to form calcium carbonate (CaCO~3~), a major component of the shells of marine organisms. These organisms eventually die and their shells form sediments on the ocean floor. Over geologic time, the calcium carbonate forms limestone, which comprises the largest carbon reservoir on Earth.
+
+On land, carbon is stored in soil as organic carbon as a result of the decomposition of organisms or from weathering of terrestrial rock and minerals (the world's soils hold significantly more carbon than the atmosphere, for comparison). Deeper underground are fossil fuels, the anaerobically decomposed remains of plants  and algae that lived millions of years ago. Fossil fuels are considered a non-renewable resource because their use far exceeds their rate of formation. A **non-renewable resource** is either regenerated very slowly or not at all. Another way for carbon to enter the atmosphere is from land (including land beneath the surface of the ocean) by the eruption of volcanoes and other geothermal systems. Carbon sediments from the ocean floor are taken deep within Earth by the process of **subduction**: the movement of one tectonic plate beneath another. Carbon is released as carbon dioxide when a volcano erupts or from volcanic hydrothermal vents.
+
+::: {.callout-tip}
+## Arizona connection: Carbon stored in desert soils
+
+Dig a hole in many Cochise County valleys and you will hit **caliche**, a hard, whitish layer of calcium carbonate (CaCO₃), the same mineral as limestone (see the Kartchner Caverns box in Section 2.1). Caliche forms slowly: carbon dioxide from plant roots and soil microbes dissolves in soil water as carbonic acid, combines with calcium, and precipitates as carbonate when the soil dries. A thick caliche layer can take tens of thousands of years to build.
+
+This is part of the slow, geologic carbon cycle. Worldwide, soils hold roughly 700 to 950 billion metric tons of carbon as carbonate minerals, mostly in dry regions, about as much carbon as the entire atmosphere. Caliche also matters to people: it blocks roots and drainage, and builders and gardeners often have to break through it.
+
+**Think about it.** Is the carbon in caliche part of the biological carbon cycle, the geologic carbon cycle, or both?
+
+*Sources: Monger, H. C., et al. (2015), Sequestration of inorganic carbon in soil and groundwater, Geology 43:375–378; Lal, R. (2004), Soil carbon sequestration impacts on global climate change and food security, Science 304:1623–1627; USDA Natural Resources Conservation Service, soil surveys of Cochise County.*
+
+:::
+
+### The Nitrogen Cycle
+
+Getting nitrogen into living organisms is difficult. Plants and phytoplankton are not equipped to incorporate nitrogen from the atmosphere (where it exists as tightly bonded, triple covalent N~2~) even though this molecule comprises approximately 78 percent of the atmosphere. Nitrogen enters the living world through free-living and symbiotic bacteria, which incorporate nitrogen into their organic molecules through specialized biochemical processes. Certain species of bacteria are able to perform **nitrogen fixation**, the process of converting nitrogen gas into ammonia (NH~3~), which spontaneously becomes ammonium (NH~4~^+^). Ammonium is converted by bacteria into nitrites (NO~2~^−^) and then nitrates (NO~3~^−^). At this point, the nitrogen-containing molecules are used by plants and other producers to make organic molecules such as DNA and proteins. This nitrogen is now available to consumers.
+
+::: {.callout-tip}
+## Arizona connection: Mesquite, a nitrogen-fixing tree on the move
+
+Velvet mesquite, the most common tree in Cochise County’s valleys, is a legume, like beans and alfalfa. Its roots form partnerships with nitrogen-fixing bacteria, so mesquite can grow in poor desert soils and enrich the ground beneath it. Soil under a mesquite canopy is often noticeably richer in nitrogen and organic matter than the open ground between trees, creating “islands of fertility” where other plants and animals gather.
+
+That advantage has helped mesquite spread. Since the late 1800s, mesquite and other shrubs have taken over large areas of former grassland across southern Arizona. Heavy grazing removed the grass that once carried fires (the change Aldo Leopold described in 1924; see Section 1.4), cattle spread mesquite seeds in their dung, and the shrubs’ deep roots let them outcompete grasses in drought.
+
+**Think about it.** How might a mesquite takeover change the nitrogen, water, and carbon cycles of a grassland?
+
+*Sources: McClaran, M. P. (2003), A century of vegetation change on the Santa Rita Experimental Range, USDA Forest Service Proceedings RMRS-P-30; Archer, S. R., et al. (2017), Woody plant encroachment: causes and consequences, in Rangeland Systems (Springer); Leopold, A. (1924), Journal of Forestry 22(6):1–10.*
+
+:::
+
+Organic nitrogen is especially important to the study of ecosystem dynamics because many ecosystem processes, such as primary production, are limited by the available supply of nitrogen. As shown in Figure 4 below, the nitrogen that enters living systems is eventually converted from organic nitrogen back into nitrogen gas by bacteria (Figure 4). The process of **denitrification** is when bacteria convert the nitrates into nitrogen gas, thus allowing it to re-enter the atmosphere.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. Nitrogen enters the living world from the atmosphere via nitrogen-fixing bacteria. This nitrogen and nitrogenous waste from animals is then processed back into gaseous nitrogen by soil bacteria, which also supply terrestrial food webs with the organic nitrogen they need. (credit: "Nitrogen cycle" by Johann Dréo &amp; Raeky is licensed under CC BY-SA 3.0)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (a resized Wikimedia Commons copy) no longer loads. The original file, “Nitrogen Cycle” (CC BY-SA 3.0), is still available on Wikimedia Commons. -->
+
+Human activity can alter the nitrogen cycle by two primary means: the combustion of fossil fuels, which releases different nitrogen oxides, and by the use of artificial fertilizers (which contain nitrogen and phosphorus compounds) in agriculture, which are then washed into lakes, streams, and rivers by surface runoff. Atmospheric nitrogen (other than N~2~) is associated with several effects on Earth’s ecosystems including the production of acid rain (as nitric acid, HNO~3~) and greenhouse gas effects (as nitrous oxide, N~2~O), potentially causing climate change. A major effect from fertilizer runoff is saltwater and freshwater **eutrophication**, a process whereby nutrient runoff causes the overgrowth of algae, the depletion of oxygen, and death of aquatic fauna.
+
+::: {.callout-note}
+## Update: People now fix as much nitrogen as nature does
+
+Fisher mentions artificial fertilizers. Most of that fertilizer comes from the **Haber–Bosch process**, developed in Germany around 1910, which uses high heat and pressure to combine nitrogen gas from the air with hydrogen to make ammonia. Today industrial nitrogen fixation, together with fixation by crops such as soybeans and alfalfa, adds roughly as much reactive nitrogen to the land each year as all natural processes combined. Fertilizer made this way is estimated to support about half of the world’s food production. The cost is the nitrogen runoff, air pollution, and nitrous oxide (a greenhouse gas) described here.
+
+*Sources: Erisman, J. W., et al. (2008), How a century of ammonia synthesis changed the world, Nature Geoscience 1:636–639; Fowler, D., et al. (2013), The global nitrogen cycle in the twenty-first century, Philosophical Transactions of the Royal Society B 368:20130164; Houlton, B. Z., et al. (2018), Science 360:58–62.*
+
+:::
+
+In marine ecosystems,  nitrogen compounds created by bacteria, or through decomposition, collects in ocean floor sediments.  It can  then be moved to land in geologic time by uplift of Earth’s crust and thereby incorporated into terrestrial rock. Although the movement of nitrogen from rock directly into living systems has been traditionally seen as insignificant compared with nitrogen fixed from the atmosphere, a 2018 study estimated that rock weathering may supply roughly a quarter of the nitrogen entering natural ecosystems, so this process is significant and should be included in any study of the global nitrogen cycle.
+
+### The Phosphorus Cycle
+
+Phosphorus is an essential nutrient for living processes. It is a major component of nucleic acids and phospholipids, and, as calcium phosphate, it makes up the supportive components of our bones. Phosphorus is often the limiting nutrient (necessary for growth) in aquatic, particularly freshwater, ecosystems.
+
+Phosphorus occurs in nature as the phosphate ion (PO~4~^3-^). In addition to phosphate runoff as a result of human activity, natural surface runoff occurs when it is leached from phosphate-containing rock by weathering, thus sending phosphates into rivers, lakes, and the ocean. This rock has its origins in the ocean. Phosphate-containing ocean sediments form primarily from the bodies of ocean organisms and from their excretions. However, volcanic ash, aerosols, and mineral dust may also be significant phosphate sources. This sediment then is moved to land over geologic time by the uplifting of Earth’s surface. (Figure 5)
+
+Phosphorus is also reciprocally exchanged between phosphate dissolved in the ocean and marine organisms. The movement of phosphate from the ocean to the land and through the soil is extremely slow, with the average phosphate ion having an oceanic residence time between 20,000 and 100,000 years.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 5. In nature, phosphorus exists as the phosphate ion (PO43-). Weathering of rocks and volcanic activity releases phosphate into the soil, water, and air, where it becomes available to terrestrial food webs. Phosphate enters the oceans in surface runoff, groundwater flow, and river flow. Phosphate dissolved in ocean water cycles into marine food webs. Some phosphate from the marine food webs falls to the ocean floor, where it forms sediment. (credit: modification of work by John M. Evans and Howard Perlman, USGS)*
+
+:::
+
+Excess phosphorus and nitrogen that enter these ecosystems from fertilizer runoff and from sewage cause excessive growth of algae. The subsequent death and decay of these organisms depletes dissolved oxygen, which leads to the death of aquatic organisms such as shellfish and fish. This process is responsible for dead zones in lakes and at the mouths of many major rivers and for massive fish kills, which often occur during the summer months (see Figure 6 below).
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 6. Dead zones occur when phosphorus and nitrogen from fertilizers cause excessive growth of microorganisms, which depletes oxygen and kills fauna. Worldwide, large dead zones are found in coastal areas of high population density. (credit: NASA Earth Observatory)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this NASA map no longer loads. NASA Earth Observatory images are generally public domain; replace with a current copy. -->
+
+A **dead zone** is an area in lakes and oceans near the mouths of rivers where large areas are periodically depleted of their normal flora and fauna. These zones are caused by eutrophication coupled with other factors including oil spills, dumping toxic chemicals, and other human activities. The number of dead zones has increased for several years, from about 400 documented in 2008 to more than 500 coastal sites by 2018. One of the worst dead zones is off the coast of the United States in the Gulf of Mexico: fertilizer runoff from the Mississippi River basin created a record dead zone of 8,776 square miles in 2017. Phosphate and nitrate runoff from fertilizers also negatively affect several lake and bay ecosystems including the Chesapeake Bay in the eastern United States.
+
+::: {.callout-note}
+## Update: The Gulf dead zone today
+
+The size of the Gulf of Mexico dead zone changes every year with rainfall and fertilizer runoff in the Mississippi River basin. It reached a record 8,776 square miles in 2017 and 4,402 square miles in 2025. In 2026, NOAA forecast about 7,027 square miles, but Tropical Storm Bertha mixed oxygen into the water just before the survey, and scientists measured only about 1,332 square miles, the second smallest in 40 years. A federal–state task force aims to shrink the five-year average below 1,900 square miles by 2035. One small year does not mean the problem is solved; the long-term trend is what matters.
+
+*Sources: NOAA National Centers for Coastal Ocean Science, Gulf hypoxia forecasts and measurements (2017–2026); NOAA news release (Aug. 2026); Breitburg, D., et al. (2018), Declining oxygen in the global ocean and coastal waters, Science 359:eaam7240.*
+
+:::
+
+### The Sulfur Cycle
+
+Sulfur is an essential element for the molecules of living things. As part of the amino acid cysteine, it is involved in the formation of proteins. As shown in Figure 7 below, sulfur cycles between the oceans, land, and atmosphere. Atmospheric sulfur is found in the form of sulfur dioxide (SO~2~), which enters the atmosphere in three ways: first, from the decomposition of organic molecules; second, from volcanic activity and geothermal vents; and, third, from the burning of fossil fuels by humans.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 7. Sulfur dioxide from the atmosphere becomes available to terrestrial and marine ecosystems when it is dissolved in precipitation as weak sulfuric acid or when it falls directly to Earth as fallout. Weathering of rocks also makes sulfates available to terrestrial ecosystems. Decomposition of living organisms returns sulfates to the ocean, soil, and atmosphere. (credit: modification of work by John M. Evans and Howard Perlman, USGS)*
+
+:::
+
+On land, sulfur is deposited in four major ways: precipitation, direct fallout from the atmosphere, rock weathering, and geothermal vents. Atmospheric sulfur is found in the form of sulfur dioxide (SO~2~), and as rain falls through the atmosphere, sulfur is dissolved in the form of weak sulfuric acid (H~2~SO~4~). Sulfur can also fall directly from the atmosphere in a process called fallout. Also, as sulfur-containing rocks weather, sulfur is released into the soil. These rocks originate from ocean sediments that are moved to land by the geologic uplifting of ocean sediments. Terrestrial ecosystems can then make use of these soil sulfates (SO~4~^2-^), which enter the food web by being taken up by plant roots. When these plants decompose and die, sulfur is released back into the atmosphere as hydrogen sulfide (H~2~S) gas.
+
+Sulfur enters the ocean in runoff from land, from atmospheric fallout, and from underwater geothermal vents. Some ecosystems rely on chemoautotrophs using sulfur as a biological energy source. This sulfur then supports marine ecosystems in the form of sulfates.
+
+Human activities have played a major role in altering the balance of the global sulfur cycle. The burning of large quantities of fossil fuels, especially from coal, releases large amounts of sulfur dioxide (SO₂) gas into the atmosphere. As rain falls through this gas, it creates the phenomenon known as acid rain, which damages the natural environment by lowering the pH of lakes, thus killing many of the resident plants and animals. **Acid rain** is corrosive rain caused by rainwater falling to the ground through sulfur dioxide gas, turning it into weak sulfuric acid, which causes damage to aquatic ecosystems. Acid rain also affects the man-made environment through the chemical degradation of buildings. For example, many marble monuments, such as the Lincoln Memorial in Washington, DC, have suffered significant damage from acid rain over the years. These examples show the wide-ranging effects of human activities on our environment and the challenges that remain for our future.
+
+::: {.callout-note}
+## Update: Acid rain, a success story
+
+Acid rain is one environmental problem that has been greatly reduced. Under the Clean Air Act Amendments of 1990, the U.S. Acid Rain Program set a cap on sulfur dioxide from power plants and let companies trade emission allowances. Power plants also installed scrubbers and switched to lower-sulfur coal and natural gas. U.S. power-plant sulfur dioxide emissions have fallen by more than 90% since 1990, and many lakes and forests in the eastern United States are slowly recovering.
+
+Southeastern Arizona had its own sulfur problem: the copper smelter at Douglas released hundreds of thousands of tons of sulfur dioxide a year until it closed in 1987 (see Section 1.5).
+
+*Sources: U.S. EPA, Acid Rain Program and Power Sector Programs progress reports; U.S. EPA, Clean Air Status and Trends Network (CASTNET).*
+
+:::
+
+#### Suggested Supplementary Reading
+
+Bruckner, M. 2018. The Gulf of Mexico Dead Zone. \[Website\] \<https://serc.carleton.edu/microbelife/topics/deadzone/index.html\>
+
+#### Attribution
+
+Biogeochemical Cycles by OpenStax is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 3.3 Terrestrial Biomes
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Each of the world’s eight major biomes is distinguished by characteristic temperatures and amount of precipitation. Polar ice caps and mountains are also shown.*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Biology 2e at openstax.org. -->
+
+There are eight major terrestrial biomes: tropical rainforests, savannas, subtropical deserts, chaparral, temperate grasslands, temperate forests, boreal forests, and Arctic tundra. **Biomes** are large-scale environments that are distinguished by characteristic temperature ranges and amounts of precipitation. These two variables affect the types of vegetation and animal life that can exist in those areas. Because each biome is defined by climate, the same biome can occur in geographically distinct areas with similar climates (Figures 1 and 2).
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Precipitation and temperature are the two most important climatic variables that determine the type of biome in a particular location. Credit: "Climate influence on terrestrial biome" by Navarras is in the Public Domain, CC0*
+
+:::
+
+**Tropical rainforests** are found in equatorial regions (Figure 1) and are the most biodiverse terrestrial biome. This biodiversity is under extraordinary threat primarily through logging and deforestation for agriculture. Tropical rainforests have also been described as nature’s pharmacy because of the potential for new drugs that is largely hidden in the chemicals produced by the huge diversity of plants, animals, and other organisms. The vegetation is characterized by plants with spreading roots and broad leaves that fall off throughout the year, unlike the trees of deciduous forests that lose their leaves in one season.
+
+The temperature and sunlight profiles of tropical rainforests are stable in comparison to other terrestrial biomes, with average temperatures ranging from 20^o^C to 34^o^C (68^o^F to 93^o^F). Month-to-month temperatures are relatively constant in tropical rainforests, in contrast to forests farther from the equator. This lack of temperature seasonality leads to year-round plant growth rather than just seasonal growth. In contrast to other ecosystems, a consistent daily amount of sunlight (11–12 hours per day year-round) provides more solar radiation and therefore more opportunity for primary productivity.
+
+The annual rainfall in tropical rainforests ranges from 125 to 660 cm (50–200 in) with considerable seasonal variation. Tropical rainforests have wet months in which there can be more than 30 cm (11–12 in) of precipitation, as well as dry months in which there are fewer than 10 cm (3.5 in) of rainfall. However, the driest month of a tropical rainforest can still exceed the *annual* rainfall of some other biomes, such as deserts.Tropical rainforests have high net primary productivity because the annual temperatures and precipitation values support rapid plant growth. However, the high amounts of rainfall leaches nutrients from the soils of these forests.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Species diversity is very high in tropical wet forests, such as these forests of Madre de Dios, Peru, near the Amazon River. (credit: Roosevelt Garcia)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Biology 2e at openstax.org. -->
+
+Tropical rainforests are characterized by vertical layering of vegetation and the formation of distinct habitats for animals within each layer. On the forest floor is a sparse layer of plants and decaying plant matter. Above that is an understory of short, shrubby foliage. A layer of trees rises above this understory and is topped by a closed upper canopy—the uppermost overhead layer of branches and leaves. Some additional trees emerge through this closed upper canopy. These layers provide diverse and complex habitats for the variety of plants, animals, and other organisms. Many species of animals use the variety of plants and the complex structure of the tropical wet forests for food and shelter. Some organisms live several meters above ground, rarely descending to the forest floor.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. A MinuteEarth video about how trees create rainfall, and vice versa.*
+
+:::
+
+**Savannas** are grasslands with scattered trees and are found in Africa, South America, and northern Australia (Figure 5). Savannas are hot, tropical areas with temperatures averaging from 24^o^C –29^o^C (75^o^F –84^o^F) and an annual rainfall of 51–127 cm (20–50 in). Savannas have an extensive dry season and consequent fires. As a result, there are relatively few trees scattered in the grasses and forbs (herbaceous flowering plants) that dominate the savanna. Because fire is an important source of disturbance in this biome, plants have evolved well-developed root systems that allow them to quickly re-sprout after a fire.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 5. Although savannas are dominated by grasses, small woodlands, such as this one in Mount Archer National Park in Queensland, Australia, may dot the landscape. (credit: "Ethel Aardvark"/Wikimedia Commons)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Biology 2e at openstax.org. -->
+
+**Subtropical deserts** exist between 15^o^ and 30^o^ north and south latitude and are centered on the Tropic of Cancer and the Tropic of Capricorn (Figure 6 below). Deserts are frequently located on the downwind or lee side of mountain ranges, which create a rain shadow after prevailing winds drop their water content on the mountains. This is typical of the North American deserts, such as the Mojave and Sonoran deserts. Deserts in other regions, such as the Sahara Desert in northern Africa or the Namib Desert in southwestern Africa are dry because of the high-pressure, dry air descending at those latitudes. Subtropical deserts are very dry; evaporation typically exceeds precipitation. Subtropical hot deserts can have daytime soil surface temperatures above 60^o^C (140^o^F) and nighttime temperatures approaching 0^o^C (32^o^F).  Subtropical deserts are characterized by low annual precipitation of fewer than 30 cm (12 in) with little monthly variation and lack of predictability in rainfall. Some years may receive tiny amounts of rainfall, while others receive more. In some cases, the annual rainfall can be as low as 2 cm (0.8 in) in subtropical deserts located in central Australia (“the Outback”) and northern Africa.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 6. A MinuteEarth video about the global climate patterns which lead to subtropical deserts.*
+
+:::
+
+The low species diversity of this biome is closely related to its low and unpredictable precipitation. Despite the relatively low diversity, desert species exhibit fascinating adaptations to the harshness of their environment. Very dry deserts lack perennial vegetation that lives from one year to the next; instead, many plants are annuals that grow quickly and reproduce when rainfall does occur, then they die. Perennial plants in deserts are characterized by adaptations that conserve water: deep roots, reduced foliage, and water-storing stems (Figure 7). Seed plants in the desert produce seeds that can lie dormant for extended periods between rains. Most animal life in subtropical deserts has adapted to a nocturnal life, spending the hot daytime hours beneath the ground. The Namib Desert is the oldest on the planet, and has probably been dry for more than 55 million years. It supports a number of endemic species (species found only there) because of this great age. For example, the unusual gymnosperm *Welwitschia mirabilis* is the only extant species of an entire order of plants. There are also five species of reptiles considered endemic to the Namib.
+
+In addition to subtropical deserts there are **cold deserts** that experience freezing temperatures during the winter and any precipitation is in the form of snowfall. The largest of these deserts are the Gobi Desert in northern China and southern Mongolia, the Taklimakan Desert in western China, the Turkestan Desert, and the Great Basin Desert of the United States.
+
+::: {.callout-tip}
+## Arizona connection: Which desert is Cochise County?
+
+Fisher mentions the Mojave and Sonoran deserts, but most of Cochise County lies at the northwestern edge of a third North American desert: the **Chihuahuan Desert**, the largest desert in North America, which stretches south through New Mexico and Texas deep into Mexico. The Sonoran Desert begins to the west, around Tucson.
+
+- **Chihuahuan Desert:** higher (mostly about 3,500 to 5,000 feet in Arizona), with frosty winters and most of its rain falling in the summer monsoon. Look for creosote bush, tarbush, whitethorn acacia, soaptree yucca, and ocotillo. Fisher’s Figure 7 shows an ocotillo in the Chihuahuan Desert of Texas.
+
+- **Sonoran Desert:** lower and warmer, with two rainy seasons (winter storms and the summer monsoon). Look for saguaros and foothill paloverde.
+
+Notice that Fisher’s general description of subtropical deserts (“little monthly variation” in rain) does not fit either of our deserts, where most rain arrives in July through September. And these deserts are not species-poor: the Sonoran and Chihuahuan deserts are among the most biologically diverse deserts on Earth, with especially rich collections of cacti, bees, and reptiles.
+
+Much of the county is actually **semidesert grassland**, a transition between desert scrub and woodland. Since the late 1800s, large areas of this grassland have turned into Chihuahuan desert scrub as mesquite, creosote bush, and other shrubs spread (see Section 3.2). Biome boundaries are not fixed lines; they shift with climate, fire, and land use.
+
+*Sources: Arizona-Sonora Desert Museum, A Natural History of the Sonoran Desert; World Wildlife Fund, Chihuahuan Desert ecoregion profile; Brown, D. E. (ed.) (1994), Biotic Communities: Southwestern United States and Northwestern Mexico (University of Utah Press).*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 7. Many desert plants have tiny leaves or no leaves at all to reduce water loss. The leaves of ocotillo, shown here in the Chihuahuan Desert in Big Bend National Park, Texas, appear only after rainfall and then are shed. (credit “bare ocotillo”: "Leaflet"/Wikimedia Commons)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Biology 2e at openstax.org. -->
+
+The **chaparral** is also called scrub forest and is found in California, along the Mediterranean Sea, and along the southern coast of Australia (Figure 8). The annual rainfall in this biome ranges from 65 cm to 75 cm (25.6–29.5 in) and the majority of the rain falls in the winter. Summers are very dry and many chaparral plants are dormant during the summertime. The chaparral vegetation is dominated by shrubs and is adapted to periodic fires, with some plants producing seeds that germinate only after a hot fire. The ashes left behind after a fire are rich in nutrients like nitrogen and fertilize the soil, promoting plant regrowth. Fire is a natural part of the maintenance of this biome.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 8. The chaparral is dominated by shrubs. (credit: Miguel Vieira)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Biology 2e at openstax.org. -->
+
+**Temperate grasslands** are found throughout central North America, where they are also known as prairies, and in Eurasia, where they are known as steppes (Figure 9). Temperate grasslands have pronounced annual fluctuations in temperature with hot summers and cold winters. The annual temperature variation produces specific growing seasons for plants. Plant growth is possible when temperatures are warm enough to sustain plant growth, which occurs in the spring, summer, and fall.
+
+Annual precipitation ranges from 25.4 cm to 88.9 cm (10–35 in). Temperate grasslands have few trees except for those found growing along rivers or streams. The dominant vegetation tends to consist of grasses. The treeless condition is maintained by low precipitation, frequent fires, and grazing. The vegetation is very dense and the soils are fertile because the subsurface of the soil is packed with the roots and rhizomes (underground stems) of these grasses. The roots and rhizomes act to anchor plants into the ground and replenish the organic material (humus) in the soil when they die and decay.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 9. The American bison (Bison bison), more commonly called the buffalo, is a grazing mammal that once populated American prairies in huge numbers. (credit: Jack Dykinga, USDA ARS)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Biology 2e at openstax.org. -->
+
+Fires, which are a natural disturbance in temperate grasslands, can be ignited by lightning strikes. It also appears that the lightning-caused fire regime in North American grasslands was enhanced by intentional burning by humans. When fire is suppressed in temperate grasslands, the vegetation eventually converts to scrub and dense forests. Often, the restoration or management of temperate grasslands requires the use of controlled burns to suppress the growth of trees and maintain the grasses.
+
+::: {.callout-tip}
+## Arizona connection: Fire and southeastern Arizona’s grasslands
+
+Fisher’s description of temperate grasslands applies to the semidesert grasslands of the San Rafael Valley, the Sonoita–Elgin area, and the Sulphur Springs Valley. Lightning-sparked fires once swept through these grasslands every few years, killing young shrubs while grasses resprouted from their roots. Today land managers use prescribed burns to keep grasslands open. At the Audubon Society’s Appleton-Whittell Research Ranch near Elgin, just west of the Cochise County line, about 8,000 acres that have not been grazed by livestock since 1968, scientists have studied for decades how fire, grazing, and drought shape these grasslands.
+
+*Sources: National Audubon Society, Appleton-Whittell Research Ranch; McPherson, G. R. (1995), The role of fire in the desert grasslands, in The Desert Grassland (University of Arizona Press).*
+
+:::
+
+**Temperate forests** are the most common biome in eastern North America, Western Europe, Eastern Asia, Chile, and New Zealand (Figure 10). This biome is found throughout mid-latitude regions. Temperatures range between –30^o^C and 30^o^C (–22^o^F to 86^o^F) and drop to below freezing on an annual basis. These temperatures mean that temperate forests have defined growing seasons during the spring, summer, and early fall. Precipitation is relatively constant throughout the year and ranges between 75 cm and 150 cm (29.5–59 in).
+
+Deciduous trees are the dominant plant in this biome with fewer evergreen conifers. Deciduous trees lose their leaves each fall and remain leafless in the winter. Thus, little photosynthesis occurs during the dormant winter period. Each spring, new leaves appear as temperature increases. Because of the dormant period, the net primary productivity of temperate forests is less than that of tropical rainforests. In addition, temperate forests show far less diversity of tree species than tropical rainforest biomes.
+
+The trees of the temperate forests leaf out and shade much of the ground. However, more sunlight reaches the ground in this biome than in tropical rainforests because trees in temperate forests do not grow as tall as the trees in tropical rainforests. The soils of the temperate forests are rich in inorganic and organic nutrients compared to tropical rainforests. This is because of the thick layer of leaf litter on forest floors and reduced leaching of nutrients by rainfall. As this leaf litter decays, nutrients are returned to the soil. The leaf litter also protects soil from erosion, insulates the ground, and provides habitats for invertebrates and their predators.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 10. Deciduous trees are the dominant plant in the temperate forest. (credit: Oliver Herold)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Biology 2e at openstax.org. -->
+
+The **boreal forest,** also known as **taiga** or **coniferous forest**, is found roughly between 50^o^and 60^o^ north latitude across most of Canada, Alaska, Russia, and northern Europe (Figure 11). Boreal forests are also found above a certain elevation (and below high elevations where trees cannot grow) in mountain ranges throughout the Northern Hemisphere. This biome has cold, dry winters and short, cool, wet summers. The annual precipitation is from 40 cm to 100 cm (15.7–39 in) and usually takes the form of snow; relatively little evaporation occurs because of the cool temperatures.
+
+The long and cold winters in the boreal forest have led to the predominance of cold-tolerant cone-bearing plants. These are evergreen coniferous trees like pines, spruce, and fir, which retain their needle-shaped leaves year-round. Evergreen trees can photosynthesize earlier in the spring than deciduous trees because less energy from the Sun is required to warm a needle-like leaf than a broad leaf. Evergreen trees grow faster than deciduous trees in the boreal forest. In addition, soils in boreal forest regions tend to be acidic with little available nitrogen. Leaves are a nitrogen-rich structure and deciduous trees must produce a new set of these nitrogen-rich structures each year. Therefore, coniferous trees that retain nitrogen-rich needles in a nitrogen limiting environment may have had a competitive advantage over the broad-leafed deciduous trees.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 11. The boreal forest (taiga) has low lying plants and conifer trees. (credit: L.B. Brubaker, NOAA)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Biology 2e at openstax.org. -->
+
+The net primary productivity of boreal forests is lower than that of temperate forests and tropical wet forests. The aboveground biomass of boreal forests is high because these slow-growing tree species are long-lived and accumulate standing biomass over time. Species diversity is less than that seen in temperate forests and tropical rainforests. Boreal forests lack the layered forest structure seen in tropical rainforests or, to a lesser degree, temperate forests. The structure of a boreal forest is often only a tree layer and a ground layer. When conifer needles are dropped, they decompose more slowly than broad leaves; therefore, fewer nutrients are returned to the soil to fuel plant growth.
+
+The Arctic **tundra** lies north of the subarctic boreal forests and is located throughout the Arctic regions of the Northern Hemisphere. Tundra also exists at elevations above the tree line on mountains. The average winter temperature is –34°C (–29.2°F) and the average summer temperature is 3°C–12°C (37°F –52°F). Plants in the Arctic tundra have a short growing season of approximately 50–60 days. However, during this time, there are almost 24 hours of daylight and plant growth is rapid. The annual precipitation of the Arctic tundra is low (15–25 cm or 6–10 in) with little annual variation in precipitation. And, as in the boreal forests, there is little evaporation because of the cold temperatures.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 12. Low-growing plants such lichen and grasses are common in tundra. Credit: Nunavut tundra by Flickr: My Nunavut is licensed under CC BY 2.0*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this photo (a resized Wikimedia Commons copy) no longer loads. The original file, “Nunavut tundra” (CC BY 2.0), is still available on Wikimedia Commons. -->
+
+Plants in the Arctic tundra are generally low to the ground and include low shrubs, grasses, lichens, and small flowering plants (Figure 12). There is little species diversity, low net primary productivity, and low above-ground biomass. The soils of the Arctic tundra may remain in a perennially frozen state referred to as permafrost. The permafrost makes it impossible for roots to penetrate far into the soil and slows the decay of organic matter, which inhibits the release of nutrients from organic matter. The melting of the permafrost in the brief summer provides water for a burst of productivity while temperatures and long days permit it. During the growing season, the ground of the Arctic tundra can be completely covered with plants or lichens.
+
+::: {.callout-tip}
+## Arizona connection: Biomes stacked on a mountain
+
+Fisher notes that boreal forest and tundra also occur at high elevations. In Cochise County you can drive through several biomes in an hour. Climbing the Chiricahua Mountains from the San Simon Valley (about 4,000 feet) toward Chiricahua Peak (nearly 9,800 feet), you pass through these zones, from lowest to highest:
+
+1. Chihuahuan desert scrub and semidesert grassland in the valley
+
+1. Oak and juniper woodland, with patches of interior chaparral (manzanita and shrub live oak) on some dry slopes
+
+1. Pine–oak forest with Apache and Chihuahua pines, species from Mexico’s Sierra Madre
+
+1. Ponderosa pine and then mixed conifer forest of Douglas-fir and white fir
+
+1. Small stands of spruce and fir near the highest peaks, much like the boreal forest of Canada. The nearby Pinaleño Mountains hold the southernmost pure spruce–fir forest in North America.
+
+Temperature drops roughly 3 to 5 °F for every 1,000 feet you climb, and precipitation increases, so climbing a mountain is a little like traveling hundreds of miles north. Biologist C. Hart Merriam first described this pattern of “life zones” in 1889 while surveying the San Francisco Peaks near Flagstaff, one of the founding studies of ecology. As the climate warms, these zones are moving upslope (see Section 1.2), and species at the top have nowhere left to go.
+
+*Sources: Merriam, C. H., & Stejneger, L. (1890), Results of a biological survey of the San Francisco Mountain region and desert of the Little Colorado, Arizona, North American Fauna 3; Center for Biological Diversity, Sky Islands Conservation; USDA Forest Service, Coronado National Forest vegetation descriptions.*
+
+:::
+
+::: {.callout-note}
+## Update: Northern biomes in a warming world
+
+The Arctic has warmed nearly four times faster than the planet as a whole since 1979. Permafrost soils store roughly 1,400 to 1,600 billion metric tons of carbon, about twice as much as the atmosphere, and as permafrost thaws, microbes release some of it as carbon dioxide and methane, which can speed further warming. Shrubs are spreading across tundra, and boreal forests are burning more often: Canada’s 2023 wildfire season, by far its worst on record, burned more than 15 million hectares (about 37 million acres).
+
+*Sources: Rantanen, M., et al. (2022), The Arctic has warmed nearly four times faster than the globe since 1979, Communications Earth & Environment 3:168; Schuur, E. A. G., et al. (2015), Climate change and the permafrost carbon feedback, Nature 520:171–179; Natural Resources Canada, 2023 wildfire season summary.*
+
+:::
+
+#### Suggested Supplementary Reading
+
+HHMI. 2018. *Biome Viewer*. \[Interactive Website\]. Howard Hughes Medical Institute. \<https://www.hhmi.org/biointeractive/biomeviewer\>
+
+#### Attribution
+
+Terrestrial Biomes by OpenStax is licensed under CC BY 4.0.
+
+## 3.4 Aquatic Biomes
+
+### Abiotic Factors Influencing Aquatic Biomes
+
+Like terrestrial biomes, **aquatic biomes** are influenced by a series of abiotic factors. The aquatic medium—water— has different physical and chemical properties than air. Even if the water in a pond or other body of water is perfectly clear (there are no suspended particles), water still absorbs light. As one descends into a deep body of water, there will eventually be a depth which the sunlight cannot reach. While there are some abiotic and biotic factors in a terrestrial ecosystem that might obscure light (like fog, dust, or insect swarms), usually these are not permanent features of the environment. The importance of light in aquatic biomes is central to the communities of organisms found in both freshwater and marine ecosystems. In freshwater systems, stratification due to differences in density is perhaps the most critical abiotic factor and is related to the energy aspects of light. The thermal properties of water (rates of heating and cooling) are significant to the function of marine systems and have major impacts on global climate and weather patterns. Marine systems are also influenced by large-scale physical water movements, such as currents; these are less important in most freshwater lakes.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. The ocean is divided into different zones based on water depth and distance from the shoreline.*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Biology 2e at openstax.org. -->
+
+The ocean is categorized by several areas or zones (Figure 1). All of the ocean’s open water is referred to as the **pelagic zone**. The benthic zone extends along the ocean bottom from the shoreline to the deepest parts of the ocean floor. Within the pelagic realm is the **photic zone**, which is the portion of the ocean that light can penetrate (approximately 200 m or 650 ft). At depths greater than 200 m, light cannot penetrate; thus, this is referred to as the **aphotic zone**. The majority of the ocean is aphotic and lacks sufficient light for photosynthesis. The deepest part of the ocean, the Challenger Deep (in the Mariana Trench, located in the western Pacific Ocean), is about 11,000 m (about 6.8 mi) deep. To give some perspective on the depth of this trench, the ocean is, on average, about 3,700 m (about 12,100 ft) deep. These zones are relevant to freshwater lakes as well.
+
+### Marine Biomes
+
+The ocean is the largest **marine biome**. It is a continuous body of salt water that is relatively uniform in chemical composition; it is a weak solution of mineral salts and decayed biological matter. Within the ocean, coral reefs are a second kind of marine biome. Estuaries, coastal areas where salt water and fresh water mix, form a third unique marine biome.
+
+### Ocean
+
+The physical diversity of the ocean is a significant influence on plants, animals, and other organisms. The ocean is categorized into different zones based on how far light reaches into the water. Each zone has a distinct group of species adapted to the biotic and abiotic conditions particular to that zone.
+
+The **intertidal zone**, which is the zone between high and low tide, is the oceanic region that is closest to land (Figure 2). Generally, most people think of this portion of the ocean as a sandy beach. In some cases, the intertidal zone is indeed a sandy beach, but it can also be rocky or muddy. Organisms are exposed to air and sunlight at low tide and are underwater most of the time, especially during high tide. Therefore, living things that thrive in the intertidal zone are adapted to being dry for long periods of time. The shore of the intertidal zone is also repeatedly struck by waves, and the organisms found there are adapted to withstand damage from the pounding action of the waves (Figure 2). The exoskeletons of shoreline crustaceans (such as the shore crab, *Carcinus maenas*) are tough and protect them from desiccation (drying out) and wave damage. Another consequence of the pounding waves is that few algae and plants establish themselves in the constantly moving rocks, sand, or mud.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Sea urchins, mussel shells, and starfish are often found in the intertidal zone, shown here in Kachemak Bay, Alaska. (credit: NOAA)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Biology 2e at openstax.org. -->
+
+The **neritic zone** (Figure 1) extends from the intertidal zone to depths of about 200 m (or 650 ft) at the edge of the continental shelf. Because light can penetrate this depth, photosynthesis can occur. The water here contains silt and is well-oxygenated, low in pressure, and stable in temperature. Phytoplankton and floating *Sargassum* (a type of free-floating marine seaweed) provide a habitat for some sea life found in the neritic zone. Zooplankton, protists, small fishes, and shrimp are found in the neritic zone and are the base of the food chain for most of the world’s fisheries.
+
+Beyond the neritic zone is the open ocean area known as the **oceanic zone** (Figure 1). Within the oceanic zone there is thermal stratification where warm and cold waters mix because of ocean currents. Abundant plankton serve as the base of the food chain for larger animals such as whales and dolphins. Nutrients are scarce and this is a relatively less productive part of the marine biome. When photosynthetic organisms and the protists and animals that feed on them die, their bodies fall to the bottom of the ocean where they remain. The majority of organisms in the aphotic zone include sea cucumbers (phylum Echinodermata) and other organisms that survive on the nutrients contained in the dead bodies of organisms in the photic zone.
+
+The deepest part of the ocean is the **abyssal zone**, which is at depths of 4000 m or greater. The abyssal zone (Figure 1) is very cold and has very high pressure, high oxygen content, and low nutrient content. There are a variety of invertebrates and fishes found in this zone, but the abyssal zone does not have plants because of the lack of light. Cracks in the Earth's crust called hydrothermal vents are found primarily in the abyssal zone. Around these vents chemosynthetic bacteria utilize the hydrogen sulfide and other minerals emitted as an energy source and serve as the base of the food chain found in the abyssal zone.
+
+Beneath the water is the **benthic zone** (Figure 1), which is comprised of sand, silt, and dead organisms. This is a nutrient-rich portion of the ocean because of the dead organisms that fall from the upper layers of the ocean. Because of this high level of nutrients, a diversity of sponges, sea anemones, marine worms, sea stars, fishes, and bacteria exist.
+
+### Coral Reefs
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Coral reefs are formed by the calcium carbonate skeletons of coral organisms, which are marine invertebrates in the phylum Cnidaria. (credit: Terry Hughes)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Biology 2e at openstax.org. -->
+
+**Coral reefs** are characterized by high biodiversity and the structures created by invertebrates that live in warm, shallow waters within the photic zone of the ocean. They are mostly found within 30 degrees north and south of the equator. The Great Barrier Reef is a well-known reef system located several miles off the northeastern coast of Australia. The coral organisms (members of phylum Cnidaria) are colonies of saltwater polyps that secrete a calcium carbonate skeleton. These calcium-rich skeletons slowly accumulate, forming the underwater reef (Figure 3). Corals found in shallower waters (at a depth of approximately 60 m or about 200 ft) have a mutualistic relationship with photosynthetic unicellular algae. The relationship provides corals with the majority of the nutrition and the energy they require. The waters in which these corals live are nutritionally poor and, without this mutualism, it would not be possible for large corals to grow. Some corals living in deeper and colder water do not have a mutualistic relationship with algae; these corals attain energy and nutrients using stinging cells on their tentacles to capture prey. It is estimated that more than 4,000 fish species inhabit coral reefs. These fishes can feed on coral, other invertebrates, or the seaweed and algae that are associated with the coral.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Link to Learning: Watch this National Oceanic and Atmospheric Administration (NOAA) video to see marine ecologist Dr. Peter Etnoyer discuss his research on coral organisms: <https://oceanexplorer.noaa.gov/edu/oceanage/03etnoyer/welcome.html>*
+
+:::
+
+#### EVOLUTION CONNECTION: Global Decline of Coral Reefs
+
+It takes a long time to build a coral reef. The animals that create coral reefs have evolved over millions of years, continuing to slowly deposit the calcium carbonate that forms their characteristic ocean homes. Bathed in warm tropical waters, the coral animals and their symbiotic algal partners evolved to survive at the upper limit of ocean water temperature.
+
+Together, climate change and human activity pose dual threats to the long-term survival of the world’s coral reefs. As global warming due to fossil fuel emissions raises ocean temperatures, coral reefs are suffering. The excessive warmth causes the reefs to expel their symbiotic, food-producing algae, resulting in a phenomenon known as bleaching. When bleaching occurs, the reefs lose much of their characteristic color as the algae and the coral animals die if loss of the symbiotic zooxanthellae is prolonged.
+
+Rising levels of atmospheric carbon dioxide further threaten the corals in other ways; as CO~2~dissolves in ocean waters, it lowers the pH and increases ocean acidity. As acidity increases, it interferes with the calcification that normally occurs as coral animals build their calcium carbonate homes.
+
+When a coral reef begins to die, species diversity plummets as animals lose food and shelter. Coral reefs are also economically important tourist destinations, so the decline of coral reefs poses a serious threat to coastal economies.
+
+Human population growth has damaged corals in other ways, too. As human coastal populations increase, the runoff of sediment and agricultural chemicals has increased, too, causing some of the once-clear tropical waters to become cloudy. At the same time, overfishing of popular fish species has allowed the predator species that eat corals to go unchecked.
+
+Although a rise in global temperatures of 1–2˚C (a conservative scientific projection) in the coming decades may not seem large, it is very significant to this biome. When change occurs rapidly, species can become extinct before evolution leads to new adaptations. Many scientists believe that global warming, with its rapid (in terms of evolutionary time) and inexorable increases in temperature, is tipping the balance beyond the point at which many of the world’s coral reefs can recover.
+
+::: {.callout-note}
+## Update: The worst coral bleaching on record
+
+Fisher’s warning has come true faster than expected. From early 2023 to mid-2025, the fourth global coral bleaching event exposed about 84% of the world’s coral reef area, in more than 80 countries and territories, to heat stress high enough to cause bleaching. Earlier global events affected about 21% of reefs (1998), 37% (2010), and 68% (2014–2017). NOAA scientists now expect reefs to bleach almost every year rather than in occasional global events.
+
+The Intergovernmental Panel on Climate Change (IPCC) projects that warm-water coral reefs will decline by 70 to 90% if global warming reaches 1.5 °C above pre-industrial levels, and by more than 99% at 2 °C. Ocean acidification adds to the stress: since the Industrial Revolution, the average pH of surface seawater has dropped from about 8.2 to about 8.05, an increase in acidity of roughly 30%.
+
+*Sources: NOAA Coral Reef Watch and International Coral Reef Initiative (Apr. 2025); NOAA NESDIS, “World’s fourth mass coral bleaching event likely ended in 2025” (June 2026); IPCC (2018), Global Warming of 1.5 °C, Summary for Policymakers; NOAA Ocean Acidification Program.*
+
+:::
+
+### Estuaries: Where the Ocean Meets Fresh Water
+
+**Estuaries** are biomes that occur where a source of fresh water, such as a river, meets the ocean. Therefore, both fresh water and salt water are found in the same vicinity; mixing results in a diluted (brackish) saltwater. Estuaries form protected areas where many of the young offspring of crustaceans, mollusks, and fish begin their lives. Salinity is a very important factor that influences the organisms and the adaptations of the organisms found in estuaries. The salinity of estuaries varies and is based on the rate of flow of its freshwater sources. Once or twice a day, high tides bring salt water into the estuary. Low tides occurring at the same frequency reverse the current of salt water.
+
+The short-term and rapid variation in salinity due to the mixing of fresh water and salt water is a difficult physiological challenge for the plants and animals that inhabit estuaries. Many estuarine plant species are **halophytes**: plants that can tolerate salty conditions. Halophytic plants are adapted to deal with the salinity resulting from saltwater on their roots or from sea spray. In some halophytes, filters in the roots remove the salt from the water that the plant absorbs. Other plants are able to pump oxygen into their roots. Animals, such as mussels and clams (phylum Mollusca), have developed behavioral adaptations that expend a lot of energy to function in this rapidly changing environment. When these animals are exposed to low salinity, they stop feeding, close their shells, and switch from aerobic respiration (in which they use gills) to anaerobic respiration (a process that does not require oxygen). When high tide returns to the estuary, the salinity and oxygen content of the water increases, and these animals open their shells, begin feeding, and return to aerobic respiration.
+
+### Freshwater Biomes
+
+**Freshwater biomes** include lakes and ponds (standing water) as well as rivers and streams (flowing water). They also include wetlands, which will be discussed later. Humans rely on freshwater biomes to provide aquatic resources for drinking water, crop irrigation, sanitation, and industry. These various roles and human benefits are referred to as ecosystem services. Lakes and ponds are found in terrestrial landscapes and are, therefore, connected with abiotic and biotic factors influencing these terrestrial biomes.
+
+### Lakes and Ponds
+
+Lakes and ponds can range in area from a few square meters to thousands of square kilometers. Temperature is an important abiotic factor affecting living things found in lakes and ponds. In the summer, thermal stratification of lakes and ponds occurs when the upper layer of water is warmed by the sun and does not mix with deeper, cooler water. Light can penetrate within the photic zone of the lake or pond. **Phytoplankton** (small photosynthetic organisms such as algae and cyanobacteria that float in the water) are found here and carry out photosynthesis, providing the base of the food web of lakes and ponds. **Zooplankton** (very small animals that float in the water), such as rotifers and small crustaceans, consume these phytoplankton. At the bottom of lakes and ponds, bacteria in the aphotic zone break down dead organisms that sink to the bottom.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. The uncontrolled growth of algae in this lake has resulted in an algal bloom. (credit: Jeremy Nettleton)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Biology 2e at openstax.org. -->
+
+Nitrogen and phosphorus are important limiting nutrients in lakes and ponds. Because of this, they are determining factors in the amount of phytoplankton growth in lakes and ponds. When there is a large input of nitrogen and phosphorus (from sewage and runoff from fertilized lawns and farms, for example), the growth of algae skyrockets, resulting in a large accumulation of algae called an **algal bloom**. Algal blooms (Figure 4) can become so extensive that they reduce light penetration in water. As a result, the lake or pond becomes aphotic and photosynthetic plants rooted in the lake bottom cannot survive. When the algae die and decompose, severe oxygen depletion of the water occurs. Fishes and other organisms that require oxygen are then more likely to die, and resulting dead zones are found across the globe. Lake Erie and the Gulf of Mexico represent freshwater and marine habitats where phosphorus control and storm water runoff pose significant environmental challenges.
+
+### Rivers and Streams
+
+Rivers and streams are continuously moving bodies of water that carry large amounts of water from the source, or headwater, to a lake or ocean. The largest rivers include the Nile River in Africa, the Amazon River in South America, and the Mississippi River in North America.
+
+Abiotic features of rivers and streams vary along the length of the river or stream. Streams begin at a point of origin referred to as source water. The source water is usually cold, low in nutrients, and clear. The channel (the width of the river or stream) is narrower than at any other place along the length of the river or stream. Because of this, the current is often faster here than at any other point of the river or stream.
+
+The fast-moving water results in minimal silt accumulation at the bottom of the river or stream, therefore the water is clear. Photosynthesis here is mostly attributed to algae that are growing on rocks; the swift current inhibits the growth of phytoplankton. An additional input of energy can come from leaves or other organic material that falls into the river or stream from trees and other plants that border the water. When the leaves decompose, the organic material and nutrients in the leaves are returned to the water. Plants and animals have adapted to this fast-moving water. For instance, leeches (phylum Annelida) have elongated bodies and suckers on both ends. These suckers attach to the substrate, keeping the leech anchored in place. Freshwater trout species (phylum Chordata) are an important predator in these fast-moving rivers and streams.
+
+As the river or stream flows away from the source, the width of the channel gradually widens and the current slows. This slow-moving water, caused by the gradient decrease and the volume increase as tributaries unite, has more sedimentation. Phytoplankton can also be suspended in slow-moving water. Therefore, the water will not be as clear as it is near the source. The water is also warmer. Worms (phylum Annelida) and insects (phylum Arthropoda) can be found burrowing into the mud. The higher order predator vertebrates (phylum Chordata) include waterfowl, frogs, and fishes. These predators must find food in these slow moving, sometimes murky, waters and, unlike the trout in the waters at the source, these vertebrates may not be able to use vision as their primary sense to find food. Instead, they are more likely to use taste or chemical cues to find prey.
+
+::: {.callout-tip}
+## Arizona connection: Desert rivers: wet, dry, and in between
+
+Fisher describes rivers that flow continuously from a cold headwater to the sea. Rivers in southeastern Arizona behave differently. The San Pedro River flows north out of Sonora, Mexico, for about 140 miles to the Gila River, and along the way it changes from **perennial** reaches (flowing all year, usually where groundwater reaches the surface) to **intermittent** reaches (flowing only part of the year) and **ephemeral** reaches (flowing only after storms). During the monsoon, flash floods can turn a dry sandy channel into a muddy torrent within minutes.
+
+Since 1999, The Nature Conservancy and its partners have organized volunteers each June, the driest time of year, to walk the San Pedro and its tributaries and map exactly where water is flowing. In June 2021, only about 22% of the river was still flowing, the lowest recorded, compared with 38% the year before. These maps show which reaches depend on groundwater and how pumping and drought are changing the river (see Section 7.6).
+
+**Get involved.** Wet/dry mapping is held on the third Saturday of June, and new volunteers are welcome.
+
+*Sources: The Nature Conservancy in Arizona, San Pedro River wet/dry mapping (1999–2026); Turner, D. S., & Richter, H. E. (2011), Wet/dry mapping: using citizen scientists to monitor the extent of perennial surface flow in dryland regions, Environmental Management 47:497–505.*
+
+:::
+
+### Wetlands
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 5. Located in southern Florida, Everglades National Park is a vast array of wetland environments, including sawgrass marshes, cypress swamps, and estuarine mangrove forests. Here, a great egret walks among cypress trees. (credit: NPS)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this image (on the retired OpenStax CNX site) no longer loads. The same CC BY figure is available from OpenStax Biology 2e at openstax.org. -->
+
+**Wetlands** are environments in which the soil is either permanently or periodically saturated with water. Wetlands are different from lakes because wetlands are shallow bodies of water that may periodically dry out. Emergent vegetation consists of wetland plants that are rooted in the soil but have portions of leaves, stems, and flowers extending above the water’s surface. There are several types of wetlands including marshes, swamps, bogs, mudflats, and salt marshes (Figure 5).
+
+::: {.callout-tip}
+## Arizona connection: Ciénegas, wetlands in the desert
+
+Southeastern Arizona has its own kind of wetland: the **ciénega**, a marsh fed by springs and shallow groundwater in a desert valley. Before the 1880s, ciénegas dotted the valleys of the San Pedro, Santa Cruz, and San Bernardino rivers. Many disappeared after the cattle boom and floods of the 1890s cut deep arroyos that drained them (see Section 1.4), and groundwater pumping dried up others.
+
+One survivor is protected at **San Bernardino National Wildlife Refuge**, about 14 miles east of Douglas on the Mexican border. Established in 1982, the 2,369-acre refuge is fed by springs and artesian wells. Its ponds protect fish of the Río Yaqui, a river system that drains south into Mexico and reaches the United States only here: the endangered Yaqui chub and Yaqui topminnow and the threatened beautiful shiner. (The Yaqui catfish once lived here too but no longer occurs on the refuge.) The refuge’s wetlands also shelter the endangered Huachuca water umbel, a tiny wetland plant. Nearby, Leslie Canyon National Wildlife Refuge (1988) protects more Yaqui chub and topminnow, and ciénegas in the Canelo Hills shelter more of the water umbel.
+
+**Think about it.** Why would a wetland only a few acres in size matter so much in a desert landscape?
+
+*Sources: U.S. Fish and Wildlife Service, San Bernardino and Leslie Canyon National Wildlife Refuges (About Us); U.S. Fish and Wildlife Service, Yaqui chub species profile; San Bernardino NWR biologist, personal communication to S. Merkley (2026); Hendrickson, D. A., & Minckley, W. L. (1985), Ciénegas: vanishing climax communities of the American Southwest, Desert Plants 6:131–175.*
+
+:::
+
+#### Attribution
+
+Biology by OpenStax is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 3.5 Chapter Resources
+
+### Summary
+
+Ecosystems exist underground, on land, at sea, and in the air. Organisms in an ecosystem acquire energy in a variety of ways, which is transferred between trophic levels as the energy flows from the base to the top of the food web, with energy being lost at each transfer. Mineral nutrients are cycled through ecosystems and their environment. Of particular importance are water, carbon, nitrogen, phosphorus, and sulfur. All of these cycles have major impacts on ecosystem structure and function. Ecosystems have been damaged by a variety of human activities that alter the natural biogeochemical cycles due to pollution, oil spills, and events causing global climate change. The health of the biosphere depends on understanding these cycles and how to protect the environment from irreversible damage. Earth has terrestrial and aquatic biomes. There are eight major terrestrial biomes: tropical rainforests, savannas, subtropical deserts, chaparral, temperate grasslands, temperate forests, boreal forests, and Arctic tundra. Temperature and precipitation, and variations in both, are key abiotic factors that shape the composition of animal and plant communities in terrestrial biomes. Sunlight is an important factor in bodies of water, especially those that are very deep, because of the role of photosynthesis in sustaining certain organisms. Other important factors include temperature, water movement, and salt content. Aquatic biomes include both freshwater and marine environments. Like terrestrial biomes, aquatic biomes are influenced by abiotic factors. In the case of aquatic biomes the abiotic factors include light, temperature, flow regime, and dissolved solids.
+
+::: {.callout-note}
+## Update: Key corrections and updates in this chapter
+
+- Phytoplankton carry out roughly half of Earth’s photosynthesis, and oceans cover about 71% of Earth’s surface, with an average depth of about 3,700 m (Sections 3.1 and 3.4).
+
+- Burning coal releases sulfur dioxide, the main cause of acid rain; U.S. power-plant emissions have fallen more than 90% since 1990 (Section 3.2).
+
+- People now fix about as much nitrogen as all natural processes, and the Gulf dead zone varies widely from year to year (8,776 square miles in 2017; 1,332 in 2026) (Section 3.2).
+
+- The Arctic is warming nearly four times faster than the planet as a whole, and the 2023–2025 coral bleaching event affected 84% of the world’s reef area (Sections 3.3 and 3.4).
+
+:::
+
+::: {.callout-tip}
+## Summary of local connections
+
+Cochise County’s semidesert grasslands support a food web from grama grass and harvester ants to coyotes and golden eagles, while mercury biomagnifies in the bass of Parker Canyon Lake. Caliche stores carbon in our soils, and nitrogen-fixing mesquite has spread across former grasslands since the late 1800s.
+
+Most of the county lies at the edge of the Chihuahuan Desert, where summer monsoon rain, fire, and grazing shape the boundary between grassland and desert scrub. Climbing the Chiricahuas takes you through a series of biomes, from desert scrub to spruce–fir forest, as C. Hart Merriam first described in Arizona in 1889. In the valleys, the San Pedro River changes from flowing to dry along its length, and spring-fed ciénegas at San Bernardino National Wildlife Refuge protect fish found nowhere else in the United States.
+
+:::
+
+**Review Questions**
+
+1\. Secondary consumers would eat which one following?
+
+A\. Producers
+
+B\. Plants
+
+C\. Herbivores
+
+D\. Carnivores
+
+E\. Tertiary consumers
+
+2\. If you are concerned about biomagnification of toxins, which one of the following would you most want to avoid eating?
+
+A\. Tuna (tertiary consumer)
+
+B\. Seaweed (producer)
+
+C\. Urchin (primary consumer)
+
+D\. Sculpin (secondary consumer)
+
+E\. Any photoautotroph
+
+3\. Which one of the following is not a biogeochemical cycle?
+
+A\. Energy cycle
+
+B\. Nitrogen cycle
+
+C\. Carbon cycle
+
+D\. Phosphorus cycle
+
+E\. Water cycle
+
+4\. Which one of the following would not increase the amount of water in the atmosphere?
+
+A\. Evaporation
+
+B\. Transpiration
+
+C\. Sublimation
+
+D\. Infiltration
+
+E\. Evapotranspiration
+
+5\. Which one of the following processes would remove nitrates from contaminated water by converting it into nitrogen gas?
+
+A\. Nitrification
+
+B\. Nitrogen fixation
+
+C\. Denitrification
+
+D\. Assimilation
+
+E\. Ammonification
+
+6\. What do most subtropical deserts (such as the Sahara and the Mojave) and chaparral have in common?
+
+A\. Dry and hot summers
+
+B\. Dominated by abundant evergreen shrubs
+
+C\. Both can exist as either the hot or cold variety
+
+D\. Very small amounts of rainfall consistently throughout the year
+
+E\. Very low biodiversity
+
+7\. Which one of the following would most likely live within the benthic realm of the ocean?
+
+A\. Squid
+
+B\. Tuna
+
+C\. Phytoplankton
+
+D\. Marine worm
+
+E\. Shark
+
+8\. What two variables most strongly contribute to the type of biome that exists in a particular area?
+
+A\. Precipitation levels and temperature
+
+B\. Type of producers and density of herbivores
+
+C\. Amount of sunlight and annual rainfall
+
+D\. Soil type and amount of O~2~
+
+E\. Distance from ocean and elevation
+
+9\. The conversion of nitrogen gas (N~2~) into ammonia (NH~3~) happens during which specific process?
+
+A\. Ammonification
+
+B\. Denitrification
+
+C\. Nitrification
+
+D\. Nitrogenous cycling
+
+E\. Nitrogen fixation
+
+10\. Use your knowledge of the relative energy content among trophic levels to answer the following question: A larger human population could be supported if all humans derived their food from which trophic level?
+
+A\. Producers
+
+B\. Primary consumers
+
+C\. Secondary consumers
+
+D\. Tertiary consumers
+
+E\. Quaternary consumers
+
+11\. (Section 3.1) In a Cochise County grassland, a grasshopper eats grama grass, a burrowing owl eats the grasshopper, and a coyote eats the owl. The coyote is acting as a…
+
+A\. Primary consumer
+
+B\. Secondary consumer
+
+C\. Producer
+
+D\. Tertiary consumer
+
+E\. Decomposer
+
+12\. (Section 3.1) A large, old largemouth bass from Parker Canyon Lake usually contains more mercury than a recently stocked trout because…
+
+A\. Mercury builds up over many years and becomes more concentrated at higher trophic levels
+
+B\. Trout are producers
+
+C\. Bass absorb mercury from sunlight
+
+D\. Mercury is destroyed in older fish
+
+E\. Stocked trout eat only mercury-free food pellets for life
+
+13\. (Section 3.1) The recovery of the bald eagle in the United States is best explained by…
+
+A\. The introduction of new prey species
+
+B\. The ban on DDT and protection under the Endangered Species Act
+
+C\. An increase in the use of PCBs
+
+D\. Warmer winters
+
+E\. Captive breeding alone
+
+14\. (Section 3.2) Velvet mesquite can grow in nutrient-poor desert soils mainly because…
+
+A\. It does not need nitrogen
+
+B\. It absorbs nitrogen gas directly through its leaves
+
+C\. Bacteria in its roots convert nitrogen gas into forms the plant can use
+
+D\. It gets nitrogen from acid rain
+
+E\. It is a CAM plant
+
+15\. (Section 3.2) Caliche, the hard white layer in many Cochise County soils, is best described as…
+
+A\. Frozen groundwater
+
+B\. A layer of nitrogen fertilizer
+
+C\. Dead plant roots
+
+D\. A form of fossil fuel
+
+E\. Calcium carbonate that stores carbon as part of the slow, geologic carbon cycle
+
+16\. (Section 3.2) Coal-fired power plants and the former copper smelter at Douglas both released large amounts of which gas, a major cause of acid rain?
+
+A\. Sulfur dioxide
+
+B\. Hydrogen sulfide
+
+C\. Nitrogen gas
+
+D\. Oxygen
+
+E\. Methane
+
+17\. (Section 3.2) NOAA forecast a large Gulf dead zone in 2026, but scientists measured one of the smallest on record. The main reason was that…
+
+A\. Farmers stopped using fertilizer in 2026
+
+B\. The Mississippi River dried up
+
+C\. Phosphorus is no longer a limiting nutrient
+
+D\. A tropical storm mixed oxygen into the water just before the survey
+
+E\. The dead zone moved to the Pacific Ocean
+
+18\. (Section 3.3) Most of Cochise County lies at the northwestern edge of which desert?
+
+A\. Sonoran Desert
+
+B\. Chihuahuan Desert
+
+C\. Mojave Desert
+
+D\. Great Basin Desert
+
+E\. Namib Desert
+
+19\. (Section 3.3) Driving from the valley floor to the top of the Chiricahua Mountains, which sequence of vegetation would you pass through?
+
+A\. Spruce–fir → oak woodland → desert scrub
+
+B\. Tropical rainforest → savanna → tundra
+
+C\. Chaparral → boreal forest → desert scrub
+
+D\. Pine–oak forest → desert scrub → spruce–fir
+
+E\. Desert scrub and grassland → oak woodland → pine–oak forest → mixed conifer → spruce–fir
+
+20\. (Section 3.3) Large areas of semidesert grassland in southeastern Arizona have turned into shrubland since the late 1800s mainly because…
+
+A\. Annual rainfall doubled
+
+B\. Shrubs were planted for erosion control
+
+C\. Heavy grazing removed the grass that carried fires, allowing shrubs to spread
+
+D\. The Chihuahuan Desert moved north by 300 miles
+
+E\. Grasses cannot grow above 4,000 feet
+
+21\. (Section 3.3) Fisher describes subtropical deserts as having “little monthly variation” in rainfall. This does not fit Cochise County because…
+
+A\. Most of our rain falls during the summer monsoon
+
+B\. It never rains in Cochise County
+
+C\. All of our rain falls as snow
+
+D\. It rains the same amount every month
+
+E\. Our deserts are cold deserts like the Gobi
+
+22\. (Section 3.4) A stretch of the San Pedro River that has water only after storms is called…
+
+A\. Perennial
+
+B\. Ephemeral
+
+C\. Intermittent
+
+D\. Estuarine
+
+E\. Benthic
+
+23\. (Section 3.4) Volunteers map the San Pedro’s wet and dry reaches in June because…
+
+A\. June has the heaviest monsoon rains
+
+B\. The river freezes in winter
+
+C\. Fish spawn only in June
+
+D\. It is the driest time of year, so flowing reaches show where groundwater supports the river
+
+E\. The river flows backward in June
+
+24\. (Section 3.4) San Bernardino National Wildlife Refuge near Douglas is especially important because…
+
+A\. It contains the deepest lake in Arizona
+
+B\. It protects the largest coral reef in North America
+
+C\. It is an estuary where the San Pedro meets the sea
+
+D\. It is the only place where cottonwoods grow
+
+E\. Its spring-fed ciénega is the only U.S. home of several native fish of the Río Yaqui
+
+25\. (Section 3.4) The fourth global coral bleaching event (2023–2025) exposed about what share of the world’s coral reef area to bleaching-level heat stress?
+
+A\. 5%
+
+B\. 21%
+
+C\. 84%
+
+D\. 37%
+
+E\. 100%
+
+*See Appendix for answers*
+
+::: {.callout-tip collapse="true"}
+## Answers to review questions 11–25
+
+11\. D   12. A   13. B   14. C   15. E   16. A   17. D   18. B   19. E   20. C   21. A   22. B   23. D   24. E   25. C
+
+Answers to questions 1–10 are in Fisher’s Appendix: 1. C, 2. A, 3. A, 4. D, 5. C, 6. A, 7. D, 8. A, 9. E, 10. A.
+
+:::
+
+::: {.callout-tip}
+## Apply it locally
+
+- **Build a food web.** Over one week, record at least eight organisms you see near your home or campus (plants, insects, birds, lizards, mammals, fungi). Draw a food web connecting them, and label each organism’s trophic level.
+
+- **Climb through the biomes.** Drive or hike up a mountain road, such as Carr Canyon in the Huachucas or the road to Rustler Park in the Chiricahuas. Every 1,000 feet of elevation (use a phone app), note the main trees and shrubs. Where do the biggest changes happen?
+
+- **Test for caliche.** Find a whitish layer in a road cut or garden hole and put a few drops of vinegar on it. If it fizzes, it contains carbonate. Explain where the carbon came from.
+
+- **Read the river.** Visit the San Pedro River in late spring and again after monsoon storms (for example, at San Pedro House east of Sierra Vista), or join the June wet/dry mapping. Is the river perennial, intermittent, or ephemeral where you visited?
+
+:::
+
+**Attributions**
+
+OpenStax College. (2013). *Concepts of biology*. Retrieved from <https://openstax.org/details/books/concepts-biology>. Available under Creative Commons Attribution 4.0 International License (CC BY 4.0).  Modified from Original.
+
+Page attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. "Review Questions" is licensed under CC BY 4.0 by Matthew R. Fisher.

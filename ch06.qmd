@@ -1,0 +1,904 @@
+# Chapter 6: Environmental Hazards & Human Health
+
+## 6.1 The Impacts of Environmental Conditions
+
+Our industrialized society dumps huge amounts of pollutants and toxic wastes into the earth's biosphere without fully considering the consequences. Such actions seriously degrade the health of the earth's ecosystems, and this degradation ultimately affects the health and well-being of human populations.
+
+For most of human history, **biological agents** were the most significant factor in health. These included pathogenic (disease causing) organisms such as bacteria, viruses, protozoa, and internal parasites. Today, noncommunicable diseases such as heart disease, stroke, chronic lung disease, and cancer are the leading killers in most parts of the world; in 2023 they caused about three of every four deaths worldwide. However, infectious diseases, together with maternal, newborn, and nutrition-related conditions, still cause roughly one death in five, most of them in low-income countries. These diseases include: tuberculosis, malaria, pneumonia, influenza, whooping cough, dysentery, and HIV/AIDS. Most of those affected are children. Malnutrition, unclean water, poor sanitary conditions and lack of proper medical care all play roles in these deaths. Compounding the problems of infectious diseases are factors such as drug-resistant pathogens, insecticide resistant carriers, and overpopulation. Overuse of antibiotics has allowed pathogens to develop a resistance to drugs. For example, tuberculosis (TB) declined sharply in wealthy countries during the 20th century, but drug-resistant strains now make it much harder to cure. TB is again the world’s leading infectious killer, with about 1.23 million deaths in 2024. Another example is malaria. The insecticide DDT (a chemical called dichlorodiphenyltrichloroethane) was widely used to control malaria-carrying mosquito populations in tropical regions. However, after many years of spraying, natural selection produced mosquito populations resistant to DDT, and malaria again spread widely. Antimalarial medicines were also overused, which allowed the malaria parasite to evolve drug resistance.
+
+::: {.callout-note}
+## Update: Infectious disease in the 2020s
+
+The COVID-19 pandemic briefly reversed a long decline in deaths from infectious disease. In 2021 COVID-19 was the world’s leading cause of death, with about 9.4 million deaths. By 2023 it had fallen to 14th place (about 0.9 million deaths), and **noncommunicable diseases caused about 74% of the roughly 61 million deaths worldwide**, up from 58% in 2000.
+
+- **Lower respiratory infections** (mostly pneumonia) were the deadliest infectious diseases in 2023, ranking fourth among all causes of death with about 2.7 million deaths.
+
+- **Tuberculosis** made 10.7 million people sick and killed about 1.23 million in 2024, more than any other single infectious agent. Cases and deaths fell slightly from 2023, the first decline since the pandemic.
+
+- **Malaria** caused an estimated 282 million cases and about 610,000 deaths in 2024 (see Section 5.1).
+
+- In low-income countries, infectious diseases caused fewer than half of all deaths in 2023 for the first time. Deaths from diarrheal disease there have roughly halved since 2000.
+
+WHO warns that cuts to international health funding that began in 2025 could reverse some of these gains. For tuberculosis alone, WHO estimates that the cuts could cause up to two million extra deaths over the next decade.
+
+*Sources: WHO Global Health Estimates 2023 (released Oct. 2026), as reported by Health Policy Watch; WHO Global Tuberculosis Report 2025 (Nov. 12, 2025); WHO World Malaria Report 2025 (Dec. 4, 2025).*
+
+:::
+
+::: {.callout-note}
+## Update: Malaria, DDT, and resistance today
+
+**DDT is not banned everywhere.** The Stockholm Convention on Persistent Organic Pollutants (adopted in 2001, in force in 2004) bans DDT for farming but still allows countries to use it against disease-carrying insects, mainly by spraying it on the inside walls of homes, where there are no safe, effective, affordable alternatives. Its use has fallen steadily; by 2023 only India, South Africa, and Zimbabwe were still using DDT.
+
+**The parasite keeps evolving, too.** After chloroquine and sulfadoxine-pyrimethamine failed, artemisinin-based drug combinations became the standard malaria treatment. Partial resistance to artemisinin, first seen in Southeast Asia, is now confirmed in four African countries (Eritrea, Rwanda, Uganda, and Tanzania) and suspected in at least four more.
+
+**New tools help.** WHO approved the first malaria vaccines in 2021, and 24 countries now give them as routine childhood vaccinations. Together with bed nets treated with two insecticides, new tools prevented an estimated 170 million cases and 1 million deaths in 2024.
+
+**Think about it.** Why does using two insecticides on a net, or two drugs in one treatment, slow the evolution of resistance?
+
+*Sources: Stockholm Convention DDT overview (pops.int); van den Berg et al. (2025), “DDT: last mile in the global phase-out of its use for disease vector control?” (PubMed 40684780); WHO World Malaria Report 2025 and news release (Dec. 4, 2025).*
+
+:::
+
+**Chemical agents** also have significant effects on human health. Toxic heavy metals, dioxins, pesticides, and endocrine disrupters are examples of these chemical agents. Heavy metals (e.g., mercury, lead, & cadmium) are released into the environment by mining, smelting, burning coal, and manufacturing. Some of them biomagnify (become more concentrated in species with increasing food chain level). Mercury does, in the form of methylmercury: mercury from polluted water can accumulate in swordfish to levels toxic to humans. Lead and cadmium build up in individual organisms but generally do not become more concentrated at each step up a food chain. When toxic heavy metals get into the body, they accumulate in tissues and may  eventually cause sickness or death. Children with higher lead levels in their blood are more likely to have lower IQ scores, attention problems, and behavior problems, and no safe blood lead level in children has been identified. Lead can also damage brain cells and affect muscular coordination.
+
+::: {.callout-tip}
+## Arizona connection: Mercury in our fishing lakes
+
+You don’t have to eat swordfish to be exposed to mercury. Mercury is the most common contaminant that the Arizona Department of Environmental Quality (ADEQ) finds in fish caught in the state. **Parker Canyon Lake**, on the west side of the Huachuca Mountains in Cochise County, has had a mercury fish consumption advisory for more than 20 years. In 2022 it was one of three southern Arizona lakes, with Peña Blanca Lake and Arivaca Lake, where the state advised people not to eat certain fish at all.
+
+Where does the mercury come from? A study for ADEQ found that most of the mercury reaching Parker Canyon Lake falls from the air. It is released by coal-burning power plants, smelters, and other sources, sometimes far away, and is carried by wind and rain. In lake sediments, bacteria convert it to methylmercury, which algae absorb and which then biomagnifies up the food chain into predatory fish such as bass.
+
+ADEQ and Arizona Game and Fish use a color code. **Green** means eat normal amounts. **Orange** means adults should limit themselves to about one small serving (2.5 ounces, uncooked) per week, and children to 2 ounces per month. **Red** means don’t eat that species. Fish are now also tested for PFOS, one of the “forever chemicals” (see Section 6.3). Swimming and boating are not affected by these advisories.
+
+**Try it.** Before your next fishing trip, check ADEQ’s online fish advisory map for the lake you plan to visit. Which species carry advisories, and which are on the “green light” list?
+
+*Sources: ADEQ Fish Consumption Advisory program and Green Light Fisheries eMap (azdeq.gov/fca); ADEQ advisory list (May 2004); KGUN 9, “Elevated mercury levels found in Patagonia fish…” (Aug. 10, 2022); Brown, Parker Canyon Lake Mercury TMDL (Northern Arizona University, for ADEQ).*
+
+:::
+
+#### ENVIRONMENTAL PERSISTENCE OF DDT
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. DDT was a commonly-used pesticide. "This work" by OpenStax is licensed under CC BY 4.0.*
+
+:::
+
+The pesticide DDT was widely used for decades. It was seen as an ideal pesticide because it is inexpensive and breaks down slowly in the environment. Unfortunately, the latter characteristic allows this chemical agent to biomagnify through the food chain. Populations of bird species at the top of the food chain, e.g., eagles and pelicans, are greatly affected by DDT in the environment. In these birds, DDE, a breakdown product of DDT, makes eggshells so thin that many eggs break during incubation, and few chicks hatch. After the EPA banned nearly all uses of DDT in the United States in 1972, affected bird populations recovered. The peregrine falcon was removed from the endangered species list in 1999, the bald eagle in 2007, and the brown pelican in 2009.
+
+::: {.callout-tip}
+## Arizona connection: DDT, cotton fields, and Arizona’s eagles
+
+In the 1950s and 1960s, Arizona’s cotton fields were sprayed heavily with DDT. In 1969 **Arizona and Michigan became the first states to ban DDT**. Arizona’s moratorium came three years before the national ban. University of Arizona scientists then tracked how slowly the chemical disappeared: DDT residues were still showing up in cattle fat and in milk years later.
+
+DDT lingered in the environment even longer. In 1991, after tests found that fish in the Gila River below Phoenix carried pesticide residues far above safe levels, the state warned people not to eat fish from about 100 miles of the river and its lakes. The residues were DDT and two other banned pesticides, chlordane and toxaphene. The advisory was lifted on September 30, 2015, after 24 years. It was the first fish consumption advisory Arizona ever lifted.
+
+Arizona’s birds have recovered along with the state’s rivers. In 1978 biologists knew of only 11 bald eagle breeding areas in Arizona. In 2024 the Arizona Game and Fish Department counted **104 breeding areas** and a record 90 breeding pairs, which hatched 96 eaglets; in 2025, 83 eaglets hatched and 71 made their first flight. Peregrine falcons, which were also nearly wiped out by DDT, again nest on cliffs in the Sky Islands.
+
+**Think about it.** DDT use in Arizona stopped in 1969, but the Gila River advisory lasted until 2015. What property of DDT explains the long delay?
+
+*Sources: EBSCO Research Starters, “DDT” timeline; California Dept. of Pesticide Regulation historical timeline (1969 Arizona moratorium); Ware et al., “Decline of DDT residues in beef fat after 8 years of DDT moratorium in Arizona”; ADEQ press release (Sept. 30, 2015); EPA Nonpoint Source Success Story, Middle Gila (2016); AZGFD 2024 bald eagle news release and 2025 breeding-season bulletin.*
+
+:::
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0
+
+## 6.2 Environmental Health
+
+**Environmental health** is concerned with preventing disease, death and disability by reducing exposure to adverse environmental conditions and promoting behavioral change. It focuses on the direct and indirect causes of diseases and injuries, and taps resources inside and outside the health care system to help improve health outcomes.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Table 1. Typical Environmental Health Issues: Determinants and Health Consequences.*
+
+:::
+
+### Poverty, Health and Environment
+
+Environmental health risks can be grouped into two broad categories. **Traditional hazards** are related to poverty and the lack of development and mostly affect developing countries and poor people. In a World Bank analysis from the 2000s, their impact exceeded that of modern health hazards by 10 times in Africa, 5 times in Asian countries (except for China), and 2.5 times in Latin America and Middle East (Figure 1). Water-related diseases caused by inadequate water supply and sanitation impose an especially large health burden in Africa, Asia, and the Pacific region. Diarrhea still kills about 444,000 children under 5 each year, most of them in South Asia and sub-Saharan Africa. In Africa, malaria causes more than half a million deaths a year. About 2.1 billion people still rely on *solid fuels*, particularly biomass (crop residues, wood, and dung) for cooking and heating in inefficient stoves without  proper ventilation, exposing people—mainly poor women and children—to high levels of household (indoor) air pollution. Household air pollution causes about 3.2 million deaths each year.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Traditional environmental health hazards prevail in developing countries but modern risks are also significant.*
+
+:::
+
+**Modern hazards**, caused by technological development, prevail in industrialized countries where exposure to traditional hazards is low. The contribution of modern environmental risks to the disease burden in most developing countries is similar to – and in quite a few countries, greater than – that in rich countries. Urban air pollution, for example, is now worst in South Asia (especially India, Pakistan, and Bangladesh) and parts of Africa and the Middle East. China’s cities, once among the most polluted, have cleaned their air considerably since 2013. Poor people increasingly experience a “**double burden**” of traditional and modern environmental health risks. Their total burden of illness and death from all causes per million people is about twice that in rich countries, and the disease burden from environmental risks is 10 times greater.
+
+::: {.callout-tip}
+## Arizona connection: Extreme heat, Arizona’s deadliest environmental hazard
+
+Heat is a “modern” environmental hazard in Fisher’s sense: it is made worse by climate change and by cities full of pavement and buildings that soak up heat. But it falls hardest on people facing “traditional” risks such as poverty and homelessness, which makes it a clear example of the **double burden**.
+
+- More than **4,320 people died from heat in Arizona from 2013 to 2024**. The state’s worst year was 2023, with 990 heat-related deaths, about two-thirds of them in Maricopa County.
+
+- Maricopa County’s heat deaths fell from 645 in 2023 to 608 in 2024 and 427 in 2025. Nearly half of the people who died in 2025 were unhoused, and about two-thirds of the deaths involved drugs or alcohol.
+
+- Cochise County is cooler, but not safe. Heat-related deaths occurring in the county rose from 8 in 2020 to 9 in 2021 and 10 in 2022.
+
+- In 2024 Arizona appointed the nation’s first statewide Chief Heat Officer and launched an Extreme Heat Preparedness Plan, with cooling centers, heat warnings by county, and outreach to people at highest risk.
+
+**Think about it.** Who in your community is most at risk on a 105 °F day in Sierra Vista or Douglas, and why? Consider age, housing, outdoor work, and access to air conditioning.
+
+*Sources: Arizona Department of Health Services, Heat-Caused & Heat-Related Deaths in Arizona (2012–2022 and 2012–2023 reports) and heat dashboard (azdhs.gov/heat); Maricopa County Department of Public Health annual heat reports, as reported by AZFamily (Mar. 23, 2026); ADHS Extreme Heat Preparedness Plan updates (2025).*
+
+:::
+
+### Environmental Health and Child Survival
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Malnourished children in Niger, during the 2005 famine.*
+
+:::
+
+Worldwide, the leading infectious killers of children under five are pneumonia and other acute respiratory infections (made worse by indoor air pollution); diarrheal diseases (mostly from poor water, sanitation, and hygiene); and infectious diseases such as malaria. Children are especially susceptible to environmental factors that put them at risk of developing illness early in life. **Malnutrition** (the condition that occurs when body does not get enough nutrients) is an important contributor to child mortality—malnutrition and environmental infections are inextricably linked. In 2008 the World Health Organization (WHO) concluded that about 50% of the consequences of malnutrition are in fact caused by inadequate water and sanitation provision and poor hygienic practices. In 2024, about 4.9 million children died before their fifth birthday, nearly half of them newborns, and infectious diseases caused about 43% of these deaths.
+
+#### Poor Water and Sanitation Access
+
+In 2024, 2.1 billion people still lacked safely managed drinking water and 3.4 billion lacked safely managed sanitation, including 354 million who still defecate in the open, so the magnitude of the water and sanitation problem remains significant. Unsafe water, sanitation, and hygiene caused an estimated 1.4 million deaths in 2019. More than 1 million of them were from diarrhea, and 395,000 were children under five. Intestinal worms, which thrive in poor sanitary conditions, infect about 1.5 billion people, roughly a quarter of the world’s population, and, depending on the severity of the infection may lead to malnutrition, anemia, or stunted growth. Trachoma, a bacterial eye infection that spreads where clean water and hygiene are lacking, is the world’s leading infectious cause of blindness. It has blinded or impaired the vision of about 1.9 million people, although the number of people at risk has fallen by 94% since 2002.
+
+#### Indoor Air Pollution
+
+Indoor air pollution—a much less publicized source of poor health—is responsible for about 3.2 million deaths per year. About 2.1 billion people, mainly in low- and middle-income countries, use solid fuels (biomass and coal) for household cooking and space heating. Cooking and heating with such solid fuels on open fires or stoves without chimneys lead to indoor air pollution and subsequently, respiratory infections. Exposure to these health-damaging pollutants is particularly high among women and children in developing countries, who spend the most time inside the household. More than 237,000 of these deaths each year are of children under the age of five.
+
+#### Malaria
+
+Nearly half of the world’s people—mostly those living in the world’s  poorest countries—are at risk from malaria. **Malaria** is an infectious disease spread by mosquitoes but caused by a single-celled parasite called *Plasmodium*. In 2024 there were an estimated 282 million malaria cases and 610,000 deaths, with most cases and deaths found in Sub-Saharan Africa. However, Asia, Latin America, the Middle East, and parts of Europe are also affected. Pregnant women are especially at high risk of malaria. Non-immune  pregnant women risk both acute and severe clinical disease, resulting in fetal loss in up to 60% of such women and maternal deaths in more than 10%, including a 50% mortality rate for those with severe disease. Semi-immune  pregnant women with malaria infection risk severe anemia and impaired fetal growth, even if they show no signs of acute clinical disease. In Africa alone, roughly 12 million pregnancies a year are exposed to malaria, a major cause of maternal anemia, stillbirth, and low birth weight.
+
+#### Emerging Diseases
+
+**Emerging and re-emerging diseases** have been defined as infectious diseases of humans whose occurrence during the past two decades has substantially increased or threatens to increase in the near future relative to populations affected, geographic distribution, or magnitude of impacts. Examples include Ebola virus, West Nile virus, Zika virus, severe acute respiratory syndrome (SARS), COVID-19, mpox, pandemic H1N1 (“swine”) influenza, H5N1 avian (“bird”) influenza, HIV, and a variety of other viral, bacterial, and protozoal diseases.
+
+A variety of environmental factors may contribute to re-emergence of a particular disease, including temperature, moisture, human food or animal feed sources, etc. Disease re-emergence may be caused by the coincidence of several of these environmental and/or social factors to allow optimal conditions for transmission of the disease.
+
+**Ebola**, previously known as Ebola hemorrhagic fever, is a rare and deadly disease caused by infection with one of the Ebola virus strains. Ebola can cause disease in humans and nonhuman primates. The 2014–2016 epidemic in West Africa was the largest on record, with more than 28,600 cases and 11,325 deaths, affecting multiple countries in West Africa. There were a small number of cases reported in Nigeria and Mali and a single case reported in Senegal; however, these cases were contained, with no further spread in these countries.
+
+The **HIV/AIDS** epidemic was first recognized in 1981 and spread with ferocious speed. By the end of 2025, about 44 million people had died of AIDS-related illnesses, and 41 million people were living with HIV, about two-thirds of them in sub-Saharan Africa. Thanks to antiretroviral drugs, AIDS-related deaths have fallen by about three-quarters since their peak in 2004, to about 570,000 in 2025, and new infections have fallen to about 1.2 million a year. Cuts to international HIV funding in 2025 threaten that progress.
+
+It seems likely that a wide variety of infectious diseases have affected human populations for thousands of years emerging when the environmental, host, and agent conditions were favorable. Expanding human populations have increased the potential for transmission of infectious disease as a result of close human proximity and increased likelihood for humans to be in “the wrong place at the right time” for disease to occur (eg, natural disasters or political conflicts). Global travel increases the potential for a carrier of disease to transmit infection thousands of miles away in just a few hours, as evidenced by WHO precautions concerning international travel and health.
+
+::: {.callout-note}
+## Update: Emerging and re-emerging diseases in 2025–2026
+
+- **Ebola (Bundibugyo virus).** In May 2026 the Democratic Republic of the Congo declared its 17th Ebola outbreak, caused by the rare Bundibugyo species, and WHO declared a public health emergency of international concern on May 17. By November 10, DRC had reported **more than 11,000 confirmed cases and about 5,400 deaths**, in eight of its 26 provinces, with cases also reaching Uganda, Kenya, and Nigeria. It is by far the largest Ebola outbreak in DRC’s history. The vaccine and drugs developed after the West African epidemic work against a different species (*Zaire ebolavirus*), so a vaccine trial for Bundibugyo began only in October 2026.
+
+- **H5N1 bird flu.** Since 2024, H5N1 has spread through U.S. dairy cattle as well as poultry. As of early November 2026, CDC had confirmed more than 70 human cases in 13 states since 2024, most of them dairy and poultry workers. At least three people have died, including a farm worker in Washington State in fall 2026. No person-to-person spread has been found.
+
+- **Measles.** Measles was declared eliminated from the United States in 2000. Outbreaks that began in West Texas in early 2025 have spread to 45 states. The U.S. had 2,242 cases in 2025 and more than 5,400 in 2026 (through mid-November), with at least nine deaths across the two years. On November 17, 2026, the Pan American Health Organization ruled that the U.S. had **lost its measles elimination status**. Falling vaccination rates are the main cause.
+
+**Think about it.** Which of these three diseases is spread mainly by environmental contact with animals, and which mainly from person to person? How does that change the way each is controlled?
+
+*Sources: WHO Disease Outbreak News on Bundibugyo virus disease (DON602, May 2026; DON622, Oct. 23, 2026); Sahara Reporters (Nov. 11, 2026) citing DRC government data; ECDC avian influenza A(H5N1) updates (Oct.–Nov. 2026); CBS News, “U.S. loses measles elimination status” (Nov. 17, 2026); KFF measles policy watch (Nov. 2026).*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: Mosquito-borne diseases at our doorstep
+
+Two very different mosquitoes carry disease in southeastern Arizona. ***Culex*** mosquitoes breed in standing water such as ponds, ditches, and neglected pools, and they bite mostly from dusk to dawn. They spread **West Nile virus**, which they pick up from birds. ***Aedes aegypti***, the yellow fever mosquito, lays its eggs in small containers such as flowerpot saucers, tires, and buckets, and it bites during the day. It spreads **dengue**, Zika, and chikungunya from person to person. Monsoon rains fill these breeding sites every summer.
+
+**West Nile, 2026.** The 2026 West Nile season had the earliest and worst start in the U.S. in more than 20 years, and Arizona led the nation in cases, with deaths in Maricopa County. In September and October 2026, Cochise County confirmed at least six human cases, plus several probable ones, all in the Sierra Vista area. County surveillance has also found the virus in mosquitoes collected in Douglas. Cochise County traps mosquitoes each summer in Sierra Vista, Bisbee/Naco, Douglas/Pirtleville, and Willcox, testing *Culex* for West Nile and *Aedes aegypti* for dengue, Zika, and chikungunya.
+
+**Dengue next door.** In 2026, Sonora reported more dengue cases than any other Mexican state, more than 2,000 cases with 5 deaths so far, after 38 deaths in 2025. Most Arizona cases are acquired while traveling, but in November 2022 Maricopa County documented the state’s first locally acquired dengue infections, spread by Arizona mosquitoes.
+
+**Try it.** Walk around your home or campus after a monsoon storm and count every container holding water. Emptying them once a week breaks the *Aedes* life cycle, because the larvae need about a week to become adults.
+
+*Sources: KOLD 13 News, Cochise County West Nile reports (Sept. 10 and Oct. 6, 2026); AZFamily, “Arizona leads nation in West Nile virus cases” (Aug. 21, 2026); Cochise County Board of Supervisors, Vector Surveillance Proposal 2023–2027 (Arbo Scientific); City of Douglas West Nile advisory; KJZZ Fronteras Desk, “Sonora has Mexico’s highest 2026 dengue cases” (Nov. 10, 2026); Kretschmer et al., MMWR 72(11), 2023.*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: An old disease finds a new tick
+
+Rocky Mountain spotted fever (RMSF) is caused by the bacterium ***Rickettsia rickettsii***. Before 2002 it was rare in Arizona. Then in 2002–2003, deadly cases appeared on tribal lands in eastern Arizona, and investigators traced them to an unexpected vector: the **brown dog tick**, which lives on dogs and around homes rather than in the wild. The disease thrived where many dogs roamed free and were heavily infested with ticks.
+
+Between 2002 and 2024, Arizona tribal communities reported **more than 580 cases and 28 deaths**, half of them children; some communities had 70 times the national rate. South of the border, Sonora reported 1,394 cases and 247 deaths from 2003 to 2017.
+
+The response is a model of **One Health**, the idea that human, animal, and environmental health are linked. Tribal health teams, CDC, and partners put long-lasting tick collars on dogs, treated yards, ran spay-and-neuter programs, and taught doctors to start the antibiotic doxycycline at the first suspicion of RMSF. No RMSF deaths have been reported in Arizona tribal communities since 2019.
+
+**Think about it.** Why would treating dogs be a more effective way to prevent this human disease than treating people?
+
+*Sources: CDC fact sheet, “Eliminating Rocky Mountain spotted fever in Arizona Tribal Communities” (Dec. 2025); NPR, “Fighting Rocky Mountain Spotted Fever … in Arizona” (Jan. 15, 2025); KJZZ Fronteras Desk, “Common tick spreads Rocky Mountain spotted fever across Arizona, Mexico”; Traeger et al. (2015), Clin. Infect. Dis., RMSF in Arizona 2002–2011.*
+
+:::
+
+### Antibiotic Resistance
+
+**Antibiotics** and similar drugs, together called antimicrobial agents, have been used for more than 80 years to treat patients who have infectious diseases. Since the 1940s, these drugs have greatly reduced illness and death from infectious diseases. However, these drugs have been used so widely and for so long that the infectious organisms the antibiotics are designed to kill have adapted to them, making the drugs less effective. **Antibiotic resistance** occurs when bacteria change in a way that reduces the effectiveness of drugs, chemicals, or other agents designed to cure or prevent infections. This is caused by the process of evolution through natural selection (Figure 3). The antibiotic-resistant bacteria survive and continue to multiply, causing more harm.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Antibiotic resistance is of increasing concern to medical professionals.*
+
+:::
+
+New forms of antibiotic resistance can cross international boundaries and spread between continents with ease. Many forms of resistance spread with remarkable speed. In the United States, the CDC now estimates that drug-resistant bacteria and fungi cause about 9.7 million infections and more than 50,000 deaths each year (2023 data). Its 2019 estimate was 2.8 million infections and 35,000 deaths; part of the increase reflects better tracking. Many more die from other conditions that were complicated by an antibiotic-resistant infection. The use of antibiotics is the single most important factor leading to antibiotic resistance around the world.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. Click here for a video link to an experiment done at Harvard Medical school, where they show bacteria adapting very quickly to apparently deadly conditions.* **FLAG: The video link does not work in print or in this file. The experiment is the Harvard “MEGA-plate” study (Baym et al. 2016, Science 353:1147). Embed or link the video in the Quarto edition.**
+
+:::
+
+Antibiotics are among the most commonly prescribed drugs used in human medicine, but at least 28% of the antibiotics prescribed in U.S. doctors’ offices, urgent care centers, and emergency rooms are not needed.
+
+During recent years, there has been growing concern over methicillin-resistant *Staphylococcus aureus* (**MRSA**)**,** a bacterium that is resistant to many antibiotics. In the community, most MRSA infections are skin infections. In medical facilities, MRSA causes life-threatening bloodstream infections, pneumonia and surgical site infections.
+
+#### Suggested Supplementary Reading:
+
+Koch, B.J. et al. 2017. Food-animal production and the spread of antibiotic resistance: the role of ecology. *Frontiers in Ecology and the Environment* (15)6: 309-318.
+
+*Notable Excerpts:*
+
+*"Antibiotic use in food animals is correlated with antibiotic resistance among bacteria affecting human populations." p. 311*
+
+*"Microbial genes encoding antibiotic resistance have moved between the food-animal and human health sectors, resulting in illnesses that could not be treated by antibiotics." p. 312*
+
+ATTRIBUTION
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 6.3 Environmental Toxicology
+
+**Environmental toxicology** is the scientific study of the health effects associated with exposure to toxic chemicals (Table 1) occurring in the natural, work, and living environments. The term also describes the management of environmental toxins and toxicity, and the development of protections for humans and the environment.
+
+*Table 1. The ATSDR 2025 Substance Priority List (posted April 2026). ATSDR revises the list about every two years. Since the 2013 list, lead has passed arsenic for first place, and PCBs, mercury, and DDT have dropped out of the top 20. The table below lists top 20 substances, in order of priority, which are determined to pose the most significant potential threat to human health. This priority list is not a list of "most toxic" substances but rather a prioritization of substances based on a combination of their frequency, toxicity, and potential for human exposure at various sites.*
+
+| **2025 RANK** | **NAME** |
+|---|---|
+| 1 | LEAD |
+| 2 | ARSENIC |
+| 3 | CADMIUM |
+| 4 | VINYL CHLORIDE |
+| 5 | TRICHLOROETHYLENE (TCE) |
+| 6 | NICKEL |
+| 7 | BENZO(A)PYRENE |
+| 8 | BENZENE |
+| 9 | BERYLLIUM |
+| 10 | MANGANESE |
+| 11 | 2,3,7,8-TCDD (DIOXIN) |
+| 12 | TETRACHLOROETHYLENE (PCE) |
+| 13 | CHLOROFORM |
+| 14 | DIELDRIN |
+| 15 | 1,2-DICHLOROETHANE |
+| 16 | POLYCYCLIC AROMATIC HYDROCARBONS |
+| 17 | NAPHTHALENE |
+| 18 | PHENANTHRENE |
+| 19 | DIBENZ(A,H)ANTHRACENE |
+| 20 | BENZ(A)ANTHRACENE |
+
+### Routes of Exposure to Chemicals
+
+In order to cause health problems, chemicals must enter your body. There are three main “routes of exposure,” or ways a chemical can get into your body.
+
+- Breathing (inhalation): Breathing in chemical gases, mists, or dusts that are in the air.
+
+- Skin or eye contact: Getting chemicals on the skin, or in the eyes. They can damage the skin, or be absorbed through the skin into the bloodstream.
+
+- Swallowing (ingestion): This can happen when chemicals have spilled or settled onto food, beverages, cigarettes, beards, or hands.
+
+Once chemicals have entered your body, some can move into your bloodstream and reach internal “target” organs, such as the lungs, liver, kidneys, or nervous system.
+
+### What Forms do Chemicals Take?
+
+Chemical substances can take a variety of forms. They can be in the form of solids, liquids, dusts, vapors, gases, fibers, mists and fumes. The form a substance is in has a lot to do with how it gets into your body and what harm it can cause. A chemical can also change forms. For example, liquid solvents can evaporate and give off vapors that you can inhale. Sometimes chemicals are in a form that can’t be seen or smelled, so they can’t be easily detected.
+
+### What Health Effects Can Chemicals Cause?
+
+An **acute effect** of a contaminant (The term “**contaminant**” means hazardous substances, pollutants, pollution, and chemicals) is one that occurs rapidly after exposure to a large amount of that substance. A chronic effect of a contaminant results from exposure to small amounts of a substance over a long period of time. In such a case, the effect may not be immediately obvious. **Chronic effects** are difficult to measure, as the effects may not be seen for years. Long-term exposure to cigarette smoking, low level radiation exposure, and moderate alcohol use are all thought to produce chronic effects.
+
+For centuries, scientists have known that just about any substance is toxic in sufficient quantities. For example, small amounts of selenium are required by living organisms for proper functioning, but large amounts cause selenium poisoning (selenosis), with hair and nail loss and nerve damage. The effect of a certain chemical on an individual depends on the dose (amount) of the chemical. This relationship is often illustrated by a dose-response curve which shows the relationship between dose and the response of the individual. **Lethal doses** in humans have been determined for many substances from information gathered from records of homicides, accidental poisonings, and testing on animals.
+
+A dose that is lethal to 50% of a population of test animals is called the **lethal dose-50%** or **LD-50**. LD-50 values have long been used to compare the toxicity of chemicals, but regulators increasingly accept alternative tests that use far fewer animals, or none. A dose that causes 50% of a population to exhibit any significant response (e.g., hair loss, stunted development) is referred to as the **effective dose-50%** or **ED-50**. Some toxins have a threshold amount below which there is no apparent effect on the exposed population.
+
+### Environmental Contaminants
+
+The contamination of the air, water, or soil with potentially harmful substances can affect any person or community. Contaminants (Table 2) are often chemicals found in the environment in amounts higher than what would be there naturally. We can be exposed to these contaminants from a variety of residential, commercial, and industrial sources. Sometimes harmful environmental contaminants occur biologically, such as mold or a toxic algae bloom.
+
+*Table 2. Classification of Environmental Contaminants*
+
+| **Contaminant** | **Definition** |
+|---|---|
+| **Carcinogen** | An agent which may produce cancer (uncontrolled cell growth), either by itself or in conjunction with another substance. Examples include formaldehyde, asbestos, radon, vinyl chloride, and tobacco. |
+| **Teratogen** | A substance which can cause physical defects in a developing embryo. Examples include alcohol and cigarette smoke. |
+| **Mutagen** | A material that induces genetic changes (mutations) in the DNA. Examples include radioactive substances, x-rays and ultraviolet radiation. |
+| **Neurotoxicant** | A substance that can cause an adverse effect on the chemistry, structure or function of the nervous system. Examples include lead and mercury. |
+| **Endocrine disruptor** | A  chemical that may interfere with the body’s endocrine (hormonal) system and produce adverse developmental, reproductive, neurological, and immune effects in both humans and wildlife. A wide range of substances, both natural and man-made, are thought to cause endocrine disruption, including pharmaceuticals, dioxin and dioxin-like compounds, arsenic, polychlorinated biphenyls (PCBs), DDT and other pesticides, and plasticizers such as bisphenol A (BPA). |
+
+### An Overview of Some Common Contaminants
+
+**Arsenic** is a naturally occurring element that is normally present throughout our environment in water, soil, dust, air, and food. Levels of arsenic can regionally vary due to farming and industrial activity as well as natural geological processes. The arsenic from farming and smelting tends to bind strongly to soil and is expected to remain near the surface of the land for hundreds of years as a long-term source of exposure. Wood that has been treated with chromated copper arsenate (CCA) is commonly found in decks and railing in existing homes and outdoor structures such as playground equipment. CCA-treated wood has not been sold for residential uses such as decks and play sets since the end of 2003, but many older structures remain. Some underground aquifers are located in rock or soil that has naturally high arsenic content.
+
+Most arsenic gets into the body through ingestion of food or water. Arsenic in drinking water is a problem in many countries around the world, including Bangladesh, Chile, China, Vietnam, Taiwan, India, and the United States. Arsenic may also be found in foods, including rice and some fish, where it is present due to uptake from soil and water. It can also enter the body by breathing dust containing arsenic. Researchers are finding that arsenic, even at low levels, can interfere with the body’s endocrine system. Arsenic is also a known human carcinogen associated with skin, lung, bladder, kidney, and liver cancer. Since 2006, U.S. public water systems have had to keep arsenic below 10 parts per billion (ppb), down from the old limit of 50 ppb.
+
+::: {.callout-tip}
+## Arizona connection: Arsenic in our groundwater
+
+Arizona’s arsenic is mostly natural. It comes from volcanic rocks and the sediments eroded from them that fill our desert basins, and it dissolves into groundwater, especially in deep wells where there is little oxygen. The Arizona Department of Health Services says arsenic is present in almost all of the state’s groundwater. When EPA lowered the drinking water limit from 50 to 10 ppb, state regulators estimated that nearly a third of Arizona’s water systems did not meet the new standard.
+
+**A Cochise County example:** The Pomerene Domestic Water Improvement District, which serves about 370 connections near Benson, found that all but one of its wells exceeded the 10 ppb standard. It has run arsenic treatment systems since 2009.
+
+**Private wells are your responsibility.** About 160,000 Arizona families get their water from private wells, which no agency tests. Arsenic in some private wells in Arizona has reached 2,000 ppb, 200 times the limit for public water. State health officials recommend testing every new well for arsenic and other metals, and retesting regularly.
+
+**Try it.** If your family uses a private well, find out when it was last tested for arsenic. If you’re on a public system, look up its annual water quality report (the “Consumer Confidence Report”) and find its arsenic level.
+
+*Sources: Arizona Department of Health Services, “What you should know about arsenic in Arizona groundwater” and “Well water” fact sheets; Arizona Corporation Commission, arsenic page; U.S. EPA, Environmental Assessment for Pomerene Domestic Water Improvement District (2014); University of Arizona Cooperative Extension, Arsenic in Arizona Ground Water (AZ1453) and Arizona Drinking Water Well Contaminants (AZ1503); ADEQ, Arsenic in Arizona Soil, Water and Air fact sheet.*
+
+:::
+
+**Mercury** is a naturally occurring metal, a useful chemical in some products, and a potential health risk. Mercury exists in several forms; the types people are usually exposed to are methylmercury and elemental mercury. Elemental mercury at room temperature is a shiny, silver-white liquid which can produce a harmful odorless vapor. Methylmercury, an organic compound, can build up in the bodies of long-living, predatory fish. To keep mercury out of the fish we eat and the air we breathe, it's important to take mercury-containing products to a hazardous waste facility for disposal. Household products that may contain small amounts of mercury include older fluorescent bulbs, some thermometers, and some button-cell batteries. Under the Minamata Convention on Mercury (in force since 2017), countries agreed to phase out compact fluorescent bulbs by 2025 and nearly all other fluorescent lamps by 2027 in favor of mercury-free LEDs.
+
+Although fish and shellfish have many nutritional benefits, consuming large quantities of fish increases a person’s exposure to mercury. Pregnant women who eat fish high in mercury on a regular basis run the risk of permanently damaging their developing fetuses. Children born to these mothers may exhibit motor difficulties, sensory problems and cognitive deficits. Figure 1 identifies the typical (average) amounts of mercury in commonly consumed commercial and sport-caught fish.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Mercury concentrations in fish can reach potentially dangerous levels (published by the Maine Center for Disease Control and Prevention).*
+
+:::
+
+**Bisphenol A (BPA)** is a chemical synthesized in large quantities for use primarily in the production of polycarbonate plastics and epoxy resins. Polycarbonate plastics have many applications including use in some food and drink packaging, e.g., water and infant bottles, compact discs, impact-resistant safety equipment, and medical devices. Epoxy resins are used as lacquers to coat metal products such as food cans, bottle tops, and water supply pipes. Some dental sealants and composites may also contribute to BPA exposure. The primary source of exposure to BPA for most people is through the diet. Bisphenol A can leach into food from the protective internal epoxy resin coatings of canned foods and from consumer products such as polycarbonate tableware, food storage containers, water bottles, and baby bottles. The degree to which BPA leaches from polycarbonate bottles into liquid may depend more on the temperature of the liquid or bottle, than the age of the container. BPA can also be found in breast milk. In 2012 the U.S. Food and Drug Administration (FDA) stopped allowing BPA in baby bottles and sippy cups, and in 2013 in infant formula packaging. In 2023 the European Food Safety Authority lowered its estimate of a safe daily intake of BPA about 20,000-fold, and the European Union then banned BPA in all food-contact materials; most of the ban took effect in July 2026.
+
+***What can I do to prevent exposure to BPA?***
+
+Some animal studies suggest that infants and children may be the most vulnerable to the effects of BPA. Parents and caregivers, can make the personal choice to reduce exposures of their infants and children to BPA:
+
+- Don’t microwave polycarbonate plastic food containers. Polycarbonate is strong and durable, but over time it may break down from over use at high temperatures.
+
+- Plastic containers have recycle codes on the bottom. Some, but not all, plastics that are marked with recycle codes 3 or 7 may be made with BPA.
+
+- Reduce your use of canned foods.
+
+- When possible, opt for glass, porcelain or stainless steel containers, particularly for hot food or liquids.
+
+- Use baby bottles that are BPA free.
+
+**Phthalates** are a group of synthetic chemicals used to soften and increase the flexibility of plastic and vinyl. Polyvinyl chloride is made softer and more flexible by the addition of phthalates. Phthalates are used in hundreds of consumer products. Phthalates are used in cosmetics and personal care products, including perfume, hair spray, soap, shampoo, nail polish, and skin moisturizers. They are used in consumer products such as flexible plastic and vinyl toys, shower curtains, wallpaper, vinyl miniblinds, food packaging, and plastic wrap. Exposure to low levels of phthalates may come from eating food packaged in plastic that contains phthalates or breathing dust in rooms with vinyl miniblinds, wallpaper, or recently installed flooring that contain phthalates. We can be exposed to phthalates by drinking water that contains phthalates. Phthalates are suspected to be endocrine disruptors. Since 2009, federal law has limited phthalates in children’s toys and child-care articles (eight are now restricted), and in 2022 the FDA withdrew its approval of 25 phthalates for food-contact uses that industry had abandoned.
+
+::: {.callout-tip}
+## Arizona connection: “Forever chemicals” near Fort Huachuca
+
+**PFAS** (per- and polyfluoroalkyl substances) are thousands of synthetic chemicals built around carbon–fluorine bonds, among the strongest bonds in chemistry. That makes them useful in nonstick pans, stain- and water-resistant fabrics, food wrappers, and firefighting foam, but it also means they almost never break down, so they are called “forever chemicals.” Some PFAS build up in the body and are linked to kidney and testicular cancer, high cholesterol, weaker responses to vaccines, and lower birth weight.
+
+**Regulation.** In April 2024 EPA set the first national drinking water limits for PFAS, including 4 parts per trillion (ppt) each for PFOA and PFOS. In May 2026 EPA proposed keeping those two limits, giving water systems until 2031 to meet them, and rescinding the limits for four other PFAS.
+
+**Close to home.** Firefighting foam was used for decades at military bases. Army testing in 2016–2018 found PFAS in drinking water at Fort Huachuca (up to 26.5 ppt), and a 2023 Army assessment found PFAS in soil, groundwater, and drinking water on the installation, so further investigation is under way. In 2023, the East Slope Water Company, which serves about 450 people in southwest Sierra Vista near Ramsey Canyon, found PFOA and PFOS averaging 6.5 and 5.6 ppt in one round of testing; levels were lower in a follow-up test, and the source was not identified. PFAS have also been found in wastewater and sewage sludge at Bisbee’s San Jose treatment plant, a sign that everyday household products carry PFAS too. In Tucson, PFAS have forced 18 backup city wells out of service.
+
+**Think about it.** Why might a chemical that does not break down be found in a town’s wastewater even if there is no factory or military base nearby?
+
+*Sources: U.S. EPA PFAS National Primary Drinking Water Regulation (Apr. 2024) and proposed rules (May 18, 2026), as summarized by Harvard EELP and Bloomberg Law; Environmental Working Group, Army PFAS testing data (2016–2018); Cochise County Board of Supervisors work session, ADEQ PFAS presentation (June 6, 2023); Arizona Republic, “‘Should we be drinking the water?’ Sierra Vista residents want answers…” (July 2023); ADEQ, Central Tucson PFAS Project.*
+
+:::
+
+**Lead** is a metal that occurs naturally in the rocks and soil of the earth's crust. It is also released into the environment by mining, smelting, manufacturing, burning coal, and burning the leaded fuel still used in small piston-engine airplanes. Lead has no distinctive taste or smell. The chemical symbol for elemental lead is Pb. Lead is used to produce batteries, pipes, roofing, scientific electronic equipment, military tracking systems, medical devices, and products to shield X-rays and nuclear radiation. It is used in ceramic glazes and crystal glassware.  Because of health concerns, lead and lead compounds were banned from house paint in 1978; from solder used on water pipes in 1986; from gasoline for cars in 1996; from solder used on food cans in 1996; and from tin-coated foil on wine bottles in 1996. The U.S. Food and Drug Administration has set a limit on the amount of lead that can be used in ceramics.
+
+Lead and lead compounds are listed as "reasonably anticipated to be a human carcinogen". It can affect almost every organ and system in your body. It can be equally harmful if breathed or swallowed. The part of the body most sensitive to lead exposure is the central nervous system, especially in children, who are more vulnerable to lead poisoning than adults.  A child who swallows large amounts of lead can develop brain damage that can cause convulsions and death; the child can also develop blood anemia, kidney damage, colic, and muscle weakness. Repeated low levels of exposure to lead can alter a child's normal mental and physical growth and result in learning or behavioral problems. Exposure to high levels of lead for pregnant women can cause miscarriage, premature births, and smaller babies. Repeated or chronic exposure can cause lead to accumulate in your body, leading to lead poisoning.
+
+::: {.callout-tip}
+## Arizona connection: Bisbee’s smelter legacy
+
+Bisbee’s copper was smelted in town from the 1880s until 1908, when smelting moved to Douglas. Smoke from the smelters settled on the surrounding hills and neighborhoods, leaving soils with high levels of **lead and arsenic**, along with copper and manganese. More than a century later, those metals are still in the ground, because metals do not break down.
+
+Under the **Bisbee Soil Program**, Freeport Minerals Corporation (the current owner of the old Copper Queen properties) tests and cleans up yards in Old Bisbee, Lowell, Saginaw, Bakerville, Warren, Tintown, Briggs, San Jose, South Bisbee, and Bisbee Junction, under the oversight of the Arizona Department of Environmental Quality. Sampling took place in 2008–2013, and a new round of sampling began in July 2024. Where soil exceeds the cleanup levels for residential yards (425 milligrams of lead and 30 milligrams of arsenic per kilogram of soil), the contaminated soil is dug out, replaced with clean soil, and landscaped. Properties where young children (under 7) or pregnant women live go first.
+
+**Think about it.** Why are young children and pregnant women given top priority for cleanup? Think about how a toddler plays in a yard and what you read above about lead and the developing nervous system.
+
+*Sources: Freeport Minerals Corporation, Bisbee Soil Program Remedial Action Work Plan, Revision 2 (GHD, Aug. 29, 2024), ADEQ Voluntary Remediation Program site 020160-00; ADEQ public notice, Bisbee Smelter Town Cleanup Phase II.*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Nail products are known to contain toxic chemicals, such as dibutyl phthalate (DBP), toluene, and formaldehyde.*
+
+:::
+
+**Formaldehyde** is a colorless, flammable gas or liquid that has a pungent, suffocating odor. It is a volatile organic compound, which is an organic compound that easily becomes a vapor or gas. It is also naturally produced in small, harmless amounts in the human body. The primary way we can be exposed to formaldehyde is by breathing air containing it. Releases of formaldehyde into the air occur from industries using or manufacturing formaldehyde, wood products (such as particle-board, plywood, and furniture), automobile exhaust, cigarette smoke, paints and varnishes, and carpets and permanent press fabrics. Nail polish, and commercially applied floor finish emit formaldehyde.
+
+In general, indoor environments consistently have higher concentrations than outdoor environments, because many building materials, consumer products, and fabrics emit formaldehyde. Levels of formaldehyde measured in indoor air range from 0.02–4 parts per million (ppm). Formaldehyde levels in outdoor air range from 0.001 to 0.02 ppm in urban areas.
+
+### Radiation
+
+**Radiation** is energy given off by atoms and is all around us. We are exposed to radiation every day from natural sources like soil, rocks, and the sun. We are also exposed to radiation from man-made sources like medical X-rays and smoke detectors. We're even exposed to low levels of radiation on cross-country flights and from some construction materials. You cannot see, smell or taste radiation. Some types of radioactive materials are more dangerous than others. So it's important to carefully manage radiation and radioactive substances to protect health and the environment.
+
+**Radon** is a radioactive gas that is naturally-occurring, colorless, and odorless. It comes from the natural decay of uranium or thorium found in nearly all soils. It typically moves up through the ground and into the home through cracks in floors, walls and foundations. It can also be released from building materials or from well water. Radon breaks down quickly, giving off radioactive particles. Long-term exposure to these particles can lead to lung cancer. Radon is the leading cause of lung cancer among nonsmokers, according to the U.S. Environmental Protection Agency, and the second leading cause behind smoking. EPA estimates that radon causes about 21,000 lung cancer deaths a year in the United States. In Arizona, about 15% of home radon tests are at or above EPA’s action level of 4 picocuries per liter, so every home should be tested.
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 6.4 Bioremediation
+
+**Bioremediation** is a waste management technique that involves the use of organisms such as plants, bacteria, and fungi to remove or neutralize pollutants from a contaminated site. According to the United States EPA, bioremediation is a "treatment that uses naturally occurring organisms to break down hazardous substances into less toxic or non toxic substances". Bioremediation is widely used to treat human sewage and has also been used to remove agricultural chemicals (pesticides and fertilizers) that leach from soil into groundwater. Certain toxic metals, such as selenium and arsenic compounds, can also be removed from water by bioremediation. Mercury is an example of a toxic metal that can be removed from an environment by bioremediation. Mercury was once an active ingredient of some pesticides and batteries. Today the largest human sources of mercury pollution are small-scale gold mining and burning coal. Mercury is usually present in very low concentrations in natural environments but it is highly toxic because it accumulates in living tissues. Several species of bacteria can transform toxic mercury into a form that is less harmful in water. These bacteria, such as *Pseudomonas aeruginosa*, can convert Hg^2+^ (dissolved, ionic mercury) to Hg⁰ (elemental mercury). Elemental mercury evaporates out of water and is much less likely to be absorbed by organisms or turned into methylmercury, although mercury vapor is still harmful to breathe.
+
+Probably one of the most useful and interesting examples of the use of prokaryotes for bioremediation purposes is the cleanup of oil spills. The importance of prokaryotes to petroleum bioremediation has been demonstrated in several oil spills in recent years, such as the Exxon Valdez spill in Alaska (1989) (Figure 1), the Prestige oil spill in Spain (2002), the spill into the Mediterranean from a Lebanese power plant (2006) and more recently, the BP Deepwater Horizon spill in the Gulf of Mexico (2010), which released about 3.2 million barrels (134 million gallons) of oil. To clean up these spills, bioremediation is promoted by adding inorganic nutrients that help bacteria already present in the environment to grow. Hydrocarbon-degrading bacteria feed on the hydrocarbons in the oil droplet, breaking them into inorganic compounds. Some species, such as *Alcanivorax borkumensis*, produce surfactants that solubilize the oil, while other bacteria degrade the oil into carbon dioxide. In the case of oil spills in the ocean, ongoing, natural bioremediation tends to occur, inasmuch as there are oil-consuming bacteria in the ocean prior to the spill. Under ideal conditions, it has been reported that up to 80 percent of the nonvolatile components in oil can be degraded within 1 year of the spill. Researchers have genetically engineered other bacteria to consume petroleum products; indeed, a genetically modified oil-eating bacterium developed by Ananda Chakrabarty became the subject of a landmark 1980 U.S. Supreme Court case (Diamond v. Chakrabarty), which ruled that a living organism made by people could be patented. That bacterium was never used to clean up a real spill.
+
+::: {.callout-note}
+## Update: New frontiers in bioremediation
+
+- **Plastic-eating microbes.** In 2016, Japanese scientists found a bacterium, *Piscinibacter sakaiensis*, living near a bottle-recycling plant and feeding on PET, the plastic in drink bottles. It uses two enzymes, PETase and MHETase, to break PET into its building blocks. In 2022, researchers used machine learning to design an improved enzyme, FAST-PETase, that broke down some untreated PET containers in about a week.
+
+- **Attacking “forever chemicals.”** The carbon–fluorine bonds in PFAS (Section 6.3) were long thought to be beyond the reach of microbes. Princeton researchers have shown that the soil bacterium *Acidimicrobium* sp. strain A6 can strip fluorine from PFOA and PFOS, although slowly and under special conditions. Bioremediation of PFAS is still experimental.
+
+- **Lessons from Deepwater Horizon.** After the 2010 spill, naturally occurring bacteria in the Gulf of Mexico quickly bloomed and consumed much of the methane and some of the oil, but heavy oil that sank to the seafloor and washed into marshes broke down far more slowly. Bioremediation works best as one tool among several, not a cure-all.
+
+**Think about it.** Why are scientists cautious about releasing genetically engineered microbes into the environment, even ones designed to clean up pollution?
+
+*Sources: Yoshida et al. (2016), Science 351:1196; Lu et al. (2022), Nature 604:662 (FAST-PETase); Jaffé et al., “Defluorination of PFAS by Acidimicrobium sp. strain A6 and potential applications for remediation” (Princeton); Joye et al. (2016), Nature Geoscience, on microbial response to Deepwater Horizon.*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. (a) Cleaning up oil after the Valdez spill in Alaska, the workers hosed oil from beaches and then used a floating boom to corral the oil, which was finally skimmed from the water surface. Some species of bacteria are able to solubilize and degrade the oil. (b) One of the most catastrophic consequences of oil spills is the damage to fauna. (credit a: modification of work by NOAA; credit b: modification of work by GOLUBENKOV, NGO: Saving Taman)*
+
+:::
+
+There are a number of cost/efficiency advantages to bioremediation, which can be employed in areas that are inaccessible without excavation. For example, hydrocarbon spills (specifically, oil spills) or certain chlorinated solvents may contaminate groundwater, which can be easier to treat using bioremediation than more conventional approaches.  This is typically much less expensive than excavation followed by disposal elsewhere, incineration, or other off-site treatment strategies.  It also reduces or eliminates the need for "pump and treat", a practice common at sites where hydrocarbons have contaminated clean groundwater. Using prokaryotes for bioremediation of hydrocarbons also has the advantage of breaking down contaminants at the molecular level, as opposed to simply chemically dispersing the contaminant.
+
+::: {.callout-tip}
+## Arizona connection: Wetlands that clean groundwater near St. David
+
+One of the best examples of bioremediation in the Southwest is in Cochise County. Since 1922, a plant near St. David, first the **Apache Powder Company** and now Apache Nitrogen Products, has made explosives, fertilizers, ammonium nitrate, and nitric acid. Before 1971, its wastewater drained into dry washes that ran to the San Pedro River; after that, it went into unlined evaporation ponds. Nitrate seeped into the shallow aquifer, reaching more than 1,000 milligrams per liter in some groundwater (the drinking water limit is 10), and nearby households had to switch to bottled water in 1989. EPA added the site to the Superfund National Priorities List in 1990.
+
+Instead of a costly treatment plant, EPA chose a **constructed wetland**. Contaminated groundwater is pumped into a 4.5-acre treatment wetland near the San Pedro. Bacteria living on the plant roots and in the oxygen-poor mud use nitrate in place of oxygen and convert it to harmless nitrogen gas, a process called **denitrification** (see the nitrogen cycle in Section 3.2). Sunlight powers the plants that feed the bacteria, and for the wetland’s first five years a small solar panel ran the pump that circulated water through it.
+
+By 2010 the wetland had treated more than 408 million gallons of groundwater and removed nearly 500,000 pounds of nitrate-nitrogen, keeping nitrate well below the drinking water standard. EPA estimates that the wetland and other “green” methods cut the cost of the cleanup to less than half of the projected \$25 million. The wetland also provides habitat for wildlife along the river. Sierra Vista’s Environmental Operations Park uses constructed wetlands in a similar way to polish treated wastewater before it is recharged to the aquifer (see Section 7.4).
+
+**Think about it.** Denitrifying bacteria work best where there is little oxygen. Why would a wetland, with its waterlogged mud, be a good place for them?
+
+*Sources: ADEQ, Apache Powder Company Superfund Site history (rev. Mar. 27, 2025); U.S. EPA, Superfund Redevelopment Initiative, “Return to Use: Apache Powder” (2010); EPA NPL Site Narrative, Apache Powder Co.; EPA news release on the Apache Nitrogen Products consent decree (Dec. 2009).*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: Plants that hold mine waste in place
+
+Arizona has thousands of acres of **mine tailings**, the finely ground rock left after metals are extracted. Many tailings piles are bare, acidic, and loaded with arsenic, lead, and zinc. With nothing growing on them, desert winds blow toxic dust into nearby towns, and rains wash it into streams.
+
+Bioremediation with plants is called **phytoremediation**. One version, **phytostabilization**, uses plants not to pull metals out but to lock them in place: roots hold the soil, leaves block wind, and the plants keep metals in the root zone rather than moving them into their shoots, where animals could eat them. At the **Iron King Mine–Humboldt Smelter Superfund site** in Dewey-Humboldt, University of Arizona scientists led by Raina Maier tested this on a barren tailings pile with a pH of about 2.5 and arsenic, lead, and zinc each above 2,000 milligrams per kilogram.
+
+In greenhouse trials, native **buffalo grass, mesquite, catclaw acacia**, and quailbush grew well when compost was mixed into the tailings, without taking up dangerous amounts of metals. A field trial begun in 2010 on the tailings pile itself showed that compost plus native seed produced a plant cover that lasted at least four years, offering a cheaper alternative to burying tailings under a thick cap of soil and rock.
+
+**Think about it.** Why might native desert plants be better choices for phytostabilization in Arizona than fast-growing crops or lawn grasses?
+
+*Sources: Solís-Dominguez et al. (2012), Environmental Science & Technology 46:1019–1027; Gil-Loaiza et al. (2016), “Phytostabilization of mine tailings using compost-assisted direct planting,” Science of the Total Environment 565:451–461; Mendez & Maier (2008), Environmental Health Perspectives.*
+
+:::
+
+#### Attribution
+
+"Bioremediation" is licensed under CC BY 4.0. "Prokaryotic Diversity" by OpenStax is licensed under CC BY 4.0. Modified from originals by Matthew R. Fisher.
+
+## 6.5 Case Study: The Love Canal Disaster
+
+One of the most famous and important examples of groundwater pollution in the U.S. is the **Love Canal tragedy** in Niagara Falls, New York. It is important because the pollution disaster at Love Canal, along with similar pollution calamities at that time (Times Beach, Missouri and Valley of Drums, Kentucky), helped to create **Superfund**, a federal program instituted in 1980 and designed to identify and clean up the worst of the hazardous chemical waste sites in the U.S.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Love Canal. Source: US Environmental Protection Agency*
+
+:::
+
+Love Canal is a neighborhood in Niagara Falls named after a large ditch (approximately 15 m wide, 3–12 m deep, and 1600 m long) that was dug in the 1890s for hydroelectric power. The ditch was abandoned before it actually generated any power and went mostly unused for decades, except for swimming by local residents. In the 1920s Niagara Falls began dumping urban waste into Love Canal, and in the 1940s the U.S. Army reportedly dumped waste from World War II there, including waste from the frantic effort to build a nuclear bomb. Hooker Chemical began using the canal as a chemical dump in 1942 and lined it with clay. Then, the company put into Love Canal an estimated 21,000 tons of hazardous chemical waste, including the carcinogens benzene, dioxin, and PCBs in large metal barrels and covered them with clay. In 1953, Hooker sold the land to the Niagara Falls school board for \$1, and included a clause in the sales contract that both described the land use (filled with chemical waste) and absolved them from any future damage claims from the buried waste. The school board promptly built a public school on the site and sold the surrounding land for a housing project that built 200 or so homes along the canal banks and another 1,000 in the neighborhood (Figure 1). During construction, the canal’s clay cap and walls were breached, damaging some of the metal barrels.
+
+Eventually, the chemical waste seeped into people's basements, and the metal barrels worked their way to the surface. Trees and gardens began to die; bicycle tires and the rubber soles of children's shoes disintegrated in noxious puddles. From the 1950s to the late 1970s, residents repeatedly complained of strange odors and substances that surfaced in their yards. City officials investigated the area, but did not act to solve the problem. Local residents allegedly experienced major health problems including high rates of miscarriages, birth defects, and chromosome damage, but studies by the New York State Health Department disputed that. Finally, in 1978 President Carter declared a state of emergency at Love Canal, making it the first human-caused environmental problem to be designated that way. The Love Canal incident became a symbol of improperly stored chemical waste. A larger follow-up study by the New York State Department of Health, completed in 2008, found that most health outcomes did not differ from comparison groups, but women who were pregnant while living near the canal had more preterm births and low-birth-weight babies, and fewer boys than expected. Cleanup of Love Canal, funded by Superfund, involved removing contaminated soil, installing drainage pipes to capture contaminated groundwater for treatment, and covering it with clay and plastic. Construction was completed in 1998, and the site was removed from the Superfund list in 2004, although EPA continues to monitor it. In 1995, Occidental Chemical (the modern name for Hooker Chemical) paid \$102 million to Superfund for cleanup and \$27 million to the Federal Emergency Management Agency for the relocation of more than 1,000 families. In a separate 1994 settlement, Occidental paid New York State \$98 million. As part of the 1995 federal settlement, the U.S. Army also agreed to repay \$8 million of the federal government’s costs. The total clean up cost was estimated to be \$275 million.
+
+The Love Canal tragedy helped to create Superfund, which has analyzed tens of thousands of hazardous waste sites in the U.S. and cleaned up hundreds of the worst ones. By the end of fiscal year 2025, 459 sites had been cleaned up enough to be removed from the National Priorities List, but 1,343 sites remained on it, with 38 more proposed.
+
+::: {.callout-note}
+## Update: Superfund at 46
+
+- **Who pays?** Superfund was first paid for mostly by taxes on oil and chemical companies, but those taxes expired at the end of 1995, and for decades cleanups were paid for largely by general taxpayers. Congress brought back the chemical excise taxes in the 2021 Infrastructure Investment and Jobs Act (which also added \$3.5 billion for cleanups), and the 2022 Inflation Reduction Act restored the tax on crude oil.
+
+- **The list today.** At the end of fiscal year 2025 the National Priorities List had 1,343 final sites and 38 proposed sites, and 459 sites had been deleted after cleanup. Cleanups have slowed as the remaining sites have grown more complex and expensive.
+
+- **New hazards.** In 2024, EPA designated PFOA and PFOS (Section 6.3) as hazardous substances under the Superfund law, so polluters can be made to pay for cleaning them up; that designation remains in place in 2026. A 2019 federal study found that about 60% of Superfund sites are in areas that could be affected by flooding, storm surge, wildfire, or sea level rise, which could spread buried contamination.
+
+- **Arizona.** Arizona has its own state program, the Water Quality Assurance Revolving Fund (WQARF, created in 1986), for contaminated sites that are not on the federal list. The Apache Powder site near St. David (Section 6.4) is one of Arizona’s federal Superfund sites.
+
+**Think about it.** Should the companies that make chemicals and fuels pay for cleaning up abandoned waste sites, or should all taxpayers share the cost? What are the arguments on each side?
+
+*Sources: U.S. EPA, Superfund Remedial Annual Accomplishments, FY2025; EPA, 2024 Superfund tax fact sheet; GAO-25-108408 (2025); GAO-20-73 (2019), Superfund and climate change; Ballard Spahr legal alert (June 2026) on PFAS CERCLA designations; ADEQ, WQARF program.*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: The Río Sonora spill, 2014
+
+Just 25 miles south of the Arizona border, the town of Cananea, Sonora, is home to **Buenavista del Cobre**, Mexico’s largest copper mine, owned by Grupo México. Copper is pulled from low-grade ore by trickling sulfuric acid through crushed rock and collecting the acidic, metal-rich solution in holding ponds. On **August 6, 2014**, about **40,000 cubic meters (10.6 million gallons)** of that acidified copper sulfate solution escaped from a poorly designed holding dam. It flowed down Arroyo Tinajas into the Río Bacanuchi and the **Río Sonora**, turning the river orange for up to 272 km (170 miles).
+
+About **22,000 people** in river towns such as Arizpe, Banámichi, Huépac, Aconchi, Baviácora, and Ures lost the use of their wells for drinking and irrigation; schools closed, and ranchers and farmers could not sell their products. A trust fund of 2 billion pesos was set up in September 2014, but Grupo México closed it in 2017. In 2023 Mexico’s environment ministry (Semarnat) reported that heavy metals in the river were still well above safety limits and estimated the damage at 20.5 billion pesos (about US\$1.1 billion); Grupo México says its cleanup was successful. In 2026, government sampling again found cadmium, chromium, thallium, and vanadium above limits, and Mexico announced a nearly US\$40 million program, funded under an agreement with Grupo México, to remove contaminated soil and sediment. Community groups, the Comités de Cuenca Río Sonora, are still demanding a voice in the cleanup.
+
+**Why it matters here.** Cananea sits on the divide between two watersheds: the Río Sonora flows south, and the **San Pedro River** begins nearby and flows north into Cochise County. The 2014 spill drained south, but what happens at Cananea’s mines can affect water quality on our side of the border too.
+
+**Compare.** At Love Canal, residents led by Lois Gibbs organized, the federal government paid for relocation, and a new law (Superfund) made polluters pay. List two similarities and two differences between the Love Canal and Río Sonora disasters. Which community had more tools to force a cleanup, and why?
+
+*Sources: Natural Hazards Center, “Information-Seeking in an Environmental Catastrophe: The Case of the Río Sonora Copper Sulfate Acid Spill”; Business & Human Rights Resource Centre, Grupo México lawsuits; Mexico News Daily (Oct. 5, 2023, and Semarnat complaint coverage); Mexico Solidarity Media (May 25, 2026); KJZZ Fronteras Desk (Aug. 13, 2026); Mexico Daily Post (Aug. 18, 2026); Sonora Presente (Nov. 2026); UA WRRC, Arroyo (2012), border water.*
+
+:::
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 6.6 Chapter Resources
+
+### Summary
+
+Environmental health is concerned with preventing disease, death and disability by reducing exposure to adverse environmental conditions and promoting behavioral change. It focuses on the direct and indirect causes of diseases and injuries, and taps resources inside and outside the health care system to help improve health outcomes. Environmental health risks can be grouped into two broad categories. Traditional hazards related to poverty and lack of development affect developing countries and poor people most. Modern hazards, caused by development that lacks environmental safeguards,  such as urban (outdoor) air pollution and exposure to agro-industrial chemicals and waste, prevail in industrialized countries, where exposure to traditional hazards is low. Unsafe water, sanitation, and hygiene caused an estimated 1.4 million deaths in 2019, most of them from diarrhea and many of them young children. Indoor air pollution—a much less publicized source of poor health—is responsible for about 3.2 million deaths per year.
+
+Emerging and reemerging diseases have been defined as infectious diseases of humans whose occurrence during the past two decades has substantially increased or threatens to increase in the near future relative to populations affected, geographic distribution, or magnitude of impacts. Antibiotic resistance is a global problem. New forms of antibiotic resistance can cross international boundaries and spread between continents. Environmental toxicology is the scientific study of the health effects associated with exposure to toxic chemicals and systems occurring in the natural, work, and living environments; the management of environmental toxins and toxicity; and the development of protections for humans, animals, and plants. Environmental contaminants are chemicals found in the environment in amounts higher than what would be there naturally. We can be exposed to these contaminants from a variety of residential, commercial, and industrial sources.
+
+::: {.callout-note}
+## Update: Key corrections and updates in this chapter
+
+- Noncommunicable diseases now cause about three of every four deaths worldwide, but tuberculosis (1.23 million deaths in 2024) and malaria (610,000) remain major killers. Only some heavy metals biomagnify, mainly methylmercury. DDT is still allowed for indoor malaria control in a few countries (Section 6.1).
+
+- About 2.1 billion people still lack safely managed drinking water, and household air pollution kills about 3.2 million people a year. In 2026 a Bundibugyo Ebola outbreak in Central Africa became the largest in the Democratic Republic of the Congo’s history, and the United States lost its measles elimination status. Drug-resistant infections cause about 9.7 million illnesses and 50,800 deaths a year in the U.S. (Section 6.2).
+
+- Lead now tops ATSDR’s list of priority hazardous substances, and no safe blood lead level is known. EPA set the first limits for PFAS “forever chemicals” in drinking water in 2024, and the European Union banned BPA in food packaging (Section 6.3).
+
+- Microbes and plants can break down or hold pollutants in place: bacteria convert dissolved mercury to a form that leaves water, enzymes can digest PET plastic, and some bacteria can attack PFAS (Section 6.4).
+
+- Love Canal was removed from the Superfund list in 2004 after cleanup; a 2008 study found more preterm and low-birth-weight births among exposed pregnancies. Superfund’s polluter taxes, which expired in 1995, were restored in 2021–2022 (Section 6.5).
+
+:::
+
+::: {.callout-tip}
+## Summary of local connections
+
+Environmental hazards are not just a problem for faraway places. In southeastern Arizona, extreme heat is the deadliest environmental hazard; West Nile virus reached Sierra Vista in 2026; dengue is spreading in neighboring Sonora; and Rocky Mountain spotted fever emerged on Arizona tribal lands after a new tick became its carrier. Mercury from the air builds up in fish at Parker Canyon Lake, while bald eagles have rebounded since Arizona became one of the first states to ban DDT in 1969.
+
+Many local hazards come from the ground beneath us: natural arsenic in groundwater, lead and arsenic in Bisbee yards from a century of smelting, and PFAS from firefighting foam near Fort Huachuca. Upstream in Cananea, Sonora, the 2014 Río Sonora spill shows what can happen when mine waste escapes. But there are local solutions too: a constructed wetland near St. David uses bacteria to clean nitrate from groundwater, and native desert plants can hold toxic mine tailings in place.
+
+:::
+
+### Review Questions
+
+1\. The pesticide DDT is an example of which one of the following?
+
+A\. Biological agent
+
+B\. Atomic agent
+
+C\. Chemical agent
+
+D\. Capricious agent
+
+E\. Inorganic agent
+
+2\. From the perspective of human health, malnutrition is important because it…
+
+A\. Causes the majority of birth defects
+
+B\. Is the primary source of teratogens for most children
+
+C\. Is an important contributor to child mortality
+
+D\. Is the second leading cause of death from emerging disease
+
+E\. Increases the occurrence of infectious cancers
+
+3\. Antibiotic resistance in organisms is the result of what process?
+
+A\. Differentiation
+
+B\. Evolution
+
+C\. Emergence
+
+D\. Succession
+
+E\. Fixation
+
+4\. Which one of the following is an example of an emerging disease?
+
+A\. Malaria
+
+B\. Ebola
+
+C\. Cancer
+
+D\. Heart disease
+
+E\. Leukemia
+
+5\. "Effective dose – 50%” describes which one of the following?
+
+A\. The dose that results in 50% mortality
+
+B\. The dose that results in 50% survival
+
+C\. The dose that is 50% less than the lethal dose
+
+D\. The dose that results in a significant response in 50% of subjects
+
+E\. The dose that is 50% more than the minimal dose
+
+6\. You are working as an environmental toxicologist for the government. Your results indicate that a particular chemical causes birth defects. Which one of the following best describes the effects of this chemical?
+
+A\. Teratogen
+
+B\. Carcinogen
+
+C\. Mutagen
+
+D\. Endocrine disruptor
+
+E\. Neurotoxicant
+
+7\. Which one of the following is most directly associated with radon?
+
+A\. Radiation
+
+B\. Endocrine disruption
+
+C\. Birth defects
+
+D\. Biological agents
+
+E\. Biomagnification
+
+8\. Which one of the following is an example of bioremediation?
+
+A\. Adding chemical dispersants following an oil spill
+
+B\. Growing large colonies of bacteria to produce antibiotic chemicals
+
+C\. Mimicking the processes of nature in a laboratory or industrial context
+
+D\. Removing invasive species that are overpopulating an ecosystem
+
+E\. Using plants to remove toxic metals from soils following a mining operation
+
+9\. Which one of the following is not a naturally occurring element that may be hazardous to human health?
+
+A\. Lead
+
+B\. Radon
+
+C\. Phthalate
+
+D\. Mercury
+
+E\. Arsenic
+
+10\. Which one of the following is not true regarding the “Love Canal Disaster”?
+
+A\. It involved the improper storage of chemical waste
+
+B\. It was one of several incidents that led to the creation of the Superfund
+
+C\. A school was built on the contaminated site
+
+D\. Many homes had to be evacuated due to contamination from various biological agents
+
+E\. Many people living in the area reported serious health problems
+
+11\. (Section 6.1) According to a study for the Arizona Department of Environmental Quality, most of the mercury that reaches Parker Canyon Lake in Cochise County comes from…
+
+A\. A factory on the lakeshore
+
+B\. Lost fishing lures and sinkers
+
+C\. The air, carried from coal-burning power plants, smelters, and other sources, sometimes far away
+
+D\. Treated wastewater piped into the lake
+
+E\. Volcanic hot springs beneath the lake
+
+12\. (Section 6.1) DDT caused bald eagle and brown pelican populations to decline mainly because…
+
+A\. DDE, a breakdown product of DDT, made eggshells so thin that many eggs broke
+
+B\. It killed adult birds as soon as they were sprayed
+
+C\. It killed all of the fish the birds ate
+
+D\. It caused the birds to stop migrating
+
+E\. It made their nests fall apart
+
+13\. (Section 6.1) Which statement about heavy metals and biomagnification is correct?
+
+A\. All heavy metals biomagnify equally
+
+B\. Lead biomagnifies more than any other metal
+
+C\. Heavy metals break down quickly in the environment
+
+D\. Heavy metals never build up in living tissues
+
+E\. Methylmercury becomes more concentrated at each step up a food chain, but lead and cadmium generally do not
+
+14\. (Section 6.2) Which mosquito breeds in small containers such as flowerpot saucers and tires, bites during the day, and can spread dengue?
+
+A\. *Culex*
+
+B\. *Aedes aegypti*
+
+C\. *Anopheles*
+
+D\. Psorophora
+
+E\. Culiseta
+
+15\. (Section 6.2) On Arizona tribal lands, Rocky Mountain spotted fever is spread mainly by…
+
+A\. Mosquitoes
+
+B\. Deer mice
+
+C\. Fleas on prairie dogs
+
+D\. Brown dog ticks
+
+E\. Contaminated drinking water
+
+16\. (Section 6.2) Nearly half of the people who died from heat in Maricopa County in 2025 were…
+
+A\. People experiencing homelessness
+
+B\. Children under age five
+
+C\. Hikers visiting from out of state
+
+D\. Construction workers
+
+E\. People living in air-conditioned homes
+
+17\. (Section 6.2) Why did the Pan American Health Organization rule in 2026 that the United States had lost its measles elimination status?
+
+A\. A new strain of measles appeared that the vaccine does not prevent
+
+B\. Mosquitoes began spreading measles
+
+C\. Measles began spreading through contaminated food
+
+D\. Better testing found cases that had always been there
+
+E\. Measles spread continuously within the country for more than a year as vaccination rates fell
+
+18\. (Section 6.3) Most of the arsenic in Arizona groundwater comes from…
+
+A\. Pesticides sprayed on cotton fields
+
+B\. Arsenic-treated wood in decks and playgrounds
+
+C\. Natural rocks and sediments that release arsenic into groundwater
+
+D\. Chemical spills from factories
+
+E\. Fluoride added to drinking water
+
+19\. (Section 6.3) PFAS are called “forever chemicals” because…
+
+A\. They stay radioactive forever
+
+B\. Their carbon–fluorine bonds are so strong that they almost never break down
+
+C\. They have been used in food since ancient times
+
+D\. They are elements and cannot be changed
+
+E\. They are found only on military bases
+
+20\. (Section 6.3) The Bisbee Soil Program cleans up yards with too much lead and arsenic. Which homes are given top priority?
+
+A\. Homes with pets
+
+B\. Homes with vegetable gardens
+
+C\. The oldest homes in town
+
+D\. Homes where children under 7 or pregnant women live
+
+E\. Homes closest to the highway
+
+21\. (Section 6.3) ATSDR’s Substance Priority List ranks hazardous substances by…
+
+A\. Toxicity alone
+
+B\. How much of each chemical is manufactured
+
+C\. How expensive each chemical is to clean up
+
+D\. Alphabetical order
+
+E\. How often they are found at Superfund sites, how toxic they are, and how likely people are to be exposed
+
+22\. (Section 6.4) The constructed wetland at the Apache Powder Superfund site near St. David removes nitrate from groundwater mainly because…
+
+A\. Wetland plants absorb the nitrate and store it permanently
+
+B\. Bacteria in the oxygen-poor mud convert nitrate to harmless nitrogen gas
+
+C\. The nitrate evaporates in the sun
+
+D\. Workers add chlorine to the water
+
+E\. Sand filters trap the nitrate
+
+23\. (Section 6.4) At the Iron King Mine Superfund site, “phytostabilization” means…
+
+A\. Growing native plants on toxic mine tailings to hold the metals in place and stop wind and water erosion
+
+B\. Growing plants that pull metals out of the soil so the metals can be sold
+
+C\. Adding bacteria that eat the metals
+
+D\. Burning the tailings to destroy the metals
+
+E\. Shipping the tailings to another state
+
+24\. (Section 6.5) What was released in the 2014 spill from the Buenavista del Cobre mine in Cananea, Sonora?
+
+A\. Crude oil
+
+B\. Dioxin from a chemical plant
+
+C\. Radioactive waste
+
+D\. About 40,000 cubic meters of acidified copper sulfate solution
+
+E\. Untreated sewage
+
+25\. (Section 6.5) The Superfund law that grew out of the Love Canal disaster is built on the principle that…
+
+A\. Taxpayers should always pay for cleanups
+
+B\. EPA must buy every house near a waste site
+
+C\. The parties responsible for contamination should pay to clean it up
+
+D\. Only states may clean up hazardous waste
+
+E\. Schools are responsible for testing their own land
+
+*See Appendix for answers*
+
+::: {.callout-tip collapse="true"}
+## Answers to review questions 11–25
+
+11\. C   12. A   13. E   14. B   15. D   16. A   17. E   18. C   19. B   20. D   21. E   22. B   23. A   24. D   25. C
+
+Answers to questions 1–10 are in Fisher’s Appendix: 1. C, 2. C, 3. B, 4. B, 5. D, 6. A, 7. A, 8. E, 9. C, 10. D.
+
+:::
+
+::: {.callout-tip}
+## Apply it locally
+
+- **Check before you eat your catch.** Look up a lake you fish or would like to visit (Parker Canyon, Patagonia, Peña Blanca, or another) on ADEQ’s online fish consumption advisory map. Which species are “green light,” and which have limits? What contaminant is the concern?
+
+- **What’s in your tap water?** Find your water system’s annual Consumer Confidence Report (or, if you use a private well, when it was last tested). Record the levels of arsenic, nitrate, and any PFAS. How do they compare with EPA’s limits?
+
+- **Mosquito patrol.** After a monsoon storm, walk around your home or campus and count every container holding water. Empty them, then check again a week later. Which containers refilled? How could your neighborhood reduce *Aedes aegypti* breeding?
+
+- **Test for radon.** Radon test kits are inexpensive. If your family tests your home, record the result in picocuries per liter and compare it with EPA’s action level of 4 pCi/L.
+
+- **Make a heat plan.** Identify an older neighbor, relative, or outdoor worker who could be at risk during extreme heat. Find the nearest cooling center or air-conditioned public space, and write a simple plan for checking on them during an excessive heat warning.
+
+:::
+
+### Attributions
+
+EPA. (n.d.). *Attachment 6:* *Useful terms and definitions for explaining risk*. Accessed August 31, 2015 at <https://semspub.epa.gov/work/HQ/174688.pdf>. Modified from original.
+
+*OSHA.* (n.d.). *Understanding chemical hazards. Accessed August 25, 2015 from <https://www.osha.gov/dte/grant_materials/fy11/sh-22240-11/ChemicalHazards.pdf> (no longer online). Modified* from original.
+
+Theis, T. & Tomkin, J. (Eds.). (2015). *Sustainability: A comprehensive foundation.* Retrieved from <https://open.umn.edu/opentextbooks/textbooks/sustainability-a-comprehensive-foundation>. Available under Creative Commons Attribution 4.0 International License. (CC BY 4.0). Modified from original.
+
+University of California College Prep. (2012). *AP environmental science*. Retrieved from <https://archive.org/details/cnx-org-col10548> (OpenStax archive copy). Available under Creative Commons Attribution 4.0 International License. (CC BY 4.0). Modified from original.
+
+World Bank. (2003). *Environmental health. Washington, DC.* World Bank. Retrieved from <https://hdl.handle.net/10986/9734>. Available under Creative Commons Attribution License 3.0 (CC BY 3.0). Modified from Original.
+
+World Bank. (2008). *Environmental health and child survival : Epidemiology, economics, experiences.* Washington, DC: World Bank. World Bank. Retrieved from <https://hdl.handle.net/10986/6534>*.* Available under Creative Commons Attribution License 3.0 (CC BY 3.0).  Modified from original.
+
+World Bank*.* (2009). *Environmental health and child survival.* Retrieved from <https://hdl.handle.net/10986/11719>*.* Available under Creative Commons Attribution License 3.0 (CC BY 3.0).  Modified from original.
+
+Page attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher. "Review Questions" is licensed under CC BY 4.0 by Matthew R. Fisher.

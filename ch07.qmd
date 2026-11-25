@@ -1,0 +1,1000 @@
+# Chapter 7: Water Availability and Use
+
+## 7.1 Water Cycle and Fresh Water Supply
+
+Water, air, and food are the most important natural resources to people. Humans can live only a few minutes without oxygen, less than a week without water, and about a month without food. Water also is essential for our oxygen and food supply. Plants break down water and use it to create oxygen during the process of photosynthesis.
+
+Water is the most essential compound for all living things. Human babies are approximately 75% water and adults are 60% water. Our brain and heart are about 73% water, lungs about 83%, muscles and kidneys about 79%, and even bones are about 31% water. We constantly lose water by perspiration; in temperate climates we should drink about 2 quarts of water per day and people in hot desert climates should drink up to 10 quarts of water per day. Loss of 15% of body-water usually causes death.
+
+Earth is truly the Water Planet. The abundance of liquid water on Earth's surface distinguishes us from other bodies in the solar system. About 70% of Earth's surface is covered by oceans and approximately half of Earth's surface is obscured by clouds (also made of water) at any time. There is a very large volume of water on our planet, about 1.4 billion cubic kilometers (km³) (330 million cubic miles) or about 45 billion gallons per person on Earth. All of Earth's water could cover the United States to a depth of 145 km (90 mi). From a human perspective, the problem is that over 97% of it is seawater, which is too salty to drink or use for irrigation. The most commonly used water sources are rivers and lakes, which contain less than 0.01% of the world's water!
+
+One of the most important environmental goals is to provide clean water to all people. Fortunately, water is a renewable resource and is difficult to destroy. Evaporation and precipitation combine to replenish our fresh water supply constantly; however, water availability is complicated by its uneven distribution over the Earth. Arid climate and densely populated areas have combined in many parts of the world to create water shortages, which are projected to worsen in the coming years due to population growth and climate change. Human activities such as water overuse and water pollution have compounded significantly the water crisis that exists today. In 2024, 2.1 billion people (1 in 4) lacked safely managed drinking water, including 106 million who drank untreated surface water, and 3.4 billion lacked safely managed sanitation, including 354 million who still had no toilet at all. Unsafe water, sanitation, and hygiene caused about 1.4 million deaths in 2019, more than 1 million of them from diarrheal diseases; about 395,000 of those who died were children under the age of 5. Most of these are easily prevented deaths.
+
+### Water Reservoirs and Water Cycle
+
+Water is the only common substance that occurs naturally on earth in three forms: solid, liquid and gas. It is distributed in various locations, called water reservoirs. The oceans are by far the largest of the reservoirs with about 97% of all water but that water is too saline for most human uses (Figure 1). Ice caps and glaciers are the largest reservoirs of fresh water but this water is inconveniently located, mostly in Antarctica and Greenland. Shallow groundwater is the largest reservoir of usable fresh water. Although rivers and lakes are the most heavily used water resources, they represent only a tiny amount of the world's water. If all of world's water was shrunk to the size of 1 gallon, then the total amount of fresh water would be about 1/3 cup, and the amount of readily usable fresh water would be 2 tablespoons.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Earth's Water Reservoirs. Bar chart Distribution of Earth’s water including total global water, fresh water, and surface water and other fresh water and Pie chart Water usable by humans and sources of usable water. Source: United States Geological Survey; Igor Shiklomanov's chapter "World fresh water resources" in Peter H. Gleick (editor), 1993, Water in Crisis: A Guide to the World's Fresh Water Resources*
+
+:::
+
+The **water** (or hydrologic) **cycle** (that was covered in Chapter 3.2) shows the movement of water through different reservoirs, which include oceans, atmosphere, glaciers, groundwater, lakes, rivers, and biosphere. Solar energy and gravity drive the motion of water in the water cycle. Simply put, the water cycle involves water moving from oceans, rivers, and lakes to the atmosphere by evaporation, forming clouds. From clouds, it falls as precipitation (rain and snow) on both water and land. The water on land can either return to the ocean by surface runoff, rivers, glaciers, and subsurface groundwater flow, or return to the atmosphere by evaporation or **transpiration** (loss of water by plants to the atmosphere).
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. The Water Cycle. Arrows depict movement of water to different reservoirs located above, at, and below Earth’s surface. Source: United States Geological Survey*
+
+:::
+
+An important part of the water cycle is how water varies in salinity, which is the abundance of dissolved ions in water. The saltwater in the oceans is highly saline, with about 35,000 mg of dissolved ions per liter of seawater. **Evaporation** (where water changes from liquid to gas at ambient temperatures) is a distillation process that produces nearly pure water with almost no dissolved ions. As water vaporizes, it leaves the dissolved ions in the original liquid phase. Eventually, **condensation** (where water changes from gas to liquid) forms clouds and sometimes precipitation (rain and snow). After rainwater falls onto land, it dissolves minerals in rock and soil, which increases its salinity. Most lakes, rivers, and near-surface groundwater have a relatively low salinity and are called freshwater. The next several sections discuss important parts of the water cycle relative to fresh water resources.
+
+### Primary Fresh Water Resources: Precipitation
+
+Precipitation levels are unevenly distributed around the globe, affecting fresh water availability (Figure 3). More precipitation falls near the equator, whereas less precipitation tends to fall near 30 degrees north and south latitude, where the world's largest deserts are located. These rainfall and climate patterns are related to global wind circulation cells. The intense sunlight at the equator heats air, causing it to rise and cool, which decreases the ability of the air mass to hold water vapor and results in frequent rainstorms. Around 30 degrees north and south latitude, descending air conditions produce warmer air, which increases its ability to hold water vapor and results in dry conditions. Both the dry air conditions and the warm temperatures of these latitude belts favor evaporation. Global precipitation and climate patterns are also affected by the size of continents, major ocean currents, and mountains.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. World Rainfall Map. The false-color map above shows the amount of rain that falls around the world. Areas of high rainfall include Central and South America, western Africa, and Southeast Asia. Since these areas receive so much rainfall, they are where most of the world's rainforests grow. Areas with very little rainfall usually turn into deserts. The desert areas include North Africa, the Middle East, western North America, and Central Asia. Source: United States Geological Survey Earth Forum, Houston Museum Natural Science*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: Two rainy seasons at 31° north
+
+Cochise County sits at about 31 to 32 degrees north latitude, right in the dry belt Fisher describes, where sinking air produces deserts. Yet southeastern Arizona gets rain in two seasons: Pacific storms in winter and the **North American Monsoon** in summer. From July through September, moist air flowing in from the south and intense surface heating build afternoon thunderstorms. Across parts of southern Arizona, the monsoon supplies about half of the year’s rain.
+
+Under the 1971–2000 normals, July and August averaged about 3.0 and 3.9 inches of rain in Sierra Vista, out of about 14 inches for the whole year. Mountains catch more: Coronado National Memorial headquarters, at the foot of the Huachucas, averaged about 21 inches. The newer 1991–2020 normals put Sierra Vista at about 13 inches a year.
+
+**Observe it yourself.** Volunteers in CoCoRaHS (the Community Collaborative Rain, Hail and Snow Network) report daily rainfall from backyards across Cochise County. Next monsoon, compare totals from a valley station with one near the mountains. Where would more water soak in to recharge the aquifer?
+
+*Sources: NWS Tucson, monthly rainfall normals for southeast Arizona (1971–2000); NOAA NCEI 1991–2020 normals, via Current Results; CLIMAS (University of Arizona), Southwestern Monsoon.*
+
+:::
+
+### Surface Water Resources: Rivers, Lakes, Glaciers
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. Surface Runoff Surface runoff, part of overland flow in the water cycle Source: James M. Pease at Wikimedia Commons*
+
+:::
+
+Flowing water from rain and melted snow on land enters river channels by surface runoff (Figure 4) and groundwater seepage (Figure 5). **River discharge** describes the volume of water moving through a river channel over time (Figure 6). The relative contributions of surface runoff vs. groundwater seepage to river discharge depend on precipitation patterns, vegetation, topography, land use, and soil characteristics. Soon after a heavy rainstorm, river discharge increases due to surface runoff. The steady normal flow of river water is mainly from groundwater that discharges into the river. Gravity pulls river water downhill toward the ocean. Along the way the moving water of a river can erode soil particles and dissolve minerals. Groundwater also contributes a large amount of the dissolved minerals in river water. The geographic area drained by a river and its tributaries is called a **drainage basin** or **watershed**. The Mississippi River drainage basin includes approximately 40% of the U.S., a measure that includes the smaller drainage basins, such as the Ohio River and Missouri River that help to comprise it. Rivers are an important water resource for irrigation of cropland and drinking water for many cities around the world. Rivers that have had international disputes over water supply include the Colorado (Mexico, southwest U.S.), Nile (Egypt, Ethiopia, Sudan), Euphrates (Iraq, Syria, Turkey), Ganges (Bangladesh, India), and Jordan (Israel, Jordan, Syria).
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 5. Groundwater Seepage. Groundwater seepage can be seen in Box Canyon in Idaho, where approximately 10 cubic meters per second of seepage emanates from its vertical headwall. Source: NASA*
+
+:::
+
+In addition to rivers, lakes can also be an excellent source of freshwater for human use. They usually receive water from surface runoff and groundwater discharge. They tend to be short-lived on a geological time-scale because they are constantly filling in with sediment supplied by rivers. Lakes form in a variety of ways including glaciation, recent tectonic uplift (e.g., Lake Tanganyika, Africa), and volcanic eruptions (e.g., Crater Lake, Oregon). People also create artificial lakes (**reservoirs**) by damming rivers. Large changes in climate can result in major changes in a lake's size. As Earth was coming out of the last Ice Age about 15,000 years ago, the climate in the western U.S. changed from cool and moist to warm and arid, which caused more than 100 large lakes to disappear. The Great Salt Lake in Utah is a remnant of a much larger lake called Lake Bonneville.
+
+::: {.callout-tip}
+## Arizona connection: Lake Cochise and the Willcox Playa
+
+Southeastern Arizona had its own vanished Ice Age lake. During the late Pleistocene, **Lake Cochise** filled the floor of the Sulphur Springs Valley near Willcox. Its remnant is the **Willcox Playa**, a dry lakebed about 8 miles wide and 10 miles long (about 40 square miles). The valley has no outlet to the sea (it is a closed, or endorheic, basin), so water that collects there leaves only by evaporation or by soaking into the ground. After winter rains or monsoon storms, shallow sheets of water still spread across the playa.
+
+The playa became a National Natural Landmark in 1966 for its buried fossil pollen, a record of past climates, and for the thousands of **sandhill cranes** that roost there each winter. It also holds one of the most diverse collections of tiger beetles in the United States.
+
+![](images/ch07/ch07_7-1_box_sandhill-cranes-lake-cochise_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="Sandhill cranes stand in shallow water at Lake Cochise in Willcox, with hundreds more on a far shore and mountains behind."}
+
+*Sandhill cranes at Lake Cochise, a small lake in Willcox that shares its name with the Ice Age lake, January 2025. (credit: Steve Merkley, CC BY-NC 4.0)*
+
+*Sources: Kowler, A. (2015), Late Pleistocene paleohydrologic reconstructions and radiocarbon dating in the southeastern Basin and Range, USA (Ph.D. dissertation, University of Arizona); Bureau of Land Management, Willcox Playa National Natural Landmark web page.*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 6. River Discharge Colorado River, U.S.. Rivers are part of overland flow in the water cycle and an important surface water resource. Source: Gonzo fan2007 at Wikimedia Commons.*
+
+:::
+
+Although **glaciers** represent the largest reservoir of fresh water, they generally are not used as a water source because they are located too far from most people (Figure 7). Melting glaciers do provide a natural source of river water and groundwater. During the last Ice Age there was as much as 50% more water in glaciers than there is today, which caused sea level to be about 100 m lower. Over the past century, sea level has been rising in part due to melting glaciers. If Earth's climate continues to warm, the melting glaciers will cause an additional rise in sea level.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 7. Mountain Glacier in Argentina Glaciers are the largest reservoir of fresh water but they are not used much as a water resource directly by society because of their distance from most people. Source: Luca Galuzzi - www.galuzzi.it*
+
+:::
+
+::: {.callout-note}
+## Update
+
+Global mean sea level has risen about 8 to 9 inches (21 to 24 cm) since 1880. The pace is speeding up. Satellites measured a rise of about 2.1 mm per year in 1993 and about 4.5 mm per year in 2023, so the rate more than doubled in 30 years. Melting glaciers and ice sheets, along with seawater expanding as it warms, are the main causes.
+
+*Sources: NOAA Climate.gov, “Climate change: global sea level”; NASA Sea Level Change, “Rate of sea level rise doubled over 30 years” (Feb. 25, 2025).*
+
+:::
+
+### Groundwater Resources
+
+Although most people in the world use surface water, groundwater is a much larger reservoir of usable fresh water, containing more than 30 times more water than rivers and lakes combined. Groundwater is a particularly important resource in arid climates, where surface water may be scarce. In addition, groundwater is the primary water source for rural homeowners, providing 98% of that water demand in the U.S. **Groundwater** is water located in small spaces, called **pore space**, between mineral grains and fractures in subsurface earth materials (rock or sediment). Most groundwater originates from rain or snowmelt, which infiltrates the ground and moves downward until it reaches the **saturated zone** (where groundwater completely fills pore spaces in earth materials).
+
+Other sources of groundwater include seepage from surface water (lakes, rivers, reservoirs, and swamps), surface water deliberately pumped into the ground, irrigation, and underground wastewater treatment systems (septic tanks). **Recharge areas** are locations where surface water infiltrates the ground rather than running into rivers or evaporating. Wetlands, for example, are excellent recharge areas. A large area of sub-surface, porous rock that holds water is an aquifer. Aquifers are commonly drilled, and wells installed, to provide water for agriculture and personal use.
+
+::: {.callout-tip}
+## Arizona connection: Groundwater under the Sulphur Springs Valley
+
+Cochise County’s valleys are classic **basin-and-range** country. Mountain ranges rise between deep basins filled with thousands of feet of sand, gravel, and clay eroded from the mountains. The pore spaces in these sediments hold the region’s main water supply, an alluvial aquifer. Most recharge happens along the mountain fronts, where runoff from storms soaks into coarse gravels.
+
+In the Willcox Basin, more than 90% of water comes from wells. According to Arizona Department of Water Resources figures reported in 2026, the basin uses about 207,000 acre-feet a year, while natural recharge is only about 43,000 acre-feet. Water levels fell an average of about 3.3 feet a year from 2015 to 2021. The state has recorded 71 monitored wells going dry, land subsidence of as much as 11.5 feet, and about 55 miles of earth fissures.
+
+In 2022, voters in the neighboring Douglas Basin chose to create a state groundwater **Active Management Area (AMA)**. Willcox voters rejected one, but in December 2024 the state water director designated the Willcox AMA anyway, the first created that way. Its proposed first management plan would cut most farms’ allowed pumping by 10% over 15 years and aims to halve the basin’s overdraft by 2075. A public hearing on the plan was held November 16, 2026.
+
+*Sources: T. Davis, Arizona Daily Star (Aug. 8, 2026); Arizona Department of Water Resources, Willcox AMA stakeholder presentation (Aug. 26, 2025) and Willcox AMA web page; AZPM (Dec. 20, 2024); Western Water (Nov. 12, 2026).*
+
+:::
+
+### Water Use in the U.S. and World
+
+People need water, oftentimes large quantities, to produce the food, energy, and mineral resources they use. Consider, for example, these approximate water requirements for some things people in the developed world use every day: one tomato = 3 gallons; one kilowatt-hour of electricity from a thermoelectric power plant = 21 gallons; one loaf of bread = 150 gallons; one pound of beef = 1,600 gallons; and one ton of steel = 63,000 gallons. Human beings require only about 1 gallon per day to survive, but a typical person in a U.S. household uses about 82 gallons per day (down from 88 in 2010, according to the most recent full national count in 2015), which includes cooking, washing dishes and clothes, flushing the toilet, and bathing. The **water demand** of an area is a function of the population and other uses of water.
+
+![](images/ch07/fig7-1-8_us_withdrawals_by_use_1950-2015.png){fig-alt="Stacked bar chart of U.S. water withdrawals every five years from 1950 to 2015, split into thermoelectric power, irrigation, public supply, industrial and other, and rural domestic and livestock. Totals rise from 180 billion gallons per day in 1950 to 430 in 1980, hold near 400 through 2005, and fall to 322 in 2015."}
+
+*Figure 8. U.S. water withdrawals by use, 1950–2015. Total withdrawals of fresh and saline water climbed to about 430 billion gallons per day around 1980, then fell to 322 billion gallons per day by 2015, the lowest level since before 1970. Most of the decline came from thermoelectric power plants, which switched to cooling systems that recycle water, and from more efficient irrigation. Data: Dieter and others (2018), Estimated use of water in the United States in 2015, USGS Circular 1441, Table 14 (public domain). Chart made for the Arizona Edition (CC BY-NC 4.0). This chart replaces Fisher’s Figure 8, which ended in 2005.*
+
+|  |
+|---|
+
+![](images/ch07/fig7-1-9_us_freshwater_by_source_1950-2015.png){fig-alt="Left: stacked bars of U.S. freshwater withdrawals from surface water and groundwater, 1950 to 2015, peaking around 1980. Right top: U.S. population rising steadily from 151 to 325 million. Right bottom: freshwater withdrawn per person peaking near 1,580 gallons per day in 1980 and falling to 862 in 2015."}
+
+*Figure 9. U.S. freshwater withdrawals by source, with population, 1950–2015. Surface water (rivers, lakes, and reservoirs) supplies about three-quarters of U.S. freshwater withdrawals; groundwater supplies the rest. The population more than doubled, but freshwater withdrawn per person fell from about 1,580 gallons per day in 1980 to about 860 in 2015. That count includes water for farms, power plants, and industry, not just homes. Data: Dieter and others (2018), USGS Circular 1441, Table 14 (public domain). Chart made for the Arizona Edition (CC BY-NC 4.0). This chart replaces Fisher’s Figure 9, which ended in 2005 and drew population on a second vertical axis.*
+
+|  |
+|---|
+
+::: {.callout-tip}
+## Arizona connection: Arizona’s water budget
+
+Statewide, Arizona gets about 41% of its water from groundwater, 36% from the Colorado River, 18% from in-state rivers such as the Salt and Verde, and 5% from reclaimed (treated) wastewater. About 72% goes to agriculture, 22% to cities and towns, and 6% to industry. Those are statewide numbers. In Cochise County, which receives no Colorado River water (see Section 7.2), nearly all water comes from wells.
+
+Reuse matters here. Sierra Vista’s Environmental Operations Park returns nearly 3,000 acre-feet of treated wastewater to the aquifer each year.
+
+**Think about it.** An acre-foot is about 326,000 gallons. Convert the Willcox Basin’s yearly pumping (about 207,000 acre-feet) to gallons, then compare it with Sierra Vista’s recharge. Using Fisher’s estimate of about 1,600 gallons of water per pound of beef, about how many pounds of beef does one acre-foot represent?
+
+*Sources: Arizona Department of Water Resources (2020), as summarized by the University of Arizona Water Resources Research Center; WRRC Cochise County water fact sheet (Jan. 2024).*
+
+:::
+
+For most of the 20th century, global total water use increased faster than world population (Figure 10). During the 20th century global population tripled and water demand grew by a factor of six. The increase in global water demand beyond the rate of population growth is due to improved standard of living without an offset by water conservation. Increased production of goods and energy entails a large increase in water demand. Today the major global water uses are agriculture, mostly irrigation (about 72%), industry (15%), and public supply for cities and homes (13%). Total global withdrawals barely changed between 2015 and 2022, but renewable fresh water per person fell about 7% over the past decade as population grew.
+
+![](images/ch07/fig7-1-10_global_withdrawals_1901-2023.png){fig-alt="Left: line chart of global freshwater withdrawals rising from about 670 cubic kilometers per year in 1901 to about 3,800 in 2000 and about 4,000 by 2014, with the steepest rise after 1950. Right: stacked bars of withdrawals by sector from 2001 to 2023, totaling about 3,600 rising to 4,000 cubic kilometers per year and flat since 2010; agriculture is about 72 percent, municipal 13 percent and industry 15 percent in 2023."}
+
+*Figure 10. Global freshwater withdrawals, 1901–2014, and withdrawals by sector, 2001–2023. Withdrawals grew more than fivefold during the 20th century, from about 670 to about 3,800 cubic kilometers a year, faster than population, which roughly quadrupled. Since about 2010, the total has leveled off near 4,000 cubic kilometers a year. In 2023, agriculture accounted for about 72% of withdrawals, industry 15%, and municipal supply 13%. Data: left, IGB (2017); right, Food and Agriculture Organization of the United Nations, AQUASTAT (2026); both processed by Our World in Data (CC BY 4.0). The two series use different methods, so their values for overlapping years differ slightly. Chart made for the Arizona Edition (CC BY-NC 4.0). This chart replaces Fisher’s Figure 10, which showed 1900–2000 and a projection for 2025.*
+
+|  |
+|---|
+
+Attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 7.2 Water Supply Problems and Solutions
+
+### Water Supply Problems: Resource Depletion
+
+As groundwater is pumped from water wells, there usually is a localized drop in the water table around the well called a cone of depression. When there are a large number of wells that have been pumping water for a long time, the regional water table can drop significantly. This is called **groundwater mining**, which can force the drilling of deeper, more expensive wells that commonly encounter more saline groundwater. Rivers, lakes, and artificial lakes (reservoirs) can also be depleted due to overuse. Some large rivers, such as the Colorado in the U.S. and Yellow in China, run dry in some years. The case history of the Aral Sea discussed later in this chapter involves depletion of a lake. Finally, glaciers are being depleted due to accelerated melting associated with global warming over the past century.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Formation of a Cone of Depression around a Pumping Water Well Source: Fayette County Groundwater Conservation District, TX*
+
+:::
+
+Another water resource problem associated with groundwater mining is saltwater intrusion, where overpumping of fresh water aquifers near ocean coastlines causes saltwater to enter fresh water zones. The drop of the water table around a **cone of depression** in an unconfined aquifer can change the direction of regional groundwater flow, which could send nearby pollution toward the pumping well instead of away from it. Finally, problems of **subsidence** (gradual sinking of the land surface over a large area) and **sinkholes** (rapid sinking of the land surface over a small area) can develop due to a drop in the water table.
+
+::: {.callout-tip}
+## Arizona connection: Local connection
+
+Groundwater pumping in the Sierra Vista area, and what it may mean for the San Pedro River, is examined in Section 7.6.
+
+:::
+
+### Water Supply Crisis
+
+The **water crisis** refers to a global situation where people in many areas lack access to sufficient water, clean water, or both. This section describes the global situation involving water shortages, also called **water stress**. In general, water stress is greatest in areas with very low precipitation (major deserts), large population density (e.g., India), or both. Future global warming could worsen the water crisis by shifting precipitation patterns away from humid areas and by melting mountain glaciers that recharge rivers downstream. Melting glaciers will also contribute to rising sea level, which will worsen saltwater intrusion in aquifers near ocean coastlines.
+
+![](images/ch07/fig7-2-2_water_stress_2023.png){fig-alt="World map of water stress by country in 2023. Most of North Africa, the Arabian Peninsula, and Central Asia are critical (over 100 percent); India, Iran, Pakistan, South Africa and South Korea are medium to high; the United States, Canada, most of South America, Russia and Australia are below 25 percent."}
+
+*Figure 2. Level of water stress by country, 2023. Water stress is the share of a country’s available renewable freshwater (after setting aside the flows ecosystems need) that people withdraw for farms, industry, and homes. Above 100%, a country uses more freshwater than nature replaces each year. National averages can hide local stress: the United States as a whole is below 25%, yet Arizona’s Colorado River supply and many of its groundwater basins are heavily overdrawn (see the Lake Mead box later in this section and Section 7.6). Data: Food and Agriculture Organization of the United Nations, SDG indicator 6.4.2, processed by Our World in Data (CC BY 4.0). Map made for the Arizona Edition (CC BY-NC 4.0); boundaries from Natural Earth. This map replaces Fisher’s Figure 2, which showed 1995 conditions and a projection for 2025.*
+
+|  |
+|---|
+
+According to a 2006 report by the United Nations Development Programme, 700 million people (11% of the world’s population) lived with water stress. Most of them live in the Middle East and North Africa. By 2025, the report projected that more than 3 billion people (about 40% of the world’s population) would live in water-stressed areas with the large increase coming mainly from China and India. The water crisis will also impact food production and our ability to feed the ever-growing population. We can expect future global tension and even conflict associated with water shortages and pollution. Historic and future areas of water conflict include the Middle East (Euphrates and Tigris River conflict among Turkey, Syria, and Iraq; Jordan River conflict among Israel, Lebanon, Jordan, and the Palestinian territories), Africa (Nile River conflict among Egypt, Ethiopia, and Sudan), Central Asia (Aral Sea conflict among Kazakhstan, Uzbekistan, Turkmenistan, Tajikistan, and Kyrgyzstan), and south Asia (Indus River conflict between India and Pakistan; Ganges River conflict between India and Bangladesh).
+
+::: {.callout-note}
+## Update
+
+Fisher’s paragraph draws on a 2006 UN Development Programme report. Newer UN-affiliated assessments use different definitions and methods, so the figures below show a rough trend rather than a like-for-like comparison.
+
+- **2018:** the UN World Water Development Report estimated that 3.6 billion people lived in areas that were potentially water-scarce for at least one month each year, and projected 4.8 to 5.7 billion by 2050.
+
+- **January 2026:** a report from the UN University Institute for Water, Environment and Health (UNU-INWEH) put the number of people facing severe water scarcity for at least one month a year at about 4 billion, and found that roughly three-quarters of humanity lives in countries classified as water-insecure or critically water-insecure.
+
+- **March 2026:** the UN World Water Development Report 2026 found that 2.1 billion people still lack safely managed drinking water.
+
+- **2025–2026:** two of the river disputes Fisher lists are back in the news. India placed the 1960 Indus Waters Treaty with Pakistan “in abeyance” in April 2025. In 2026 a Court of Arbitration in The Hague ruled that India cannot suspend the treaty on its own; India rejects the court’s authority. Separately, the 1996 Ganges Water Sharing Treaty between India and Bangladesh is set to expire on December 12, 2026, and its renewal is under discussion.
+
+*Sources: UN World Water Development Report 2018, as summarized in npj Clean Water (2019), doi:10.1038/s41545-019-0039-9; UNU-INWEH, “World enters era of global water bankruptcy” (Jan. 20, 2026), unu.edu/inweh; UN World Water Development Report 2026 (UNESCO/UN-Water). Treaty update: Al Jazeera, “Pakistan wins Indus waters battle at The Hague, but India threat remains” (Sept. 1, 2026); The Nation (Pakistan), “Farakka to the Indus” (Nov. 13, 2026).*
+
+:::
+
+### Sustainable Solutions to the Water Supply Crisis?
+
+The current and future water crisis described above requires multiple approaches to extending our fresh water supply and moving towards sustainability. Some of the longstanding traditional approaches include dams and aqueducts.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Hoover Dam, Nevada, U.S. Hoover Dam, Nevada, U.S.. Behind the dam is Lake Mead, the largest reservoir in U.S.. White band reflects the lowered water levels in the reservoir due to drought conditions from 2000 – 2010. Source: Cygnusloop99 at Wikimedia Commons*
+
+:::
+
+**Reservoirs** that form behind dams in rivers can collect water during wet times and store it for use during dry spells. They also can be used for urban water supplies. Other benefits of dams and reservoirs are hydroelectricity, flood control, and recreation. Some of the drawbacks are evaporative loss of water in arid climates, downstream river channel erosion, and impact on the ecosystem including a change from a river to lake habitat and interference with migration and spawning of fish.
+
+**Aqueducts** can move water from where it is plentiful to where it is needed. Aqueducts can be controversial and politically difficult especially if the water transfer distances are large. One drawback is the water diversion can cause drought in the area from where the water is drawn. For example, Owens Lake and Mono Lake in central California began to disappear after their river flow was diverted to the Los Angeles aqueduct. Owens Lake remains almost completely dry, but Mono Lake has recovered more significantly due to legal intervention.
+
+::: {.callout-tip}
+## Arizona connection: Lake Mead, the CAP canal, and Arizona’s water cuts
+
+**Lake Mead and the 2027–2028 cuts.** Figure 3 shows the white “bathtub ring” left on Lake Mead by the 2000–2010 drought. The decline has continued: by summer 2026, combined storage in Lake Mead and Lake Powell had fallen to its lowest level since Lake Powell began filling in 1963. The shortage rules adopted in 2007 expire at the end of 2026, and on August 21, 2026, the U.S. Department of the Interior adopted new operating guidelines for 2027 and 2028. They declare a shortage at Lake Mead in both years and cut the Colorado River water available to Arizona, California, and Nevada by a combined 1.25 million acre-feet a year. Arizona takes the largest cut, 760,000 acre-feet a year, about 27% of its 2.8-million-acre-foot allocation. Nevada sued to block the new rules three days later.
+
+**Arizona’s aqueduct.** Arizona’s counterpart to the California Aqueduct in Figure 4 is the Central Arizona Project (CAP), a 336-mile canal system that carries Colorado River water from Lake Havasu to Maricopa, Pinal, and Pima counties, home to more than 80% of the state’s population. Cochise County lies outside the CAP service area, and its communities, including Sierra Vista, rely mainly on groundwater. That is one reason the groundwater questions in Section 7.6 matter so much here: there is no canal to fall back on.
+
+**Think about it.** An acre-foot is about 326,000 gallons, enough to cover one acre (about three-quarters of a football field) one foot deep. Convert Arizona’s 760,000-acre-foot cut to gallons. Why might cuts to CAP deliveries still matter to people in Cochise County, even though the county does not receive CAP water?
+
+*Sources: U.S. Department of the Interior, Record of Decision and 2027–2028 Operating Guidelines (Aug. 21, 2026), as summarized by Greenberg Traurig, “Interior’s Post-2026 Colorado River Operating Framework Draws Immediate Legal Challenge” (Aug. 2026) and Western Water, “The Decision: Colorado River gets 2-year plan amid record lows” (Aug. 21, 2026); Las Vegas Sun (Aug. 22, 2026); Central Arizona Project fact sheet (Aug. 2026).*
+
+:::
+
+One method that can actually increase the amount of fresh water on Earth is **desalination**, which involves removing dissolved salt from seawater or saline groundwater. There are several ways to desalinate seawater including boiling, filtration, and electrodialysis. All of these procedures are moderately to very expensive and require considerable energy input, making the water produced much more expensive than fresh water from conventional sources. In addition, the process creates highly saline wastewater, which must be disposed of and creates significant environmental impact. Desalination is most common in the Middle East, where energy from oil is abundant but water is scarce.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. The California Aqueduct California Aqueduct in southern California, U.S. Source: David Jordan at en.wikipedia*
+
+:::
+
+**Conservation** means using less water and using it more efficiently. Around the home, conservation can involve both engineered features, such as high-efficiency clothes washers and low-flow showers and toilets, as well as behavioral decisions, such as growing native vegetation that require little irrigation in desert climates, turning off the water while you brush your teeth, and fixing leaky faucets.
+
+**Rainwater harvesting** involves catching and storing rainwater for reuse before it reaches the ground. Another important technique is **efficient irrigation**, which is extremely important because irrigation accounts for a much larger water demand than public water supply. Water conservation strategies in agriculture include growing crops in areas where the natural rainfall can support them, more efficient irrigation systems such as drip systems that minimize losses due to evaporation, no-till farming that reduces evaporative losses by covering the soil, and reusing treated wastewater from sewage treatment plants. Recycled wastewater has also been used to recharge aquifers.
+
+#### Suggested Supplementary Reading:
+
+Weiss, K.R. 2018. Drying Lakes. National Geographic. March. p. 108-133. *This article documents how many lakes across the globe are drying up, the reasons why, and the effect on humans. Overuse and a warming climate threaten lakes that provide sustenance and jobs for humans, while also providing critical habitat for animals.*
+
+Attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 7.3 Water Pollution
+
+The global water crisis also involves water pollution. For water to be useful for drinking and irrigation, it must not be polluted beyond certain thresholds. According to the World Health Organization and UNICEF, in 2024 about 2.1 billion people (1 in 4) did not have safely managed drinking water, and about 3.4 billion lacked safely managed sanitation, meaning a toilet whose waste is safely contained, treated, or disposed of. Unsafe drinking water, inadequate sanitation, and poor hygiene caused about 1.4 million deaths in 2019, more than 1 million of them from diarrheal diseases. Almost all of these deaths are in developing countries, and children under the age of 5 are especially vulnerable (Figure 1). Compounding the water crisis is the issue of social justice; poor people more commonly lack clean water and sanitation than wealthy people in similar areas. Globally, improving water safety, sanitation, and hygiene could prevent up to 9% of all disease and 6% of all deaths.
+
+In addition to the global waterborne disease crisis, chemical pollution from agriculture, industry, cities, and mining threatens global water quality. Some chemical pollutants have serious and well-known health effects, whereas many others have poorly known long-term health effects. In the U.S. currently more than 40,000 water bodies fit the definition of “impaired” set by EPA, which means they could neither support a healthy ecosystem nor meet water quality standards. In Gallup public polls Americans consistently put water pollution and water supply as the top environmental concerns over issues such as air pollution, deforestation, species extinction, and global warming. In March 2026, 56% of Americans told Gallup they worry “a great deal” about pollution of drinking water.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Deaths of children under 5 attributable to unsafe water, sanitation, and hygiene (2004). This work was created by the World Health Organization.* **VISUAL UPDATE CANDIDATE: this map shows 2004 data. Consider replacing it with a current WHO map of deaths attributable to unsafe water, sanitation, and hygiene, checking the license first.**
+
+:::
+
+Any natural water contains dissolved chemicals, some of which are important human nutrients while others can be harmful to human health. The concentration of a water pollutant is commonly given in very small units such as parts per million (**ppm**) or even parts per billion (**ppb**). An arsenic concentration of 1 ppm means 1 part of arsenic per million parts of water. This is equivalent to one drop of arsenic in 50 liters of water. To give you a different perspective on appreciating small concentration units, converting 1 ppm to length units is 1 cm (0.4 in) in 10 km (6 miles) and converting 1 ppm to time units is 30 seconds in a year. **Total dissolved solids** (TDS) represent the total amount of dissolved material in water. Average TDS values for rainwater, river water, and seawater are about 4 ppm, 120 ppm, and 35,000 ppm, respectively.
+
+### Water Pollution Overview
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Water Pollution. Obvious water pollution in the form of floating debris; invisible water pollutants sometimes can be much more harmful than visible ones. Source: Stephen Codrington at Wikimedia Commons*
+
+:::
+
+**Water pollution** is the contamination of water by an excess amount of a substance that can cause harm to human beings and/or the ecosystem. The level of water pollution depends on the abundance of the pollutant, the ecological impact of the pollutant, and the use of the water. Pollutants are derived from biological, chemical, or physical processes. Although natural processes such as volcanic eruptions or evaporation sometimes can cause water pollution, most pollution is derived from human, land-based activities (Figure 2). Water pollutants can move through different water reservoirs, as the water carrying them progresses through stages of the water cycle (Figure 3). **Water residence time** (the average time that a water molecule spends in a water reservoir) is very important to pollution problems because it affects pollution potential. Water in rivers has a relatively short residence time, so pollution usually is there only briefly. Of course, pollution in rivers may simply move to another reservoir, such as the ocean, where it can cause further problems. Groundwater is typically characterized by slow flow and longer residence time, which can make groundwater pollution particularly problematic. Finally, **pollution residence time** can be much greater than the water residence time because a pollutant may be taken up for a long time within the ecosystem or absorbed onto sediment.
+
+::: {.callout-tip}
+## Arizona connection: Bisbee’s mining legacy, part 1 — a sulfate plume near Naco
+
+For nearly a century, from about 1880 to 1975, the Warren Mining District around Bisbee was one of the richest copper districts in the world. The Copper Queen and other underground mines, and later the Lavender Pit (1950–1974), produced billions of pounds of copper. Mining stopped in 1975, but the waste it left behind did not go away.
+
+South of town, near Naco, tailings (the finely ground rock left after copper is extracted) were stored in the **Concentrator Tailing Storage Area**. Water seeping through the tailings carried dissolved **sulfate** down into the aquifer. By 2011, monitoring showed a sulfate plume about 2.5 miles by 3.9 miles, stretching toward Naco and Bisbee Junction.
+
+Under a 2007 mitigation order with the Arizona Department of Environmental Quality (ADEQ), the mine’s owner, Freeport-McMoRan, supplied bottled water and then replacement water supplies to owners of affected private wells, and it still tracks the plume. The benchmark is 250 milligrams per liter (mg/L), EPA’s secondary, non-enforceable drinking water standard for sulfate. Above that level, water tastes bitter and can have a laxative effect. In 2025, monitoring wells in the core of the plume still measured as high as 2,310 mg/L, while nearby public supply wells stayed below 80 mg/L.
+
+**Connect it:** This is **pollution residence time** in action. The mines closed half a century ago, yet the sulfate is still moving slowly through the groundwater.
+
+*Sources: ADEQ and Phelps Dodge/Freeport-McMoRan, Mitigation Order on Consent No. P-121-07 (Nov. 13, 2007); Clear Creek Associates for Freeport Minerals Corp., quarterly groundwater monitoring report (Jan. 2011) and Annual Groundwater Monitoring Report for 2025 (Mar. 18, 2026), Freeport Copper Queen Branch document repository; Sierra Vista Herald (2009).*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Sources of Water Contamination. Sources of some water pollutants and movement of pollutants into different water reservoirs of the water cycle. Source: U.S. Geological Survey*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. Large animal farms are often referred to as concentrated feeding operations (CFOs). These farms are considered potential point sources of pollution because untreated animal waste may enter nearby waterbodies as untreated sewage. Credit: ehp.gov*
+
+:::
+
+Pollutants enter water supplies from **point sources**, which are readily identifiable and relatively small locations, or **nonpoint sources**, which are large and more diffuse areas. Point sources of pollution include animal factory farms (Figure 4) that raise a large number and high density of livestock such as cows, pigs, and chickens. Also included are pipes from factories or sewage treatment plants. Combined sewer systems that have a single set of underground pipes to collect both sewage and storm water runoff from streets for wastewater treatment can be major point sources of pollutants. During heavy rain, storm water runoff may exceed sewer capacity, causing it to back up and spilling untreated sewage directly into surface waters (Figure 5).
+
+Nonpoint sources of pollution include agricultural fields, cities, and abandoned mines. Rainfall runs over the land and through the ground, picking up pollutants such as herbicides, pesticides, and fertilizer from agricultural fields and lawns; oil, antifreeze, animal waste, and road salt from urban areas; and acid and toxic elements from abandoned mines. Then, this pollution is carried into surface water bodies and groundwater. Nonpoint source pollution, which is the leading cause of water pollution in the U.S., is usually much more difficult and expensive to control than point source pollution because of its low concentration, multiple sources, and much greater volume of water.
+
+::: {.callout-tip}
+## Arizona connection: Bisbee’s mining legacy, part 2 — acid mine drainage in Mule Gulch
+
+Much of the ore at Bisbee was rich in sulfide minerals such as pyrite (FeS₂, “fool’s gold”). When mining exposes these minerals to air and water, they react to form sulfuric acid and dissolved iron:
+
+2 FeS₂ + 7 O₂ + 2 H₂O → 2 Fe²⁺ + 4 SO₄²⁻ + 4 H⁺
+
+The acid dissolves copper, zinc, cadmium, and other metals from the surrounding rock. This mix is called **acid mine drainage**. Notice the sulfate (SO₄²⁻) among the products: it is the same ion that fills the aquifer near Naco (part 1).
+
+**Mule Gulch** flows east from the Mule Mountains, through Bisbee, toward Whitewater Draw. Storm runoff washing over old tailing piles, mine-stained roads, stream sediments, and smelter fallout carried acid and metals into the gulch, a classic nonpoint source. In 1998, Arizona listed Mule Gulch as impaired for copper, cadmium, zinc, and low pH. Dissolved copper reached 12,000 micrograms per liter, about 185 times the standard for aquatic life.
+
+Between 2003 and 2012, Freeport removed sulfide-rich material from the channel, capped exposed slopes with inert fill, and piped water that had touched mine rock into the Lavender Pit instead of the gulch. By 2014, two stretches no longer exceeded standards for zinc, cadmium, and pH, and EPA featured Mule Gulch as a nonpoint-source success story. Copper problems remained, however. In 2024, ADEQ’s listing decisions for Brewery Gulch and three Mule Gulch segments were under appeal, with Freeport arguing that these dry washes are not “waters of the United States” covered by federal law.
+
+**Look for it:** Orange, yellow, and rust-red stains on rocks and soil below old mine dumps are iron minerals left behind by acid drainage. You can see them from the Lavender Pit overlook and along Highway 80 through Bisbee.
+
+*Sources: U.S. EPA, “Private landowner helps control mine waste, restoring Mule Gulch,” Nonpoint Source Success Story EPA 841-F-16-001OO (Dec. 2016); U.S. EPA, review of Arizona’s 2024 Section 303(d) list (May 24, 2024).*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 5. Combined Sewer System A combined sewer system is a possible major point source of water pollution during heavy rain due to overflow of untreated sewage. During dry weather (and small storms), all flows are handled by the publicly owned treatment works (POTW). During large storms, the relief structure allows some of the combined stormwater and sewage to be discharged untreated to an adjacent water body. Source: U.S. Environmental Protection Agency at Wikimedia Commons*
+
+:::
+
+### Types of Water Pollutants
+
+**Oxygen-demanding waste** is an extremely important pollutant to ecosystems. Most surface water in contact with the atmosphere has a small amount of dissolved oxygen, which is needed by aquatic organisms for cellular respiration. Bacteria decompose dead organic matter and remove dissolved oxygen (O2) according to the following reaction:
+
+organic matter + O₂ → CO₂ + H₂O
+
+Too much decaying organic matter in water is a pollutant because it removes oxygen from water, which can kill fish, shellfish, and aquatic insects. The amount of oxygen used by **aerobic** (in the presence of oxygen) bacterial decomposition of organic matter is called **biochemical oxygen demand** (BOD). The major source of dead organic matter in many natural waters is sewage, whereas grass and leaves are minor sources. An unpolluted water body, with respect to BOD, might be a turbulent river that flows through a natural forest. Turbulence continually brings water in contact with the atmosphere where the O2 content is restored. The dissolved oxygen content in such a river might range from 10 to 14 ppm O2 and BOD is low, which supports clean-water fish such as trout. A polluted water body with high BOD might be a stagnant lake in an urban setting with pollution from sewage runoff. This results in a high input of organic carbon and has limited opportunities for water circulation and contact with the atmosphere. In such a lake, the dissolved O2 content is typically ≤5 ppm O2, BOD is high, and low O2-tolerant fish, such as carp and catfish, dominate.
+
+Excessive plant nutrients, particularly nitrogen (N) and phosphorus (P), are pollutants closely related to oxygen-demanding waste. Aquatic plants require about 15 nutrients for growth, most of which are plentiful in water. N and P are called **limiting nutrients**, however, because they usually are present in water at low concentrations and therefore restrict the total amount of plant growth. This explains why N and P are major ingredients in most fertilizer. High concentrations of N and P from human sources (mostly agricultural and urban runoff including fertilizer, sewage, and phosphorus-based detergent) can cause cultural **eutrophication**, which leads to the rapid growth of aquatic producers, particularly algae. Thick mats of floating algae or rooted plants lead to a form of water pollution that damages the ecosystem by clogging fish gills and blocking sunlight. A small percentage of algal species produce toxins that can kill animals, including humans. Exponential growths of these algae are called **harmful algal blooms**. When the prolific algal layer dies, it becomes oxygen-demanding waste, which can create very low O2 concentrations in the water (\< 2 ppm O2), a condition called **hypoxia.** This results in a **dead zone** because it causes death from asphyxiation to organisms that are unable to leave that environment. An estimated 50% of lakes in North America, Europe, and Asia are negatively impacted by cultural eutrophication. In addition, the size and number of marine hypoxic zones have grown dramatically over the past 50 years including a very large dead zone located offshore Louisiana in the Gulf of Mexico. Cultural eutrophication and hypoxia are difficult to combat, because they are caused primarily by nonpoint source pollution, which is difficult to regulate, and N and P, which are difficult to remove from wastewater.
+
+**Pathogens** are disease-causing microorganisms, e.g., viruses, bacteria, parasitic worms, and protozoa, which cause a variety of intestinal diseases such as dysentery, typhoid fever, and cholera. Pathogens are the major cause of the water pollution crisis discussed at the beginning of this section. Unfortunately nearly a billion people around the world are exposed to waterborne pathogen pollution daily and around 1.5 million children mainly in underdeveloped countries die every year of waterborne diseases from pathogens. Pathogens enter water primarily from human and animal fecal waste due to inadequate sewage treatment. In many underdeveloped countries, sewage is discharged into local waters either untreated or after only rudimentary treatment. In developed countries untreated sewage discharge can occur from overflows of combined sewer systems, poorly managed livestock factory farms, and leaky or broken sewage collection systems. Water with pathogens can be remediated by adding chlorine or ozone, by boiling, or by treating the sewage in the first place.
+
+::: {.callout-note}
+## Update
+
+WHO now estimates that unsafe drinking water, sanitation, and hygiene caused about 395,000 deaths of children under 5 in 2019, most of them from diarrheal disease. That is far fewer than the 1.5 million child deaths Fisher cites, a sign of real progress. Still, 2.1 billion people lacked safely managed drinking water in 2024.
+
+*Sources: WHO, Burden of disease attributable to unsafe drinking water, sanitation and hygiene: 2019 update (2023); WHO/UNICEF JMP (Aug. 2025).*
+
+:::
+
+**Oil spills** are another kind of organic pollution. Oil spills can result from supertanker accidents such as the Exxon Valdez in 1989, which spilled 10 million gallons of oil into the rich ecosystem of coastal Alaska and killed massive numbers of animals. The largest marine oil spill was the Deepwater Horizon disaster, which began with a natural gas explosion (Figure 6) at an oil well 65 km offshore of Louisiana and flowed for 3 months in 2010, releasing an estimated 200 million gallons of oil. The worst oil spill ever occurred during the Persian Gulf war of 1991, when Iraq deliberately dumped approximately 200 million gallons of oil in offshore Kuwait and set more than 700 oil well fires that released enormous clouds of smoke and acid rain for over nine months.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 6. Deepwater Horizon Explosion Boats fighting the fire from an explosion at the Deepwater Horizon drilling rig in Gulf of Mexico offshore Louisiana on April 20, 2010. Source: United States Coast Guard via Wikimedia Commons*
+
+:::
+
+During an oil spill on water, oil floats to the surface because it is less dense than water, and the lightest hydrocarbons evaporate, decreasing the size of the spill but polluting the air. Then, bacteria begin to decompose the remaining oil, in a process that can take many years. After several months only about 15% of the original volume may remain, but it is in thick asphalt lumps, a form that is particularly harmful to birds, fish, and shellfish. Cleanup operations can include skimmer ships that vacuum oil from the water surface (effective only for small spills), controlled burning (works only in early stages before the light, ignitable part evaporates but also pollutes the air), **dispersants** (detergents that break up oil to accelerate its decomposition, but some dispersants may be toxic to the ecosystem), and bioremediation (adding microorganisms that specialize in quickly decomposing oil, but this can disrupt the natural ecosystem).
+
+Toxic chemicals involve many different kinds and sources, primarily from industry and mining. General kinds of toxic chemicals include hazardous chemicals and persistent organic pollutants that include DDT (pesticide), dioxin (herbicide by-product), and PCBs (polychlorinated biphenyls, which were used as a liquid insulator in electric transformers). **Persistent organic pollutants** (POPs) are long-lived in the environment, biomagnify through the food chain, and can be toxic. Another category of toxic chemicals includes radioactive materials such as cesium, iodine, uranium, and radon gas, which can result in long-term exposure to radioactivity if it gets into the body. A final group of toxic chemicals is heavy metals such as lead, mercury, arsenic, cadmium, and chromium, which can accumulate through the food chain. Heavy metals are commonly produced by industry and at metallic ore mines. Arsenic and mercury are discussed in more detail below.
+
+Arsenic (As) has been famous as an agent of death for many centuries. Only recently have scientists recognized that health problems can be caused by drinking small arsenic concentrations in water over a long time. It enters the water supply naturally from weathering of arsenic-rich minerals and from human activities such as coal burning and smelting of metallic ores. The worst case of arsenic poisoning occurred in the densely populated impoverished country of Bangladesh, which had experienced 100,000s of deaths from diarrhea and cholera each year from drinking surface water contaminated with pathogens due to improper sewage treatment. In the 1970s the United Nations provided aid for millions of shallow water wells, which resulted in a dramatic drop in pathogenic diseases. Unfortunately, many of the wells produced water naturally rich in arsenic. Tragically, there are an estimated 77 million people (about half of the population) who inadvertently may have been exposed to toxic levels of arsenic in Bangladesh as a result. The World Health Organization has called it the largest mass poisoning of a population in history.
+
+::: {.callout-tip}
+## Arizona connection: Arsenic in Arizona’s groundwater, a natural problem
+
+Bangladesh is not the only place where arsenic comes out of the ground. Arizona’s volcanic rocks, and the sediments eroded from them, naturally contain arsenic. It dissolves into groundwater most readily when the water is alkaline (high pH) and has spent a long time underground. A University of Arizona guide for well owners estimates that a private well in Arizona has about a 22% chance of exceeding the federal drinking water limit for arsenic. The highest value on record, 2,900 parts per billion (ppb), came from a private well near Paulden in Yavapai County.
+
+In 2001, EPA lowered the arsenic limit for public water systems from 50 ppb to **10 ppb**, effective in 2006. Drinking water with small amounts of arsenic for many years is linked to skin lesions and to skin, bladder, and lung cancers. Many Arizona water systems had to add treatment, such as filters packed with iron-based media that bind arsenic. Private wells, which supply many rural homes in Cochise County, are not regulated or routinely tested, so owners have to test them themselves.
+
+**Connect it:** When a water table falls, air can enter the drained rock and change the groundwater’s chemistry, sometimes raising arsenic levels. The same guide advises testing wells during and after droughts, one more reason the falling water levels in the Willcox Basin (Section 7.1) matter.
+
+*Sources: Artiola, J.F., Uhlman, K., and Hix, G. (2017), Arizona Well Owner’s Guide to Water Supply, 2nd ed., University of Arizona Cooperative Extension publication AZ1485; U.S. EPA, National Primary Drinking Water Regulations: Arsenic (final rule, 2001).*
+
+:::
+
+Mercury (Hg) is used in a variety of electrical products, such as dry cell batteries, fluorescent light bulbs, and switches, as well as in the manufacture of paint, paper, vinyl chloride, and fungicides. Mercury acts on the central nervous system and can cause loss of sight, feeling, and hearing as well as nervousness, shakiness, and death. Like arsenic, mercury enters the water supply naturally from weathering of mercury-rich minerals and from human activities such as coal burning and metal processing. A famous mercury poisoning case in Minamata, Japan involved methylmercury-rich industrial discharge that caused high Hg levels in fish. People in the local fishing villages ate fish up to three times per day for over 30 years, which resulted in over 2,000 deaths. During that time the responsible company and national government did little to mitigate, help alleviate, or even acknowledge the problem.
+
+**Hard water** contains abundant calcium and magnesium, which reduces its ability to develop soapsuds and enhances scale (calcium and magnesium carbonate minerals) formation on hot water equipment. Water softeners remove calcium and magnesium, which allows the water to lather easily and resist scale formation. Hard water develops naturally from the dissolution of calcium and magnesium carbonate minerals in soil; it does not have negative health effects in people.
+
+Attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 7.4 Water Treatment
+
+Resolution of the global water pollution crisis requires multiple approaches to improve the quality of our fresh water and move towards sustainability. The most deadly form of water pollution, pathogenic microorganisms that cause waterborne diseases, contributes to about 1.4 million deaths a year, almost all of them in developing countries (WHO estimate for 2019). The best strategy for addressing this problem is proper sewage (wastewater) treatment. Untreated sewage is not only a major cause of pathogenic diseases, but also a major source of other pollutants, including oxygen-demanding waste, nutrients (N and P, particularly), and toxic heavy metals. Wastewater treatment is done at a sewage treatment plant in urban areas and through a septic tank system in rural areas.
+
+The main purpose of **sewage (wastewater) treatment** is to remove organic matter (oxygen-demanding waste) and kill bacteria. Special methods also can be used to remove nutrients and other pollutants. The numerous steps at a conventional sewage treatment plant include **pretreatment** (screening and removal of sand and gravel), **primary treatment** (settling or flotation to remove organic solids, fat, and grease), **secondary treatment** (aerobic bacterial decomposition of organic solids), **tertiary treatment** (bacterial decomposition of nutrients and filtration), **disinfection** (treatment with chlorine, ozone, ultraviolet light, or bleach to kill most microbes), and either **discharge** to surface waters (usually a local river) or reuse for some other purpose, such as irrigation, habitat preservation, and artificial groundwater recharge (Figure 1).
+
+The concentrated organic solid produced during primary and secondary treatment is called **sludge**, which is treated in a variety of ways including landfill disposal, incineration, use as fertilizer, and anaerobic bacterial decomposition, which is done in the absence of oxygen. Anaerobic decomposition of sludge produces methane gas, which can be used as an energy source. To reduce water pollution problems, separate sewer systems (where street runoff goes to rivers and only wastewater goes to a wastewater treatment plant) are much better than combined sewer systems, which can overflow and release untreated sewage into surface waters during heavy rain. Some cities such as Chicago, Illinois have constructed large underground caverns and also use abandoned rock quarries to hold storm sewer overflow. After the rain stops, the stored water goes to the sewage treatment plant for processing.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Steps at a Sewage Treatment Plant The numerous processing steps at a conventional sewage treatment plant include pretreatment (screening and removal of sand and gravel), primary treatment (settling or flotation to remove organic solids, fat, and grease), secondary treatment (aerobic bacterial decomposition of organic solids), tertiary treatment (bacterial decomposition of nutrients and filtration), disinfection (treatment with chlorine, ozone, ultraviolet light, or bleach), and either discharge to surface waters (usually a local river) or reuse for some other purpose, such as irrigation, habitat preservation, and artificial groundwater recharge. Source: Leonard G. via Wikipedia*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: Follow your water — Sierra Vista’s Environmental Operations Park
+
+Every toilet flush and shower drain in Sierra Vista ends up at the city’s **Environmental Operations Park (EOP)**, a 640-acre site between the city and the San Pedro River. Its treatment steps match Figure 1 closely:
+
+**Pretreatment:** screens catch rags and plastics, and grit chambers settle out sand and coffee grounds that would damage pumps. **Biological treatment:** in aerated basins, bacteria consume the organic matter (secondary treatment) and convert ammonia to nitrate. In low-oxygen (anoxic) basins, other bacteria turn the nitrate into harmless nitrogen gas, a form of tertiary nutrient removal. **Clarifiers** then let the remaining solids settle. The clear water flows through about **50 acres of constructed wetlands**, where plants take up more nitrogen, and finally into **recharge basins**, where it soaks into the aquifer.
+
+The sludge is not wasted either. It is dewatered and composted with yard trimmings into “Class A Exceptional Quality” compost that can be used as fertilizer, one of the sludge uses Fisher lists.
+
+Why recharge instead of discharging to the river? Sierra Vista has no surface water supply; every drop comes from wells. Returning treated wastewater to the aquifer offsets part of that pumping, which matters for the San Pedro River (Section 7.6). Recharge began in 2001 with help from a Bureau of Reclamation demonstration grant. Since then, the city reports, more than 9 billion gallons have gone back underground, recently about 2,700 to 2,900 acre-feet a year.
+
+**Go see it:** The EOP’s wildlife-viewing platform overlooks the wetlands and is open daily from 7 a.m. to 3 p.m. Look for white-faced ibis, yellow-headed blackbirds, Virginia rails, and soras. Why might a wastewater facility in the desert become a birding hotspot?
+
+*Sources: City of Sierra Vista, Wastewater & Sewer Services and Environmental Stewardship web pages (accessed Nov. 2026); Birding Hotspots, Sierra Vista EOP; U.S. Dept. of the Interior press release on the Sierra Vista Wastewater Recharge Project; T. Davis, Arizona Daily Star (July 12, 2026).*
+
+:::
+
+A **septic tanksystem** is an individual sewage treatment system for homes in typically rural settings. The basic components of a septic tank system (Figure 2) include a sewer line from the house, a septic tank (a large container where sludge settles to the bottom and microorganisms decompose the organic solids anaerobically), and the drain field (network of perforated pipes where the clarified water seeps into the soil and is further purified by bacteria). Water pollution problems occur if the septic tank malfunctions, which usually occurs when a system is established in the wrong type of soil or maintained poorly.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Septic System Septic tank system for sewage treatment. Source: United States Geological Survey*
+
+:::
+
+For many developing countries, financial aid is necessary to build adequate sewage treatment facilities. The World Health Organization estimates a cost savings of between \$3 and \$34 for every \$1 invested in clean water delivery and sanitation. The cost savings are from health care savings, gains in work and school productivity, and prevented deaths. Simple and inexpensive techniques for treating water at home include chlorination, filters, and solar disinfection. Another alternative is to use constructed wetlands technology (marshes built to treat contaminated water), which is simpler and cheaper than a conventional sewage treatment plant.
+
+Bottled water is not a sustainable solution to the water crisis. Bottled water is not necessarily any safer than the U.S. public water supply, it costs on average about 700 times more than U.S. tap water, and every year it uses approximately 200 billion plastic and glass bottles that have a relatively low rate of recycling. Compared to tap water, it uses much more energy, mainly in bottle manufacturing and long-distance transportation. If you don’t like the taste of your tap water, then please use a water filter instead of bottled water!
+
+::: {.callout-note}
+## Update
+
+A newer reason to think twice about bottled water: in 2024, Columbia and Rutgers researchers using a new laser-based microscope found about **240,000 plastic particles per liter** in bottled water from three U.S. brands, roughly 90% of them nanoplastics smaller than one micrometer. Earlier studies, which could see only larger particles, had counted about 300 per liter. Much of the plastic appears to come from the bottles and from the filters used to purify the water. Scientists are still working out what these particles mean for human health.
+
+*Sources: Qian, N., and others (2024), Proceedings of the National Academy of Sciences; Columbia Climate School, Lamont-Doherty Earth Observatory news release (Jan. 8, 2024).*
+
+:::
+
+### Clean Water Act
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Cuyahoga River on fire. Source: National Oceanic and Atmospheric Administration*
+
+:::
+
+During the early 1900s rapid industrialization in the U.S. resulted in widespread water pollution due to free discharge of waste into surface waters. The Cuyahoga River in northeast Ohio caught fire numerous times, including a famous fire in 1969 that caught the nation’s attention. In 1972 Congress passed one of the most important environmental laws in U.S. history, the Federal Water Pollution Control Act, which is more commonly called the **Clean Water Act**. The purpose of the Clean Water Act and later amendments is to maintain and restore water quality, or in simpler terms to make our water swimmable and fishable. It became illegal to dump pollution into surface water unless there was formal permission and U.S. water quality improved significantly as a result. More progress is needed because currently the EPA considers over 40,000 U.S. water bodies as impaired, most commonly due to pathogens, metals, plant nutrients, and oxygen depletion. Another concern is protecting groundwater quality, which is not yet addressed sufficiently by federal law.
+
+::: {.callout-note}
+## Update: Which waters does the Clean Water Act cover?
+
+The Clean Water Act protects “waters of the United States,” and the meaning of that phrase has changed sharply. In **Sackett v. EPA** (May 25, 2023), the U.S. Supreme Court ruled that the law covers only relatively permanent rivers, streams, and lakes, plus wetlands with a continuous surface connection to them. Streams that flow only after rain, called **ephemeral** streams, fell outside federal protection. That describes most of Arizona’s washes, including the Mule Gulch drainage in Section 7.3.
+
+In November 2025, EPA and the Army Corps of Engineers proposed a new definition, and in September 2026 they asked for comment on narrowing it further. As of this edition, no final rule has been published.
+
+Arizona has partly filled the gap. A 2021 state law created a **Surface Water Protection Program** and a Protected Surface Waters List of about 900 rivers, streams, and lakes, including some that lack federal protection.
+
+*Sources: Sackett v. Environmental Protection Agency, 598 U.S. 651 (2023); U.S. EPA, “Updated Definition of Waters of the United States” and rule status pages (Sept. 2026); ADEQ press release on the Protected Surface Waters List (Oct. 29, 2021).*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: “Forever chemicals” in Cochise County
+
+Fisher’s chapter predates the biggest new drinking water issue of the past decade: **PFAS** (per- and polyfluoroalkyl substances). These human-made chemicals were used in nonstick coatings, stain repellents, and firefighting foam. They break down so slowly that they are nicknamed “forever chemicals.”
+
+In April 2024, EPA set the first enforceable national limits on PFAS in drinking water under the Safe Drinking Water Act, including **4 parts per trillion** each for PFOA and PFOS. In May 2026, EPA proposed keeping those two limits while giving water systems until 2031 to comply, and dropping the limits for four other PFAS. Those proposals were not final as of this edition.
+
+Locally, the Army’s 2023 site inspection at Fort Huachuca detected PFAS in soil, groundwater, and drinking water within the installation and called for further study; at military bases, firefighting foam is a common source. State testing in 2023 also found PFAS in wastewater and biosolids at Bisbee’s treatment plant, while results for Sierra Vista’s plant were still pending in the state’s summary. Conventional wastewater treatment does not remove PFAS, so they can pass through treatment plants and return to soil and groundwater, which is why water reuse programs across the Southwest now monitor for them.
+
+*Sources: ADEQ, PFAS sampling summary for Cochise County (2023); U.S. EPA, PFAS National Primary Drinking Water Regulation (April 2024) and May 18, 2026 proposed rules, as summarized by Ballard Spahr (June 2026).*
+
+:::
+
+Attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 7.5 Case Study: The Aral Sea – Going, Going, Gone
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *A comparison of the Aral Sea in 1989 (left) and 2014 (right). Credit: This work is in the Public Domain, CC0*
+
+:::
+
+The Aral Sea is a lake located east of the Caspian Sea between Uzbekistan and Kazakhstan in central Asia. This area is part of the Turkestan desert, which is the fourth largest desert in the world; it is produced from a rain shadow effect by Afghanistan’s high mountains to the south. Due to the arid and seasonally hot climate there is extensive evaporation and limited surface waters in general. Summer temperatures can reach 60°C (140°F)! The water supply to the Aral Sea is mainly from two rivers, the Amu Darya and Syr Darya, which carry snow melt from mountainous areas. In the early 1960s, the then-Soviet Union diverted the Amu Darya and Syr Darya Rivers for irrigation of one of the driest parts of Asia to produce rice, melons, cereals, and especially cotton. The Soviets wanted cotton or white gold to become a major export. They were successful, and, today Uzbekistan is one of the world’s largest exporters of cotton. Unfortunately, this action essentially eliminated any river inflow to the Aral Sea and caused it to disappear almost completely.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Map of Aral Sea Area Map shows lake size in 1960 and political boundaries of 2011. Countries in yellow are at least partially in Aral Sea drainage basin. Source: Wikimedia Commons*
+
+:::
+
+In 1960, Aral Sea was the fourth largest inland water body; only the Caspian Sea, Lake Superior, and Lake Victoria were larger. Since then, it has progressively shrunk due to evaporation and lack of recharge by rivers. Before 1965, the Aral Sea received 2060 km^3^ of fresh water per year from rivers and by the early 1980s it received none. By 2007, the Aral Sea shrank to about 10% of its original size and its salinity increased from about 1% dissolved salt to about 10% dissolved salt, which is 3 times more saline than seawater. These changes caused an enormous environmental impact. A once thriving fishing industry is dead as are the 24 species of fish that used to live there; the fish could not adapt to the more saline waters. The current shoreline is tens of kilometers from former fishing towns and commercial ports. Large fishing boats lie in the dried up lakebed of dust and salt. A frustrating part of the river diversion project is that many of the irrigation canals were poorly built, allowing abundant water to leak or evaporate. An increasing number of dust storms blow salt, pesticides, and herbicides into nearby towns causing a variety of respiratory illnesses including tuberculosis.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. This abandoned ship lies in a dried up lake bed that was the Aral Sea near Aral, Kazakhstan Source: Staecker at Wikimedia Commons*
+
+:::
+
+The wetlands of the two river deltas and their associated ecosystems have disappeared. The regional climate is drier and has greater temperature extremes due to the absence of moisture and moderating influence from the lake. In 2003, some lake restoration work began on the northern part of the Aral Sea and it provided some relief by raising water levels and reducing salinity somewhat. The southern part of the Aral Sea has seen no relief and remains nearly completely dry. The destruction of the Aral Sea is one of the planet’s biggest environmental disasters and it is caused entirely by humans. Lake Chad in Africa is another example of a massive lake that has nearly disappeared for the same reasons as the Aral Sea. Aral Sea and Lake Chad are the most extreme examples of large lakes destroyed by unsustainable diversions of river water. Other lakes that have shrunk significantly due to human diversions of water include the Dead Sea in the Middle East, Lake Manchar in Pakistan, and Owens Lake and Mono Lake, both in California.
+
+Attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 7.6 Case Study: The San Pedro River – Water Beneath the Desert
+
+::: {.callout-tip}
+## Section 7.6 is new content
+
+This section does not appear in Fisher’s original. It parallels the Aral Sea case study (7.5) with an example from southeastern Arizona. Claims that come from advocacy organizations or from one side of a dispute are attributed in the text. Sources are listed at the end of the section.
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.*
+
+:::
+
+<!-- PHOTO PLACEHOLDER — San Pedro River near Sierra Vista, Arizona. Add an original or CC-licensed photo with a credit line. -->
+
+The San Pedro River begins in Sonora, Mexico, and flows north through southeastern Arizona for roughly 140 miles. About 40 miles of the river, from the Mexican border past the east side of Sierra Vista to near St. David, lie within the San Pedro Riparian National Conservation Area (SPRNCA), a nearly 57,000-acre area of public land managed by the Bureau of Land Management. Congress created the SPRNCA in 1988 to protect the river and its streamside (riparian) habitat. The Nature Conservancy describes the San Pedro as one of the last major undammed rivers in the Southwest. The river provides habitat for more than 350 kinds of birds, and conservation groups say millions of migratory songbirds depend on the river corridor each year.
+
+The Center for Biological Diversity lists the southwestern willow flycatcher, yellow-billed cuckoo, Huachuca water umbel, Arizona eryngo, and northern Mexican gartersnake among the species protected under the federal Endangered Species Act that depend on the river. The flycatcher, water umbel, and eryngo are listed as endangered; the western yellow-billed cuckoo and the northern Mexican gartersnake are listed as threatened.
+
+Like many desert rivers, the San Pedro is fed largely from below. **Base flow** is shallow groundwater that rises into the channel and keeps water in the river during the hottest, driest part of the year. Section 7.2 explains how pumping from wells creates a cone of depression and lowers the water table. When that happens near a river, base flow can shrink, and stretches of the channel can dry up. Unlike the Aral Sea, where rivers were diverted, the San Pedro’s main pressures are groundwater pumping in the surrounding basin (home to the city of Sierra Vista, the U.S. Army’s Fort Huachuca, and other users), together with drought and rising temperatures.
+
+The 1988 law that created the SPRNCA also reserved enough water to fulfill the area’s purposes, a **federal reserved water right**. In 2023 and 2024, rulings by an Arizona court overseeing water rights in the Gila River basin quantified that right and required groundwater levels to be maintained at nine monitoring wells near the river, with minimum flows at stream gauges. These thresholds give scientists, courts, and the public a measurable way to tell whether the river is receiving the water the law promises.
+
+::: {.callout-note}
+## Update: the Charleston gauge goes dry again
+
+The U.S. Geological Survey operates a stream gauge on the San Pedro River at Charleston, east of Sierra Vista (USGS 09471000), with records dating to 1904. Bedrock near the gauge pushes underground flow to the surface, so river advocates and scientists treat it as a sensitive indicator of the aquifer that feeds the river. On June 20, 2026, the gauge recorded zero flow. It stayed at or near zero, on and off, until monsoon floodwater arrived on July 10; a trickle of about 1 cubic foot per second returned only briefly, from June 26 to 29. The Arizona Daily Star reported that this was the first time in 21 years that the gauge had gone dry, and that it stayed dry, off and on, much longer than in 2005. The Star, citing the National Weather Service, also reported that every Arizona county had its hottest January-through-June on record in 2026. The summer that followed was the hottest on record statewide, according to an analysis reported by KJZZ. Monsoon rains in July boosted flows, though reporting described the relief as temporary.
+
+A note on measurement: the Star reported that on June 22 a USGS technician using a flume measured a trickle of about 0.0001 cubic feet per second at the gauge, even while the USGS website still showed zero. A reading of “zero” is a threshold in the instrument record, not always a perfectly dry channel.
+
+**Explanations differ.** The president of Friends of the San Pedro River told KJZZ that the drying reflects a combination of prolonged drought, climate change, mining, and other human uses, and that recovery is harder now because the aquifer is significantly depleted. Another longtime river advocate told the Star she believes groundwater pumping is the bigger factor. The Nature Conservancy’s Arizona water programs director told the Star that climate change and prolonged drought are contributing factors, and Sierra Vista’s public works director described a variety of factors, including temperature, rainfall, and possibly groundwater pumping in Mexico. The gauge went dry even though a city-managed program has been recharging treated wastewater into the aquifer upstream (about 2,700 to 2,900 acre-feet a year at Sierra Vista’s Environmental Operations Park, about 2.5 miles west of the river, for nearly 25 years), and KJZZ’s source said a network of eight recharge sites is helping rebuild underground water.
+
+:::
+
+### An earlier warning: the 2025 monitoring-well reading
+
+A year earlier, USGS data showed that the Summers monitoring well, one of the nine court-designated wells and located beside the river about seven miles downstream of Fort Huachuca, was dry on June 30, 2025. A dry reading means the water table had dropped below the bottom of the well. The Arizona Daily Star reported that, before the Summers well was found dry, water levels in five of the nine wells and annual flows at three stream gauges had already fallen below the minimums set by the judge.
+
+The Center for Biological Diversity, which is involved in related litigation, attributes the declines primarily to pumping by Fort Huachuca and Sierra Vista. A 2025 report by the group’s co-founder concluded that falling water levels in monitoring wells between the fort and the river show that pumping by the fort, and by the homes and businesses that depend on it, is jeopardizing the river; he has long called for downsizing the fort. Fort Huachuca declined to comment on that report, saying that its stewardship of natural resources and its partnerships with stakeholders in the Upper San Pedro Basin reflect strong water conservation programs.
+
+### Milestones
+
+| **Date** | **What happened** | **Source** |
+|---|---|---|
+| **1904** | Streamflow records begin at the USGS Charleston gauge. | USGS; Arizona Republic |
+| **1988** | Congress creates the SPRNCA (Arizona-Idaho Conservation Act) and reserves water for its purposes. | Pub. L. 100-696 |
+| **1999** | The Nature Conservancy and volunteers begin annual wet/dry mapping, held each year on the third Saturday in June. | The Nature Conservancy |
+| **2005** | The Charleston gauge records zero flow, the first time since records began in 1904. | High Country News; Arizona Daily Star |
+| **2023–24** | Court rulings quantify the SPRNCA’s reserved water right and set minimums for nine monitoring wells and for stream-gauge flows. The Star reported that 2023 flow at the Charleston gauge was about one-third below the court-required 6,826 acre-feet. | Center for Biological Diversity; Arizona Daily Star |
+| **Jan. 2025** | A Superior Court judge dismisses a lawsuit by the Center for Biological Diversity and others that sought to start the process of making the Upper San Pedro Basin a state Active Management Area (AMA), which would regulate groundwater pumping. | Sierra Vista Herald/Review; Arizona Daily Star |
+| **June 30, 2025** | USGS data show the Summers monitoring well dry. | Center for Biological Diversity; Arizona Daily Star |
+| **Apr. 29, 2026** | The Arizona Court of Appeals declines to order the state to review whether the basin needs an AMA. | Arizona Capitol Times; KJZZ; AZPM |
+| **June 20 – July 10, 2026** | The Charleston gauge records zero flow on and off, with a brief trickle June 26–29, until monsoon floodwater arrives July 10. | Arizona Daily Star; KJZZ |
+| **July 2026** | Monsoon rains boost flows, with benefits described as temporary. | KJZZ |
+
+*Table 7.6.1 — Selected milestones for the San Pedro River. Water-year and reporting details are summarized from the sources listed at the end of this section.*
+
+### Comparing the San Pedro and the Aral Sea
+
+The two cases share a theme, water removed faster than nature replaces it, but they differ in mechanism and in how far each has progressed.
+
+|  | **Aral Sea** | **San Pedro River** |
+|---|---|---|
+| **What was affected** | A large inland lake, the fourth largest in the world in 1960. | A desert river and the groundwater that feeds it, about 140 miles long in Arizona. |
+| **Main cause** | Diversion of two feeder rivers for irrigation, especially cotton. | Groundwater pumping in the surrounding basin, together with drought and higher temperatures. Sources disagree on how much each contributes. |
+| **Scale of change** | By 2007, about 10% of its original size; salinity rose from about 1% to about 10%; 24 fish species lost. | Reduced base flow at key points; the Charleston gauge dry in 2005 and 2026; some court-set minimums reported as unmet. |
+| **Response** | Partial restoration of the northern Aral Sea began in 2003. | Federal reserved water right (1988), court-ordered monitoring, recharge projects, ongoing litigation, and (so far) no state Active Management Area. |
+| **Outlook** | North partly recovered; south nearly completely dry. | Not yet decided. |
+
+*Table 7.6.2 — Comparison of the Aral Sea and San Pedro River cases. San Pedro entries summarize reporting by KJZZ, the Arizona Daily Star, and the Arizona Republic.*
+
+### What can be done?
+
+The approaches in Section 7.2 (conservation, efficient use, reuse of treated wastewater, and recharge) are all in use or under discussion around the San Pedro. Treated wastewater is being recharged into the aquifer, a network of recharge sites has been built, and Fort Huachuca points to its conservation programs. Another tool would be a state Active Management Area (AMA), which would let Arizona regulate groundwater pumping in the basin. A Superior Court judge dismissed a lawsuit seeking to start that process in January 2025, and in April 2026 the Arizona Court of Appeals declined to order the state to review the question. The Center for Biological Diversity argues that pumping must be reduced more sharply, including by downsizing the fort. These approaches differ in cost, in how quickly they work, and in who bears the burden, which is why the debate continues.
+
+### Discussion Questions
+
+- Using the concepts of cone of depression and groundwater mining from Section 7.2, explain how pumping miles from the San Pedro could reduce flow in the river. What evidence from wells and stream gauges would you look for?
+
+- Reports on the June 2026 drying name drought, climate change, mining, and groundwater pumping as possible causes, and sources disagree about which matters most. What data would help separate these explanations? How can a river be protected by law and still be drying?
+
+- Stakeholders include Fort Huachuca and the local economy, Sierra Vista residents, conservation groups, and migratory birds. Why might the same facts lead them to different conclusions? Which solutions from Section 7.2 might reduce conflict?
+
+- The Aral Sea collapsed within a few decades, while the San Pedro has not. How do monitoring thresholds such as the nine court-ordered wells work as early-warning tools? What are their limits, for example when a gauge reads zero but a technician still measures a trickle?
+
+### Data and Field Exercise
+
+This exercise needs internet access and about 45 minutes.
+
+1. Open the USGS page for monitoring location 09471000 (San Pedro River at Charleston, AZ) at waterdata.usgs.gov. Download daily discharge for June and July of 2005, 2025, and 2026. Plot the three years on one graph and mark the days with zero flow.
+
+1. Find The Nature Conservancy’s San Pedro wet/dry maps (hosted on conservationgateway.org) and compare the most recent June map with an earlier year. Which stretches are wet in both? Which changed?
+
+1. On iNaturalist or eBird, look up observations within the SPRNCA for one species from the list above. In which months is it recorded, and how does that match its migration or breeding season?
+
+1. Optional: look up the Summers monitoring well (USGS site 314736110130001) and read its recent water-level record. What does a dry reading look like in the data?
+
+Attribution: Section 7.6 was written for the Arizona Edition of Environmental Biology (Fall 2026) and is licensed CC BY-NC 4.0. It is original text that summarizes the sources below.
+
+#### Sources for Section 7.6
+
+*Several sources are advocacy organizations or report one side of a dispute; the text attributes those claims. Items marked in amber need a final check before publication.*
+
+Center for Biological Diversity (2025, Sept. 10). Court-ordered monitoring well in Arizona’s San Pedro Conservation Area runs dry \[press release\]. [https://biologicaldiversity.org/w/news/press-releases/court-ordered-monitoring-well-in-arizonas-san-pedro-conservation-area-runs-dry-2025-09-10/](https://biologicaldiversity.org/w/news/press-releases/court-ordered-monitoring-well-in-arizonas-san-pedro-conservation-area-runs-dry-2025-09-10/)
+
+Hager, A. (2026, July 15). Arizona’s San Pedro River facing historically dry conditions. KJZZ. [https://www.kjzz.org/science/2026-07-15/arizonas-san-pedro-river-facing-historically-dry-conditions](https://www.kjzz.org/science/2026-07-15/arizonas-san-pedro-river-facing-historically-dry-conditions)
+
+Henry, S. (2026, July 11). Arizona’s San Pedro River runs dry for the second time in 122 years. The Arizona Republic. Also summarized by Water News Network: <https://www.waternewsnetwork.com/arizonas-san-pedro-river-runs-dry-for-the-second-time-in-122-years/>
+
+Davis, T. (2026, July 12). “Zero flow” recorded at key spot on Arizona’s drying San Pedro River. Arizona Daily Star. [https://tucson.com/news/local/subscriber/article\_0d114459-e375-4058-8ef5-8b14a085d470.html](https://tucson.com/news/local/subscriber/article_0d114459-e375-4058-8ef5-8b14a085d470.html)
+
+Davis, T. (2025, September 11). Monitoring well dries up on Arizona’s imperiled San Pedro River. Arizona Daily Star. <https://tucson.com/news/local/subscriber/article_ac7fc02f-d58b-40bc-8dd9-1949724331bb.html>
+
+Davis, T. (2025, May 3). Activist: Declining Fort Huachuca wells signal danger for San Pedro River. Arizona Daily Star. <https://tucson.com/news/local/subscriber/article_bdfd0a13-c6ad-4072-976a-e513f2119a4d.html>
+
+Arizona Daily Star (2025, January 19). Water levels in imperiled San Pedro River fall below court-set minimums. [https://tucson.com/news/local/subscriber/article\_2356e464-c7ca-11ef-9b85-3fe066d350c6.html](https://tucson.com/news/local/subscriber/article_2356e464-c7ca-11ef-9b85-3fe066d350c6.html)
+
+KJZZ (2025, Apr. 5). New report asserts groundwater pumping at Fort Huachuca is causing San Pedro River decline. [https://www.kjzz.org/fronteras-desk/2025-04-05/new-report-asserts-groundwater-pumping-at-fort-huachuca-is-causing-san-pedro-river-decline](https://www.kjzz.org/fronteras-desk/2025-04-05/new-report-asserts-groundwater-pumping-at-fort-huachuca-is-causing-san-pedro-river-decline)
+
+The Nature Conservancy in Arizona (2025, July 1). San Pedro River wet/dry mapping. [https://www.nature.org/en-us/about-us/where-we-work/united-states/arizona/stories-in-arizona/science-wet-dry-mapping/](https://www.nature.org/en-us/about-us/where-we-work/united-states/arizona/stories-in-arizona/science-wet-dry-mapping/)
+
+Arizona-Idaho Conservation Act of 1988, Pub. L. 100-696 (Nov. 18, 1988). [https://uscodeweb1.house.gov/statutes/pl/100/696.pdf](https://uscodeweb1.house.gov/statutes/pl/100/696.pdf)
+
+U.S. Geological Survey. Monitoring location 09471000, San Pedro River at Charleston, AZ. [https://waterdata.usgs.gov/monitoring-location/USGS-09471000/](https://waterdata.usgs.gov/monitoring-location/USGS-09471000/)
+
+Paskus, L. (2005, July 25). Follow-up. High Country News. <https://www.hcn.org/?p=111401>
+
+Fischer, H. (2026, April 30). Appeals court declines to order state study of San Pedro River. Arizona Capitol Times (Capitol Media Services). [https://azcapitoltimes.com/news/2026/04/30/appeals-court-declines-to-order-state-to-study-san-pedro-river-water-status/](https://azcapitoltimes.com/news/2026/04/30/appeals-court-declines-to-order-state-to-study-san-pedro-river-water-status/)
+
+Sierra Vista Herald/Review (2025, Jan.). Court declines action against ADWR on active management area. [https://www.myheraldreview.com/news/cochise\_county/court-declines-action-against-adwr-on-active-management-area/article\_95312e3e-cead-11ef-ade3-fba2d78ee21b.html](https://www.myheraldreview.com/news/cochise_county/court-declines-action-against-adwr-on-active-management-area/article_95312e3e-cead-11ef-ade3-fba2d78ee21b.html)
+
+KTAR News (2026, July 10). Arizona, Southwest record hottest first half of year in 131 years, weather service says. [https://ktar.com/arizona-weather-news/arizona-record-heat-six-months/5887517/](https://ktar.com/arizona-weather-news/arizona-record-heat-six-months/5887517/)
+
+KJZZ (2026, Sept. 16). Climate change boosted extreme heat in Arizona this summer, report says. [https://www.kjzz.org/text/science/2026-09-16/climate-change-boosted-extreme-heat-in-arizona-this-summer-report-says](https://www.kjzz.org/text/science/2026-09-16/climate-change-boosted-extreme-heat-in-arizona-this-summer-report-says)
+
+U.S. Fish and Wildlife Service (2019, Jan.). Biological opinion for the San Pedro Riparian National Conservation Area Resource Management Plan (federal status of listed species). [https://eplanning.blm.gov/public\_projects/36503/200045084/20047734/250053917/190122\_SPRNCA\_RMP\_FINAL\_BO.pdf](https://eplanning.blm.gov/public_projects/36503/200045084/20047734/250053917/190122_SPRNCA_RMP_FINAL_BO.pdf)
+
+## 7.7 Chapter Resources
+
+### Summary
+
+Precipitation—a major control of fresh water availability—is unevenly distributed around the globe. More precipitation falls near the equator, and landmasses there are characterized by a tropical rainforest climate. Less precipitation tends to fall near 30° north and south latitude, where the world's largest deserts are located. The water crisis refers to a global situation where people in many areas lack access to sufficient water or clean water or both. The current and future water crisis requires multiple approaches to extending our fresh water supply and moving towards sustainability. Some of the longstanding traditional approaches include dams and aqueducts. Water pollution is the contamination of water by an excess amount of a substance that can cause harm to human beings and the ecosystem. The level of water pollution depends on the abundance of the pollutant, the ecological impact of the pollutant, and the use of the water. The most deadly form of water pollution, pathogenic microorganisms that cause waterborne diseases, contributes to about 1.4 million deaths a year, almost all of them in developing countries. Resolution of the global water pollution crisis requires multiple approaches to improve the quality of fresh water. The best strategy for addressing this problem is proper sewage treatment. Untreated sewage is not only a major cause of pathogenic diseases, but also a major source of other pollutants, including oxygen-demanding waste, plant nutrients, and toxic heavy metals.
+
+::: {.callout-tip}
+## Summary of the local connections
+
+Southeastern Arizona sits in the dry subtropical belt but gets two rainy seasons, and the summer monsoon supplies about half of its rain. Its valleys hold alluvial aquifers that supply nearly all of Cochise County’s water. Where pumping exceeds recharge, as in the Willcox Basin, water tables fall, wells go dry, and land subsides; the state has responded with Active Management Areas in the Douglas and Willcox basins. Groundwater pumping and drought also threaten the base flow of the San Pedro River, whose Charleston gauge went dry in 2005 and again in 2026.
+
+Most of Arizona’s cities also depend on the Colorado River, which faces deep cuts in 2027–2028 as Lake Mead and Lake Powell reach record lows. Cochise County, outside the Central Arizona Project service area, relies on wells instead.
+
+Bisbee’s century of copper mining shows how water pollution can outlast its source: a sulfate plume in the groundwater near Naco and acid mine drainage in Mule Gulch. Arizona’s groundwater also contains naturally occurring arsenic, so private wells need testing. Sierra Vista’s Environmental Operations Park treats all of the city’s wastewater, runs it through constructed wetlands, and recharges it to the aquifer. Newer challenges include PFAS “forever chemicals” and a narrower federal definition of protected waters that leaves out most desert washes.
+
+:::
+
+### Review Questions
+
+1\. Approximately 97% of all water on Earth is found in what reservoir?
+
+A\. Oceans
+
+B\. Lakes
+
+C\. Streams
+
+D\. Groundwater
+
+E\. Glaciers and ice caps
+
+2\. The majority of freshwater, whether accessible to humans or not, is contained in what reservoir?
+
+A\. Ocean
+
+B\. Lakes
+
+C\. Streams
+
+D\. Groundwater
+
+E\. Glaciers and ice caps
+
+3\. You are studying a river and notice that it contains chemical waste. You have thoroughly searched the entire length of the stream and ruled out that the waste is directly entering the stream. Instead, the waste must be entering by one of its many tributary streams. Because these streams empty into the river you are studying, they must be within the same…
+
+A\. Watershed
+
+B\. Irrigation district
+
+C\. Riparian area
+
+D\. Aqueduct
+
+E\. Water zone
+
+4\. Adding water to a recharge area would have what practical effect?
+
+A\. Increased amount of groundwater
+
+B\. A more pronounced cone of depression
+
+C\. Depletion of an aquifer
+
+D\. Less infiltration
+
+E\. Greater precipitation
+
+5\. With removal of groundwater, which of the following may result?
+
+A\. subsidence
+
+B\. sinkholes
+
+C\. cone of depression
+
+D\. decreased water table
+
+E\. All of the above.
+
+6\. For individuals living in areas where no freshwater is available, which one of the following would produce water that could be used for drinking?
+
+A\. desalination
+
+B\. groundwater mining
+
+C\. sublimation
+
+D\. transpiration
+
+E\. saltation
+
+7\. Three carcinogens are equally harmful at equal concentrations. In a terrible industrial accident, 2 tons of each type of carcinogen were discharged into a river at the same time. The residence times of the pollutants are as follows: Chemical X = 2.8 days; Chemical Y = 3.5 days; Chemical Z = 17.2 hours. Which one possesses the greatest risk of exposure to the nearby community over the course of a week following the spill?
+
+A\. Chemical X
+
+B\. Chemical Y
+
+C\. Chemical Z
+
+D\. All chemicals provided equal likelihood of exposure
+
+8\. Fertilizers applied to residential lawns and gardens can end up in water bodies through the process of surface run-off or movement through ground water. This type of pollution would be considered…
+
+A\. Point source
+
+B\. Bioremediation
+
+C\. Non-point source
+
+D\. Throughput sourcing
+
+E\. Tangential
+
+9\. Which one of the following would most directly prevent a dead zone from forming in a water body that is already experiencing eutrophication?
+
+A\. Increase the O2 concentration in the water
+
+B\. Lower the nutrient levels
+
+C\. Increase the amount of algae and phytoplankton
+
+D\. Increase the amount of bacteria that decompose dead organic matter
+
+E\. Make the water more hypoxic
+
+10\. If you analyzed waste water directly after primary treatment, what would you notice?
+
+A\. Harmful bacteria and other biological agents have been killed or removed
+
+B\. The water is potable
+
+C\. Much of the dissolved solids have been removed
+
+D\. Many suspended solids have been removed
+
+E\. The water is mostly sludge
+
+*See Appendix for answers*
+
+11\. (Section 7.1) Southeastern Arizona receives about half of its yearly rain from which source?
+
+A\. Winter storms from the Pacific
+
+B\. The North American Monsoon, July through September
+
+C\. Spring snowmelt from the Huachuca Mountains
+
+D\. Tropical hurricanes in October
+
+E\. Rain spread evenly across all twelve months
+
+12\. (Section 7.1) The Willcox Playa is best described as…
+
+A\. a reservoir created by a dam
+
+B\. a recharge basin built for treated wastewater
+
+C\. the remnant of Pleistocene Lake Cochise in a closed basin with no outlet
+
+D\. a perennial lake fed by the San Pedro River
+
+E\. a sinkhole caused by groundwater pumping
+
+13\. (Section 7.1) The Willcox Basin pumps about 207,000 acre-feet of groundwater a year, while natural recharge is about 43,000 acre-feet. Which of the following is NOT an expected result?
+
+A\. Falling water tables
+
+B\. Shallow wells going dry
+
+C\. Land subsidence and earth fissures
+
+D\. A rising water table near irrigated farms
+
+E\. The need to drill deeper wells
+
+14\. (Section 7.2) Why will the 2027–2028 Colorado River cuts affect Cochise County less directly than Phoenix and Tucson?
+
+A\. Cochise County has its own reservoir on the Colorado River
+
+B\. The federal guidelines exempted Cochise County
+
+C\. Cochise County imports its water from Mexico
+
+D\. Cochise County lies outside the Central Arizona Project service area and relies mainly on groundwater
+
+E\. Cochise County uses desalinated seawater
+
+15\. (Section 7.2) On the 2023 water-stress map (Figure 2), the United States as a whole is below 25%, yet Arizona’s rivers and aquifers are heavily overdrawn. This shows that…
+
+A\. national averages can hide serious regional water stress
+
+B\. the map must contain an error
+
+C\. Arizona uses no groundwater
+
+D\. water stress matters only in tropical countries
+
+E\. U.S. water withdrawals are rising rapidly
+
+16\. (Section 7.3) When mining exposes pyrite (FeS₂) to air and water, which products make up acid mine drainage?
+
+A\. Sulfuric acid (H⁺ and SO₄²⁻) and dissolved iron
+
+B\. Nitrate and phosphate
+
+C\. Methane and carbon dioxide
+
+D\. Chlorine and ozone
+
+E\. Calcium carbonate
+
+17\. (Section 7.3) The sulfate plume near Naco remains in the aquifer decades after Bisbee’s mines closed mainly because…
+
+A\. groundwater moves slowly and has a long residence time
+
+B\. sulfate evaporates quickly from groundwater
+
+C\. the San Pedro River keeps refilling the plume
+
+D\. bacteria in the aquifer produce new sulfate
+
+E\. sulfate is a point-source pollutant
+
+18\. (Section 7.3) Storm runoff from many old tailing piles, mine-stained roads, and smelter fallout washing into Mule Gulch is an example of…
+
+A\. point-source pollution
+
+B\. nonpoint-source pollution
+
+C\. thermal pollution
+
+D\. bioremediation
+
+E\. desalination
+
+19\. (Section 7.3) During the 2003–2012 Mule Gulch cleanup, water that had touched mine rock was piped into the Lavender Pit instead of the gulch. What was the main reason?
+
+A\. To keep acid and dissolved metals from washing into the gulch
+
+B\. To store drinking water for the city of Bisbee
+
+C\. To cool the water before it reached the San Pedro River
+
+D\. To add oxygen that breaks the metals down
+
+E\. To recharge the aquifer near Naco
+
+20\. (Section 7.3) A family in rural Cochise County drinks water from a private well that has never been tested. What is the best first step regarding arsenic?
+
+A\. Assume it is safe because the well is far from Bisbee
+
+B\. Shock-chlorinate the well
+
+C\. Boil the water before drinking it
+
+D\. Nothing; the state tests private wells every year
+
+E\. Have the water tested by a certified laboratory
+
+21\. (Section 7.4) In the anoxic (low-oxygen) basins at Sierra Vista’s Environmental Operations Park, bacteria convert nitrate into…
+
+A\. ammonia
+
+B\. phosphate
+
+C\. nitrogen gas
+
+D\. methane
+
+E\. sulfate
+
+22\. (Sections 7.4 and 7.6) How can recharging Sierra Vista’s treated wastewater help the San Pedro River?
+
+A\. It adds water to the aquifer that supplies the river’s base flow, offsetting part of the pumping
+
+B\. It lowers the water table beneath the river
+
+C\. It increases evaporation from the river
+
+D\. It is piped directly into the river channel every day
+
+E\. It has no connection to the river
+
+23\. (Section 7.4) Under the Supreme Court’s 2023 Sackett v. EPA decision, which of these is LEAST likely to be protected by the federal Clean Water Act?
+
+A\. The Colorado River
+
+B\. A year-round lake
+
+C\. A desert wash that flows only after storms
+
+D\. A perennial reach of a river
+
+E\. A wetland with a continuous surface connection to a river
+
+24\. (Section 7.4) PFAS are nicknamed “forever chemicals” because they…
+
+A\. break down extremely slowly in the environment
+
+B\. occur naturally in volcanic rock
+
+C\. are fully removed by conventional wastewater treatment
+
+D\. evaporate quickly from water
+
+E\. are found only in bottled water
+
+25\. (Section 7.6) During the hot, dry part of the year, most of the water flowing in the San Pedro River comes from…
+
+A\. monsoon runoff
+
+B\. snowmelt from the Huachuca Mountains
+
+C\. treated wastewater discharged directly to the river
+
+D\. groundwater rising into the channel (base flow)
+
+E\. irrigation canals
+
+*Answers to questions 11–25: 11. B, 12. C, 13. D, 14. D, 15. A, 16. A, 17. A, 18. B, 19. A, 20. E, 21. C, 22. A, 23. C, 24. A, 25. D*
+
+::: {.callout-tip}
+## Apply it locally (short answer)
+
+1\. **Trace your own water.** Find out who supplies the water where you live (city, private water company, or your own well) and where it comes from. Is it groundwater, Colorado River water, or both? Use Sections 7.1 and 7.2 to explain what could threaten that supply.
+
+2\. **Two vanished lakes.** Compare Lake Bonneville (Fisher, Section 7.1) with Lake Cochise. What climate change made both lakes shrink, and why is the Willcox Playa still wet after storms?
+
+3\. **Per person, two ways.** Figure 9 shows that the United States withdrew about 860 gallons of freshwater per person per day in 2015, but Section 7.1 says domestic use was only about 82 gallons. Explain the difference.
+
+4\. **Read the landscape.** On a drive through Bisbee, what visible clues point to past acid mine drainage? What clues at the Environmental Operations Park show that wastewater treatment is happening?
+
+*Instructors: these prompts work as discussion starters or short written assignments. Discussion questions and a data exercise for the San Pedro River appear at the end of Section 7.6.*
+
+:::
+
+**Attributions**
+
+Theis, T. & Tomkin, J. (Eds.). (2015). Sustainability: A comprehensive foundation. Retrieved from <https://open.umn.edu/opentextbooks/textbooks/sustainability-a-comprehensive-foundation>. Available under Creative Commons Attribution 4.0 International License. (CC BY 4.0). Modified from original.
+
+Page attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher. "Review Questions" is licensed under CC BY 4.0 by Matthew R. Fisher.

@@ -1,0 +1,12 @@
+/* Placeholder for figures that will be placed from the images folder */
+.figure-placeholder {
+  border: 2px dashed #b0b0b0;
+  background: #f6f6f6;
+  padding: 0.6em 1em;
+  margin: 1em 0;
+  font-size: 0.9em;
+  color: #555;
+}
+/* Arizona connection boxes (callout-tip) use green; updates (callout-note) use blue */
+.callout-tip.callout { border-left-color: #2e7d32 !important; }
+.callout-note.callout { border-left-color: #1f5fa8 !important; }

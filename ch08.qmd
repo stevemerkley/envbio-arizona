@@ -1,0 +1,605 @@
+# Chapter 8: Food & Hunger
+
+## 8.1 Food Security
+
+Progress continues in the fight against hunger, yet an unacceptably large number of people lack the food they need for an active and healthy life. In 2024 an estimated 673 million people, about 1 in 12, faced chronic hunger, and about 2.3 billion faced moderate or severe food insecurity. Even more people live in extreme poverty: in 2025 the World Bank raised its international poverty line from \$2.15 to \$3.00 per day, and about 800 million people, roughly 1 in 10, live below it. Poverty—not food availability—is the major driver of food insecurity. Improvements in agricultural productivity are necessary to increase rural household incomes and access to available food but are insufficient to ensure food security. Evidence indicates that poverty reduction and food security do not necessarily move in tandem. The main problem is lack of economic (social and physical) access to food at national and household levels and inadequate nutrition (or hidden hunger). Food security not only requires an adequate supply of food but also entails availability, access, and utilization by all—people of all ages, gender, ethnicity, religion, and socioeconomic levels.
+
+::: {.callout-note}
+## Update: Hunger in the 2020s
+
+- **Slow recovery.** Global hunger rose sharply during the COVID-19 pandemic and peaked in 2022. It fell to 8.2% of the world’s population (673 million people) in 2024, but it is still higher than before the pandemic. Food prices rose fast in 2021–2023; worldwide food inflation peaked at 13.6% in January 2023, and much higher in low-income countries.
+
+- **Africa is falling behind.** Hunger is declining in Asia and Latin America but rising in Africa, where more than 20% of the population (307 million people) faced hunger in 2024. If current trends continue, about 512 million people will be chronically hungry in 2030, nearly 60% of them in Africa.
+
+- **Conflict causes famine.** War is the leading driver of the most severe hunger. In 2025, famine was confirmed in parts of Gaza and, for the second time in less than a year, in parts of Sudan, including the besieged cities of El Fasher and Kadugli.
+
+- **Children.** About 150 million children under five (23%) are stunted, meaning too short for their age because of long-term undernutrition, and the share of children who are wasted (dangerously thin) has barely changed since 2012.
+
+**Think about it.** The world produces enough food to feed everyone. Using the four pillars of food security, explain why hundreds of millions of people are still hungry.
+
+*Sources: FAO, IFAD, UNICEF, WFP and WHO, The State of Food Security and Nutrition in the World 2025 (July 28, 2025); World Bank, June 2025 update to global poverty lines; IPC Famine Review Committee, Sudan analysis (Nov. 3, 2025); IFPRI blog (Nov. 13, 2025).*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: Food insecurity close to home
+
+Hunger is not only a problem of faraway countries. In 2023, 13.5% of U.S. households were food insecure. Feeding America estimated that **14.4% of Arizonans** were food insecure in 2023, up from about 10% in 2021, and its county estimates for **Cochise County** have ranged from about 11% to 14% of residents in recent years, with even higher rates for children. In rural parts of the county, the nearest full-service grocery store can be many miles away.
+
+**SNAP, the Supplemental Nutrition Assistance Program, is** the main U.S. program that helps low-income families buy food. A 2025 federal law expanded work requirements, removed exemptions for groups such as homeless people and young people aging out of foster care, and will shift more of SNAP’s cost to the states starting in 2027–2028. After it took effect in July 2025, more than 400,000 Arizonans, nearly half of the state’s SNAP participants and about 180,000 of them children, lost benefits, by far the largest drop of any state. At the same time, the U.S. Department of Agriculture announced that it would end its annual Household Food Security Report, which had measured food insecurity nationwide since 1995, after a final report covering 2024.
+
+Local food banks, school meal programs, community gardens, and senior meal sites help fill the gap. Many colleges, including community colleges, now run food pantries; students who are struggling can ask their student services office about campus and community resources.
+
+**Think about it.** Which of the four pillars of food security (availability, access, utilization, stability) does SNAP mainly address? Why might losing SNAP benefits affect children’s health and school performance?
+
+*Sources: Feeding America, Map the Meal Gap (2023 Arizona data; Cochise County estimates 2019–2021); USDA Economic Research Service, Household Food Security in the United States in 2023; ProPublica, “More than 400,000 Arizonans have lost SNAP benefits…” (Apr. 8, 2026); NPR, “USDA cancels survey tracking how many Americans struggle to get enough food” (Sept. 22, 2025).*
+
+:::
+
+### From Agriculture to Food Security
+
+Agriculture and food security are inextricably linked. The agricultural sector in each country is dependent on the available natural resources, as well as the politics that govern those resources. **Staple food crops** are the main source of dietary energy in the human diet and include things such as rice, wheat, sweet potatoes, maize, and cassava.
+
+### Food security
+
+Food security is essentially built on four pillars: **availability**, **access**, **utilization** and **stability**. An individual must have access to sufficient food of the right dietary mix (quality) at all times to be food secure. Those who never have sufficient quality food are **chronically food insecure**.
+
+When food security is analyzed at the national level, an understanding not only of national production is important, but also of the country’s **access** to food from the global market, its foreign exchange earnings, and its citizens’ consumer choices. Food security analyzed at the household level is conditioned by a household’s own food production and household members’ ability to purchase food of the right quality and diversity in the market place. However, it is only at the individual level that the analysis can be truly accurate because only through understanding who consumes what can we appreciate the impact of sociocultural and gender inequalities on people’s ability to meet their nutritional needs.
+
+The definition of food security is often applied at varying levels of aggregation, despite its articulation at the individual level. The importance of a pillar depends on the level of aggregation being addressed. At a global level, the important pillar is food **availability**. Does global agricultural activity produce sufficient food to feed all the world’s inhabitants? The answer today is yes, but it may not be true in the future given the impact of a growing world population, emerging plant and animal pests and diseases, declining soil productivity and environmental quality, increasing use of land for fuel rather than food, and lack of attention to agricultural research and development, among other factors.
+
+The third pillar, food **utilization**, essentially translates the food available to a household into nutritional security for its members. One aspect of utilization is analyzed in terms of distribution according to need. Nutritional standards exist for the actual nutritional needs of men, women, boys, and girls of different ages and life phases (for example, pregnant women), but these “needs” are often socially constructed based on culture. For example, in South Asia evidence shows that women eat after everyone else has eaten and are less likely than men in the same household to consume preferred foods such as meats and fish. Hidden hunger commonly results from poor food utilization: that is, a person’s diet lacks the appropriate balance of macro- (calories) and micronutrients (vitamins and minerals). Individuals may look well nourished and consume sufficient calories but be deficient in key micronutrients such as vitamin A, iron, and iodine.
+
+Food **stability** is when a population, household, or individual has access to food at all times and does not risk losing access as a consequence of cyclical events, such as the dry season**.** Lack of food security, especially when it lasts, can lead to **malnutrition,** a lack of essential nutrients.  This is economically costly because it can cost individuals 10 percent of their lifetime earnings and nations 2 to 3 percent of gross domestic product (GDP) in the worst-affected countries (Alderman 2005). Achieving food security is even more challenging in the context of HIV and AIDS. HIV affects people’s physical ability to produce and use food, reallocating household labor, increasing the work burden on women, and preventing widows and children from inheriting land and productive resources.
+
+### Obesity
+
+Obesity means having too much body fat. It is not the same as overweight, which means weighing too much. Obesity has become a significant global health challenge, yet is preventable and reversible. Over the past 20 years, a global overweight/obesity epidemic has emerged, initially in industrial countries and now increasingly in low- and middle-income countries, particularly in urban settings, resulting in a triple burden of undernutrition, micronutrient deficiency, and overweight/obesity. There is significant variation by region; some have very high rates of undernourishment and low rates of obesity, while in other regions the opposite is true (Figure 1).
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Obesity and undernourishment by region.*
+
+:::
+
+However, obesity has increased to the extent that the number of overweight people now exceeds the number of underweight people worldwide. In 2022, about 2.5 billion adults, 43% of the world’s adults, were overweight, and 890 million of them were living with obesity. Counting children and adolescents, more than 1 billion people worldwide now live with obesity, and adult obesity has more than doubled since 1990.
+
+Obesity accounts  for a growing level and share of worldwide  noncommunicable diseases, including diabetes, heart disease, and certain cancers that can reduce quality of life and increase public health costs of already under-resourced developing  countries. In 2025, for the first time, obesity became more common than underweight among the world’s school-age children and adolescents, affecting about 188 million (1 in 10).  Driven primarily by increasing availability of processed, affordable, and effectively marketed food, the global food system is falling short with rising obesity and related poor health outcomes. Due to established health implications and rapid increase in prevalence, obesity is now a recognized major global health challenge.
+
+::: {.callout-note}
+## Update: Obesity and the new weight-loss medicines
+
+Since 2021, a new class of medicines has changed the treatment of obesity. **GLP-1 drugs** such as semaglutide (Wegovy, Ozempic) and tirzepatide (Zepbound, Mounjaro) mimic a gut hormone that regulates appetite, blood sugar, and digestion, and in trials many patients lost 15% or more of their body weight. In December 2025 the World Health Organization issued its first guideline on these drugs, conditionally recommending them for long-term treatment of adults with obesity, together with healthy diets and physical activity. WHO also called obesity a chronic, relapsing disease linked to about 3.7 million deaths in 2024.
+
+The recommendation is conditional because the drugs are expensive, long-term safety data are limited, and most people regain weight when they stop. WHO stresses that medicines alone will not solve the problem; healthier food environments, such as limits on marketing ultra-processed food to children, are still needed.
+
+The first drug of this class, exenatide, came from Gila monster venom (see Section 5.3).
+
+*Sources: WHO, “WHO issues global guideline on the use of GLP-1 medicines in treating obesity” (Dec. 1, 2025); UN News (Dec. 2025); WHO obesity and overweight fact sheet; UNICEF, Feeding Profit: How Food Environments are Failing Children (Sept. 10, 2025).*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: Desert foods against diabetes
+
+For thousands of years the **Tohono O’odham** (“Desert People”) of southern Arizona and northern Sonora farmed with monsoon floodwater and gathered wild foods: **tepary beans**, squash, cholla cactus buds, prickly pear, saguaro fruit, mesquite pods, and acorns. Many of these foods are rich in soluble fiber and gummy compounds that slow the absorption of sugar into the blood.
+
+In the 20th century, as traditional farming declined and processed foods high in sugar and fat replaced the desert diet, type 2 diabetes rates on the Tohono O’odham Nation soared; by the 2000s about half of adults had the disease, one of the highest rates ever recorded. Scientists think genes that once helped people survive cycles of feast and famine in the desert now raise the risk of obesity and diabetes when food is always plentiful.
+
+In 1996, community members founded **Tohono O’odham Community Action (TOCA)**, which revived traditional farms, began harvesting thousands of pounds of tepary beans, and brought desert foods back into schools, homes, and a café on the Nation. Groups such as Native Seeds/SEARCH in Tucson save the seeds of these desert crops (see Section 5.3). Their work shows that food security includes **utilization** and culture, not just calories.
+
+**Try it.** Find a local source of a traditional desert food, such as mesquite flour, tepary beans, or prickly pear, and compare its fiber and sugar content with a common processed food.
+
+*Sources: Cultural Survival Quarterly, “Enjoying a Low-fat Desert” (TOCA); NBC News, “Indian tribe turns to tradition to fight diabetes”; Colorlines, “Got Tradition?”; Resilience.org, “Native Recipe for Health” (2009).*
+
+:::
+
+#### Suggested Supplementary Reading:
+
+McMillan, T. 2018. How China Plans to Feed 1.4 Billion Growing Appetites. *National Geographic*. February.
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 8.2 Biotechnology and Genetic Engineering
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. The symptoms of papaya ringspot virus are shown on the tree (a) and fruit (b). "This work" is in the Public Domain, CC0.*
+
+:::
+
+In the early 1990s, an emerging disease was destroying Hawaii’s production of papaya and threatening to decimate the \$11 million industry (Figure 1). Fortunately, a man named Dennis Gonsalves, who was raised on a sugar plantation and then became a plant physiologist at Cornell University, would develop papaya plants genetically engineered to resist the deadly virus. By the end of the decade, the Hawaiian papaya industry and the livelihoods of many farmers were saved thanks to the free distribution of Dr. Gonsalves’s seeds. The development of a new strain of crop is an example of **agricultural biotechnology:** a range of tools that include both traditional breeding techniques and more modern lab-based methods. Traditional methods date back thousands of years, whereas biotechnology uses the tools of genetic engineering developed over the last few decades. **Genetic engineering** is the name for the methods that scientists use to introduce new traits to an organism. This process results in **genetically modified organisms,** or **GMO**. For example, plants may be genetically engineered to produce characteristics to enhance the growth or nutritional profile of food crops.  GMO that are crop species are commonly called **genetically engineered crops**, or **GE crops** for short.
+
+### The History of Genetic Modification of Crops
+
+Nearly all the fruits and vegetables found in your local market would not occur naturally. In fact, they exist only because of human intervention that began thousands of years ago. Humans created the vast majority of crop species by using traditional breeding practices on naturally-occurring, wild plants. These practices rely upon **selective breeding** (human assisted-breeding of individuals with desirable traits). Traditional breeding practices, although low-tech and simple to perform, have the practical outcome of modifying an organism’s genetic information, thus producing new traits. An interesting example is maize (corn). Biologists have discovered that maize was developed from a wild plant called teosinte. Through traditional breeding practices, humans living about 9,000 years ago in what is now southern Mexico (the Balsas River valley) began selecting for desirable traits until they were able to transform the plant into what is now known as maize. In doing so, they permanently (and unknowingly) altered its genetic instructions, allowing for new traits to emerge. Considering this history, we might ask the question: is there really such a thing as "non-GMO" maize?
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. A wild grass called teosinte was genetically modified through selective breeding to produce what is now known as maize (corn). This process of transformation started thousands of years ago by indigenous people of what is now Mexico. "This work" by Nicolle Rager Fuller, National Science Foundation is in the Public Domain, CC0.*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Brassica oleracea is a plant in the mustard family and is known as wild cabbage. From it were developed many familiar crops, such as cauliflower, broccoli, Brussels sprouts, and of course, cabbage."Brassica oleracea wild" by Kulac is licensed under CC BY-SA 4.0*
+
+:::
+
+This history of genetic modification is common to nearly all crop species. For example, cabbage, broccoli, Brussels sprouts, cauliflower, kohlrabi, and kale were all developed from a single species of wild mustard plant (Figure 3). Tomatoes, eggplant, chile peppers, tobacco, and potatoes all belong to the nightshade family (Solanaceae), but each was domesticated from its own wild ancestors. Potatoes, for example, were domesticated in the Andes of South America about 7,000–10,000 years ago, and wild potatoes and wild chiles still grow in the mountains of southeastern Arizona (see Section 5.3).
+
+::: {.callout-tip}
+## Arizona connection: Maize in the borderlands
+
+**From teosinte to tortillas.** Genetic studies show that maize was domesticated only once, about 9,000 years ago, from a teosinte that grows in the Balsas River valley of southern Mexico. A small number of genes made a big difference. For example, a change in one gene (*tga1*) freed the kernel from the hard case that protects teosinte seeds, so people could eat the grain.
+
+**Maize comes north.** Maize spread north from farmer to farmer and reached southern Arizona and New Mexico more than 4,000 years ago. At Las Capas, near Tucson, early farmers dug some of the oldest known irrigation canals in North America. Today the Tohono O’odham, Hopi, and other peoples of the region still grow traditional maize varieties suited to heat and drought, and Native Seeds/SEARCH in Tucson conserves many of them.
+
+**Mexico says no to growing GM corn.** Mexico, the center of origin of maize, has about 60 native races of corn. Mexican courts have blocked commercial planting of GM corn since 2013. In March 2025, Mexico amended its constitution to ban growing GM corn, to protect native maize from cross-pollination by GE pollen. However, Mexico still buys GM yellow corn from the United States, mostly for animal feed and processing. It is the largest market for U.S. corn, worth about \$5 billion a year. When Mexico also tried to ban GM corn in tortillas, a trade panel under the U.S.–Mexico–Canada Agreement ruled against it in December 2024, and Mexico dropped that rule in February 2025.
+
+**Think about it.** Why might a country that imports millions of tons of GM corn still ban farmers from growing it? Connect your answer to the section “Interbreeding with Native Species” below.
+
+*Sources: Matsuoka et al., PNAS 99:6080 (2002); Merrill et al., PNAS 106:21019 (2009); Archaeology Southwest (Las Capas); Reuters and USDA FAS GAIN reports on Mexico’s GM corn decree, the USMCA panel ruling (Dec. 20, 2024), and the constitutional reform (Mar. 2025).*
+
+:::
+
+### Traditional Breeding v. Modern Genetic Engineering
+
+To produce new traits in livestock, pets, crops, or other type of organism, there almost always has to be an underlying change in that organism’s genetic instructions. What many people might not understand is that traditional breeding practices do, in fact, result in permanent genetic changes and is therefore a type of genetic modification. This misunderstanding may arise because traditional breeding practices do not require sophisticated laboratory equipment or any knowledge of genetics, which some may see as a prerequisite for genetic modification. How do traditional breeding practices compare to modern genetic engineering? Both result in changes to an organism’s genetic information, but the magnitude of those changes varies between the two techniques (Figure 4). Traditional breeding shuffles all of the genes between the two organisms being bred, which can number into the tens of thousands (maize, for example, has about 40,000 genes). When mixing such a large number of genes, the results can be unpredictable. Modern genetic engineering is more precise in the sense that biologists can modify just a single gene. Also, genetic engineering can introduce a gene between two distantly-related species, such as inserting a bacterial gene into a plant. Such transfer might seem unusual, but it is not without its equivalent in nature. In a process called **horizontal gene transfer**, DNA from one species can be inserted into a different species. Sweet potatoes, for example, naturally carry genes from the soil bacterium *Agrobacterium*, the same bacterium scientists use to genetically engineer plants. Bacteria swap genes this way all the time, which is how antibiotic resistance spreads (see Section 6.2).
+
+::: {.callout-note}
+## Update: Gene editing and CRISPR
+
+- **Molecular scissors.** CRISPR-Cas9, first used as a gene-editing tool in 2012, lets scientists cut DNA at a chosen spot. Emmanuelle Charpentier and Jennifer Doudna won the 2020 Nobel Prize in Chemistry for developing it. Gene editing can switch off or change a plant’s or animal’s own genes without adding any DNA from another species, so many edits are identical to mutations that could happen naturally.
+
+- **The first gene-edited foods.** Japan began selling a gene-edited tomato with extra GABA, a compound marketed for lowering blood pressure, in 2021. In the United States, gene-edited mustard greens with less bitterness reached stores in 2023, and in 2022 the FDA cleared gene-edited “slick” beef cattle whose short hair helps them tolerate heat, a trait of interest to ranchers in hot places like Arizona.
+
+- **Changing rules.** Many countries now regulate gene-edited crops without foreign DNA like conventionally bred crops. In the United States, a federal court threw out USDA’s 2020 biotechnology rule (the SECURE rule) in December 2024, so USDA went back to its older rules. In May 2026 USDA asked the public for ideas on a new system.
+
+- **Approval is not the same as acceptance.** In 2015 the AquAdvantage salmon, which carries a growth hormone gene from Chinook salmon, became the first GE animal approved for food in the United States. After years of losses and refusals by major grocery chains to sell it, its maker, AquaBounty, stopped farming fish in December 2024.
+
+**Think about it.** Should a gene-edited crop with no foreign DNA be regulated the same way as a transgenic crop? Use the GE Crop Report’s conclusion that the product, not the process, should be studied.
+
+*Sources: Nobel Prize in Chemistry 2020 (nobelprize.org); FDA, “FDA Makes Low-Risk Determination for Marketing of Products from Genome-Edited Beef Cattle” (Mar. 7, 2022); Congressional Research Service, USDA’s Regulation of Agricultural Biotechnology, IF11573 (Mar. 3, 2026); Federal Register 2026-09833 (May 15, 2026); Mongabay (Dec. 31, 2024).*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4 image (Fisher places its caption in the paragraph that follows): “Methods of Plant Breeding,” Michael J. Ermarth, via Wikimedia Commons.*
+
+:::
+
+Figure 4. Both traditional breeding and modern genetic engineering produce genetic modifications. Genetic engineering allows for fewer and more precise genetic modifications. FDA graphic by Michael J. Ermarth (Methods of Plant Breeding) \[CC0 Public Domain\], via Wikimedia Commons.
+
+### Potential Benefits of Genetic Engineering
+
+### Enhanced nutrition
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 5. White rice and Golden rice. Genetically engineered “Golden Rice” contains up to 35 μg β-carotene per gram of rice. It was developed to help fight vitamin A deficiency, which causes an estimated 250,000–500,000 children to go blind each year.*
+
+:::
+
+Advances in biotechnology may provide consumers with foods that are nutritionally enriched (Figure 5), longer-lasting, or that contain lower levels of certain naturally occurring toxins present in some food plants. For example, developers are using biotechnology to try to reduce saturated fats in cooking oils, reduce allergens in foods, and increase disease-fighting nutrients in foods. Biotechnology may also be used to conserve natural resources, enable animals to more effectively use nutrients present in feed, decrease nutrient runoff into rivers and bays, and help meet the increasing world food and land demands.
+
+::: {.callout-note}
+## Update: GE crops by the numbers
+
+- **Worldwide.** In 2024 farmers grew GE crops on about 210–220 million hectares (more than 500 million acres) in about 30 countries. Soybeans take up about half of that area, followed by maize, cotton, and canola. The United States, Brazil, Argentina, India, and Canada grow the most, and Ghana and Kenya planted GE crops for the first time in 2024.
+
+- **In the United States.** More than 90% of U.S. corn, soybean, and cotton acres are planted with GE seed. In 2025, 96% of soybeans and 92% of corn were herbicide tolerant, and 87% of corn and 91% of cotton carried Bt insect resistance.
+
+- **Golden Rice in court.** In 2021 the Philippines became the first country to approve Golden Rice for farming. In April 2024 a Philippine appeals court halted both Golden Rice and a GE eggplant, ruling that their effects on health and the environment had not been fully shown. The case was still before the Philippine Supreme Court in late 2025.
+
+- **Papaya.** The virus-resistant “Rainbow” and “SunUp” papayas developed by Dennis Gonsalves’s team were released to Hawaiian farmers in 1998 and still make up much of Hawaii’s papaya crop.
+
+*Sources: AgbioInvestor (2025) and ISAAA Brief 57 (2025) for 2024 global area; USDA Economic Research Service, Recent Trends in GE Adoption (2025); USDA FAS GAIN report, Philippines Agricultural Biotechnology Annual (Dec. 1, 2025); Gonsalves, Annual Review of Phytopathology (1998).*
+
+:::
+
+### Cheaper and More Manageable Production
+
+Biotechnology may provide farmers with tools that can make production cheaper and more manageable. For example, some biotechnology crops can be engineered to tolerate specific herbicides, which make weed control simpler and more efficient. Other crops have been engineered to be resistant to specific plant diseases and insect pests, which can make pest control more reliable and effective, and/or can decrease the use of synthetic pesticides. These crop production options can help countries keep pace with demands for food while reducing production costs.
+
+### Improved pest control
+
+Biotechnology has helped to make both pest control and weed management safer and easier while safeguarding crops against disease. For example, genetically engineered insect-resistant cotton has allowed for a significant reduction in the use of persistent, synthetic pesticides that may contaminate groundwater and the environment. In terms of improved weed control, herbicide-tolerant soybeans, cotton, and corn enable the use of herbicides such as glyphosate, which breaks down relatively quickly in soil and is less toxic to wildlife than many older herbicides. Glyphosate’s safety for people is still debated: in 2015 the World Health Organization’s cancer agency classified it as “probably carcinogenic to humans,” while the U.S. EPA has concluded it is not likely to cause cancer at normal exposures. Heavy reliance on a single herbicide has also produced herbicide-resistant weeds (see the box on Palmer amaranth below).
+
+::: {.callout-tip}
+## Arizona connection: How Arizona got rid of the pink bollworm
+
+The **pink bollworm** is the caterpillar of a small moth from Asia that bores into cotton bolls and destroys the fiber and seeds. It reached the United States by 1917 and became the worst pest of Arizona cotton. In 1969 more than 200 billion pink bollworm caterpillars infested Arizona’s cotton fields. In 1990 the pest still cost Arizona growers \$32 million in damage, even though they spent \$16 million on insecticides and sprayed their fields about 12 times a season.
+
+**Bt cotton** arrived in 1996. It carries a gene from the soil bacterium *Bacillus thuringiensis* that makes a protein toxic to caterpillars. But insects can evolve resistance to any pesticide, including Bt. To slow resistance, Arizona growers at first planted “refuges” of non-Bt cotton where susceptible moths could survive. Starting in 2006 they replaced refuges with something new: airplanes released **billions of sterile pink bollworm moths** over the fields. Wild moths that mated with sterile moths produced no offspring, and any caterpillars that hatched died on Bt cotton.
+
+Working together, the two tools wiped the pest out. The last pink bollworm in Arizona cotton was found in 2012, and in 2018 USDA declared it eradicated from the cotton-growing areas of the United States and northern Mexico. Insecticide spraying against all cotton pests in Arizona fell by 82%, saving growers about \$192 million from 2014 to 2019. In India, where Bt cotton was used without these safeguards, the pink bollworm evolved resistance and is a major pest again.
+
+**Think about it.** How does this story show that genetic engineering works best when it is combined with an understanding of ecology and evolution?
+
+*Sources: Tabashnik et al., “Transgenic cotton and sterile insect releases synergize eradication of pink bollworm a century after it invaded the United States,” PNAS 118(1):e2019115118 (2021); USDA APHIS, pink bollworm eradication announcement (Oct. 19, 2018); University of Arizona News (Dec. 2020).*
+
+:::
+
+### Potential Concerns about Genetically Engineered Crops
+
+The complexity of ecological systems presents considerable challenges for experiments that assess the risks and benefits of GE crops. Assessing such risks is difficult, because both natural and human-modified systems are highly complex and fraught with uncertainties that may not be clarified until long after an experimental introduction has been concluded. Critics of GE crops warn that their cultivation should be carefully considered within broader ecosystems because of their potential benefits and hazards to the environment. In addition to environmental risks, some people are concerned about potential health risks of GE crops because they feel that genetic modification alters the intrinsic properties, or essence, of an organism. As discussed above, however, it is known that both traditional breeding practices and modern genetic engineering produce permanent genetic modifications. Further, traditional breeding practices actually have a larger and more unpredictable impact on a species’ genetics because of its comparably crude nature. Considering this, it is wise that both new GE crops and traditionally produced crops should be studied for potential human health risks. To address these various concerns, the US National Academies of Sciences, Engineering, and Medicine (NASEM) published a comprehensive, 500-page report in 2016 that summarized the current scientific knowledge regarding GE crops. The report, titled *Genetically Engineered Crops: Experiences and Prospects*, reviewed more than 900 research articles, in addition to public comments and expert testimony. Results from this seminal report, hereafter referred to as the "**GE Crop Report**" for brevity, are shared in the various subsections below.
+
+### Interbreeding with Native Species
+
+Through interbreeding, or hybridization, GE crops might share their genetically-modified DNA with wild relatives. This could affect the genetics of those wild relatives and have unforeseen consequences on their populations, and could even have implications for the larger ecosystem. For example, if a gene engineered to confer herbicide resistance were to pass from a GE crop to a wild relative, it might transform the wild species into a ‘**super weed’** – a species that could not be controlled by herbicide. Its rampant growth could then displace other wild species and the wildlife that depends on it, thus inflicting ecological harm. NASEM’s GE Crop Report did find some evidence of genetic transfer between GE crops and wild relatives. However, there was no evidence of ecological harm from that transfer. Clearly, continued monitoring, especially for newly-developed crops, is warranted.
+
+::: {.callout-tip}
+## Arizona connection: Palmer amaranth, a desert native turned superweed
+
+One of the most feared weeds in American farming is a native of our own deserts. **Palmer amaranth** (*Amaranthus palmeri*), also called careless weed, grows naturally in the Sonoran and Chihuahuan deserts and springs up in fields and along roadsides in southeastern Arizona after the summer monsoon. Native peoples of the region, including the Pima, Cocopah, and Mohave, ate its young leaves, and others ground its seeds into meal.
+
+During the 20th century Palmer amaranth spread east. It grows fast, can reach more than 2 meters tall, and a single female plant can make hundreds of thousands of seeds. In 2005 scientists in Georgia confirmed the first Palmer amaranth that glyphosate could not kill. Farmers who planted herbicide-tolerant crops had sprayed glyphosate year after year, and the rare plants that survived, some with dozens of extra copies of the gene that glyphosate targets, passed resistance to their offspring. Resistant Palmer amaranth spread across the South and Midwest.
+
+Today glyphosate resistance has evolved in about 62 weed species in 31 countries. This shows that the “superweeds” farmers fight today mostly came from **natural selection** under heavy herbicide use, not from genes escaping from GE crops into wild relatives, the scenario described in the paragraph above.
+
+**Think about it.** Compare herbicide-resistant weeds with the antibiotic-resistant bacteria in Section 6.2 and the Bt-resistant pink bollworms in India. What do all three have in common?
+
+*Sources: Culpepper et al., Weed Science 54:620 (2006); Gaines et al., PNAS 107:1029 (2010); NMSU Extension Guide A-617, Palmer Amaranth Biology; Heap, International Herbicide-Resistant Weed Database (June 2026); Pest Management Science 82:5987 (2026).*
+
+:::
+
+### Consumers’ Right to Choose
+
+The IFOAM – Organics International (the international federation of organic farming groups) has made stringent efforts to keep GE crops out of organic production, yet some US organic farmers have found their corn (maize) crops, including seeds, contain detectable levels of genetically engineered DNA. The organic movement is firm in its opposition to any use of GE crops in agriculture, and organic standards explicitly prohibit their use (however, keep in mind that even “organic” maize has incurred significant genetic modification compared to its wild relative, teosinte). The farmers, whose seed is contaminated, have been under rigid organic certification, which assures that they did not use any kind of genetically modified materials on their farms. Any trace of GE crops must have come from outside their production areas. While the exact origin is unclear at this time, it is likely that the contamination has been caused by pollen drift from GE crop fields in surrounding areas. However, the contamination may have also come from the seed supply. Seed producers, who intended to supply GE crop-free seed, have also been confronted with genetic contamination and cannot guarantee that their seed is 100% GE crop-free. Since January 1, 2022, the U.S. National Bioengineered Food Disclosure Standard has required food companies to label foods that contain detectable genetically engineered material as “bioengineered,” using words, a symbol, or a QR code. Highly refined ingredients, such as sugar or oil made from GE crops, usually do not need the label because no modified DNA can be detected in them. Shoppers who want to avoid GE ingredients can choose foods that are certified organic or labeled “Non-GMO Project Verified.”
+
+### Long-Term Ecological Effects
+
+An early study indicated the pollen from a particular type of genetically modified corn may be harmful to the caterpillars of monarch butterflies, This type of corn, known as ***Bt*corn,** is genetically modified to produce a bacterial protein that acts as an insecticide. This trait is favorable because it reduces the amount of insecticides used by farmers. Pollen from *Bt* corn can be harmful to caterpillars, but only at very high concentrations. These concentrations are seldom reached in nature and follow-up studies have found the effect of *Bt* corn to be negligible. NASEM’s GE Crop Report documents that the validity of that initial monarch study was questioned by other scientists and this ultimately led to a large, multi-national study funded by the US and Canada. They found that the vast majority of *Bt* corn grown did not represent a risk to monarchs. However, one strain of *Bt* corn did, and it was consequently removed from the market. The GE Crop Report also mentioned a separate threat to monarchs: loss of milkweed, which is critical to the butterfly’s lifecycle. Some GE crops are engineered to resist the herbicide glyphosate. Farmers using these crops can spray their entire field with the herbicide, which kills milkweed but not their GE crop. This can lower the amount of milkweed growing within the habitat range of monarchs. The report concluded that more studies are needed to quantify the actual impact this may be having on monarch populations.
+
+::: {.callout-note}
+## Update: Monarchs since the GE Crop Report
+
+- **Steep declines.** The eastern monarch population, which spends the winter in the mountains of central Mexico, has fallen about 80% since the mid-1990s. The western population, which winters on the California coast, has fallen more than 95% since the 1980s.
+
+- **Many causes.** Scientists point to the loss of milkweed in farm fields and elsewhere (partly from herbicide use on herbicide-tolerant crops), insecticides, the loss of overwintering forests, and climate change.
+
+- **Protection delayed.** In December 2024 the U.S. Fish and Wildlife Service proposed listing the monarch as threatened under the Endangered Species Act. The final decision was due in December 2025 but was postponed. Under a 2026 court settlement, the agency now has until June 2030 to decide.
+
+- **Monarchs in Arizona.** Monarchs pass through southeastern Arizona each fall. Tagging by the Southwest Monarch Study has shown that some fly to Mexico and others to the California coast. You can help by planting native milkweeds such as antelope horns (*Asclepias asperula*) or pineleaf milkweed (*A. linaria*).
+
+*Sources: USFWS proposed rule, Federal Register docket FWS-R3-ES-2024-0137 (Dec. 12, 2024); DTN Progressive Farmer, “Monarch Listing Decision Due by 2030” (Oct. 23, 2026); Xerces Society (Dec. 15, 2025); Southwest Monarch Study.*
+
+:::
+
+### Human Health Risk
+
+At least some of the genes used in GE crops may not have been used in the food supply before, so GM foods may pose a potential risk for human health, such as producing new allergens. But this is also true of crops generated by traditional breeding practices (because both produce genetic modifications and thus new traits). Like other 'controversial' scientific issues, the scientific consensus on GE crops is quite clear: they are safe. The UN's Food and Agriculture Organization has concluded that risks to human and animal health from the use of GMOs are negligible. NASEM’s GE Crop Report found “no substantiated evidence of a difference in risks to human health between current commercially available genetically engineered (GE) crops and conventionally bred crops, nor did it find conclusive cause-and-effect evidence of environmental problems from the GE crops.” The American Medical Association’s Council on Science and Public Health, in 2012, stated that “Bioengineered foods have been consumed for close to 20 years, and during that time, no overt consequences on human health have been reported and/or substantiated in the peer-reviewed literature.” Similar statements have been made by the US National Research Council and the American Association for the Advancement of Science, which publishes the preeminent scholarly journal, *Science*. The potential of GE crops to be allergenic is one of the potential adverse health effects and it should continue to be studied. The GE Crop Report found no evidence that animals were harmed by eating GE crops; long-term records on the health of livestock fed GE feed showed no differences from animals fed conventional crops. NASEM’s GE Crop Report concluded that when developing new crops, it is the product that should be studied for potential health and environmental risks, not the process that achieved that product. What this means is, because both traditional breeding practices and modern genetic engineering produce new traits through genetic modification, they both present potential risks. Thus, for the safety of the environment and human health, both should be adequately studied.
+
+### Intellectual Property Rights
+
+Intellectual property rights are one of the important factors in the current debate on GE crops. GE crops can be patented by Agri-businesses, which can lead to them controlling and potentially exploiting agricultural markets. Some accuse companies, such as Monsanto (bought by the German company Bayer in 2018), of allegedly controlling seed production and pricing, much to the detriment of farmers. NASEM’s GE Crop Report recommends more research into how the concentration of seed-markets by a few companies, and the subsequent reduction of free market competition, may be affecting seed prices and farmers. After a wave of mergers in 2015–2018, four companies (Bayer, Corteva, ChemChina-Syngenta, and BASF) control more than half of the world’s commercial seed sales. It should be noted that crops developed by traditional breeding can also be legally protected and controlled in ways similar to GE crops. Jim Myers, from Oregon State University notes that “In all but a few cases, all contemporary varieties developed by private breeders are \[legally\] protected, and most public varieties are protected as well.”
+
+### Are GE Crops the Solution We Need?
+
+Significant resources, both financial and intellectual, have been allocated to answering the question: are GE crops safe? After many hundreds of scientific studies, the answer is yes. But a significant question still remains: are they necessary? Certainly, such as in instances like Hawaii’s papayas, which were threatened with eradication due to an aggressive disease, genetic engineering was a quick and effective solution that would have been extremely difficult, if not impossible, to solve using traditional breeding practices. However, in many cases, the early promises of GE crops – that they would improve nutritional quality of foods, confer disease resistance, and provide unparalleled advances in crop yields – have largely failed to come to fruition. NASEM's GE Crop Report states that while GE crops have resulted in the reduction of agricultural loss from pests, reduced pesticide use, and reduced rates of injury from insecticides for farm workers, they have not increased the rate at which crop yields are advancing when compared to non-GE crops. Additionally, while there are some notable exceptions like golden rice or virus-resistant papayas, very few GE crops have been produced to increase nutritional capacity or to prevent plant disease that can devastate a farmer’s income and reduce food security. The vast majority of GE crops are developed for only two purposes: to introduce herbicide resistance or pest resistance. Genetic engineering of crops represents an important tool in a world of rapidly changing climate and a burgeoning human population, but as you will see in the next chapter, it is only one of many tools that agriculturists can use to produce enough food for all humans while simultaneously working to conserve the environment.
+
+#### Suggested Supplementary Reading:
+
+Achenbach, J. 2015. "Why Do Many Reasonable People Doubt Science?" *National Geographic Magazine*. <https://www.nationalgeographic.com/magazine/2015/03/science-doubters-climate-change-vaccinations-gmos/>
+
+NASEM. 2016.*Genetically Engineered Crops: Experiences and Prospects*. <https://doi.org/10.17226/23395>
+
+#### Attribution
+
+The History of Genetic Modification of Crops and Are GE Crops the Solution We Need? by Matthew R. Fisher are licensed under CC BY 4.0.
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+"Genetically Modified Foods and Social Concerns" by Behrokh Mohajer Maghari and Ali M. Ardekani is licensed under CC BY-NC 4.0. Modified from the original by Matthew R. Fisher.
+
+## 8.3 Chapter Resources
+
+### Summary
+
+Progress continues in the fight against hunger, yet an unacceptably large number of people still lack the food they need for an active and healthy life. In 2024 about 673 million people, roughly 1 in 12, faced chronic hunger, and about 800 million people lived in extreme poverty. Poverty is the major driver of food insecurity. Improvements in agricultural productivity are necessary to increase rural household incomes and access to available food but are insufficient to ensure food security. Food security is essentially built on four pillars: availability, access, utilization and stability. Women are crucial in the translation of the products of a vibrant agriculture sector into food and nutritional security for their households. They are often the farmers who cultivate food crops and produce commercial crops alongside the men in their households as a source of income. Over the past few decades, a global obesity epidemic has emerged; more than 1 billion people now live with obesity. Because of its serious health effects and rapid rise, obesity is now a recognized major global health challenge, and few countries have managed to slow its growth. Genetic engineering is the name for methods that scientists use to introduce new traits or characteristics to an organism. Advocates say that application of genetic engineering in agriculture has resulted in benefits to farmers, producers, and consumers. Critics advise that the risks for the introduction of a GMO into each new ecosystem need to be examined on a case-by-case basis, alongside appropriate risk management measures. Major scientific reviews have found that GE crops now on the market are as safe to eat as conventional crops, but their ecological effects, such as herbicide-resistant weeds and resistant insect pests, must be managed carefully.
+
+::: {.callout-note}
+## Update: Key corrections and updates in this chapter
+
+- Global hunger peaked in 2022 and fell to 673 million people (8.2%) in 2024, but it is rising in Africa, and famine was confirmed in parts of Gaza and Sudan in 2025. About 2.5 billion adults are overweight, more than 1 billion people live with obesity, and GLP-1 medicines are changing how obesity is treated (Section 8.1).
+
+- GE crops grow on about 210–220 million hectares worldwide and on more than 90% of U.S. corn, soybean, and cotton acres. Gene editing with CRISPR can change a crop’s own genes without adding foreign DNA. Since 2022, U.S. foods with detectable GE material must be labeled “bioengineered” (Section 8.2).
+
+- Corrections: tomatoes, potatoes, and tobacco each came from their own wild ancestors in the nightshade family; the GE Crop Report found no evidence that animals fed GE crops were harmed; and the “superweeds” farmers fight today evolved through natural selection under heavy herbicide use (Section 8.2).
+
+:::
+
+::: {.callout-tip}
+## Summary of local connections
+
+Food security is a local issue. About 1 in 7 Arizonans was food insecure in 2023, and more than 400,000 Arizonans lost SNAP benefits after the 2025 federal changes. The Tohono O’odham are fighting type 2 diabetes by bringing back desert foods such as tepary beans, cholla buds, and mesquite, and the first GLP-1 drug came from the venom of the Gila monster (Section 8.1).
+
+Southern Arizona has a long history with crop genetics. Maize, domesticated from teosinte in southern Mexico, reached our region more than 4,000 years ago, and in 2025 Mexico banned growing GM corn to protect its native maize. Arizona cotton growers combined Bt cotton with sterile moth releases to eradicate the pink bollworm, while Palmer amaranth, a weed native to our deserts, evolved resistance to glyphosate in fields far to the east. Monarchs that migrate through southeastern Arizona depend on milkweed, which herbicides have removed from many farm fields (Section 8.2).
+
+:::
+
+### Review Questions
+
+1\. Which one of the following is not one of the four pillars of food security?
+
+A\. Availability
+
+B\. Access
+
+C\. Utilization
+
+D\. Transformation
+
+E\. Stability
+
+2**.** Which one of the following statements is false regarding selective breeding?
+
+A\. It results in genetic changes in the offspring
+
+B\. It is anthropogenic
+
+C\. Is reliant upon modern, lab-based methods
+
+D\. It can produce new traits over time
+
+E\. It was responsible for creating many common crops, such as maize (corn)
+
+3\. The US National Academies of Sciences, Engineering, and Medicine, along with other organizations such as the American Medical Association, have determined that GE crops…
+
+A\. Are safe to consume
+
+B\. Likely pose a risk to human health
+
+C\. Pose a serious risk to human health
+
+D\. Should be banned
+
+E\. Have not been scientifically studied and therefore they cannot make any recommendations.
+
+4\. Which one of the following regions has obesity rates that are lower than rates of undernourishment?
+
+A\. Middle East and North Africa
+
+B\. Latin America and Caribbean
+
+C\. Europe and Central Asia
+
+D\. South Asia
+
+5\. Potatoes, tomatoes, and tobacco were developed by humans thousands of years ago through the genetic modification of wild species in the nightshade family. Specifically, these crops were developed using…
+
+A\. Selective breeding
+
+B\. Horizontal gene transfer
+
+C\. Epigenetics
+
+D\. Natural selection
+
+E\. Anthropogenesis
+
+6\. (Section 8.1) In 2024, about how many people worldwide faced chronic hunger?
+
+A\. About 73 million
+
+B\. About 673 million, roughly 1 in 12 people
+
+C\. About 2.3 billion
+
+D\. About 4 billion
+
+E\. About 8 billion
+
+7\. (Section 8.1) In which region was hunger rising in 2024, affecting more than 20% of the population?
+
+A\. Asia
+
+B\. Latin America and the Caribbean
+
+C\. Europe
+
+D\. Africa
+
+E\. North America
+
+8\. (Section 8.1) SNAP helps low-income families buy food. Which pillar of food security does it mainly address?
+
+A\. Access
+
+B\. Availability
+
+C\. Utilization
+
+D\. Stability
+
+E\. Transformation
+
+9\. (Section 8.1) Exenatide, the first GLP-1 medicine, was developed from a compound found in…
+
+A\. Cow insulin
+
+B\. A sea sponge
+
+C\. Bread mold
+
+D\. Brewer’s yeast
+
+E\. The venom of the Gila monster
+
+10\. (Section 8.1) Traditional Tohono O’odham foods such as tepary beans, cholla buds, and mesquite pods help protect against type 2 diabetes mainly because they…
+
+A\. Are high in sugar
+
+B\. Are high in fat
+
+C\. Are rich in soluble fiber and gummy compounds that slow the absorption of sugar
+
+D\. Contain insulin
+
+E\. Contain very little water
+
+11\. (Section 8.1) What happened for the first time in 2025 among the world’s school-age children and adolescents?
+
+A\. Underweight became more common than obesity
+
+B\. Stunting disappeared
+
+C\. Hunger ended in every country
+
+D\. Obesity became more common than underweight
+
+E\. Every child became food secure
+
+12\. (Section 8.2) Maize (corn) was domesticated from…
+
+A\. Teosinte, a wild grass, about 9,000 years ago in southern Mexico
+
+B\. Wild wheat in the Middle East
+
+C\. Wild rice in China
+
+D\. Wild mustard in Europe
+
+E\. A wild nightshade in the Andes
+
+13\. (Section 8.2) Arizona eradicated the pink bollworm by combining Bt cotton with…
+
+A\. Heavy spraying of DDT
+
+B\. A 10-year ban on growing cotton
+
+C\. Releases of billions of sterile pink bollworm moths
+
+D\. Imported predatory wasps
+
+E\. Flooding the fields every spring
+
+14\. (Section 8.2) Glyphosate-resistant Palmer amaranth arose mainly through…
+
+A\. Gene flow from GE soybeans into the weed
+
+B\. Horizontal gene transfer from soil bacteria
+
+C\. Scientists engineering the weed in a laboratory
+
+D\. Glyphosate causing the weed’s genes to mutate on purpose
+
+E\. Natural selection, as the rare plants that survived repeated spraying passed resistance to their offspring
+
+15\. (Section 8.2) How does CRISPR gene editing differ from older ways of making GE crops?
+
+A\. It always adds genes from bacteria
+
+B\. It can change an organism’s own genes at a chosen spot without adding DNA from another species
+
+C\. It works only in animals
+
+D\. It is the same thing as selective breeding
+
+E\. It was invented in the 1950s
+
+16\. (Section 8.2) What did Mexico’s 2025 constitutional amendment do?
+
+A\. Banned growing GM corn, to protect native maize
+
+B\. Banned all corn imports from the United States
+
+C\. Required farmers to plant GM corn
+
+D\. Banned the sale of tortillas
+
+E\. Banned organic farming
+
+17\. (Section 8.2) Under the U.S. National Bioengineered Food Disclosure Standard, which took full effect in 2022, the “bioengineered” label is required on…
+
+A\. All certified organic foods
+
+B\. No foods; the label is banned
+
+C\. Every food made from any crop
+
+D\. Foods sold only in Arizona
+
+E\. Foods that contain detectable genetically engineered material
+
+18\. (Section 8.2) Golden Rice was developed to fight…
+
+A\. Iron deficiency
+
+B\. Obesity
+
+C\. Type 2 diabetes
+
+D\. Vitamin A deficiency, a leading cause of childhood blindness
+
+E\. Scurvy
+
+19\. (Section 8.2) According to the National Academies’ GE Crop Report, which statement about GE crops and crop yields is correct?
+
+A\. GE crops have doubled crop yields worldwide
+
+B\. GE crops have not increased the rate at which yields improve, compared with conventional crops
+
+C\. GE crops have cut yields in half
+
+D\. GE crops increase yields only in Africa
+
+E\. No data on yields exist
+
+20\. (Section 8.2) Monarch butterflies may be harmed by herbicide-tolerant crops mainly because spraying these fields removes…
+
+A\. Bt pollen
+
+B\. Nectar from cotton flowers
+
+C\. Milkweed, the only plant monarch caterpillars eat
+
+D\. The oyamel fir forests where monarchs spend the winter
+
+E\. Water sources along the migration route
+
+*See Appendix for answers*
+
+::: {.callout-tip collapse="true"}
+## Answers to review questions 6–20
+
+6\. B   7. D   8. A   9. E   10. C   11. D   12. A   13. C   14. E   15. B   16. A   17. E   18. D   19. B   20. C
+
+Answers to questions 1–5 are in Fisher’s Appendix: 1. D, 2. C, 3. A, 4. D, 5. A.
+
+:::
+
+::: {.callout-tip}
+## Apply it locally
+
+- **Map the meal gap.** Look up Cochise County on Feeding America’s Map the Meal Gap website. How does its food insecurity rate compare with Arizona’s and the nation’s? Then find the food bank or pantry closest to your home or campus and note its hours.
+
+- **Read the label.** Check 10 packaged foods in your kitchen or a store for the “bioengineered” symbol, wording, or QR code. Which ingredients (corn, soybeans, sugar beets, canola, cotton) are most likely to come from GE crops? Why might a food made from GE crops not carry the label?
+
+- **Superweed hunt.** After the monsoon rains, look for amaranths (pigweeds) in vacant lots, field edges, and roadsides. Palmer amaranth’s leaf stalk is usually as long as or longer than the leaf blade. Photograph what you find and post it to iNaturalist to have the identification checked.
+
+- **Help the monarchs.** Plant a native milkweed such as antelope horns (*Asclepias asperula*) or pineleaf milkweed (*A. linaria*), and report any monarchs or caterpillars you see to the Southwest Monarch Study.
+
+- **Talk to a farmer.** Visit a local farmers market or farm stand and ask a grower what they plant, where their seed comes from, and how they control weeds and insect pests. Do they use GE seed, organic methods, or a mix? Compare their answers with this chapter.
+
+:::
+
+### Attributions
+
+Bora, S., Ceccacci, I., Delgado, C. & Townsend, R*.* (2011)*. Food security and confli*ct. World Bank, Washington, DC. © World Bank. Retrieved from <https://hdl.handle.net/10986/11719>*.* Available under Creative Commons Attribution License 3.0 (CC BY 3.0).  Modified from original.
+
+CK12. (2015). *Food and nutrients*. Accessed August 31, 2015 at  <https://www.ck12.org> (original page no longer online). Available under Creative Commons Attribution-NonCommercial 3.0 Unported License. (CC BY-NC 3.0). Modified from original.
+
+Godheja, J. (2013). Impact of GMO’S on environment and human health. *Recent Research In Science And Technology, 5(5)*. Retrieved from <https://www.updatepublishing.com/journal/index.php/rrst/article/view/1056>. Available under Creative Commons Attribution License 3.0 (CC BY 3.0). Modified from original.
+
+Maghari, B. M., & Ardekani, A. M. (2011). Genetically Modified Foods and Social Concerns. *Avicenna Journal of Medical Biotechnology*, *3*(3), 109–117.
+
+World Bank; Food and Agriculture Organization; International Fund for Agricultural Development*.* (2009)*. Gender in agriculture sourcebook. Washington, DC: World Bank. © World Bank.* Retrieved from <https://hdl.handle.net/10986/6603>. Available under Creative Commons Attribution License 3.0 (CC BY 3.0).  Modified from original.
+
+World Bank Group*.* (2015)*. Ending poverty and hunger by 2030: An agenda for the global food system. Washington, DC. © World Bank.* Retrieved from <https://hdl.handle.net/10986/21771>. Available under Creative Commons Attribution License 3.0 IGO (CC BY 3.0 IGO). Modified from original.
+
+Page attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher. "Review Questions" is licensed under CC BY 4.0 by Matthew R. Fisher.

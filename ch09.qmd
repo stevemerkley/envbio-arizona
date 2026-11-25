@@ -1,0 +1,893 @@
+# Chapter 9: Conventional & Sustainable Agriculture
+
+## 9.1 Soil Profiles & Processes
+
+### What is Soil?
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Soil Profile. Photograph shows a soil profile from South Dakota with A, E, and Bt horizons. The yellow arrows symbolize translocation of fine clays to the Bt horizon. The scale is in feet. Source: University of Idaho and modified by D. Grimley.*
+
+:::
+
+The word "**soil**" has been defined differently by different scientific disciplines. In agriculture and horticulture, soil generally refers to the medium for plant growth, typically material within the upper meter or two (Figure 1). We will use this definition in this chapter. Soil consists predominantly of mineral matter, but also contains organic matter (**humus**) and living organisms. The pore spaces between mineral grains are filled with varying proportions of water and air.
+
+In common usage, the term soil is sometimes restricted to only the dark topsoil in which we plant our seeds or vegetables. In a broader definition, civil engineers use the term soil for any unconsolidated (soft when wet) material that is not considered bedrock. Under this definition, soil can be as much as several hundred feet thick! Ancient soils, sometimes buried and preserved in the subsurface, are referred to as **paleosols** (Figure 2) and reflect past climatic and environmental conditions.
+
+::: {.callout-tip}
+## Arizona connection: Reading the past in San Pedro Valley soils
+
+Some of the most famous buried soils in North America lie along the San Pedro River, a short drive from Sierra Vista. At the **Murray Springs Clovis Site** in Curry Draw, now part of the San Pedro Riparian National Conservation Area, Clovis hunters camped beside a spring about 13,000 years ago and butchered mammoths and bison. Soon afterward the water table rose, and a thin, dark, organic-rich layer called the **“black mat,”** probably formed by algae in a spring-fed marsh, buried the bones, the stone tools, and even mammoth footprints. A similar dark clay covers the Clovis mammoth kill at the **Lehner site** near Hereford, excavated by Emil Haury in the 1950s.
+
+Geologist C. Vance Haynes of the University of Arizona showed that the black mat formed at the start of the **Younger Dryas**, a sudden return to near-glacial conditions about 12,900 years ago, and found similar black layers at dozens of sites across the United States. Bones of mammoths, horses, camels, and other Ice Age animals occur below the black mat but not within or above it, so the layer marks the end of North America’s Ice Age megafauna. Scientists still debate what caused the extinctions; a hypothesis that a comet impact triggered them used samples from Murray Springs, but other researchers, including Haynes, found little support for it there.
+
+Like the paleosol in Figure 2, these layers show that a soil profile is also a history book: a dark, buried soil records a long period when the land surface was stable and plants grew, while layers of sand and gravel record floods and erosion.
+
+**Try it.** Walk the short interpretive trail at the Murray Springs Clovis Site (BLM), and look for the black mat in the banks of the arroyo. What does its color tell you about how it formed?
+
+*Sources: Haynes, “Younger Dryas ‘black mats’ and the Rancholabrean termination in North America,” PNAS 105:6520 (2008); Haynes et al., “The Murray Springs Clovis site, Pleistocene extinction, and the question of extraterrestrial impact,” PNAS 107:4010 (2010); Haynes & Huckell (eds.), Murray Springs (University of Arizona Press, 2007); University of Arizona School of Anthropology.*
+
+:::
+
+### Importance of Soil
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Modern versus Buried Soil Profiles. A buried soil profile, or paleosol (above geologist’s head), represents soil development during the last interglacial period. A modern soil profile (Alfisol) occurs near the land surface. Source: D. Grimley.*
+
+:::
+
+Soil is important to our society primarily because it provides the foundation of agriculture and forestry. Of course, soil is also a critical component for terrestrial ecosystems, and thus important to animals, plants, fungi, and microorganisms.
+
+Soil plays a role in nearly all biogeochemical cycles on the Earth's surface. Global cycling of key elements such as carbon (C), nitrogen (N), sulfur (S), and phosphorus (P) all pass through soil. In the hydrologic cycle, soil helps to mediate the flow of precipitation from the surface into the groundwater. Microorganisms living in soil can also be important components of biogeochemical cycles through the action of decomposition and other processes such as nitrogen fixation.
+
+::: {.callout-note}
+## Update: Soil under pressure
+
+- **Soil is alive.** A 2023 study estimated that soil is home to about 59% of all species on Earth, including about 90% of fungi and 85% of plants (whose roots live in it), making it the most species-rich habitat on the planet. A teaspoon of healthy soil can hold up to a billion bacteria.
+
+- **A giant carbon store.** Soils hold more carbon than the atmosphere and all of Earth’s plants combined. Farming and grazing practices can either add carbon to soil or release it to the air as carbon dioxide (see Section 9.5).
+
+- **Slow to form, quick to lose.** Forming a centimeter of soil can take hundreds to a thousand years, but erosion can remove it in a single storm. FAO has estimated that about one-third of the world’s soils are moderately to highly degraded by erosion, salt buildup, compaction, nutrient loss, or pollution.
+
+- **Degraded land, lower yields.** FAO’s State of Food and Agriculture 2025 found that about 1.7 billion people live in areas where human-caused land degradation has cut crop yields by at least 10%. Reversing just one-tenth of that degradation on cropland could grow enough food for about 154 million more people each year.
+
+- **Drying lands.** A 2024 UN report found that more than three-quarters of Earth’s land became drier from 1990 to 2020 than in the previous 30 years, and drylands now cover about 40% of the land surface, including nearly all of Arizona.
+
+*Sources: Anthony et al., “Enumerating soil biodiversity,” PNAS 120:e2304663120 (2023); FAO and ITPS, Status of the World’s Soil Resources (2015); FAO, The State of Food and Agriculture 2025 (Nov. 3, 2025); UNCCD, The Global Threat of Drying Lands (Dec. 2024).*
+
+:::
+
+### Soil Forming Factors
+
+The fundamental factors that affect soil genesis can be categorized into five elements: climate, organisms, relief, parent material, and time. One could say that the relief, climate, and organisms dictate the local soil environment and act together to cause weathering and mixing of the soil parent material over time. As soil is formed it often has distinct layers, which are formally described as "horizons." Upper horizons (labeled as the A and O horizons) are richer in organic material and so are important in plant growth, while deeper layers (such as the B and C horizons) retain more of the original features of the bedrock below (Figure 3).
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. This image shows the different horizons, or layers, in soil. This work by Wilsonbiggs is licensed under CC BY-SA 4.0*
+
+:::
+
+### Climate
+
+The role of climate in soil development includes aspects of temperature and precipitation. Soils in very cold areas with permafrost conditions tend to be shallow and weakly developed due to the short growing season. Organic rich surface horizons are common in low-lying areas due to limited decomposition. In warm, tropical soils, soils tend to be thicker, with extensive leaching and mineral alteration. In such climates, organic matter decomposition and chemical weathering occur at an accelerated rate. In dry climates, such as the deserts and desert grasslands of the southwestern United States, soils tend to be thin and very low in organic matter. Because little water soaks through them, salts and calcium carbonate are not washed away but build up a short distance below the surface, sometimes forming a hard layer called caliche.
+
+::: {.callout-tip}
+## Arizona connection: Desert soils, caliche, and living crusts
+
+Across Arizona’s deserts and desert grasslands, the most common soils are **Aridisols** (dry soils with little organic matter) and **Entisols** (young soils, such as fresh river and alluvial-fan deposits, with few horizons). Arizona’s state soil, the **Casa Grande** series, is an Aridisol that formed in old alluvium near Casa Grande; it is salty and alkaline, and Hohokam farmers irrigated it about 1,000 years ago.
+
+**Caliche.** Anyone who has dug a post hole or planted a tree in Sierra Vista, Benson, or Willcox knows caliche. Rainwater dissolves calcium carbonate from dust and rock and carries it down into the soil, but in a dry climate the water stops a short distance down, where it evaporates or is taken up by roots. The carbonate is left behind, first as white coatings on pebbles, then as nodules, and finally, after tens to hundreds of thousands of years, as a layer as hard as concrete (a petrocalcic, or “Bk,” horizon). Caliche blocks roots and drainage, so gardeners must break through it, but its thickness also helps scientists estimate the age of a land surface. (Section 3.2 describes caliche’s role in the carbon cycle.)
+
+**Living crusts.** On undisturbed desert ground, the surface is often covered by a dark, lumpy **biological soil crust** made of cyanobacteria, lichens, mosses, and fungi. These crusts glue soil grains together, reduce dust and erosion, and capture nitrogen from the air. A single footprint or tire track can crush them, and full recovery can take decades to centuries, which is why land managers urge visitors to “don’t bust the crust.”
+
+**Think about it.** Using the five soil-forming factors, explain why a soil on a south-facing slope in the San Pedro Valley would differ from one under oak woodland in the Huachuca Mountains.
+
+*Sources: USDA NRCS, Official Series Description: Casa Grande series, and Arizona state soil profile; Rasmussen et al., “A pedogenic record of environmental change in the upper San Pedro River basin,” GSA Abstracts (2019); USGS, Biological Soil Crusts (Canyonlands Research Station).*
+
+:::
+
+### Organisms
+
+Animals, plants, and microorganisms all have important roles in soil development processes, in providing a supply of organic matter, and/or in nutrient cycling. Worms, nematodes, termites, ants, gophers, moles, etc. all cause considerable mixing of soil and help to blend soil, aerate and lighten the soil by creating pores (which help store water and air).
+
+Plant life provides organic matter to soil and helps to recycle nutrients with uptake by roots in the subsurface. The type of plant life that occurs in a given area, such as types of trees or grasses, depends on the climate, along with parent material and soil type. With the annual dropping of leaves and needles, trees tend to add organic matter to soil surfaces, helping to create a thin, organic-rich A or O horizon over time. Grasses, on the other hand, have considerable root and surface mass that adds to the soil each fall for annuals and short-lived perennials. For this reason, grassland soils have much thicker A horizons with higher organic matter contents, and are more agriculturally productive than forest soils.
+
+### Relief (Topography and Drainage)
+
+The local landscape can have a surprisingly strong effect on the soils that form on site. The local topography (**relief**) can have important microclimatic effects as well as affecting rates of soil erosion. In comparison to flat regions, areas with steep slopes overall have more soil erosion, more runoff of rainwater, and less water infiltration, all of which lead to more limited soil development in very hilly or mountainous areas. In the northern hemisphere, south-facing slopes are exposed to more direct sunlight angles and are thus warmer and drier than north-facing slopes. The cooler, moister north-facing slopes have a more dynamic plant community due to less evapotranspiration and, consequently, experience less erosion because of plant rooting of soil and have thicker soil development. In southeastern Arizona’s Sky Islands, for example, oak and pine woodlands often grow on north-facing canyon slopes, while the opposite south-facing slopes support grassland or desert scrub.
+
+Soil drainage affects organic matter accumulation and preservation, and local vegetation types. Well-drained soils, generally on hills or sideslopes, are more brownish or reddish due to conversion of ferrous iron (Fe^2+^) to minerals with ferric (Fe^3+^) iron. More poorly drained soils, in lowland, alluvial plains or upland depressions, tend to be more greyish, greenish-grey (gleyed), or dark colored, due to iron reduction (to Fe^2+^) and accumulation and preservation of organic matter in areas tending towards anoxic. Areas with poor drainage also tend to be lowlands into which soil material may wash and accumulate from surrounding uplands, often resulting in overthickened A or O horizons. In contrast, steeply sloping areas in highlands may experience erosion and have thinner surface horizons.
+
+### Parent Material
+
+The **parent material** of a soil is the material from which the soil has developed, whether it be river sands, shoreline deposits, glacial deposits, or various types of bedrock. In youthful soils, the parent material has a clear connection to the soil type and has significant influence. Over time, as weathering processes deepen, mix, and alter the soil, the parent material becomes less recognizable as chemical, physical, and biological processes take their effect. The type of parent material may also affect the rapidity of soil development. Parent materials that are highly weatherable (such as volcanic ash) will transform more quickly into highly developed soils, whereas parent materials that are quartz-rich, for example, will take longer to develop. Parent materials also provide nutrients to plants and can affect soil internal drainage (e.g. clay is more impermeable than sand and impedes drainage).
+
+### Time
+
+In general, soil profiles tend to become thicker (deeper), more developed, and more altered over time. However, the rate of change is greater for soils in youthful stages of development. The degree of soil alteration and deepening slows with time and at some point, after tens or hundreds of thousands of years, may approach an equilibrium condition where erosion and deepening (removals and additions) become balanced. **Young soils** (\< 10,000 years old) are strongly influenced by parent material and typically develop horizons and character rapidly. **Moderate age soils** (roughly 10,000 to 500,000 years old) are slowing in profile development and deepening, and may begin to approach equilibrium conditions. **Old soils** (\>500,000 years old) have generally reached their limit as far as soil horizonation and physical structure, but may continue to alter chemically or mineralogically.
+
+Soil development is not always continual. Geologic events can rapidly bury soils (landslides, glacier advance, lake transgression), can cause removal or truncation of soils (rivers, shorelines) or can cause soil renewal with additions of slowly deposited sediment that add to the soil (wind or floodplain deposits). Biological mixing can sometimes cause soil regression, a reversal or bump in the road for the normal path of increasing development over time.
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 9.2 Soil-Plant Interactions
+
+Soil plays a key role in plant growth. Beneficial aspects to plants include providing physical support, water, heat, nutrients, and oxygen (Figure 1). Mineral nutrients from the soil can dissolve in water and then become available to plants.  Although many aspects of soil are beneficial to plants, excessively high levels of trace metals (either naturally occurring or anthropogenically added) or applied herbicides can be toxic to some plants.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Soil-Plant Nutrient Cycle. This figure illustrates the uptake of nutrients by plants in the forest-soil ecosystem. Source: U.S. Geological Survey.*
+
+:::
+
+The ratio of solids/water/air in soil is also critically important to plants for proper oxygenation levels and water availability. Too much porosity with air space, such as in sandy or gravelly soils, can lead to less available water to plants, especially during dry seasons when the water table is low. Too much water, in poorly drained regions, can lead to anoxic conditions in the soil, which may be toxic to some plants.
+
+### Nutrient Uptake by Plants
+
+Several elements obtained from soil are considered essential for plant growth. **Macronutrients**, including C, H, O, N, P, K, Ca, Mg, and S, are needed by plants in significant quantities. Plants obtain C (and some O) from carbon dioxide in the air, and H and O mainly from water that their roots take up from the soil. These three elements are the main components of most organic compounds, such as proteins, lipids, carbohydrates, and nucleic acids. The other six elements (N, P, K, Ca, Mg, and S) are obtained by plant roots from the soil and are variously used for protein synthesis, chlorophyll synthesis, energy transfer, cell division, enzyme reactions, and **homeostasis** (the process regulating the conditions within an organism).
+
+::: {.callout-note}
+## Update: Partners underground
+
+- **Mycorrhizal fungi.** About 80–90% of land plant species form partnerships called mycorrhizae with soil fungi. The fungi’s threadlike hyphae reach far beyond the roots and deliver phosphorus, nitrogen, zinc, and water; in return, the plant feeds the fungi sugars made by photosynthesis. Some plants give their fungal partners as much as a fifth of the carbon they fix.
+
+- **Nitrogen-fixing bacteria.** Plants cannot use the nitrogen gas (N₂) that makes up 78% of the air. Bacteria called rhizobia, living in nodules on the roots of legumes such as beans, alfalfa, and mesquite, convert it to ammonia that plants can use (see the nitrogen cycle in Chapter 3).
+
+- **Fertilizer from the air.** Farmers can also supply nitrogen as fertilizer made by the Haber-Bosch process, which now supports about half of the world’s food production (see Section 3.2). Section 9.3 describes the costs of overusing it.
+
+- **The root microbiome.** The thin zone of soil around roots, the rhizosphere, holds far more microbes than the soil a few millimeters away. Roots leak sugars and other compounds that recruit helpful bacteria, some of which protect plants from disease or drought. Products containing such microbes are a fast-growing part of agriculture.
+
+*Sources: Brundrett & Tedersoo, “Evolutionary history of mycorrhizal symbioses and global host plant diversity,” New Phytologist 220:1108 (2018); Erisman et al., “How a century of ammonia synthesis changed the world,” Nature Geoscience 1:636 (2008); FAO, Soil Biodiversity (2020 State of Knowledge report).*
+
+:::
+
+**Micronutrients** are essential elements that are needed only in small quantities, but can still limit plant growth when they are scarce or held in forms that roots cannot absorb. Micronutrients include iron (Fe), manganese (Mn), boron (B), molybdenum (Mo), chlorine (Cl), zinc (Zn), copper (Cu), and nickel (Ni). There are some other elements, such as sodium, silicon, and cobalt, that aid the growth of some plants but are not essential for all plants.
+
+Micronutrients and macronutrients are desirable in particular concentrations and can be detrimental to plant growth when concentrations in soil solution are either too low (limiting) or too high (toxicity). Mineral nutrients are useful to plants only if they are in an extractable form in soil solutions, such as a dissolved ion rather than in solid mineral.  Nutrients reach the surface of roots in two main ways: by mass flow, carried along with the water that the plant draws in, and by diffusion from areas of high to low concentration. Root cells then absorb most nutrient ions by active transport, using energy to pump selected ions across their membranes, which allows concentrations inside the plant to become much higher than in the soil.
+
+::: {.callout-tip}
+## Arizona connection: Alkaline soils, yellow leaves, and salty water
+
+Most Arizona soils are **alkaline**, with a pH between 7 and 8.5, because little rain falls to wash away calcium carbonate (see the caliche box in Section 9.1). Desert soils usually contain plenty of iron and zinc, but at high pH these nutrients form compounds that do not dissolve, so roots cannot absorb them. Zinc, for example, becomes about 100 times less soluble with each one-unit rise in pH.
+
+The result is a common sight in Cochise County yards: **iron chlorosis**, in which the newest leaves turn yellow between dark green veins. Roses, grapes, mulberries, and many other introduced plants suffer from it, especially in cold or overwatered soil, while native plants are adapted to our soils. Gardeners treat it with chelated iron, a form that stays dissolved, or by choosing adapted plants. Pecan orchards, which are native to the acidic soils of the Mississippi Valley, need regular zinc sprays in Arizona to prevent “rosette,” in which shoots stay stunted and leaves stay small.
+
+**Salt** is another desert soil problem. Irrigation water carries dissolved salts, and in a dry climate there is little rain to flush them out. Unless farmers apply extra water to leach salts below the root zone, salts build up and make it harder for roots to take up water. Salt buildup also troubled the irrigation farmers of ancient Mesopotamia.
+
+**Try it.** The University of Arizona Cooperative Extension office in Cochise County can tell you how to test your soil’s pH. Look for yellow leaves with green veins on plants around campus; are they native or introduced?
+
+*Sources: Walworth, Recognizing and Treating Iron Deficiency in the Home Yard, UA Cooperative Extension AZ1415 (2013); Walworth & Heerema, Zinc Management in Arid Region Pecan Orchards, AZ1789 (2019); Schalau, Soil Alkalinity, UA Cooperative Extension (2024).*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: Mesquite roots move water through the soil
+
+Section 3.2 described velvet mesquite (*Prosopis velutina*) as a nitrogen-fixing legume that builds “islands of fertility” and has spread into many former grasslands. Its roots are just as remarkable. A deep taproot can reach groundwater many meters down, while shallow lateral roots spread out to catch monsoon rain.
+
+Researchers working at the San Pedro Riparian National Conservation Area and the Santa Rita Experimental Range found that mesquite roots act like pipes between soil layers. At night they lift water from moist deep soil into dry shallow soil, and after rains they carry water down into deep soil, where it is stored for the dry season. This **hydraulic redistribution** continues even when the tree has no leaves, and it helps mesquite outcompete grasses, whose roots reach only the upper soil.
+
+Along the upper San Pedro River, dense mesquite woodlands called **bosques** use more groundwater than any other riparian plant community, so changes in groundwater pumping affect them directly (see Chapter 7).
+
+**Think about it.** The text says that too much air space in sandy soils leaves less water for plants. How does hydraulic redistribution help a mesquite get around that problem?
+
+*Sources: Hultine et al., “Hydraulic redistribution by a dominant, warm-desert phreatophyte,” Functional Ecology 18:530 (2004); Scott, Cable & Hultine, “The ecohydrologic significance of hydraulic redistribution in a semiarid savanna,” Water Resources Research 44:W02440 (2008); USDA ARS Southwest Watershed Research Center, San Pedro riparian water use studies.*
+
+:::
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 9.3 Conventional Agriculture
+
+The prevailing agricultural system, variously called "**conventional farming**," "modern agriculture," or "industrial farming," has delivered tremendous gains in productivity and efficiency. Food production worldwide has risen in the past 50 years; the World Bank estimates that between 70 percent and 90 percent of the recent increases in food production are the result of conventional agriculture rather than greater acreage under cultivation. U.S. consumers have come to expect abundant and inexpensive food.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Conventional agriculture is dependent on large investments in mechanized equipment powered mostly by fossil fuels. This has made agriculture efficient, but has had an impact on the environment. Cotton Harvest by Kimberly Vardeman is licensed under CC BY 4.0.*
+
+:::
+
+Conventional farming systems vary from farm to farm and from country to country. However, they share many characteristics such as rapid technological innovation, large capital investments in equipment and technology, large-scale farms, single crops (**monocultures**); uniform high-yield hybrid crops, dependency on agribusiness, mechanization of farm work, and extensive use of pesticides, fertilizers, and herbicides. In the case of livestock, most production comes from systems where animals are highly concentrated and confined.
+
+::: {.callout-tip}
+## Arizona connection: Farming in Cochise County
+
+Cochise County is one of Arizona’s major farm counties. The 2022 Census of Agriculture counted **1,002 farms and ranches** covering about **1 million acres**, most of it rangeland. They sold **\$340 million** worth of products, more than double the 2017 total of \$145 million, ranking fourth among Arizona’s 15 counties. Ranches held about 162,000 cattle.
+
+Most irrigated farming is in the **Sulphur Springs Valley** (around Willcox, Kansas Settlement, and Elfrida) and the **San Simon Valley** (around Bowie and San Simon). Once known for cotton and cattle, the county now also grows hay and other forage (\$35 million in 2022), **pecans** (\$19 million), **pistachios** (\$9 million), grain sorghum, chiles, apples, and vegetables. The **Willcox** area grows most of Arizona’s wine grapes. Many of these operations show the features of conventional agriculture described above: large fields of a single crop, heavy machinery, and dependence on fertilizers and pumped groundwater. As new orchards and large farms have expanded, groundwater levels in the Willcox Basin have dropped, which led to the debate over managing the basin described in Section 7.1.
+
+**Think about it.** Drive or picture I-10 from Benson to San Simon. Which characteristics of conventional farming listed in this section can you see from the road?
+
+*Sources: USDA NASS, 2022 Census of Agriculture County Profile: Cochise County, Arizona, and 2017 County Profile; University of Arizona Eller College, “Arizona Agriculture: A Study in Contrasts” (Aug. 26, 2024).*
+
+:::
+
+Both positive and negative consequences have come with the bounty associated with industrial farming. Some concerns about conventional agriculture are presented below.
+
+### Ecological Concerns
+
+Agriculture profoundly affects many ecological systems. Negative effects of current practices include the following:
+
+Decline in soil productivity can be due to wind and water erosion of exposed topsoil, soil compaction, loss of soil organic matter, water holding capacity, and biological activity; and **salinization** (increased salinity) of soils in highly-irrigated farming areas. Converting land to desert (**desertification)** can be caused by overgrazing of livestock and is a growing problem, especially in parts of Africa.
+
+::: {.callout-tip}
+## Arizona connection: Dust on I-10
+
+Wind erosion of bare farmland is not just a loss of topsoil; it can be deadly. In spring 2016, about 200 acres of desert just south of Interstate 10 between **Bowie and San Simon** were stripped of all vegetation to prepare for planting orchards. Strong winds that speed up as they blow down off the Chiricahua Mountains lifted the loose soil, and visibility dropped to near zero. In a single day, 13 vehicles were involved in three separate crashes, and a state trooper’s patrol car was crushed by a semitrailer while he was directing traffic outside it.
+
+The Arizona Department of Transportation cut the speed limit on that stretch from 75 to 45 mph, and state officials said they had no legal power to require the landowner to control the dust. ADOT has since installed visibility sensors and electronic warning signs along I-10 from Bowie to the New Mexico line to warn drivers of blowing dust. Meteorologists noted that once orchards are irrigated and mature, they help hold the soil in place.
+
+Dust also blows from the dry bed of the **Willcox Playa** (see Section 7.1). Soil can blow away when the wind reaches only about 15 mph, so bare, plowed, or abandoned fields are a hazard during spring winds and monsoon outflows.
+
+**Think about it.** Which practices described in Section 9.5, such as cover crops, windbreaks, or reduced tillage, could have prevented this dust?
+
+*Sources: Arizona Daily Star, I-10 dust crashes near San Simon (April 2016); Associated Press, “Arizona lowers speed limit on dusty stretch of I-10” (May 2, 2016); FHWA, Arizona DOT Dual Use Technology (DUST) Warning System, FHWA-HOP-22-071 (2022).*
+
+:::
+
+Agricultural practices have been found to contribute to non-point source water pollutants that include salts, fertilizers (nitrates and phosphorus, especially), pesticides, and herbicides. Pesticides from every chemical class have been detected in groundwater and are commonly found in groundwater beneath agricultural areas. They are also widespread in the nation’s surface waters. Eutrophication and "dead zones" due to nutrient runoff affect many rivers, lakes, and oceans. Reduced water quality impacts agricultural production, drinking water supplies, and fishery production. Water scarcity (discussed in Chapter 7) in many places is due to overuse of surface and ground water for irrigation with little concern for the natural cycle that maintains stable water availability.
+
+Other environmental ills include more than 600 species of insects and mites, many fungal plant pathogens, and about 275 weed species that have become resistant to one or more pesticides (see Sections 8.2 and 9.4). Pesticides have also placed stresses on pollinators and other beneficial insect species. This, along with habitat loss due to converting wildlands into agricultural fields, has affected entire ecosystems (such as the practice of converting tropical rainforests into grasslands for raising cattle).
+
+Agriculture is now recognized as a major contributor to climate change. Destruction of tropical forests and other native vegetation for agricultural production has a role in elevated levels of carbon dioxide and other greenhouse gases. Soils are also large reservoirs of carbon (see Section 9.1), and farming practices can either release that carbon or store more of it.
+
+::: {.callout-note}
+## Update: How food affects the climate
+
+- **About one-third.** A 2021 study estimated that food systems, from clearing land and farming to processing, packaging, transport, cooking, and waste, produced about 34% of human-caused greenhouse gas emissions in 2015. That share has fallen from 44% in 1990 because emissions from energy have grown faster, but food-system emissions are still rising.
+
+- **Methane and nitrous oxide.** Crop and livestock production produces about half of human-caused methane, mostly from cattle and other grazing animals and from flooded rice paddies, and about three-quarters of human-caused nitrous oxide, mostly from fertilizer and manure.
+
+- **Land clearing and energy.** Cutting forests for cropland and pasture, especially in the tropics, is still a major source of carbon dioxide. Today, though, the fossil fuels used to make fertilizer and to process, package, refrigerate, and transport food release even more.
+
+- **A two-way street.** Agriculture is also one of the sectors most at risk from climate change, through heat, drought, floods, and new pests.
+
+*Sources: Crippa et al., “Food systems are responsible for a third of global anthropogenic GHG emissions,” Nature Food 2:198 (2021); Tubiello et al., “Greenhouse gas emissions from food systems: building the evidence base,” Environmental Research Letters 16:065007 (2021); IPCC, Climate Change and Land (2019).*
+
+:::
+
+### Economic and Social Concerns
+
+Economically, the U.S. agricultural sector includes a history of increasingly large federal expenditures. Also observed is a widening disparity among the income of farmers and the escalating concentration of **agribusiness**—industries involved with manufacture, processing, and distribution of farm products—into fewer and fewer hands. Market competition is limited and farmers have little control over prices of their goods, and they continue to receive a smaller and smaller portion of consumer dollars spent on agricultural products.
+
+Economic pressures have led to a tremendous loss to the number of farms, particularly small farms, and farmers during the past few decades. The 2022 Census of Agriculture counted 1.9 million U.S. farms, about 142,000 fewer than in 2017 and the fewest since 1850. The farms that remain are larger (an average of 463 acres), and the farmers are older: the average U.S. producer was 58 years old. Economically, it is very difficult for potential farmers to enter the business today because of the high cost of doing  business. Productive farmland also has been swallowed up by urban and suburban sprawl—from 2001 to 2016 alone, about 11 million acres of U.S. farmland and ranchland were converted to urban and low-density residential development.
+
+### Impacts on Human Health
+
+Many potential health hazards are tied to farming practices. The general public may be affected by the routine use of antibiotics in animal production, which can breed antibiotic-resistant bacteria, and the contamination of food and water by pesticides and nitrates. These are areas of active research to determine the levels of risk. Since 2017, the FDA has prohibited using medically important antibiotics simply to make farm animals grow faster. The health of farm workers is also of concern, as their risk of exposure is much higher.
+
+### Philosophical Considerations
+
+Historically, farming played an important role in our development and identity as a nation. From strongly agrarian roots, we have evolved into a culture with few farmers. Only about 1 percent of Americans now operate farms, yet they produce most of the nation’s food. Can sustainable and equitable food production be established when most consumers have so little connection to the natural processes that produce their food? What intrinsically American values have changed and will change with the decline of rural life and farmland ownership?
+
+World population continues to grow. According to the United Nations’ 2024 projections, the world population, about 8.2 billion in 2024, will grow to about 9.7 billion in 2050 and peak at about 10.3 billion in the mid-2080s before declining slightly to about 10.2 billion in 2100. The rate of population increase is especially high in many developing countries. In these countries, the population factor, combined with rapid industrialization, poverty, political instability, and large food imports and debt burden, make long-term food security especially urgent.
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 9.4 Pests & Pesticides
+
+### Pests and Pesticides
+
+**Pests** are organisms that occur where they are not wanted or that cause damage to crops or humans or other animals. Thus, the term "pest" is a highly subjective term. A **pesticide** is a term for any substance intended for preventing, destroying, repelling, or mitigating any pest. Though often misunderstood to refer only to insecticides, the term pesticide also applies to herbicides, fungicides, and various other substances used to control pests. By their very nature, most pesticides create some risk of harm—pesticides can cause harm to humans, animals, and/or the environment because they are designed to kill or otherwise adversely affect living things. At the same time, pesticides are useful to society because they can kill potential disease-causing organisms and control insects, weeds, worms, and fungi.
+
+::: {.callout-tip}
+## Arizona connection: Who decides what is a pest? The prairie dog
+
+Black-tailed prairie dogs once lived across more than a million acres of southeastern Arizona’s grasslands, including parts of Cochise County. Ranchers saw them as **pests** that competed with cattle for grass and dug holes that could injure livestock, and government programs poisoned their colonies for decades. By about **1960** the black-tailed prairie dog was gone from Arizona, wiped out mainly by systematic poisoning.
+
+Ecologists now see the same animal very differently. Prairie dogs are a **keystone species** (see Section 4.4): their burrows shelter burrowing owls, snakes, and many other animals; their digging mixes and aerates soil; and their grazing keeps shrubs such as mesquite from taking over grasslands. In 2008 the Arizona Game and Fish Department released 74 prairie dogs from New Mexico at the **Las Cienegas National Conservation Area** near Sonoita, just west of Cochise County, and moved about 380 more from New Mexico and Sonora over the next few years. Today Arizona has at least 300 black-tailed prairie dogs in several colonies.
+
+**Think about it.** Fisher writes that “pest” is a highly subjective term. Who considered the prairie dog a pest, and why? Who sees it differently today?
+
+*Sources: Arizona Game and Fish Department, Black-tailed Prairie Dog Re-establishment (Arizona Wildlife Conservation Strategy); Hale et al., “Black-tailed prairie dog reintroduction strategies and site selection,” USDA Forest Service RMRS-P-67 (2013); National Park Service, “Prairie Dogs of the Southwest: Status.”*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. The cotton boll weevil is considered a major pest because of the damage it does to cotton plants. This work by Jimmy Smith is licensed under CC BY-NC-ND 4.0.*
+
+:::
+
+<!-- IMAGE FLAG: this photo is licensed CC BY-NC-ND 4.0, which does not allow changes or commercial use. Replace it before publishing (a public-domain USDA ARS boll weevil photo would work). -->
+
+### Pest Control is a Common Tool
+
+The management of pests is an essential part of agriculture, public health, and maintenance of power lines and roads. Chemical pest management has helped to reduce losses in agriculture and to limit human exposure to disease vectors, such as mosquitoes, saving many lives. Chemical pesticides can be effective, fast acting, adaptable to all crops and situations. When first applied, pesticides can result in impressive production gains of crops. However, despite these initial gains, excessive use of pesticides can be ecologically unsound, leading to the destruction of natural enemies, the increase of pesticide resistance, and outbreaks of secondary pests.
+
+::: {.callout-tip}
+## Arizona connection: The boll weevil, a pest Arizona eliminated
+
+The boll weevil in Figure 1 crossed from Mexico into Texas in the 1890s and spread across the cotton fields of the South, where it became one of the most destructive insects in U.S. history. In Arizona it caused only scattered outbreaks until **1978**, when growers were again allowed to keep “stub” cotton (plants cut back and regrown for a second year). Stub cotton gave weevils food all year, and by 1982 more than 44,000 acres of Arizona cotton needed treatment.
+
+Growers responded by forming the **Arizona Cotton Research and Protection Council** in 1984. A regional eradication program combined trapping, targeted spraying, and a required **host-free period** after harvest, when cotton is plowed under so weevils have nothing to eat. Arizona declared the boll weevil eradicated in **1991**. Lines of traps along highways and the border are still checked today in case weevils return from Mexico. The pink bollworm followed in 2018 (see Section 8.2).
+
+Southern Arizona also has a native relative, the **Thurberia weevil**, which lives on **Arizona wild cotton** (*Gossypium thurberi*), a shrub of mountain canyons and foothills whose leaves turn maroon in fall. It has been recorded in wild cotton since at least 1912 and only occasionally moves into cotton fields.
+
+**Think about it.** The host-free period is a pest control method that uses no chemicals. Why does removing a pest’s food for part of the year work so well against an insect that feeds on only one kind of plant?
+
+*Sources: Arizona Cotton Research and Protection Council, Boll Weevil Campaign and Pest Management pages (cotton.az.gov); Brazzel & Smith, “Boll Weevil Eradication,” in Cotton Insects and Mites (Cotton Foundation); Legner, Biological Control (UC Riverside), chapter on the boll weevil.*
+
+:::
+
+These consequences have often resulted in higher production costs as well as environmental and human health costs– side-effects which have been unevenly distributed. Although large amounts of pesticides are applied in wealthy countries, most serious pesticide poisonings occur in low- and middle-income countries, where regulatory, health, and education systems are often weakest. Many farmers in developing countries overuse pesticides and do not take proper safety precautions because they do not understand the risks and fear smaller harvests. Making matters worse, developing countries seldom have strong regulatory systems for dangerous chemicals; pesticides banned or restricted in industrialized countries are used widely in developing countries. Farmers’ perceptions of appropriate pesticide use vary by setting and culture. Prolonged exposure to pesticides has been associated with several chronic and acute health effects such as non-Hodgkin lymphoma, leukemia, and Parkinson’s disease, as well as cardiopulmonary disorders, neurological and hematological symptoms, and skin diseases.
+
+| **BOX 1. HUMAN HEALTH, ENVIRONMENTAL, AND ECONOMIC EFFECTS OF PESTICIDE USE IN POTATO PRODUCTION IN ECUADOR** |
+|---|
+| The International Potato Center (CIP) conducted an interdisciplinary and inter-institutional research intervention project dealing with pesticide impacts on agricultural production, human health, and the environment in Carchi, Ecuador. Carchi is the most important potato-growing area in Ecuador, where smallholder farmers dominate production. They use tremendous amounts of pesticides for the control of the Andean potato weevil and the late blight fungus. Virtually all farmers apply class 1b highly toxic pesticides using hand pump backpack sprayers.<br>The study found that the health problems caused by pesticides are severe and are affecting a high percentage of the rural population. Despite the existence of technology and policy solutions, government policies continue to promote the use of pesticides. The study conclusions concurred with those by the pesticide industry, “that any company that could not ensure the safe use of highly toxic pesticides should remove them from the market and that it is almost impossible to achieve safe use of highly toxic pesticides among small farmers in developing countries.”<br>Source: Yanggen et al. 2003. |
+
+::: {.callout-note}
+## Update: Pesticide decisions in the United States
+
+- **Chlorpyrifos**, an insecticide linked to brain damage in children, lost all of its U.S. food uses in 2021, but a federal appeals court overturned that rule in 2023. Since July 1, 2025, it may be used on only 11 crops. In 2025, countries that are parties to the Stockholm Convention agreed to phase it out worldwide.
+
+- **Dicamba**, a weedkiller sprayed over dicamba-tolerant soybeans and cotton, drifts easily and has damaged millions of acres of neighboring crops. Federal courts canceled its approval in 2020 and again in 2024, and EPA approved it again in February 2026.
+
+- **Paraquat**, a herbicide so toxic that one sip can kill, has been linked to Parkinson’s disease and is banned in about 74 countries, including China and the European Union. It is still allowed in the United States while EPA reviews it, but in 2026 Vermont became the first state to ban it.
+
+**Think about it.** Why might different countries, courts, and agencies reach different decisions about the same pesticide?
+
+*Sources: EPA, “Frequently Asked Questions about the Current Status of Chlorpyrifos” (2025); UN Treaty Collection, Stockholm Convention amendments SC-12/9 (2025); Center for Biological Diversity, press release on dicamba reapproval (Feb. 6, 2026); Pulitzer Center/WUFT, “The global paraquat trail” (Apr. 29, 2026); American Council on Science and Health, “Paraquat, Parkinson’s, and Pesticide Policy” (June 5, 2026).*
+
+:::
+
+### POPs
+
+**Persistent organic pollutants** (POPs) are a group of organic chemicals, such as DDT, that have been widely used as pesticides or industrial chemicals and pose risks to human health and ecosystems. POPs have been produced and released into the environment by human activity. They have the following three characteristics:
+
+**Persistent**: POPs are chemicals that last a long time in the environment. Some may resist breakdown for years and even decades while others could potentially break down into other toxic substances.
+
+**Bioaccumulative**: POPs can accumulate in animals and humans, usually in fatty tissues and largely from the food they consume. As these compounds move up the food chain, they concentrate to levels that could be thousands of times higher than acceptable limits.
+
+**Toxic**: POPs can cause a wide range of health effects in humans, wildlife and fish. They have been linked to effects on the nervous system, reproductive and developmental problems, suppression of the immune system, cancer, and endocrine disruption. The deliberate production and use of most POPs has been banned around the world under the 2001 Stockholm Convention, with some exemptions made for human health considerations (e.g., DDT for malaria control) and/or in very specific cases where alternative chemicals have not been identified. However, the unintended production and/or the current use of some POPs continue to be an issue of global concern. Even though most POPs have not been manufactured or used for decades, they continue to be present in the environment and thus potentially harmful. The same properties that originally made them so effective, particularly their stability, make them difficult to eradicate from the environment.
+
+#### POPs and Health
+
+The relationship between exposure to environmental contaminants such as POPs and human health is complex. There is mounting evidence that these persistent, bioaccumulative and toxic chemicals (PBTs) cause long-term harm to human health and the environment. Drawing a direct link, however, between exposure to these chemicals and health effects is complicated, particularly since humans are exposed on a daily basis to many different environmental contaminants through the air they breathe, the water they drink, and the food they eat. Numerous studies link POPs with a number of adverse effects in humans. These include effects on the nervous system, problems related to reproduction and development, cancer, and genetic impacts. Moreover, there is mounting public concern over the environmental contaminants that mimic hormones in the human body (**endocrine disruptors**).
+
+As with humans, animals are exposed to POPs in the environment through air, water and food. POPs can remain in sediments for years, where bottom-dwelling creatures consume them; these animals are then eaten by larger fish. Because tissue concentrations can increase or biomagnify at each level of the food chain, top predators (like largemouth bass or walleye) may have a million times greater concentrations of POPs than the water itself. The animals most exposed to PBT contaminants are those higher up the food web such as marine mammals including whales, seals, polar bears, and birds of prey in addition to fish species such as tuna, swordfish and bass (Figure 2). Once POPs are released into the environment, they may be transported within a specific region and across international boundaries transferring among air, water, and land.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Bioaccumulation and biomagnification. U.S. EPA. Great Lakes: The Great Lakes Atlas: Chapter Four the Great Lakes Today - Concerns. January 2009*
+
+:::
+
+### “Grasshopper Effect”
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. How POPs move throughout the environment. Source: Environment Canada. The Science and the Environment Bulletin. May/June 1998*
+
+:::
+
+While generally banned or restricted, POPs make their way into and throughout the environment on a daily basis through a cycle of long-range air transport and deposition called the “**grasshopper effect.**” The “grasshopper” processes, illustrated in Figure 3, begin with the release of POPs into the environment. When POPs enter the atmosphere, they can be carried with wind currents, sometimes for long distances.
+
+Through atmospheric processes, they are deposited onto land or into water ecosystems where they accumulate and potentially cause damage. From these ecosystems, they evaporate, again entering the atmosphere, typically traveling from warmer temperatures toward cooler regions. They condense out of the atmosphere whenever the temperature drops, eventually reaching highest concentrations in circumpolar countries. Through these processes, POPs can move thousands of kilometers from their original source of release in a cycle that may last decades.
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 9.5 Sustainable Agriculture
+
+"**Sustainable agriculture**" was addressed by Congress in the 1990 "Farm Bill". Under that law, "the term sustainable agriculture means an integrated system of plant and animal production practices having a site-specific application that will, over the long term:
+
+- satisfy human food and fiber needs;
+
+- enhance environmental quality and the natural resource base upon which the agricultural economy depends;
+
+- make the most efficient use of nonrenewable resources and on-farm resources and integrate, where appropriate, natural biological cycles and controls;
+
+- sustain the economic viability of farm operations; and
+
+- enhance the quality of life for farmers and society as a whole."
+
+### Organic Farming is Good for Farmers, Consumers and the Environment
+
+Organic agriculture is an ecological production management system that promotes and enhances biodiversity, biological cycles and soil biological activity. Organic food is produced by farmers who emphasize the use of renewable resources and the conservation of soil and water to enhance environmental quality for future generations.  Organic meat, poultry, eggs, and dairy products come from animals that are given no antibiotics or growth hormones. Organic food is produced without using most conventional pesticides, fertilizers made with synthetic ingredients or sewage sludge, or GMOs.
+
+Organic production, with the corresponding practices to maintain soil fertility and soil health is therefore a more benign alternative to conventional, high-value horticulture. A 2007 report from a conference held by the UN’s Food and Agriculture Organization argued that organic farming fights hunger, tackles climate change, and is good for farmers, consumers, and the environment. The strongest benefits of organic agriculture are its use of resources that are independent of fossil fuels, are locally available, incur minimal environmental stresses, and are cost effective. Organic farming also involves trade-offs. Large reviews have found that organic crop yields average about 19–25% lower than conventional yields, so producing the same amount of food can take more land, although diversified organic farms narrow the gap. On the other hand, organic farms support about 30% more species, on average, than conventional farms.
+
+::: {.callout-note}
+## Update: Organic farming by the numbers
+
+- **Worldwide.** In 2024 about 99 million hectares, 2.1% of the world’s farmland, were managed organically by 4.8 million producers. More than half of that area is grazing land in Australia. Global organic sales reached a record 145 billion euros.
+
+- **In the United States.** U.S. organic sales reached a record \$71.6 billion in 2024, about 6% of all food sales; fresh fruits and vegetables are the largest category. Organic food still costs more than conventional food.
+
+- **Keeping the label honest.** The “USDA Organic” seal requires certification by an accredited inspector. After cases of fraud, including shiploads of conventional grain sold as organic, USDA’s Strengthening Organic Enforcement rule took effect in 2024, requiring more inspections and tracking of organic products from farm to store.
+
+*Sources: FiBL and IFOAM – Organics International, The World of Organic Agriculture 2026 (press release Feb. 10, 2026); Organic Trade Association, 2025 Organic Market Report (Apr. 23, 2025); USDA Economic Research Service, Organic Agriculture topic page; Ponisio et al., Proc. R. Soc. B 282:20141396 (2015); Seufert et al., Nature 485:229 (2012); Tuck et al., Journal of Applied Ecology 51:746 (2014); USDA AMS, Strengthening Organic Enforcement final rule (2023).*
+
+:::
+
+### IPM is a Combination of Common-Sense Practices
+
+**Integrated Pest Management** (IPM) refers to a mix of farmer-driven, ecologically-based pest control practices that seeks to reduce reliance on synthetic chemical pesticides. It involves (a) managing pests (keeping them below economically damaging levels) rather than seeking to eradicate them; (b) relying, to the extent possible, on non-chemical measures to keep pest populations low; and (c) selecting and applying pesticides, when they have to be used, in a way that minimizes adverse effects on beneficial organisms, humans, and the environment. It is commonly understood that applying an IPM approach does not necessarily mean eliminating pesticide use, although this is often the case because pesticides are often over-used for a variety of reasons.
+
+The IPM approach regards pesticides as mainly short-term corrective measures when more ecologically based control measures are not working adequately (sometimes referred to as using pesticides as the “last resort”). In those cases when pesticides are used, they should be selected and applied in such a manner as to minimize the amount of disruption that they cause to the environment, such as using products that are non-persistent and applying them in the most targeted way possible.
+
+::: {.callout-tip}
+## Arizona connection: How Arizona cotton growers cut insecticide use by 95%
+
+In 1995 Arizona cotton fields were sprayed with broadly toxic insecticides an average of **12.5 times** a season to fight three key pests: the pink bollworm, the silverleaf whitefly, and the *Lygus* bug, a native plant bug. Heavy spraying killed the predators that normally eat these pests, which made outbreaks worse, and the whitefly was becoming resistant.
+
+Scientists at the **University of Arizona**, working with USDA and growers, built an IPM program around three ideas from this section. First, growers **sample** fields and spray only when pests pass a set threshold. Second, they use **selective** controls that hit the target pest but spare other insects: Bt cotton for the pink bollworm (see Section 8.2), insect growth regulators for whiteflies starting in 1996, and a feeding blocker for *Lygus* bugs starting in 2006. Third, they **conserve natural enemies**, about 20 kinds of predators such as big-eyed bugs, lacewings, lady beetles, and spiders, which now do much of the pest control for free.
+
+By 2006 growers were spraying only about **1.3 times** a season, and the amount of insecticide applied had fallen about 20-fold. The UA team estimates that Arizona cotton growers saved more than **\$500 million** in control costs and crop losses over two decades, while keeping some of the highest cotton yields per acre in the world.
+
+**Think about it.** Fisher writes that excessive pesticide use can lead to “the destruction of natural enemies” and “outbreaks of secondary pests” (Section 9.4). How did the Arizona program reverse that cycle?
+
+*Sources: University of Arizona College of Agriculture and Life Sciences, Cotton IPM impact summaries (2005–2013); Ellsworth et al., “Economic value of conservation biological control in Arizona cotton,” 5th International Symposium on Biological Control of Arthropods (2017; USDA ARS); Ellsworth et al., Keeping Cotton Green! (UA Cooperative Extension).*
+
+:::
+
+#### Biological Control
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Young larvae of the leaf-beetle feed in and on the developing buds of plants, often destroying them. This may stunt plant growth and delay or prevent flowering. Adults (shown) and older larvae feed on leaves and cause severe defoliation. Leaf-beetles can be used as biocontrol for invasive plants such as purple loosestrife.*
+
+:::
+
+**Biological control** (biocontrol) is the use of one biological species to reduce populations of a different species. There has been a substantial increase in commercialization of biocontrol products, such as beneficial insects, cultivated predators and natural or non-toxic pest control products. Biocontrol is being mainstreamed to major agricultural commodities, such as cotton, corn and most commonly vegetable crops. Biocontrol is also slowly emerging in vector control in public health and in areas that for a long time mainly focused on chemical vector control in mosquito/malaria—and black fly/onchocerciasis—control programs. Successful and commercialized examples of biocontrol include ladybugs to depress aphid populations, parasitic wasps to reduce moth populations, use of the bacterium *Bacillus thuringiensis* to kill mosquito and moth larvae, and introduction of fungi, such as Trichoderma, to suppress fungal-caused plant diseases, leaf beetle (*Galerucella calmariensis*) to suppress purple loosestrife, a noxious weed (Figure 1). In all of these cases, the idea is not to completely destroy the pathogen or pest, but rather to reduce the damage below economically significant values.
+
+::: {.callout-tip}
+## Arizona connection: Biocontrol can surprise us: the tamarisk beetle
+
+Like the leaf beetle in Figure 1, the **tamarisk leaf beetle** (*Diorhabda*) was brought to North America to control an invasive plant. Tamarisk, or saltcedar, is a shrubby tree from Eurasia that has crowded out native cottonwoods and willows along many southwestern rivers. After years of testing to make sure the beetles would eat only tamarisk, USDA began releasing them in Nevada and other western states in 2001.
+
+There was a catch. In parts of Arizona, the endangered **southwestern willow flycatcher**, a small songbird, nests in tamarisk thickets where native trees have disappeared. Releases were allowed only far from flycatcher habitat, but a county agency released beetles in southern Utah in 2006, and the beetles spread down the Virgin River toward Arizona. USDA ended its release program in 2010. The beetles kept spreading anyway and have evolved to tolerate hotter, more southern conditions than scientists expected; by 2019 they had reached the Verde River and the lower Colorado River. When the beetles strip the leaves from tamarisk in early summer, flycatcher nests lose their shade and cover.
+
+Biologists are now planting native cottonwoods and willows to replace tamarisk before the beetles arrive and are watching rivers such as the Gila and San Pedro, where flycatchers also nest.
+
+**Think about it.** The tamarisk beetle did exactly what it was supposed to do: it ate only tamarisk. Why did it still cause problems?
+
+*Sources: Paxton, Theimer & Sogge, “Tamarisk biocontrol using tamarisk beetles: potential consequences for riparian birds in the southwestern United States,” The Condor 113:255 (2011); Gaffke et al., USDA Forest Service RMRS (2022); Colorado Public Radio, “Tamarisk-eating beetles evolve heat-proof abilities” (July 26, 2019); Arizona Highways, “Introducing Beetles.”*
+
+:::
+
+#### Intercropping Promotes Plant Interactions
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Intercropping alyssum (the flowering plants shown center left) with organic romaine lettuce for aphid control.*
+
+:::
+
+**Intercropping** means growing two or more crops in close proximity to each other during part or all of their life cycles to promote soil improvement, biodiversity, and pest management. Incorporating intercropping principles into an agricultural operation increases diversity and interaction between plants, arthropods, mammals, birds and microorganisms resulting in a more stable crop-ecosystem and a more efficient use of space, water, sunlight, and nutrients (Figure 2). This collaborative type of crop management mimics nature and is subject to fewer pest outbreaks, improved nutrient cycling and crop nutrient uptake, and increased water infiltration and moisture retention. Soil quality, water quality and wildlife habitat all benefit.
+
+#### Organic Farming Practices Reduce Unnecessary Input Use
+
+In modern agricultural practices, heavy machinery is used to prepare the seedbed for planting, to control weeds, and to harvest the crop. The use of heavy equipment has many advantages in saving time and labor, but can cause compaction of soil and disruption of the natural soil organisms. The problem with soil compaction is that increased soil density limits root penetration depth and may inhibit proper plant growth.
+
+Alternative practices generally encourage **minimal tillage** or **no tillage methods**. With proper planning, this can simultaneously limit compaction, protect soil organisms, reduce costs (if performed correctly), promote water infiltration, and help to prevent topsoil erosion (Figure 3).
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. No-till farming leaves crop residue on the soil surface, which reduces erosion and the loss of soil moisture.*
+
+:::
+
+Tillage of fields does help to break up clods that were previously compacted, so best practices may vary at sites with different soil textures and composition. Another aspect of soil tillage is that it may lead to more rapid decomposition of organic matter due to greater soil aeration. Over large areas of farmland, this has the unintended consequence of releasing more carbon dioxide and nitrous oxide (greenhouse gases) into the atmosphere, thereby contributing to global warming effects. No-till farming can store more carbon near the soil surface, although studies disagree about how much it increases the total carbon stored deeper in the soil. Thus, no-till farming may be advantageous to sustainability issues on the local scale and the global scale. No-till systems of conservation farming have proved a major success in Latin America and are being used in South Asia and Africa.
+
+#### Crop Rotation
+
+**Crop rotations** are planned sequences of crops over time on the same field. Rotating crops provides productivity benefits by improving soil nutrient levels and breaking crop pest cycles. Farmers may also choose to rotate crops in order to reduce their production risk through diversification or to manage scarce resources, such as labor, during planting and harvesting timing. This strategy reduces the pesticide costs by naturally breaking the cycle of weeds, insects and diseases. Also, grass and legumes in a rotation protect water quality by preventing excess nutrients or chemicals from entering water supplies.
+
+::: {.callout-note}
+## Update: Cover crops, windbreaks, and regenerative agriculture
+
+- **Cover crops** are plants such as clover, rye, or vetch grown between cash crops to protect and feed the soil. They hold soil against wind and rain, add organic matter, and, if they are legumes, add nitrogen. U.S. farmers planted cover crops on 18 million acres in 2022, up 17% from 2017 but still only about 5% of cropland. No-till farming is used on about 105 million acres, roughly a third of the cropland where tillage was reported.
+
+- **Windbreaks** are rows of trees or shrubs planted along field edges. They slow the wind, reduce wind erosion and blowing dust (see the I-10 dust box in Section 9.3), and give shelter to birds and beneficial insects.
+
+- **Regenerative agriculture** is a popular label with no single legal definition. It usually means farming that builds soil health by disturbing the soil as little as possible, keeping it covered, keeping living roots in it year-round, increasing crop diversity, and often adding grazing animals. Scientists are still measuring how much carbon these practices can store over the long term.
+
+- **In the desert,** cover crops are harder to grow because they need water. Arizona farmers and ranchers often protect soil instead by leaving crop residue, timing tillage to avoid windy seasons, and managing grazing so that grass cover remains (see the Malpai Borderlands in Chapter 5).
+
+*Sources: Zulauf et al., “Cover Crops and Covered Cropland, 2022 US Census of Agriculture,” farmdoc daily 14:37 (Feb. 22, 2024); American Farm Bureau Federation, “Conservation Practices: Not a One-Size-Fits-All” (2024); No-Till Farmer analysis of the 2022 Census of Agriculture (2024); USDA NRCS, Windbreak/Shelterbelt Establishment (Practice 380).*
+
+:::
+
+| **BOX 2. AN ALTERNATIVE TO SPRAYING: BOLLWORM CONTROL IN SHANDONG** |
+|---|
+| Farmers in Shandong (China) have been using innovative methods to control bollworm infestation in cotton when this insect became resistant to most pesticides. Among the control measures implemented were:<br>1. The use of pest resistant cultivars and interplanting of cotton with wheat or maize.<br>2. Use of lamps and poplar twigs to trap and kill adults to lessen the number of adults.<br>3. If pesticides were used, they were applied on parts of cotton plant’s stem rather than by spraying the whole field (to protect natural enemies of the bollworm).<br>These and some additional biological control tools have proved to be effective in controlling insect populations and insect resistance, protecting surroundings and lowering costs. |
+
+### The Future of the Sustainable Agriculture Concept
+
+Many in the agricultural community have adopted the sense of urgency and direction pointed to by the sustainable agriculture concept.  Sustainability has become an integral component of many government, commercial, and non-profit agriculture research efforts, and it is beginning to be woven into agricultural policy. Increasing numbers of farmers and ranchers have embarked on their own paths to sustainability, incorporating integrated and innovative approaches into their own enterprises.
+
+#### Suggested Supplementary Reading
+
+McMillan, T. 2018. "Menu of the Future: Insects, Weeds, and Bleeding Veggie Burgers." *National Geographic*. November
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 9.6 Chapter Resources
+
+### Summary
+
+In agriculture and horticulture, soil generally refers to the medium for plant growth, typically material within the upper meter or two. Soil plays a key role in plant growth. Beneficial aspects to plants include providing physical support, heat, water, nutrients, and oxygen. Plants also obtain light, carbon dioxide, and some oxygen from the atmosphere, and their roots need oxygen from air spaces in the soil. The prevailing agricultural system has delivered tremendous gains in productivity and efficiency. Food production worldwide has risen in the past 50 years. On the other hand, agriculture profoundly affects many ecological systems. Negative effects of current practices include ecological concerns, economic and social concerns and human health concerns. Pesticides from every chemical class have been detected in groundwater and are commonly found in groundwater beneath agricultural areas. Despite impressive production gains, excessive use of pesticides has proven to be ecologically unsound, leading to the destruction of natural enemies, the increase of pest resistance, pest resurgence, and outbreaks of secondary pests. These consequences have often resulted in higher production costs and lost markets due to undesirable pesticide residue levels, as well as environmental and human health costs. Alternative and sustainable practices in farming and land use include organic agriculture, integrated pest management and biological control. Practices that protect the soil itself include no-till or minimal tillage, cover crops, crop rotation, and windbreaks.
+
+::: {.callout-note}
+## Update: Key corrections and updates in this chapter
+
+- Soil is home to an estimated 59% of Earth’s species and stores more carbon than the atmosphere and all plants combined. About a third of the world’s soils are degraded, and 1.7 billion people live where degraded land has lowered crop yields. Dry-climate soils, which Fisher’s text left out, are thin, low in organic matter, and often contain caliche (Section 9.1).
+
+- Plants get carbon from carbon dioxide in the air and hydrogen and oxygen mainly from water in the soil. Most land plants partner with mycorrhizal fungi, and nickel is now recognized as an essential micronutrient. Roots absorb most nutrients by active transport (Section 9.2).
+
+- The United States had 1.9 million farms in 2022, the fewest since 1850, and the average farmer was 58 years old. Food systems produce about a third of human-caused greenhouse gas emissions. The UN now projects that world population will peak at about 10.3 billion in the 2080s (Section 9.3).
+
+- Chlorpyrifos is now limited to 11 U.S. crops and was added to the Stockholm Convention in 2025; paraquat is banned in about 74 countries (Section 9.4).
+
+- Organic farming covers about 2% of the world’s farmland; it supports more species but averages lower yields. Cover crops grew to 18 million U.S. acres in 2022 (Section 9.5).
+
+:::
+
+::: {.callout-tip}
+## Summary of local connections
+
+The soils of southeastern Arizona tell stories. At Murray Springs, a dark “black mat” buried Clovis tools and mammoth bones about 12,900 years ago. Our dry soils build hard caliche layers and are protected by living biological crusts, and their high pH leaves many garden plants yellow from iron chlorosis. Mesquite roots move water up and down through the soil, and mesquite bosques along the San Pedro depend on groundwater.
+
+Cochise County is one of Arizona’s major farm counties, with \$340 million in sales in 2022 from cattle, hay, pecans, pistachios, and wine grapes, much of it irrigated with groundwater. Bare farmland near Bowie and San Simon caused serious dust crashes on I-10. Arizona has a strong record of controlling pests with fewer chemicals: the boll weevil was eradicated in 1991, the pink bollworm in 2018, and a University of Arizona IPM program cut insecticide use on cotton by about 95%. The prairie dog, once poisoned out of the state as a pest, is back as a keystone species, while the tamarisk beetle shows that even carefully tested biocontrol can have unexpected effects.
+
+:::
+
+### Review Questions
+
+1\. Which of the following is not one of the five soil-forming factors?
+
+A\. Climate
+
+B\. Organisms
+
+C\. Relief
+
+D\. Transpiration rate
+
+E\. Time
+
+2\. You analyze a soil sample for a farmer that has been dealing with fertility issues on her land. You find that it is deficient in all of the soil-derived macronutrients. Which one of the following is a macronutrient derived from the soil?
+
+A\. carbon
+
+B\. nitrogen
+
+C\. hydrogen
+
+D\. iron
+
+E\. oxygen
+
+3\. The farmer adjacent to your land plants a single crop (soybean) over their entire 100-hectare field. This practice is known as a…
+
+A\. Monoculture
+
+B\. Crop plot
+
+C\. Agriplot
+
+D\. Rotational farming
+
+E\. Millibar
+
+4\. Salinization is bad for farmers because it results in…
+
+A\. Pesticide resistance
+
+B\. Salt buildup that makes it harder for plant roots to take up water
+
+C\. Nutrient-poor soils
+
+D\. Blight
+
+E\. Desertification
+
+5\. Besides being long-lasting, persistent organic pollutants share which of the following characteristics:
+
+A\. accumulate in higher trophic levels and are toxic
+
+B\. accumulate in lower trophic levels and are toxic
+
+C\. accumulate in higher trophic levels and are infectious biological agents
+
+D\. accumulate in lower trophic levels and are infectious biological agents
+
+E\. Are toxic and infectious
+
+6\. The grasshopper effect explains which one of the following phenomena?
+
+A\. The mass migration patterns of insects that are similar to, and include, grasshoppers
+
+B\. The lowering of nutrient capacity in soils due to the action of certain types of organisms
+
+C\. The long-range movement of certain types of pollutants across different regions of the Earth
+
+D\. The long-range atmospheric distribution of soil following tilling by farm equipment
+
+E\. The spread of invasive species through international trade in potted plants
+
+7\. An important goal of integrated pest management is to reduce the amount of pests while also…
+
+A\. Reducing the amount of genetically modified crops grown
+
+B\. Reducing the amount of fertilizer used
+
+C\. Introducing species that prey upon and destroy pest species
+
+D\. Integrating market-based strategies for maximization of profits
+
+E\. Reducing the amount of synthetic chemical pesticides used
+
+8\. Which one of the following describes the use of organisms to control pests?
+
+A\. Bioremediation
+
+B\. Intercropping
+
+C\. Species niche partitioning
+
+D\. Vector control
+
+E\. Biological control
+
+9\. What practice allows farmers to improve soil fertility, diversify their crops, and reduce pesticide costs by naturally breaking the cycle of weeds, insects, and diseases?
+
+A\. Monoculture
+
+B\. Biological control
+
+C\. Crop sharing
+
+D\. Crop rotation
+
+E\. Soil tilling
+
+10\. Which one of the following is more indicative of conventional agriculture, and not sustainable agriculture?
+
+A\. Biological control
+
+B\. Intercropping
+
+C\. Monocultures
+
+D\. Integrated pest management
+
+E\. Minimal tillage
+
+11\. (Section 9.1) Why is the “black mat” at the Murray Springs Clovis Site near Sierra Vista important?
+
+A\. It contains the oldest caliche in Arizona
+
+B\. It formed when a nearby volcano erupted
+
+C\. It is a seam of coal that was once mined
+
+D\. It marks where cotton was first grown in Arizona
+
+E\. It buried Clovis tools and mammoth bones and marks the start of the Younger Dryas, about 12,900 years ago
+
+12\. (Section 9.1) Caliche forms in desert soils because…
+
+A\. Heavy rains wash all of the calcium out of the soil
+
+B\. Water carries dissolved calcium carbonate only a short distance down before it evaporates or is taken up by roots, leaving the carbonate behind
+
+C\. Snails and clams build shells in the soil
+
+D\. Volcanic ash hardens when it gets wet
+
+E\. Farmers add lime to their fields every year
+
+13\. (Section 9.1) Which statement about biological soil crusts is correct?
+
+A\. They are formed by tire tracks pressing the soil flat
+
+B\. They speed up wind and water erosion
+
+C\. They form within a few days after a rain
+
+D\. They are living communities of cyanobacteria, lichens, and mosses that hold soil in place and capture nitrogen
+
+E\. They are found only in tropical rainforests
+
+14\. (Section 9.2) Iron chlorosis, which turns the newest leaves of many garden plants yellow, is common in Cochise County mainly because…
+
+A\. High soil pH makes iron insoluble, so roots cannot absorb it even though iron is present
+
+B\. Desert soils contain no iron at all
+
+C\. Too much rain washes iron out of the soil
+
+D\. Iron in desert soils is present at toxic levels
+
+E\. Plants receive too much sunlight
+
+15\. (Section 9.2) Mycorrhizal fungi benefit plants mainly by…
+
+A\. Producing oxygen for the roots
+
+B\. Killing all of the bacteria in the soil
+
+C\. Extending far beyond the roots and delivering phosphorus and water in exchange for sugars
+
+D\. Absorbing carbon dioxide from the air for the plant
+
+E\. Making the soil more alkaline
+
+16\. (Section 9.2) “Hydraulic redistribution” by mesquite trees means that…
+
+A\. Mesquite takes water from the leaves of neighboring plants
+
+B\. Mesquite roots move water between soil layers, for example lifting it from moist deep soil into dry shallow soil at night
+
+C\. Mesquite stores water in its trunk the way a cactus does
+
+D\. Mesquite roots pump groundwater to the surface as springs
+
+E\. Mesquite leaves absorb water vapor from the air
+
+17\. (Section 9.3) Which statement best describes U.S. farms according to the 2022 Census of Agriculture?
+
+A\. There are more farms than ever, and they are getting smaller
+
+B\. The number of farms has not changed since 1950
+
+C\. Most farmers are now under 35 years old
+
+D\. The amount of U.S. farmland is increasing
+
+E\. There are fewer but larger farms, and the average farmer is about 58 years old
+
+18\. (Section 9.3) The dust-related crashes on I-10 between Bowie and San Simon in 2016 were caused mainly by…
+
+A\. Wind lifting soil from land that had been stripped of vegetation to plant orchards
+
+B\. Smoke from a forest fire in the Chiricahua Mountains
+
+C\. Ash from a volcanic eruption in Mexico
+
+D\. Emissions from a copper smelter
+
+E\. Flooding of the Willcox Playa
+
+19\. (Section 9.3) About what share of human-caused greenhouse gas emissions comes from food systems, including farming, land clearing, processing, transport, and waste?
+
+A\. About 1%
+
+B\. About 5%
+
+C\. About 10%
+
+D\. About one-third
+
+E\. About 90%
+
+20\. (Section 9.4) The black-tailed prairie dog shows that “pest” is a subjective term because…
+
+A\. It is an invasive species from Asia
+
+B\. It carries no diseases of any kind
+
+C\. It was poisoned out of Arizona as a pest by about 1960 but has been reintroduced as a keystone species
+
+D\. It eats only cultivated crops
+
+E\. It is protected by law everywhere it lives
+
+21\. (Section 9.4) Arizona eradicated the boll weevil partly by requiring a “host-free period,” which means…
+
+A\. Plowing cotton under after harvest so the weevils have nothing to eat
+
+B\. Spraying DDT on all cotton fields
+
+C\. Importing predatory wasps from Mexico
+
+D\. Growing cotton year-round
+
+E\. Releasing billions of sterile moths from airplanes
+
+22\. (Section 9.4) Since July 1, 2025, how may the insecticide chlorpyrifos be used in the United States?
+
+A\. It is banned for all uses
+
+B\. It is approved for all crops with no limits
+
+C\. Only on lawns and golf courses
+
+D\. On only 11 crops
+
+E\. Only by organic farmers
+
+23\. (Section 9.4) Which statement about the Stockholm Convention is correct?
+
+A\. It bans the use of all pesticides
+
+B\. It is a treaty to eliminate or restrict persistent organic pollutants, and in 2025 its parties agreed to add chlorpyrifos
+
+C\. Every country, including the United States, has ratified it
+
+D\. It covers only heavy metals such as mercury and lead
+
+E\. It bans DDT with no exceptions
+
+24\. (Section 9.5) Arizona’s cotton IPM program reduced insecticide use mainly by…
+
+A\. Switching from modern insecticides back to DDT
+
+B\. Abandoning cotton farming
+
+C\. Spraying every week on a fixed schedule
+
+D\. Using only broad-spectrum insecticides
+
+E\. Sampling fields before spraying, using selective insecticides, and conserving natural enemies
+
+25\. (Section 9.5) Tamarisk leaf beetles eat only tamarisk, yet they have caused concern in Arizona because…
+
+A\. They also feed on cotton
+
+B\. They spread a disease to people
+
+C\. Stripping tamarisk leaves removes nesting cover for the endangered southwestern willow flycatcher
+
+D\. They are poisonous to cattle
+
+E\. They attack native cottonwoods and willows
+
+*See Appendix for answers*
+
+::: {.callout-tip collapse="true"}
+## Answers to review questions 11–25
+
+11\. E   12. B   13. D   14. A   15. C   16. B   17. E   18. A   19. D   20. C   21. A   22. D   23. B   24. E   25. C
+
+Answers to questions 1–10 are in Fisher’s Appendix: 1. D, 2. B, 3. A, 4. B, 5. A, 6. C, 7. E, 8. E, 9. D, 10. E.
+
+**Correction to Fisher’s key:** the correct answer to question 10 is **C** (monocultures), not E. Minimal tillage is a sustainable practice (Section 9.5); monocultures are a hallmark of conventional agriculture (Section 9.3).
+
+:::
+
+::: {.callout-tip}
+## Apply it locally
+
+- **Be a soil detective.** Find a fresh arroyo bank or road cut (or, with permission, dig a small pit). Sketch the horizons you see and note their colors, textures, and any white caliche. Look nearby for dark, lumpy biological soil crust, but do not step on it. Which soil-forming factors best explain what you see?
+
+- **Leaf check.** Walk around campus or your neighborhood and look for plants whose newest leaves are yellow between green veins. Are they native or introduced? Ask the UA Cooperative Extension office in Cochise County how to test your soil’s pH.
+
+- **Visit Murray Springs.** Walk the short BLM interpretive trail at the Murray Springs Clovis Site and look for the black mat in the arroyo banks. What does the layer tell you about the climate 12,900 years ago?
+
+- **Read a pesticide label.** Find a garden insecticide or weed killer at home or in a store (do not open it). Record its signal word (Caution, Warning, or Danger), the protective clothing it requires, and any warnings about bees or water. Is it a broad-spectrum or a selective product?
+
+- **Talk to a grower.** At a local farmers market or farm stand, ask a grower how they control pests and protect their soil from wind. Do they use IPM, cover crops, windbreaks, or organic methods? Where does their irrigation water come from?
+
+:::
+
+### References
+
+*Kelly, L.* (2005). *The global integrated pest management facility. World Bank, Washington, DC. ©* World Bank. Retrieved from <https://hdl.handle.net/10986/19053>. Available under Creative Commons Attribution License 3.0 (CC BY 3.0). Modified from Original.
+
+NAL. (2007). *Sustainable agriculture: Definitions and terms.* Archived at <https://webarchive.library.unt.edu/web/20090115171908/http:/www.nal.usda.gov/afsic/pubs/terms/srb9902.shtml>. Modified from Original.
+
+Theis T. & Tomkin J. (Eds.). (2015). *Sustainability: A comprehensive foundation*. OpenStax CNX. Retrieved from <https://open.umn.edu/opentextbooks/textbooks/sustainability-a-comprehensive-foundation>. Available under Creative Commons Attribution License 3.0 (CC BY 3.0).  Modified from Original.
+
+World Bank. (2004)*. Persistent organic pollutants: Backyards to borders. Washington, DC. © World Bank.* Retrieved from <https://hdl.handle.net/10986/14896>. Available under Creative Commons Attribution License 3.0 (CC BY 3.0 IGO). Modified from Original.
+
+World Bank. (2005). *Sustainable pest management: Achievements and challenges. Washington, DC. © World Bank. Retrieved from <https://hdl.handle.net/10986/8646>.* Available under Creative Commons Attribution License 3.0 (CC BY 3.0). Modified from Original.
+
+World Bank. (2008). *Sustainable land management sourcebook. Washington, DC. © World Bank.* Retrieved from <https://hdl.handle.net/10986/6478>*.* Available under Creative Commons Attribution License 3.0 (CC BY 3.0). Modified from Original.
+
+World Bank; Food and Agriculture Organization; International Fund for Agricultural Development. (2009)*. Gender in agriculture sourcebook. Washington, DC: World Bank. © World Bank.* Retrieved from <https://hdl.handle.net/10986/6603>. Available under Creative Commons Attribution License 3.0 (CC BY 3.0 IGO). Modified from Original.
+
+Page attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher. "Review Questions" is licensed under CC BY 4.0 by Matthew R. Fisher.

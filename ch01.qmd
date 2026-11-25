@@ -1,0 +1,1009 @@
+# Chapter 1: Environmental Science
+
+## 1.1 The Earth, Humans, & the Environment
+
+### What is Environmental Science?
+
+**Environmental science** is the dynamic, interdisciplinary study of the interaction of living and non-living parts of the environment, with special focus on the impact of humans on the environment. The study of environmental science includes circumstances, objects, or conditions by which an organism or community is surrounded and the complex ways in which they interact.
+
+### Why Study Environmental Science?
+
+The need for equitable, ethical, and sustainable use of Earth’s resources by a global population that nears the carrying capacity of the planet requires us not only to understand how human behaviors affect the environment, but also the scientific principles that govern interactions between the living and non-living. Our future depends on our ability to understand and evaluate evidence-based arguments about the environmental consequences of human actions and technologies, and to make informed decisions based on those arguments.
+
+From global climate change to habitat loss driven by human population growth and development, Earth is becoming a different planet—right before our eyes. The global scale and rate of environmental change are beyond anything in recorded human history. Our challenge is to acquire an improved understanding of Earth’s complex environmental systems; systems characterized by interactions within and among their natural and human components that link local to global and short-term to long-term phenomena, and individual behavior to collective action. The complexity of environmental challenges demands that we all participate in finding and implementing solutions leading to long-term environmental sustainability.
+
+::: {.callout-tip}
+## Arizona connection: Your backyard is a laboratory
+
+Cochise County is one of the best places in North America to study environmental science. It lies in the **Madrean Sky Islands**, where isolated mountain ranges such as the Chiricahua, Huachuca, and Dragoon Mountains rise like islands above a “sea” of desert and grassland. Two great mountain chains (the Rocky Mountains to the north and the Sierra Madre Occidental to the south) and two deserts (the Sonoran and the Chihuahuan) meet here. Driving from a valley floor at about 4,000 feet to forested peaks above 9,000 feet passes through plant communities you would otherwise see only by traveling hundreds of miles north.
+
+The result is remarkable diversity. The Sky Island region supports more than 3,000 plant species and more than 450 bird species, nearly half of all the bird species found in the United States. Many species, such as the coppery-tailed trogon and the coatimundi, reach the northern edge of their ranges here.
+
+Nearly every topic in this book plays out close to home: monsoon storms and the water cycle (Chapters 3 and 7), groundwater pumping and the San Pedro River (Chapter 7), Bisbee’s mining legacy (Chapter 7), endangered species (Chapter 5), ranching and farming (Chapter 9), and wildfire and climate change (Chapter 10).
+
+**Think about it.** Name three things you can see from your home or campus that link living and non-living parts of the environment. For each one, describe one way people have changed it.
+
+*Sources: Arizona-Sonora Desert Museum, Sonorensis (2013), Sky Islands issue; Center for Biological Diversity, Sky Islands Conservation.*
+
+:::
+
+#### Perspectives: A brief history of planet Earth:
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Video: “Everything You Need to Know About Planet Earth” (YouTube embed, Kurzgesagt)*
+
+:::
+
+#### Attribution
+
+The Earth, Humans, and the Environment by Alexandra Geddes is licensed under CC BY 4.0. Modified from original by Matthew R. Fisher.
+
+## 1.2 The Process of Science
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. (a) The cyanobacteria seen through a light microscope are some of Earth’s oldest life forms. These (b) stromatolites along the shores of Lake Thetis in Western Australia are ancient structures formed by the layering of cyanobacteria in shallow waters. (Credit a: modification of work by NASA; scale-bar data from Matt Russell; credit b: modification of work by Ruth Ellison)*
+
+:::
+
+Like other natural sciences, environmental science is a science that gathers knowledge about the natural world. The methods of science include careful observation, record keeping, logical and mathematical reasoning, experimentation, and submitting conclusions to the scrutiny of others. Science also requires considerable imagination and creativity; a well-designed experiment is commonly described as elegant or beautiful. Science has considerable practical implications and some science is dedicated to practical applications, such as the prevention of disease (figure 2). Other science proceeds largely motivated by curiosity. Whatever its goal, there is no doubt that science has transformed human existence and will continue to do so.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Biologists may choose to study Escherichia coli (E. coli), a bacterium that is a normal resident of our digestive tracts but which is also sometimes responsible for disease outbreaks. In this micrograph, the bacterium is visualized using a scanning electron microscope and digital colorization. (credit: Eric Erbe; digital colorization by Christopher Pooley, USDA-ARS)*
+
+:::
+
+### The Nature of Science
+
+Biology is a science, but what exactly is science? What does the study of biology share with other scientific disciplines? **Science** (from the Latin *scientia,* meaning "knowledge") can be defined as a process of gaining knowledge about the natural world.
+
+Science is a very specific way of learning about the world. The history of the past 500 years demonstrates that science is a very powerful way of gaining knowledge about the world; it is largely responsible for the technological revolutions that have taken place during this time. There are areas of knowledge, however, that the methods of science cannot be applied to. These include such things as morality, aesthetics, or spirituality. Science cannot investigate these areas because they are outside the realm of material phenomena, the phenomena of matter and energy, and cannot be observed and measured.
+
+The **scientific method** is a method of research with defined steps that include experiments and careful observation. The steps of the scientific method will be examined in detail later, but one of the most important aspects of this method is the testing of hypotheses. A **hypothesis** is a proposed explanatory statement, for a given natural phenomenon, that can be tested. Hypotheses, or tentative explanations, are different than a **scientific theory**. A scientific theory is a widely-accepted, thoroughly tested and confirmed explanation for a set of observations or phenomena. Scientific theory is the foundation of scientific knowledge. In addition, in many scientific disciplines (less so in biology) there are **scientific laws**, often expressed in mathematical formulas, which describe how elements of nature will behave under certain specific conditions, but they do not offer explanations for why they occur.
+
+### Natural Sciences
+
+What would you expect to see in a museum of natural sciences? Frogs? Plants? Dinosaur skeletons? Exhibits about how the brain functions? A planetarium? Gems and minerals? Or maybe all of the above? Science includes such diverse fields as astronomy, computer sciences, psychology, biology, and mathematics. However, those fields of science related to the physical world and its phenomena and processes are considered **natural sciences** and include the disciplines of physics, geology, biology, and chemistry. Environmental science is a cross-disciplinary natural science because it relies on the disciplines of chemistry, biology, and geology.
+
+### Scientific Inquiry
+
+One thing is common to all forms of science: an ultimate goal to know. Curiosity and inquiry are the driving forces for the development of science. Scientists seek to understand the world and the way it operates. Two methods of logical thinking are used: inductive reasoning and deductive reasoning.
+
+**Inductive reasoning** is a form of logical thinking that uses related observations to arrive at a general conclusion. This type of reasoning is common in descriptive science. A life scientist such as a biologist makes observations and records them. These data can be qualitative (descriptive) or quantitative (consisting of numbers), and the raw data can be supplemented with drawings, pictures, photos, or videos. From many observations, the scientist can infer conclusions (inductions) based on evidence. Inductive reasoning involves formulating generalizations inferred from careful observation and the analysis of a large amount of data. Brain studies often work this way. Many brains are observed while people are doing a task. The part of the brain that lights up, indicating activity, is then demonstrated to be the part controlling the response to that task.
+
+**Deductive reasoning** or deduction is the type of logic used in hypothesis-based science. In deductive reasoning, the pattern of thinking moves in the opposite direction as compared to inductive reasoning. Deductive reasoning is a form of logical thinking that uses a general principle or law to forecast specific results. From those general principles, a scientist can extrapolate and predict the specific results that would be valid as long as the general principles are valid. For example, a prediction would be that if the climate is becoming warmer in a region, the distribution of plants and animals should change. Comparisons have been made between distributions in the past and the present, and the many changes that have been found are consistent with a warming climate. Finding the change in distribution is evidence that the climate change conclusion is a valid one.
+
+::: {.callout-tip}
+## Arizona connection: Testing a prediction on a Sky Island
+
+Fisher’s example of deductive reasoning has been tested on a mountain near us. In 1963, ecologist Robert Whittaker and a colleague recorded which plants grew at each elevation along the Catalina Highway, which climbs from desert near Tucson to the top of Mount Lemmon in the Santa Catalina Mountains.
+
+The reasoning ran like this. **General principle:** each plant species can live only within a certain range of temperatures. **Prediction:** if the Southwest warms, mountain plants should shift upslope. **Test:** about 50 years later, University of Arizona researchers surveyed the same route. **Result:** of the 27 most common species, about three-quarters had shifted upslope or now grew in a narrower band of elevations, some by as much as 1,000 feet. Over the same period, average temperatures rose and rainfall declined. The result supports the prediction, but as Fisher explains, it cannot prove it.
+
+**Think about it.** Plants and animals living near the tops of the Chiricahua and Huachuca Mountains have nowhere higher to go. What might happen to them if warming continues?
+
+*Sources: Brusca, R. C., et al. (2013), Dramatic response to climate change in the Southwest: Robert Whittaker’s 1963 Arizona mountain plant transect revisited, Ecology and Evolution 3:3307–3319; University of Arizona news release (Aug. 2013).*
+
+:::
+
+Both types of logical thinking are related to the two main pathways of scientific study: descriptive science and hypothesis-based science. **Descriptive** (or discovery) **science** aims to observe, explore, and discover, while **hypothesis-based science** begins with a specific question or problem and a potential answer or solution that can be tested. The boundary between these two forms of study is often blurred, because most scientific endeavors combine both approaches. Observations lead to questions, questions lead to forming a hypothesis as a possible answer to those questions, and then the hypothesis is tested. Thus, descriptive science and hypothesis-based science are in continuous dialogue.
+
+***"Scientists have become the bearers of the torch of discovery in our quest for knowledge."*** *- Stephen Hawking and Leonard Mlodinow, in* The Grand Design *(2010), Bantam Books*
+
+### Hypothesis Testing
+
+Biologists study the living world by posing questions about it and seeking science-based responses. This approach is common to other sciences as well and is often referred to as the scientific method. The scientific method was used even in ancient times, and it is often credited to England’s Sir Francis Bacon (1561–1626), who set out inductive methods for scientific inquiry. Earlier scholars had already used experiments to test ideas; for example, Ibn al-Haytham (c. 965–1040) used controlled experiments in his studies of light and vision. The scientific method is not exclusively used by biologists but can be applied to almost anything as a logical problem-solving method.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Sir Francis Bacon is often credited with being the first to document the scientific method.*
+
+:::
+
+<!-- IMAGE FIX NEEDED: Fisher’s link to this portrait (on the retired OpenStax CNX site) no longer loads. A public-domain portrait of Bacon is available on Wikimedia Commons. -->
+
+The scientific process typically starts with an observation (often a problem to be solved) that leads to a question. Let’s think about a simple problem that starts with an observation and apply the scientific method to solve the problem. One Monday morning, a student arrives at class and quickly discovers that the classroom is too warm. That is an observation that also describes a problem: the classroom is too warm. The student then asks a question: “Why is the classroom so warm?”
+
+Recall that a hypothesis is a suggested explanation that can be tested. To solve a problem, several hypotheses may be proposed. For example, one hypothesis might be, “The classroom is warm because no one turned on the air conditioning.” But there could be other responses to the question, and therefore other hypotheses may be proposed. A second hypothesis might be, “The classroom is warm because there is a power failure, and so the air conditioning doesn’t work.”
+
+Once a hypothesis has been selected, a prediction may be made. A prediction is similar to a hypothesis but it typically has the format “If . . . then . . . .” For example, the prediction for the first hypothesis might be, “*If* the student turns on the air conditioning, *then* the classroom will no longer be too warm.”
+
+A hypothesis must be testable to ensure that it is valid. For example, a hypothesis that depends on what a bear thinks is not testable, because it can never be known what a bear thinks. It should also be **falsifiable**, meaning that it can be disproven by experimental results. An example of an unfalsifiable hypothesis is “Botticelli’s *Birth of Venus* is beautiful.” There is no experiment that might show this statement to be false. To test a hypothesis, a researcher will conduct one or more experiments designed to eliminate one or more of the hypotheses. This is important. A hypothesis can be disproven, or eliminated, but it can never be proven. Science does not deal in proofs like mathematics. If an experiment fails to disprove a hypothesis, then we find support for that explanation, but this is not to say that down the road a better explanation will not be found, or a more carefully designed experiment will be found to falsify the hypothesis.
+
+Each experiment will have one or more variables and one or more controls. **Experimentalvariables** are any part of the experiment that can vary or change during the experiment. **Controlled variables** are parts of the experiment that do not change. Lastly, experiments might have a **control group**: a group of test subjects that are as similar as possible to all other test subjects, with the exception that they don't receive the experimental treatment (those that do receive it are known as the **experimental group**). For example, in a study testing a weight-loss drug, the control group would be test subjects that don't receive the drug (but they might receive a placebo, such as sugar pill, instead). Look for these various things in the example that follows:
+
+An experiment might be conducted to test the hypothesis that phosphate (a nutrient) promotes the growth of algae in freshwater ponds. A series of artificial ponds are filled with water and half of them are treated by adding phosphate each week, while the other half are treated by adding a non-nutritional mineral that is not used by algae. The experimental variable here is presence/absence of a nutrient (phosphate). One potential controlled variable would be the volume of water in each tank. The amount of water that algae have access to may influence the results, thus researchers want to *control* its influence on the results by making sure all test subjects get the same amount. The control group consists of the tanks that received a placebo (non-nutritional mineral) instead of the phosphate. If the ponds with phosphate show more algal growth, then we have found support for the hypothesis. If they do not, then we reject our hypothesis. Be aware that rejecting one hypothesis does not determine whether or not the other hypotheses can be accepted; it simply eliminates one hypothesis that is not valid (Figure 4). Using the scientific method, the hypotheses that are inconsistent with experimental data are rejected.
+
+::: {.callout-tip}
+## Arizona connection: A 49-year controlled experiment near Portal
+
+One of the longest-running ecology experiments in the world is in Cochise County. In 1977, ecologists James Brown, Diane Davidson, and O. James Reichman laid out 24 plots, each about a quarter hectare (0.6 acre), on Chihuahuan Desert land about 6 km northeast of Portal, at the foot of the Chiricahua Mountains. Every plot is fenced, but the gates in the fences differ:
+
+- **Control plots** have large gates that let all rodents in.
+
+- **Kangaroo rat exclosures** have gates only 1.9 cm (about ¾ inch) square. Kangaroo rats have unusually large skulls (their enlarged ear chambers help them hear predators), so they cannot squeeze through.
+
+- **Rodent removal plots** have no gates; any rodent caught inside is released outside.
+
+The **experimental variable** is whether kangaroo rats are present. Because the control plots are fenced too, any difference cannot be blamed on the fence itself, so fencing is a **controlled variable**. In 1990, Brown and Edward Heske reported that after about 12 years without kangaroo rats, grass cover on the exclosures had roughly tripled, and those plots looked more like grassland than desert scrub. Kangaroo rats dig up soil and eat large seeds, so removing them changed the whole plant community. Ecologists call a species with such an outsized effect a **keystone** species (see Chapter 4).
+
+The project is still running. Researchers trap rodents on every plot about once a month, and all the data are posted free online, so anyone, including you, can analyze nearly 50 years of observations.
+
+**Think about it.** State the hypothesis Brown and Heske tested, a prediction that follows from it, and which plots served as the control group.
+
+*Sources: Brown, J. H., & Heske, E. J. (1990), Control of a desert-grassland transition by a keystone rodent guild, Science 250:1705–1707; Ernest, S. K. M., et al. (2009), Ecology 90:1708; Ernest, S. K. M., et al. (2018), The Portal Project: a long-term study of a Chihuahuan desert ecosystem, bioRxiv 332783.*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. The scientific method is a series of defined steps that include experiments and careful observation. If a hypothesis is not supported by data, a new hypothesis can be proposed.*
+
+:::
+
+In the example below, the scientific method is used to solve an everyday problem. Which part in the example below is the hypothesis? Which is the prediction? Based on the results of the experiment, is the hypothesis supported? If it is not supported, propose some alternative hypotheses.
+
+1. My toaster doesn’t toast my bread.
+
+1. Why doesn’t my toaster work?
+
+1. There is something wrong with the electrical outlet.
+
+1. If something is wrong with the outlet, my coffeemaker also won’t work when plugged into it.
+
+1. I plug my coffeemaker into the outlet.
+
+1. My coffeemaker works.
+
+In practice, the scientific method is not as rigid and structured as it might at first appear. Sometimes an experiment leads to conclusions that favor a change in approach; often, an experiment brings entirely new scientific questions to the puzzle. Many times, science does not operate in a linear fashion; instead, scientists continually draw inferences and make generalizations, finding patterns as their research proceeds. Scientific reasoning is more complex than the scientific method alone suggests.
+
+### Basic and Applied Science
+
+Is it valuable to pursue science for the sake of simply gaining knowledge, or does scientific knowledge only have worth if we can apply it to solving a specific problem or bettering our lives? This question focuses on the differences between two types of science: basic science and applied science.
+
+**Basic science** or “pure” science seeks to expand knowledge regardless of the short-term application of that knowledge. It is not focused on developing a product or a service of immediate public or commercial value. The immediate goal of basic science is knowledge for knowledge’s sake, though this does not mean that in the end it may not result in an application.
+
+In contrast, **applied science** aims to use science to solve real-world problems, such as improving crop yield, finding a cure for a particular disease, or saving animals threatened by a natural disaster. In applied science, the problem is usually defined for the researcher.
+
+Some individuals may perceive applied science as “useful” and basic science as “useless.” A question these people might pose to a scientist advocating knowledge acquisition would be, “What for?” A careful look at the history of science, however, reveals that basic knowledge has resulted in many remarkable applications of great value. Many scientists think that a basic understanding of science is necessary before an application is developed; therefore, applied science relies on the results generated through basic science. Other scientists think that it is time to move on from basic science and instead to find solutions to actual problems. Both approaches are valid. It is true that there are problems that demand immediate attention; however, few solutions would be found without the help of the knowledge generated through basic science.
+
+One example of how basic and applied science can work together to solve practical problems occurred after the discovery of DNA structure led to an understanding of the molecular mechanisms governing DNA replication. Strands of DNA, unique in every human, are found in our cells, where they provide the instructions necessary for life. During DNA replication, new copies of DNA are made, shortly before a cell divides to form new cells. Understanding the mechanisms of DNA replication (through basic science) enabled scientists to develop laboratory techniques that are now used to identify genetic diseases, pinpoint individuals who were at a crime scene, and determine paternity (all examples of applied science). Without basic science, it is unlikely that applied science would exist.
+
+Another example of the link between basic and applied research is the Human Genome Project, a study in which each human chromosome was analyzed and mapped to determine the precise sequence of the DNA code and the exact location of each gene. (The gene is the basic unit of heredity; an individual’s complete collection of genes is his or her genome.) Other organisms have also been studied as part of this project to gain a better understanding of human chromosomes. The Human Genome Project (Figure 5) relied on basic research carried out with non-human organisms and, later, with the human genome. An important end goal eventually became using the data for applied research seeking cures for genetic diseases.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 5. The Human Genome Project was a 13-year collaborative effort among researchers working in several different fields of science. The project was declared complete in 2003; the last gaps in the sequence were filled in 2022. (credit: the U.S. Department of Energy Genome Programs)*
+
+:::
+
+::: {.callout-note}
+## Update
+
+When the Human Genome Project was declared complete in 2003, about 8% of the human genome, mostly long stretches of highly repetitive DNA, still could not be read. In 2022, the Telomere-to-Telomere (T2T) Consortium published the first truly complete, gap-free sequence of a human genome. In 2023, the Human Pangenome Reference Consortium released a draft “pangenome” built from 47 people of diverse ancestry, capturing variation that a single reference sequence misses.
+
+Costs have fallen dramatically. The Human Genome Project cost about \$2.7 billion; today a human genome can be sequenced for well under \$1,000.
+
+*Sources: Nurk, S., et al. (2022), The complete sequence of a human genome, Science 376:44–53; Liao, W.-W., et al. (2023), A draft human pangenome reference, Nature 617:312–324; National Human Genome Research Institute fact sheets.*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: Basic and applied science at Walnut Gulch
+
+Since 1953, scientists with the U.S. Department of Agriculture’s Southwest Watershed Research Center have studied the **Walnut Gulch Experimental Watershed**, about 150 km² (58 square miles) of desert shrubland and grassland surrounding the town of Tombstone. Walnut Gulch drains into the San Pedro River. A network of 88 rain gauges, one of the densest in the world, records every storm.
+
+Much of the work began as **basic science**: How much rain falls in a monsoon thunderstorm, and how much does it vary across just a few miles? How much water soaks in, and how much runs off? How do shrubs and grasses affect erosion? About 60% of the watershed’s roughly 12 inches (312 mm) of yearly precipitation falls during the summer monsoon, often in short, intense storms.
+
+That knowledge became **applied science**. Data from Walnut Gulch have been used to build computer models that predict runoff, flooding, and soil erosion on rangelands, to guide rangeland management, and to test satellite instruments that measure soil moisture from space.
+
+*Sources: USDA-ARS Long-Term Agroecosystem Research network, Walnut Gulch Experimental Watershed site page; Moran, M. S., et al. (2008), Water Resources Research 44, W05S01; USDA, Walnut Gulch precipitation dataset (data.gov).*
+
+:::
+
+### Scientific Work is Transparent & Open to Critique
+
+Whether scientific research is basic science or applied science, scientists must share their findings for other researchers to expand and build upon their discoveries. For this reason, an important aspect of a scientist’s work is disseminating results and communicating with peers. Scientists can share results by presenting them at a scientific meeting or conference, but this approach can reach only the limited few who are present. Instead, most scientists present their results in peer-reviewed articles that are published in scientific journals. **Peer-reviewed articles** are scientific papers that are reviewed, usually anonymously by a scientist’s colleagues, or peers. These colleagues are qualified individuals, often experts in the same research area, who judge whether or not the scientist’s work is suitable for publication. The process of peer review helps to ensure that the research described in a scientific paper or grant proposal is original, significant, logical, ethical, and thorough. Scientists publish their work so other scientists can reproduce their experiments under similar or different conditions to expand on the findings. The experimental results must be consistent with the findings of other scientists.
+
+As you review scientific information, whether in an academic setting or as part of your day-to-day life, it is important to think about the credibility of that information. You might ask yourself: has this scientific information been through the rigorous process of peer review? Are the conclusions based on available data and accepted by the larger scientific community? Scientists are inherently skeptical, especially if conclusions are not supported by evidence (and you should be too).
+
+::: {.callout-note}
+## Update: Judging science in the news today
+
+**Preprints.** Many studies now appear first as preprints on servers such as bioRxiv and medRxiv, before peer review. Preprints share results quickly, and they were widely used during the COVID-19 pandemic, but other experts have not yet checked them, and some conclusions change after review.
+
+**Retractions.** Peer review is not perfect. Journals retract papers found to contain serious errors or misconduct. The Retraction Watch database, now maintained by the nonprofit Crossref, lets anyone check whether a paper has been retracted.
+
+**AI-generated content.** Generative AI can produce realistic text and images, and even citations to studies that do not exist. Check that a cited study is real and says what is claimed.
+
+**Quick checks:** Who did the research, and who paid for it? Was it peer reviewed, or is it a preprint? Do other studies agree? What do expert organizations conclude? This textbook tries to model these habits: every update box lists its sources.
+
+*Sources: Crossref, announcement of the acquisition of the Retraction Watch database (Sept. 2023); bioRxiv and medRxiv “About” pages.*
+
+:::
+
+#### Suggested Supplementary Reading:
+
+Sundermier, A. 2016. "These 5 mind-melting thought experiments helped Albert Einstein come up with his most revolutionary scientific ideas." *Business Insider*. \<https://www.businessinsider.com/5-of-albert-einsteins-thought-experiments-that-revolutionized-science-2016-7\>
+
+#### Attribution
+
+Concepts of Biology by OpenStax is licensed under CC BY 3.0. Modified from the original by Matthew R. Fisher.
+
+## 1.3 Environment & Sustainability
+
+### Introduction to Sustainability
+
+This section introduces the concept of **sustainability,** which refers to the sociopolitical, scientific, and cultural challenges of living within the means of the earth without significantly impairing its function.
+
+### Taking The Long View: Sustainability in Evolutionary and Ecological Perspective
+
+Of the different forms of life that have inhabited the Earth in its three to four billion year history, 99.9% are now extinct. Against this backdrop, the human enterprise with its roughly 300,000-year history barely merits attention. As the American novelist Mark Twain once remarked, if our planet’s history were to be compared to the Eiffel Tower, human history would be a mere smear on the very tip of the tower. But while modern humans (*Homo sapiens*) might be insignificant in geologic time, we are by no means insignificant in terms of our recent planetary impact. A 1986 study estimated that 40% of the product of terrestrial plant photosynthesis — the basis of the food chain for most animal and bird life — was being appropriated by humans for their use. More recent studies estimate that 25% of photosynthesis on continental shelves (coastal areas) is ultimately being used to satisfy human demand. Human appropriation of such natural resources is having a profound impact upon the wide diversity of other species that also depend on them.
+
+::: {.callout-note}
+## Update
+
+**How long have humans been here?** Fossils from Jebel Irhoud, Morocco, push the origin of *Homo sapiens* back to about 300,000 years ago.
+
+**How much plant growth do we use?** Newer estimates put the human share of the land’s yearly plant production (net primary production) at about one-quarter, up from about 14% in 1910. Harvest, land clearing, and fires all count toward that share.
+
+**How fast are species disappearing?** The 2019 global assessment by IPBES (the Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services) estimated that about 1 million of Earth’s roughly 8 million plant and animal species are threatened with extinction. It found the current extinction rate is at least tens to hundreds of times higher than the average over the past 10 million years. That is lower than Fisher’s “10,000 times” figure, but it is still far above natural background rates.
+
+*Sources: Hublin, J.-J., et al. (2017), Nature 546:289–292; Krausmann, F., et al. (2013), Global human appropriation of net primary production doubled in the 20th century, PNAS 110:10324–10329; IPBES (2019), Global Assessment Report on Biodiversity and Ecosystem Services, Summary for Policymakers.*
+
+:::
+
+Evolution normally results in the generation of new lifeforms at a rate that outstrips the extinction of other species;  this results in strong biological diversity. However, scientists have evidence that, for the first observable time in evolutionary history, another species — *Homo sapiens* — has upset this balance to the degree that the rate of species extinction is now estimated at 10,000 times the rate of species renewal. Human beings, just one species among millions, are crowding out the other species we share the planet with. Evidence of human interference with the natural world is visible in practically every ecosystem from the presence of pollutants in the stratosphere to the artificially changed courses of the majority of river systems on the planet. It is argued that ever since we abandoned nomadic, gatherer-hunter ways of life for settled societies some 12,000 years ago, humans have continually manipulated their natural world to meet their needs. While this observation is a correct one, the rate, scale, and the nature of human-induced global change — particularly in the post-industrial period — is unprecedented in the history of life on Earth.
+
+::: {.callout-tip}
+## Arizona connection: Mammoth hunters on the San Pedro
+
+Some of the best evidence for early human impact in North America comes from the San Pedro Valley. About 13,000 years ago, people of the **Clovis** culture camped at Murray Springs, a few miles east of today’s Sierra Vista. They killed and butchered mammoths and bison, and left behind spear points and other stone tools. Mammoths, horses, camels, and dire wolves still roamed the valley. The nearby Lehner Mammoth-Kill Site and several other Clovis sites make the upper San Pedro the densest concentration of Clovis mammoth kills known.
+
+At Murray Springs, the Clovis-age ground surface is buried under a dark layer called the **black mat**, which formed as the climate abruptly changed. Below it lie mammoth bones and even mammoth footprints; above it, the large Ice Age mammals are gone. Scientists still debate why so many large North American mammals went extinct around this time: overhunting by newly arrived people (an idea championed by University of Arizona ecologist Paul Martin), rapid climate change, or a combination. A proposed cosmic impact has also been tested here, with mixed results. The question is a good example of how scientists weigh competing hypotheses.
+
+**See it yourself.** Murray Springs is a National Historic Landmark in the San Pedro Riparian National Conservation Area, with a short interpretive trail.
+
+*Sources: Haynes, C. V., Jr., & Huckell, B. B. (eds.) (2007), Murray Springs: A Clovis Site with Multiple Activity Areas in the San Pedro Valley, Arizona (University of Arizona Press); Haynes, C. V., Jr., et al. (2010), PNAS 107:4010–4015; USGS, “Paleowetland deposits showing black mat”; Bureau of Land Management.*
+
+:::
+
+There are three primary reasons for this:
+
+Firstly, mechanization of both industry and agriculture in the last century resulted in vastly improved labor productivity which enabled the creation of goods and services. Since then, scientific advance and technological innovation — powered by ever-increasing inputs of fossil fuels and their derivatives — have revolutionized every industry and created many new ones. The subsequent development of western consumer culture, and the satisfaction of the accompanying disposable mentality, has generated material flows of an unprecedented scale. The Wuppertal Institute estimates that humans are now responsible for moving greater amounts of matter across the planet than all natural occurrences (earthquakes, storms, etc.) put together.
+
+Secondly, the sheer size of the human population is unprecedented. Every passing year adds about 70 million more people to the planet. Even though the environmental impact varies significantly between countries (and within them), the exponential growth in human numbers, coupled with rising material expectations in a world of limited resources, has catapulted the issue of distribution to prominence. Global inequalities in resource consumption and purchasing power mark the clearest dividing line between the haves and the have-nots. It has become apparent that present patterns of production and consumption are unsustainable for a global population that is projected to reach about 9.7 billion by the year 2050. If ecological crises and rising social conflict are to be countered, the present rates of over-consumption by a rich minority, and under-consumption by a large majority, will have to be brought into balance.
+
+::: {.callout-note}
+## Update
+
+The world passed **8 billion people** on November 15, 2022, and reached about 8.2 billion in 2024. Growth is slowing: the population now adds roughly 70 million people a year, compared with about 90 million when Fisher’s source was written. The United Nations projects about 9.7 billion people in 2050 and a peak of about 10.3 billion in the mid-2080s, followed by a slow decline. Chapter 4 covers human population in detail.
+
+*Source: United Nations Department of Economic and Social Affairs, World Population Prospects 2024.*
+
+:::
+
+Thirdly, it is not only the rate and the scale of change but the nature of that change that is unprecedented. Human inventiveness has introduced chemicals and materials into the environment which either do not occur naturally at all, or do not occur in the ratios in which we have introduced them. These persistent chemical pollutants are believed to be causing alterations in the environment, the effects of which are only slowly manifesting themselves, and the full scale of which is beyond calculation. CFCs and PCBs are but two examples of the approximately 100,000 chemicals currently in global circulation. (Between 500 and 1,000 new chemicals are being added to this list annually.) The majority of these chemicals have not been tested for their toxicity on humans and other life forms, let alone tested for their effects in combination with other chemicals. These issues are now the subject of special UN and other intergovernmental working groups.
+
+::: {.callout-note}
+## Update
+
+A 2020 inventory of national chemical registries found **more than 350,000** chemicals and chemical mixtures registered for production and use worldwide, more than three times the commonly cited figure of 100,000. The identities of many are confidential or poorly described.
+
+International agreements now address some of the worst offenders. The Montreal Protocol (1987) phased out CFCs (see Section 10.2), and the Stockholm Convention (2001) bans or restricts persistent organic pollutants, including PCBs and three PFAS “forever chemicals” (PFOS in 2009, PFOA in 2019, and PFHxS in 2022; see Section 7.4).
+
+*Sources: Wang, Z., et al. (2020), Toward a global understanding of chemical pollution, Environmental Science & Technology 54:2575–2584; Stockholm Convention on Persistent Organic Pollutants.*
+
+:::
+
+### The Evolution of Sustainability Itself
+
+*Our Common Future* (1987), the report of the World Commission on Environment and Development, is widely credited with having popularized the concept of **sustainable development.** It defines sustainable development in the following ways...
+
+- ...development that meets the needs of the present without compromising the ability of future generations to meet their own needs.
+
+- ... sustainable development is not a fixed state of harmony, but rather a process of change in which the exploitation of resources, the orientation of the technological development, and institutional change are made consistent with future as well as present needs.
+
+The concept of sustainability, however, can be traced back much farther to the oral histories of indigenous cultures. For example, the principle of inter-generational equity is captured in the widely quoted saying (its exact origin is uncertain), ‘we do not inherit the Earth from our parents, we borrow it from our children’. The Haudenosaunee (Iroquois) principle of considering the “seventh generation” is another illustration. According to this, before any major action was to be undertaken its potential consequences on the seventh generation had to be considered. For a species that at present is only about 12,000 generations old and whose current political decision-makers operate on time scales of months or few years at most, the thought that other human cultures have based their decision-making systems on time scales of many decades seems wise but unfortunately inconceivable in the current political climate.
+
+### Environmental Equity
+
+While much progress is being made to improve resource efficiency, far less progress has been made to improve resource distribution. Currently, just one-fifth of the global population is consuming three-quarters of the earth’s resources (Figure 1). If the remaining four-fifths were to exercise their right to grow to the level of the rich minority it would result in ecological devastation. So far, global income inequalities and lack of purchasing power have prevented poorer countries from reaching the standard of living (and also resource consumption/waste emission) of the industrialized countries.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1 (no caption in Fisher). Graphic comparing resource consumption between wealthy and poor countries. No credit is given.* **VISUAL UPDATE CANDIDATE: this graphic is undated and uncredited, so its license cannot be confirmed. Replace it with a current chart, such as consumption-based CO₂ emissions per person by country from Our World in Data (CC BY).**
+
+:::
+
+Countries such as China, Brazil, India, and Malaysia are, however, catching up fast. In such a situation, global consumption of resources and energy needs to be drastically reduced to a point where it can be repeated by future generations. But who will do the reducing? Poorer nations want to produce and consume more. Yet so do richer countries: their economies demand ever greater consumption-based expansion. Such stalemates have prevented any meaningful progress towards equitable and sustainable resource distribution at the international level. These issues of fairness and distributional justice remain unresolved.
+
+::: {.callout-note}
+## Update
+
+Inequality in resource use remains large. One widely cited analysis estimates that the richest 10% of the world’s people are responsible for about half of all carbon emissions from consumption, while the poorest half are responsible for about 8%.
+
+Since Fisher’s source was written, China has become the world’s largest annual emitter of carbon dioxide, although the United States has emitted more in total since the Industrial Revolution.
+
+*Sources: Oxfam and Stockholm Environment Institute (2023), Climate Equality: A Planet for the 99%; Global Carbon Project, Global Carbon Budget 2025.*
+
+:::
+
+### Concepts in Environmental Science
+
+The **ecological footprint** (EF), developed by Canadian ecologist and planner William Rees, is basically an accounting tool that uses land as the unit of measurement to assess per capita consumption, production, and discharge needs. It starts from the assumption that every category of energy and material consumption and waste discharge requires the productive or absorptive capacity of a finite area of land or water. If we (add up) all the land requirements for all categories of consumption and waste discharge by a defined population, the total area represents the Ecological Footprint of that population on Earth whether or not this area coincides with the population’s home region.
+
+Land is used as the unit of measurement for the simple reason that, according to Rees, "Land area not only captures planet Earth’s finiteness, it can also be seen as a proxy for numerous essential life support functions from gas exchange to nutrient recycling ... land supports photosynthesis, the energy conduit for the web of life. Photosynthesis sustains all important food chains and maintains the structural integrity of ecosystems."
+
+What does the ecological footprint tell us? Ecological footprint analysis can tell us in a vivid, ready-to-grasp manner how much of the Earth’s environmental functions are needed to support human activities. It also makes visible the extent to which consumer lifestyles and behaviors are ecologically sustainable. Rees and his colleagues calculated that the ecological footprint of the average American is – conservatively – 5.1 hectares per capita of productive land. With roughly 7.4 billion hectares of the planet’s total surface area of 51 billion hectares available for human consumption, if the current global population were to adopt American consumer lifestyles we would need two additional planets to produce the resources, absorb the wastes, and provide general life-support functions.
+
+::: {.callout-note}
+## Update
+
+The Global Footprint Network now reports footprints in **global hectares (gha)**, hectares adjusted to world-average productivity. Humanity currently uses resources about 1.7 times as fast as Earth’s ecosystems can regenerate them, as if we had 1.7 Earths. In 2026, **Earth Overshoot Day**, the date when humanity has used up a year’s worth of nature’s regeneration, fell on July 30.
+
+The average American’s footprint is about 8 gha, compared with about 1.5 gha of biocapacity available per person worldwide. If everyone lived like the average American, we would need about **five Earths**, not the three implied by Fisher’s older figures.
+
+*Sources: Global Footprint Network, Earth Overshoot Day 2026 press release (June 2026) and “How many Earths?” calculation page; National Footprint and Biocapacity Accounts (2025–2026 editions).*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: Efficiency vs. total demand at Fort Huachuca
+
+Cochise County offers a real test of what “sustainable” means. Fort Huachuca, the county’s largest employer, depends on the same aquifer that feeds the San Pedro River. Starting in the 1990s, the fort installed water-efficient fixtures and irrigation, replaced grass fields with artificial turf, reused treated wastewater, and recharged effluent back into the aquifer. By about 2010, it had cut its groundwater pumping by more than 60% (from about 3,000 to about 1,100 acre-feet a year). The Army and its partners also bought conservation easements on nearby farms and ranches, retiring about 1,000 acre-feet a year of irrigation pumping.
+
+Has it been enough? The Arizona Department of Water Resources reported in 2024 that the gap between pumping and natural recharge in the Sierra Vista area had shrunk from about 33,000 acre-feet a year in 1990 to about 20,000 acre-feet a year, mostly because farms stopped pumping. But a gap remains, monitoring wells near the river keep declining, and conservation groups argue in court that the fort and the community it supports are still drying the river. Using water more efficiently is not the same as living within the aquifer’s means.
+
+**Think about it.** Apply Fisher’s definition of sustainable development to the Sierra Vista area. What would it take for the region to stop drawing down its aquifer? (See also Section 7.6.)
+
+*Sources: U.S. Army Garrison Fort Huachuca, Water Resources presentation to the University of Arizona Water Resources Research Center (c. 2011); Army.mil (2010), “Water resources management at Fort Huachuca continues 15 years later”; Arizona Daily Star, reporting on ADWR’s December 2024 report; Center for Biological Diversity report (April 2025).*
+
+:::
+
+The **precautionary principle** is an important concept in environmental sustainability. A 1998 consensus statement characterized the precautionary principle this way: “when an activity raises threats of harm to human health or the environment, precautionary measures should be taken even if some cause and effect relationships are not fully established scientifically”. For example, if a new pesticide chemical is created, the precautionary principle would dictate that we presume, for the sake of safety, that the chemical may have potential negative consequences for the environment and/or human health, even if such consequences have not been proven yet. In other words, it is best to proceed cautiously in the face of incomplete knowledge about something's potential harm.
+
+### Some Indicators of Global Environmental Stress
+
+Forests **—** Deforestation remains a main issue. 1 million hectares of forest were lost every year in the decade 1980-1990. The largest losses of forest area are taking place in the tropical moist deciduous forests, the zone best suited to human settlement and agriculture. Recent estimates suggest that nearly two-thirds of tropical deforestation is due to farmers clearing land for agriculture. There is increasing concern about the decline in forest quality associated with intensive use of forests and unregulated access.
+
+Soil — As much as 10% of the earth’s vegetated surface is now at least moderately degraded. Trends in soil quality and management of irrigated land raise serious questions about longer-term sustainability. It is estimated that about 20% of the world’s 250 million hectares of irrigated land are already degraded to the point where crop production is seriously reduced.
+
+Fresh Water — Some 20% of the world’s population lacks access to safe water and 50% lacks access to safe sanitation. If current trends in water use persist, two-thirds of the world’s population could be living in countries experiencing moderate or high water stress by 2025.
+
+Marine fisheries — 25% of the world’s marine fisheries are being fished at their maximum level of productivity and 35% are overfished (yields are declining). In order to maintain current per capita consumption of fish, global fish harvests must be increased; much of the increase might come through aquaculture which is a known source of water pollution, wetland loss and mangrove swamp destruction.
+
+Biodiversity — Biodiversity is increasingly coming under threat from development, which destroys or degrades natural habitats, and from pollution from a variety of sources. The first comprehensive global assessment of biodiversity put the total number of species at close to 14 million and found that between 1% and 11% of the world’s species may be threatened by extinction every decade. Coastal ecosystems, which host a very large proportion of marine species, are at great risk with perhaps one-third of the world’s coasts at high potential risk of degradation and another 17% at moderate risk.
+
+Atmosphere — The Intergovernmental Panel on Climate Change has established that human activities are having a discernible influence on global climate. CO2 emissions in most industrialized countries have risen during the past few years and countries generally failed to stabilize their greenhouse gas emissions at 1990 levels by 2000 as required by the Climate Change convention.
+
+Toxic chemicals — About 100,000 chemicals are now in commercial use and their potential impacts on human health and ecological function represent largely unknown risks. Persistent organic pollutants are now so widely distributed by air and ocean currents that they are found in the tissues of people and wildlife everywhere; they are of particular concern because of their high levels of toxicity and persistence in the environment.
+
+Hazardous wastes — Pollution from heavy metals, especially from their use in industry and mining, is also creating serious health consequences in many parts of the world. Incidents and accidents involving uncontrolled radioactive sources continue to increase, and particular risks are posed by the legacy of contaminated areas left from military activities involving nuclear materials.
+
+Waste — Domestic and industrial waste production continues to increase in both absolute and per capita terms, worldwide. In the developed world, per capita waste generation has increased threefold over the past 20 years; in developing countries, it is highly likely that waste generation will double during the next decade. The level of awareness regarding the health and environmental impacts of inadequate waste disposal remains rather poor; poor sanitation and waste management infrastructure is still one of the principal causes of death and disability for the urban poor.
+
+::: {.callout-note}
+## Update: (Fisher’s list above reflects data from the 1980s and 1990s)
+
+- **Forests:** About 10.9 million hectares of forest were cleared each year in 2015–2025, down from 17.6 million a year in 1990–2000. (Fisher’s figure of 1 million hectares a year for the 1980s was far too low.) Counting forests that regrow or are planted, the net loss is about 4.1 million hectares a year. Forests cover 4.14 billion hectares, about 32% of Earth’s land.
+
+- **Soil:** FAO’s global soil assessment found about one-third of the world’s land moderately to highly degraded by erosion, salinization, compaction, nutrient loss, and pollution.
+
+- **Fresh water:** In 2024, 2.1 billion people lacked safely managed drinking water and 3.4 billion lacked safely managed sanitation. Roughly half of the world’s people face severe water scarcity for at least part of the year (see Chapter 7).
+
+- **Marine fisheries:** In 2026, FAO classified 37.6% of assessed fish stocks as overfished. Because well-managed stocks tend to be the largest, about 73% of the fish actually landed came from sustainable stocks. Aquaculture now produces more than half of all aquatic animals people use.
+
+- **Biodiversity:** About 1 million of an estimated 8 million species are threatened with extinction (IPBES 2019).
+
+- **Atmosphere:** Carbon dioxide now exceeds 420 parts per million, up from about 280 before the Industrial Revolution. 2024 was the first calendar year more than 1.5 °C warmer than pre-industrial times. The 2015 Paris Agreement replaced the 1990s targets Fisher mentions; the United States’ second withdrawal from it took effect on January 27, 2026 (see Section 10.4).
+
+- **Toxic chemicals:** More than 350,000 chemicals and mixtures are registered for use (see the update above).
+
+- **Waste:** The world produced about 2.1 billion tonnes of municipal solid waste in 2023, a figure projected to reach 3.8 billion tonnes by 2050 without changes in policy.
+
+*Sources: FAO, Global Forest Resources Assessment 2025; FAO & ITPS (2015), Status of the World’s Soil Resources; WHO/UNICEF JMP (2025); UN World Water Development Report (2024); FAO, The State of World Fisheries and Aquaculture 2026; IPBES (2019); NOAA Global Monitoring Laboratory; WMO, State of the Global Climate 2024; UNEP, Global Waste Management Outlook 2024.*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: Environmental indicators close to home
+
+- **Drought:** Tree-ring records show that 2000–2021 was the driest 22-year period in southwestern North America in at least 1,200 years, and human-caused warming made it substantially worse.
+
+- **Wildfire:** In 2011, the Horseshoe 2 Fire burned about 223,000 acres in and around the Chiricahua Mountains, and the Monument Fire burned about 30,000 acres in the Huachucas and destroyed dozens of homes near Sierra Vista.
+
+- **Groundwater:** Water levels in the Willcox Basin are falling about 3 feet a year, and wells near the San Pedro River continue to decline (see Chapter 7).
+
+- **Invasive species:** Lehmann lovegrass, an African grass planted widely in the mid-1900s to control erosion, now dominates many Cochise County grasslands, changing fire patterns and crowding out native grasses and the wildlife that depend on them.
+
+**Think about it.** Choose one indicator above. What data would you collect to tell whether conditions in Cochise County are getting better or worse?
+
+*Sources: Williams, A. P., Cook, B. I., & Smerdon, J. E. (2022), Rapid intensification of the emerging southwestern North American megadrought in 2020–2021, Nature Climate Change 12:232–234; USDA Forest Service, Coronado National Forest fire reports (2011); Arizona Department of Water Resources; USDA Natural Resources Conservation Service plant guides.*
+
+:::
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 1.4 Environmental Ethics
+
+### Frontier Ethic
+
+The ways in which humans interact with the land and its natural resources are determined by ethical attitudes and behaviors. Early European settlers in North America rapidly consumed the natural resources of the land. After they depleted one area, they moved westward to new frontiers. Their attitude towards the land was that of a **frontier ethic**. A frontier ethic assumes that the earth has an unlimited supply of resources. If resources run out in one area, more can be found elsewhere or alternatively human ingenuity will find substitutes. This attitude sees humans as masters who manage the planet. The frontier ethic is completely anthropocentric (human-centered), for only the needs of humans are considered.
+
+Most industrialized societies experience population and economic growth that are based upon this frontier ethic, assuming that infinite resources exist to support continued growth indefinitely. In fact, economic growth is considered a measure of how well a society is doing. The late economist Julian Simon pointed out that life on earth has never been better, and that population growth means more creative minds to solve future problems and give us an even better standard of living. However, now that the human population has passed eight billion and few frontiers are left, many are beginning to question the frontier ethic. Such people are moving toward an environmental ethic, which includes humans as part of the natural community rather than managers of it. Such an ethic places limits on human activities (e.g., uncontrolled resource use), that may adversely affect the natural community.
+
+Some of those still subscribing to the frontier ethic suggest that outer space may be the new frontier. If we run out of resources (or space) on earth, they argue, we can simply populate other planets. This seems an unlikely solution, as even the most aggressive colonization plan would be incapable of transferring people to extraterrestrial colonies at a significant rate. Natural population growth on earth would outpace the colonization effort. A more likely scenario would be that space could provide the resources (e.g. from asteroid mining) that might help to sustain human existence on earth.
+
+### Sustainable Ethic
+
+A **sustainable ethic** is an environmental ethic by which people treat the earth as if its resources are limited. This ethic assumes that the earth’s resources are not unlimited and that humans must use and conserve resources in a manner that allows their continued use in the future. A sustainable ethic also assumes that humans are a part of the natural environment and that we suffer when the health of a natural ecosystem is impaired. A sustainable ethic includes the following tenets:
+
+- The earth has a limited supply of resources.
+
+- Humans must conserve resources.
+
+- Humans share the earth’s resources with other living things.
+
+- Growth is not sustainable.
+
+- Humans are a part of nature.
+
+- Humans are affected by natural laws.
+
+- Humans succeed best when they maintain the integrity of natural processes and cooperate with nature.
+
+For example, if a fuel shortage occurs, how can the problem be solved in a way that is consistent with a sustainable ethic? The solutions might include finding new ways to conserve oil or developing renewable energy alternatives. A sustainable ethic attitude in the face of such a problem would be that if drilling for oil damages the ecosystem, then that damage will affect the human population as well. A sustainable ethic can be either anthropocentric or biocentric (life-centered). An advocate for conserving oil resources may consider all oil resources as the property of humans. Using oil resources wisely so that future generations have access to them is an attitude consistent with an anthropocentric ethic. Using resources wisely to prevent ecological damage is in accord with a biocentric ethic.
+
+### Land Ethic
+
+Aldo Leopold, an American wildlife natural historian and philosopher, advocated a biocentric ethic in his book, *A Sand County Almanac*. He suggested that humans had always considered land as property, just as ancient Greeks considered slaves as property. He believed that mistreatment of land (or of slaves) makes little economic or moral sense, much as today the concept of slavery is considered immoral. All humans are merely one component of an ethical framework. Leopold suggested that land be included in an ethical framework, calling this the land ethic.
+
+“The **land ethic** simply enlarges the boundary of the community to include soils, waters, plants and animals; or collectively, the land. In short, a land ethic changes the role of *Homo sapiens* from conqueror of the land-community to plain member and citizen of it. It implies respect for his fellow members, and also respect for the community as such.” (Aldo Leopold, 1949)
+
+Leopold divided conservationists into two groups: one group that regards the soil as a commodity and the other that regards the land as biota, with a broad interpretation of its function. If we apply this idea to the field of forestry, the first group of conservationists would grow trees like cabbages, while the second group would strive to maintain a natural ecosystem. Leopold maintained that the conservation movement must be based upon more than just economic necessity. Species with no discernible economic value to humans may be an integral part of a functioning ecosystem. The land ethic respects all parts of the natural world regardless of their utility, and decisions based upon that ethic result in more stable biological communities.
+
+“Anything is right when it tends to preserve the integrity, stability and beauty of the biotic community. It is wrong when it tends to do otherwise.” (Aldo Leopold, 1949)
+
+::: {.callout-tip}
+## Arizona connection: Aldo Leopold’s Arizona years
+
+Aldo Leopold’s ideas took shape in our part of the world. In 1909, fresh out of Yale’s forestry school, he was assigned to the brand-new Apache National Forest in the Arizona Territory, near Springerville. That September, on a rimrock above the Black River, he and his crew shot a mother wolf and her pups, as government policy then encouraged. Decades later, in his essay “Thinking Like a Mountain,” he described reaching the dying wolf in time “to watch a fierce green fire dying in her eyes.” He came to see that killing predators led to exploding deer herds that stripped the mountains of plants.
+
+Leopold also studied the grasslands of southern Arizona. In a 1924 paper, “Grass, Brush, Timber, and Fire in Southern Arizona,” he argued that heavy grazing had removed the grass that once carried frequent fires. Without grass and fire, brush spread and “took the country,” and erosion began. Range ecologists still test and debate these ideas today. That same year, Leopold’s proposal created the Gila Wilderness in New Mexico, the world’s first officially designated wilderness area.
+
+His wolves have returned. Mexican gray wolves were reintroduced to the Blue Range of eastern Arizona in 1998, and the wild population in Arizona and New Mexico had grown to more than 300 animals by 2026.
+
+**Think about it.** How did Leopold’s experience in Arizona move him from a utilitarian ethic toward a land ethic?
+
+*Sources: Leopold, A. (1949), A Sand County Almanac (“Thinking Like a Mountain”); Leopold, A. (1924), Grass, brush, timber, and fire in southern Arizona, Journal of Forestry 22(6):1–10; Flader, S. (2012), Searching for Aldo Leopold’s green fire, Forest History Today; U.S. Fish and Wildlife Service, Mexican Wolf Recovery Program annual counts.*
+
+:::
+
+### Hetch Hetchy Valley
+
+In 1913, the Hetch Hetchy Valley - located in Yosemite National Park in California - was the site of a conflict between two factions, one with an anthropocentric ethic and the other, a biocentric ethic. As the last American frontiers were settled, the rate of forest destruction started to concern the public.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Yosemite valley, California, USA.* **VISUAL UPDATE CANDIDATE: this photo is uncredited, and it shows Yosemite Valley rather than Hetch Hetchy. Consider a public-domain historical photo of Hetch Hetchy Valley before and after the dam (Library of Congress or Wikimedia Commons).**
+
+:::
+
+The conservation movement gained momentum, but quickly broke into two factions. One faction, led by Gifford Pinchot, Chief Forester under Teddy Roosevelt, advocated utilitarian conservation (i.e., conservation of resources for the good of the public). The other faction, led by John Muir, advocated preservation of forests and other wilderness for their inherent value. Both groups rejected the first tenet of frontier ethics, the assumption that resources are limitless. However, the conservationists agreed with the rest of the tenets of frontier ethics, while the preservationists agreed with the tenets of the sustainable ethic.
+
+The Hetch Hetchy Valley was part of a protected National Park, but after the devastating fires of the 1906 San Francisco earthquake, residents of San Francisco wanted to dam the valley to provide their city with a stable supply of water. Gifford Pinchot favored the dam.
+
+“As to my attitude regarding the proposed use of Hetch Hetchy by the city of San Francisco…I am fully persuaded that… the injury…by substituting a lake for the present swampy floor of the valley…is altogether unimportant compared with the benefits to be derived from its use as a reservoir.
+
+“The fundamental principle of the whole conservation policy is that of use, to take every part of the land and its resources and put it to that use in which it will serve the most people.” (Gifford Pinchot, 1913)
+
+John Muir, the founder of the Sierra Club and a great lover of wilderness, led the fight against the dam. He saw wilderness as having an intrinsic value, separate from its utilitarian value to people. He advocated preservation of wild places for their inherent beauty and for the sake of the creatures that live there. The issue aroused the American public, who were becoming increasingly alarmed at the growth of cities and the destruction of the landscape for the sake of commercial enterprises. Key senators received thousands of letters of protest.
+
+“These temple destroyers, devotees of ravaging commercialism, seem to have a perfect contempt for Nature, and instead of lifting their eyes to the God of the Mountains, lift them to the Almighty Dollar.” (John Muir, 1912)
+
+Despite public protest, Congress voted to dam the valley. The preservationists lost the fight for the Hetch Hetchy Valley, but their questioning of traditional American values had some lasting effects. In 1916, Congress passed the “National Park System Organic Act,” which declared that parks were to be maintained in a manner that left them unimpaired for future generations. As we use our public lands, we continue to debate whether we should be guided by preservationism or conservationism.
+
+### The Tragedy of the Commons
+
+In his essay, The Tragedy of the Commons, Garrett Hardin (1968) looked at what happens when humans do not limit their actions by including the land as part of their ethic. The **tragedy of the commons** develops in the following way: Imagine a pasture open to all (the 'commons'). It is to be expected that each herdsman will try to keep as many cattle as possible on the commons. As rational beings, each herdsman seeks to maximize their gain. Adding more cattle increases their profit, and they do not suffer any immediate negative consequence because the commons are shared by all.  The rational herdsman concludes that the only sensible course is to add another animal to their herd, and then another, and so forth. However, this same conclusion is reached by each and every rational herdsman sharing the commons. Therein lies the tragedy: each person is locked into a system that compels them to increase their herd, without limit, in a world that is limited. Eventually this leads to the ruination of the commons. In a society that believes in the freedom of the commons, freedom brings ruin to all because each person acts selfishly.
+
+::: {.callout-tip}
+## Arizona connection: A tragedy of the commons on the San Pedro
+
+Southeastern Arizona lived through Hardin’s scenario. After the railroad arrived in the early 1880s, ranchers poured cattle onto the open, unfenced grasslands of the San Pedro and Sulphur Springs valleys. No one owned the range, so each rancher gained by adding more animals. By the mid-1880s, some stockmen warned that the San Pedro ranges were “already stocked to their full capacity,” and the Tombstone Stock Growers Association called for a halt to bringing in more cattle. Few listened.
+
+Then the rain failed. Arizona’s biggest calf crop to date, in 1891, was followed by drought in 1891–1893, and cattle died by the thousands on the overgrazed range. When heavy rains returned to the bare, trampled ground, floods carved deep channels, called arroyos, into the San Pedro River and its tributaries, lowering water tables and draining marshes. Those arroyos are still visible today.
+
+Over the following decades, the federal government limited access to the commons with grazing permits on national forests and, in 1934, the Taylor Grazing Act on other public lands.
+
+*Sources: CLIMAS, University of Arizona (2009), “Arizona cattle and climate,” drawing on T. Sheridan, Arizona: A History; Hereford, R. (1993), Entrenchment and widening of the upper San Pedro River, Arizona, Geological Society of America Special Paper 282.*
+
+:::
+
+Hardin went on to apply the situation to modern commons: overgrazing of public lands, overuse of public forests and parks, depletion of fish populations in the ocean, use of rivers as a common dumping ground for sewage, and fouling the air with pollution.
+
+The "Tragedy of the Commons" is applicable to what is arguably the most consequential environmental problem: global climate change. The atmosphere is a commons into which countries are dumping carbon dioxide from the burning of fossil fuels. Although we know that the generation of greenhouse gases will have damaging effects upon the entire globe, we continue to burn fossil fuels. As a country, the immediate benefit from the continued use of fossil fuels is seen as a positive component (because of economic growth). All countries, however, will share the negative long-term effects.
+
+#### Suggested Supplementary Reading
+
+Blankenbuehler, P. 2016*.* Why Hetch Hetchy is staying under water. *High Country News*. \<https://www.hcn.org/issues/48.9/why-hetch-hetchy-is-staying-under-water\>
+
+#### Attribution
+
+Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 1.5 Environmental Justice & Indigenous Struggles
+
+### Environmental Justice
+
+**Environmental Justice** is defined as the fair treatment and meaningful involvement of all people regardless of race, color, national origin, or income with respect to the development, implementation, and enforcement of environmental laws, regulations, and policies. It will be achieved when everyone enjoys the same degree of protection from environmental and health hazards and equal access to the decision-making process to have a healthy environment in which to live, learn, and work.
+
+During the 1980’s minority groups protested that hazardous waste sites were preferentially sited in minority neighborhoods. In 1987, Benjamin Chavis of the United Church of Christ Commission for Racial Justice coined the term **environmental racism** to describe such a practice. Early studies generally did not consider whether the facility or the demography of the area came first. Most hazardous waste sites are located on property that was used as disposal sites long before modern facilities and disposal methods were available. Areas around such sites are typically depressed economically, often as a result of past disposal activities. Persons with low incomes are often constrained to live in such undesirable, but affordable, areas. Some argued that the problem resulted from insensitivity rather than racism, and that the ethnic makeup of nearby neighborhoods was not considered when sites were chosen. Later research tested these ideas directly (see the update below).
+
+::: {.callout-note}
+## Update: What the research shows, and environmental justice policy today
+
+**How the movement began.** In 1982, residents of Warren County, North Carolina, a mostly Black community, protested a landfill for soil contaminated with PCBs; more than 500 people were arrested. The protests led to a 1983 federal study and to the United Church of Christ’s 1987 report, Toxic Wastes and Race in the United States, which found that race was the strongest predictor of where commercial hazardous waste facilities were located.
+
+**Which came first, people or pollution?** Fisher’s source suggests that low-income and minority residents moved near existing sites. Researchers Paul Mohai and Robin Saha tested this with a national study that followed 319 hazardous waste facilities sited from 1966 to 1995. They found a consistent pattern of placing facilities in neighborhoods that were already disproportionately poor and nonwhite, and that were often already changing, at the time of siting. Industries tended to follow the “path of least resistance” toward communities with less political power. Changes after siting were mostly continuations of trends already underway.
+
+**Policy since then.** In 1994, Executive Order 12898 directed federal agencies to address environmental justice. In January 2025, that order was revoked, and in 2025 the EPA closed its environmental justice offices and took down its EJScreen mapping tool. Some states, including California, New Jersey, and New York, have their own environmental justice laws. The Flint, Michigan, water crisis (2014–2015), in which a majority-Black city was exposed to lead in its drinking water, is a widely studied recent example (see the supplementary reading below).
+
+*Sources: Bullard, R. D. (1990), Dumping in Dixie; United Church of Christ Commission for Racial Justice (1987), Toxic Wastes and Race in the United States; Mohai, P., & Saha, R. (2015), Which came first, people or pollution?, Environmental Research Letters 10:115008; Executive Order 14173 (Jan. 21, 2025); Environmental Law Institute (Apr. 2025), “What’s left of federal environmental justice?”*
+
+:::
+
+Decisions in siting hazardous waste facilities are generally made on the basis of economics, geological suitability and the political climate. For example, a site must have a soil type and geological profile that prevents hazardous materials from moving into local aquifers. The cost of land is also an important consideration. The high cost of buying land would make it economically unfeasible to build a hazardous waste site in Beverly Hills. Some communities have seen a hazardous waste facility as a way of improving their local economy and quality of life. Emelle, in Sumter County, Alabama, had illiteracy and infant mortality rates that were among the highest in the nation. A landfill constructed there provided jobs and revenue that ultimately helped to reduce both figures.
+
+In an ideal world, there would be no hazardous waste facilities, but we do not live in an ideal world. Unfortunately, we live in a world plagued by rampant pollution and dumping of hazardous waste. Our industrialized society has necessarily produced wastes during the manufacture of products for our basic needs. Until technology can find a way to manage (or eliminate) hazardous waste, disposal facilities will be necessary to protect both humans and the environment. By the same token, this problem must be addressed. Industry and society must become more socially sensitive in the selection of future hazardous waste sites. All humans who help produce hazardous wastes must share the burden of dealing with those wastes, not just the poor and minorities.
+
+::: {.callout-tip}
+## Arizona connection: The “Gray Triangle” over Douglas
+
+For most of the 20th century, the copper smelter just west of Douglas processed ore from Bisbee and Mexico and released huge amounts of sulfur dioxide (SO₂), a gas that irritates the lungs and forms acid rain (see Section 10.3). In 1984, the Douglas smelter emitted about 330,000 tons of SO₂. Douglas, a mostly Hispanic border town, and its sister city of Agua Prieta, Sonora, breathed air that failed federal standards. Together with smelters at Cananea and Nacozari in Sonora, the region became known as the **Gray Triangle**.
+
+Because pollution crossed the border in both directions, solving it took international cooperation. Under the 1983 La Paz Agreement on the border environment, the United States and Mexico signed a 1987 annex requiring smelter pollution controls. Rather than install expensive equipment, Phelps Dodge shut the Douglas smelter in January 1987, and sulfur dioxide levels dropped dramatically. The closure also cost the town hundreds of jobs, a reminder that environmental justice decisions involve economic trade-offs too.
+
+Other Arizona examples include lead and arsenic in Bisbee yards near old mines (Section 6.3) and the more than 500 abandoned uranium mines on the Navajo Nation, left from Cold War mining, which still contaminate land and water.
+
+**Think about it.** Who bore the health costs of the smelter, and who received its benefits? How would you apply the definition of environmental justice at the start of this section?
+
+*Sources: U.S. EPA Region 9, Sulfur dioxide actions in Douglas, Arizona; U.S. Bureau of Mines, Minerals Yearbook (1984, 1987); Agreement on Cooperation for the Protection and Improvement of the Environment in the Border Area (La Paz Agreement, 1983) and Annex IV (1987); U.S. EPA, Abandoned Mines Cleanup on the Navajo Nation.*
+
+:::
+
+### Indigenous People
+
+Since the end of the 15th century, most of the world's frontiers have been claimed and colonized by established nations. Invariably, these conquered frontiers were home to people indigenous to those regions. Some were wiped out or assimilated by the invaders, while others survived while trying to maintain their unique cultures and way of life. The United Nations officially classifies **indigenous people** as those "having an historical continuity with pre-invasion and pre-colonial societies," and “consider themselves distinct from other sectors of the societies now prevailing in those territories or parts of them." Furthermore, indigenous people are “determined to preserve, develop and transmit to future generations, their ancestral territories, and their ethnic identity, as the basis of their continued existence as peoples in accordance with their own cultural patterns, social institutions and legal systems." A few of the many groups of indigenous people around the world are: the many tribes of Native Americans (i.e., Navajo, Sioux) in the contiguous 48 states, the Inuit of the arctic region from Siberia to Canada, the rainforest tribes in Brazil, and the Ainu of northern Japan.
+
+Many problems face indigenous people including the lack of human rights, exploitation of their traditional lands and themselves, and degradation of their culture. In response to the problems faced by these people, the United Nations proclaimed an "International Decade of the World's Indigenous People" beginning in 1994. The main objective of this proclamation, according to the United Nations, is "the strengthening of international cooperation for the solution of problems faced by indigenous people in such areas as human rights, the environment, development, health, culture and education." Its major goal is to protect the rights of indigenous people. Such protection would enable them to retain their cultural identity, such as their language and social customs, while participating in the political, economic and social activities of the region in which they reside.
+
+::: {.callout-note}
+## Update
+
+In 2007, the UN General Assembly adopted the **Declaration on the Rights of Indigenous Peoples (UNDRIP)**, which recognizes Indigenous peoples’ rights to their lands, resources, and cultures and calls for their “free, prior and informed consent” before projects affect their lands. The United States endorsed it in 2010. About 476 million Indigenous people live in roughly 90 countries. Indigenous peoples manage or hold tenure rights over at least a quarter of the world’s land, including about 40% of all protected areas and many of its most ecologically intact landscapes.
+
+*Sources: United Nations, Declaration on the Rights of Indigenous Peoples (2007); United Nations Department of Economic and Social Affairs, Indigenous Peoples; Garnett, S. T., et al. (2018), A spatial overview of the global importance of Indigenous lands for conservation, Nature Sustainability 1:369–374.*
+
+:::
+
+Despite the lofty U.N. goals, the rights and feelings of indigenous people are often ignored or minimized, even by supposedly culturally sensitive developed countries. In the United States many of those in the federal government are pushing to exploit oil resources in the Arctic National Wildlife Refuge on the northern coast of Alaska. The “Gwich'in,” an indigenous people who rely culturally and spiritually on the herds of caribou that live in the region, claim that drilling in the region would devastate their way of life. Thousands of years of culture would be destroyed for a few months’ supply of oil. Drilling efforts have been stymied in the past, but mostly out of concern for environmental factors and not necessarily the needs of the indigenous people. Curiously, another group of indigenous people, the “Iñupiat,” favor oil drilling in the Arctic National Wildlife Refuge. Because they own considerable amounts of land adjacent to the refuge, they would potentially reap economic benefits from the development of the region.
+
+::: {.callout-note}
+## Update: The Arctic Refuge today
+
+In 2017, Congress required oil and gas lease sales on the refuge’s coastal plain. The first sale, in January 2021, drew little interest, and leases were later canceled; a January 2025 sale drew no bids at all. A 2025 law required four more sales over ten years. At the first of these, in June 2026, only two companies bid, on about 70,000 acres. No commercial drilling has occurred, and lawsuits continue.
+
+The Gwich’in call the coastal plain “the sacred place where life begins,” because the Porcupine caribou herd gives birth there. Leaders of the Iñupiat community of Kaktovik, inside the refuge, have generally supported development, illustrating that Indigenous communities, like any others, may hold different views.
+
+*Sources: Bureau of Land Management, 2026 Coastal Plain lease sale announcement; Associated Press (June 6, 2026); Alaska Public Media (Apr. 23, 2026); Washington Times (Apr. 18, 2026).*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. An Inupiaq woman, Nome, Alaska, c. 1907. Credit: This work is in the Public Domain, CC0*
+
+:::
+
+The heart of most environmental conflicts faced by governments usually involves what constitutes proper and sustainable levels of development. For many indigenous peoples, sustainable development constitutes an integrated wholeness, where no single action is separate from others. They believe that sustainable development requires the maintenance and continuity of life, from generation to generation and that humans are not isolated entities, but are part of larger communities, which include the seas, rivers, mountains, trees, fish, animals and ancestral spirits. These, along with the sun, moon and cosmos, constitute a whole. From the point of view of indigenous people, sustainable development is a process that must integrate spiritual, cultural, economic, social, political, territorial and philosophical ideals.
+
+::: {.callout-tip}
+## Arizona connection: Whose land is Cochise County?
+
+Cochise County is named for **Cochise** (c. 1810–1874), a leader of the Chokonen band of Chiricahua Apache, whose homeland included the Dragoon and Chiricahua Mountains. After years of war with the United States, Cochise agreed to peace in 1872 in return for a reservation in his homeland. When he died in 1874, he was buried in a secret place in the Dragoons, near the area now called Cochise Stronghold in the Coronado National Forest. In 1876, the government closed the reservation and ordered the Chiricahua moved to San Carlos.
+
+In September 1886, Geronimo surrendered at Skeleton Canyon in the Peloncillo Mountains of eastern Cochise County. Afterward, nearly all Chiricahua Apache, including the Apache scouts who had served the U.S. Army, were sent as prisoners of war to Florida, then Alabama, then Fort Sill, Oklahoma. They were held for 27 years, until 1913. None were allowed to return to Arizona. Their descendants today belong mostly to the Fort Sill Apache Tribe of Oklahoma and the Mescalero Apache Tribe of New Mexico.
+
+Today Arizona has 22 federally recognized tribes. Conflicts over sacred sites and resources continue, including Oak Flat, a Western Apache sacred site above a large copper deposit (see Section 11.1).
+
+**See it yourself.** Fort Bowie National Historic Site and Apache Pass, near Willcox, tell this history.
+
+*Sources: National Park Service, Fort Bowie National Historic Site and Chiricahua National Park history pages; Sweeney, E. R. (1991), Cochise: Chiricahua Apache Chief (University of Oklahoma Press); Arizona Commission of Indian Affairs.*
+
+:::
+
+#### Suggested Supplementary Reading
+
+Miller, E. "Flint Water Crisis: A Turning Point For Environmental Justice." *WOSU Public Media*.\<http://radio.wosu.org/post/flint-water-crisis-turning-point-environmental-justice\#stream/0\>
+
+#### Attribution
+
+Essentials of Environmental Science  by Kamala Doršner is licensed under CC BY 4.0. Modified from original by Matthew R. Fisher.
+
+## 1.6 Chapter Resources
+
+### Summary
+
+Science attempts to describe and understand the nature of the universe in whole or in part. Science has many fields; those fields related to the physical world and its phenomena are considered natural sciences. A hypothesis is a tentative explanation for an observation. A scientific theory is a well-tested and consistently verified explanation for a set of observations or phenomena. A scientific law is a description, often in the form of a mathematical formula, of the behavior of an aspect of nature under certain circumstances. Two types of logical reasoning are used in science. Inductive reasoning uses results to produce general scientific principles. Deductive reasoning is a form of logical thinking that predicts results by applying general principles. The common thread throughout scientific research is the use of the scientific method. Scientists present their results in peer-reviewed scientific papers published in scientific journals. Science can be basic or applied. The main goal of basic science is to expand knowledge without any expectation of short-term practical application of that knowledge. The primary goal of applied research, however, is to solve practical problems.
+
+Sustainability refers to three simple concerns: the need to arrest environmental degradation and ecological imbalance, the need not to impoverish future generations and the need for quality of life and equity between current generations. Added up, these core concerns are an unmistakable call for transformation. Business-as-usual is no longer an option. The concept of ethics involves standards of conduct. These standards help to distinguish between behavior that is considered right and that which is considered wrong. The ways in which humans interact with the land and its natural resources are determined by ethical attitudes and behaviors. A frontier ethic assumes that the earth has an unlimited supply of resources. Environmental ethic includes humans as part of the natural community rather than managers of it. Sustainable ethic assumes that the earth’s resources are not unlimited and that humans must use and conserve resources in a manner that allows their continued use in the future. Environmental justice is achieved when everyone enjoys the same degree of protection from environmental and health hazards and equal access to the decision-making process to have a healthy environment. Many problems face indigenous people, including: lack of human rights, exploitation of their traditional lands and themselves, and degradation of their culture. Despite the lofty U.N. goals, the rights and feelings of indigenous people are often ignored or minimized, even by supposedly culturally sensitive developed countries.
+
+::: {.callout-note}
+## Update: Key figures that changed since Fisher’s sources
+
+- World population passed 8 billion in 2022 and is projected to peak at about 10.3 billion in the mid-2080s (Section 1.3).
+
+- Humanity uses resources about 1.7 times as fast as Earth regenerates them; Earth Overshoot Day 2026 fell on July 30 (Section 1.3).
+
+- About 1 million species are threatened with extinction (IPBES 2019), and 2024 was the first calendar year more than 1.5 °C warmer than pre-industrial times (Section 1.3).
+
+- Research shows hazardous waste facilities were often sited in neighborhoods that were already disproportionately poor and nonwhite; federal environmental justice policies were rolled back in 2025 (Section 1.5).
+
+:::
+
+::: {.callout-tip}
+## Summary of local connections
+
+Cochise County is an outdoor laboratory where Sky Island mountain ranges, two deserts, and two mountain chains meet. Local research shows the process of science in action: Whittaker’s 1963 plant transect revisited in the Santa Catalinas tested a climate prediction, the Portal Project has run a controlled experiment on kangaroo rats since 1977, and Walnut Gulch near Tombstone shows basic science becoming applied science.
+
+People have shaped this landscape for at least 13,000 years, from Clovis mammoth hunters at Murray Springs to the 1880s cattle boom that set off a tragedy of the commons on the San Pedro. Today Fort Huachuca’s water conservation shows the difference between using water efficiently and living within an aquifer’s limits. Aldo Leopold developed his land ethic partly in Arizona,. The Douglas smelter’s “Gray Triangle” and the removal of the Chiricahua Apache from their homeland are local chapters in the stories of environmental justice and Indigenous struggles.
+
+:::
+
+#### Review Questions
+
+1\. Scientific research that produces knowledge without any immediate practical use is specifically known as…
+
+A\. Basic science
+
+B\. Applied science
+
+C\. Hypothesis-based science
+
+D\. Descriptive science
+
+E\.  Retrospective science
+
+2\. Which one of the following fulfills the definition of a hypothesis (a testable statement that proposes an explanation)?
+
+A\. Removing invasive species will result in greater biodiversity.
+
+B\. Introducing invasive species will harm an ecosystem.
+
+C\. Invasive species are non-native species that alter ecosystems.
+
+D\. Introducing invasive species will decrease biodiversity by displacing native species
+
+E\. Ecosystem productivity will decrease when invasive species are introduced.
+
+3\. Which one of the following is consistent with the frontier ethic?
+
+A\. Expanding the area covered by a wildlife sanctuary
+
+B\. Protecting a natural area as a national park
+
+C\. Sustainable logging of a forest
+
+D\. Transferring ownership of forestland from private ownership to the federal government
+
+E\. Extracting copper ore from mineral-rich deposit in a landscape rich in biodiversity
+
+4\. Which one of the following suggests that when the effects of a human activity are poorly understood, we must presume that some level of harm may exist to the environment, and thus must proceed with that activity carefully?
+
+A\. Sustainability ethic
+
+B\. Precautionary principle
+
+C\. Environmental harm dictum
+
+D\. Environmental injustice
+
+E\. Presumptive principle
+
+5\. Which one of the following demonstrates the concept of the “tragedy of the commons”?
+
+A\. Competing companies log as many trees as possible for financial gain until no trees are left
+
+B\. Public forest land is sold to a privately-owned investor group
+
+C\. Logging forests is dangerous work and ends up killing or injuring many workers
+
+D\. A careless hiker accidentally starts a wildfire that destroys hundreds of acres of forest
+
+E\. Government regulations lead to conditions that increase the risk of forest fire on public lands
+
+6\. The equal sharing of Earth’s resources is specifically known as…
+
+A\. Environmental justice
+
+B\. Sustainability
+
+C\. Environmental equity
+
+D\. Ecological footprinting
+
+E\. Mutualism
+
+7\. John Muir’s position on the proposed development in the Hetch Hetchy Valley of California in the early 1900s would best match which one of the following?
+
+A\. Frontier ethic
+
+B\. Sustainable ethic
+
+C\. Land ethic
+
+D\. Ethos ethic
+
+E\. Darwinian ethic
+
+8\. Which one of the following is an example of inductive reasoning?
+
+A\. Every lion you’ve seen on TV hunts gazelles, therefore all lions hunt gazelles.
+
+B\. All tigers are mammals. All mammals are vertebrates. Therefore, tigers are vertebrates.
+
+C\. Every lake contains water; therefore, Crater Lake contains water.
+
+D\. Only plants have flowers. Tulips are a plant because they have flowers.
+
+E\. The sun emits energy in the form of photons. Visible light is made of photons and thus light is a type of energy.
+
+9\. The fair treatment and meaningful involvement of all people regarding enforcement and implementation of environmental regulations and policies is known as what?
+
+*A. Quid pro quo*
+
+B\. Environmental justice
+
+C\. Environmental equity
+
+*D. Habeas corpus*
+
+E\. Ecologic inclusiveness
+
+10\. People and their culture that have existed continuously dating back to a time before their land was invaded or colonized by other societies are known as…
+
+A\. Endemic
+
+B\. Indigenous
+
+C\. Exotic
+
+D\. Incunable
+
+E\. Invidious
+
+11\. (Section 1.1) The Sky Islands of southeastern Arizona are unusually rich in species mainly because…
+
+A\. They receive more rainfall than any other region of the United States
+
+B\. Isolated mountain ranges with many habitat zones lie where two mountain chains and two deserts meet
+
+C\. They have never been grazed by livestock
+
+D\. They lie outside the reach of the summer monsoon
+
+E\. All of their species are found nowhere else on Earth
+
+12\. (Section 1.2) Researchers predicted that plants in the Santa Catalina Mountains would shift upslope if the climate warmed, then compared 1963 records with new surveys. This is an example of…
+
+A\. Inductive reasoning from a single observation
+
+B\. Basic science with no hypothesis
+
+C\. Deductive reasoning used to test a prediction
+
+D\. A controlled laboratory experiment
+
+E\. The peer-review process
+
+13\. (Section 1.2) In the Portal Project near Portal, Arizona, the fenced plots with large gates that let all rodents in serve as the…
+
+A\. Experimental variable
+
+B\. Hypothesis
+
+C\. Prediction
+
+D\. Control group
+
+E\. Placebo
+
+14\. (Section 1.2) Why are the Portal Project’s control plots fenced, even though their gates let all rodents in?
+
+A\. So that the fence is a controlled variable, and any difference cannot be blamed on the fence itself
+
+B\. To keep kangaroo rats in
+
+C\. To increase the number of kangaroo rats
+
+D\. Because federal law requires fences on research plots
+
+E\. To prevent rain from reaching the plots
+
+15\. (Section 1.2) Scientists at the Walnut Gulch Experimental Watershed near Tombstone first measured how monsoon rainfall varies across a watershed; their data were later used to build models that predict flooding and soil erosion. This shows…
+
+A\. That applied science must come before basic science
+
+B\. That basic science has no practical value
+
+C\. Descriptive science replacing hypothesis testing
+
+D\. A scientific law
+
+E\. Basic science leading to applied science
+
+16\. (Section 1.3) Which statement best describes current scientific understanding of why mammoths and other large Ice Age mammals disappeared from the San Pedro Valley about 13,000 years ago?
+
+A\. It has been proven that Clovis hunters alone caused the extinctions
+
+B\. It has been proven that a cosmic impact caused the extinctions
+
+C\. It is still debated; leading hypotheses include overhunting, rapid climate change, or both
+
+D\. The animals migrated to South America
+
+E\. Diseases carried by cattle killed them
+
+17\. (Section 1.3) Fort Huachuca cut its groundwater pumping by more than 60%, yet the Sierra Vista area still pumps more groundwater than nature recharges. This best illustrates that…
+
+A\. Water conservation never works
+
+B\. Using a resource more efficiently is not the same as living within the resource’s limits
+
+C\. The aquifer is overflowing
+
+D\. Groundwater cannot be recharged
+
+E\. The fort no longer uses any groundwater
+
+18\. (Section 1.3) In 2026, Earth Overshoot Day fell on July 30. This means that…
+
+A\. By July 30, humanity had used as much from nature as Earth’s ecosystems can regenerate in a whole year
+
+B\. The world will run out of fossil fuels on July 30
+
+C\. The world’s population peaked on July 30
+
+D\. Earth’s average temperature reached 1.5 °C above pre-industrial levels on July 30
+
+E\. The ozone layer stopped recovering on July 30
+
+19\. (Section 1.3) According to the United Nations’ 2024 projections, the world’s population is expected to…
+
+A\. Reach 12 billion by 2050
+
+B\. Double by 2050
+
+C\. Begin declining in 2030
+
+D\. Peak at about 10.3 billion in the mid-2080s
+
+E\. Remain at 8 billion permanently
+
+20\. (Section 1.4) In his 1924 study of southern Arizona, Aldo Leopold concluded that brush had spread into former grasslands mainly because…
+
+A\. Heavy grazing removed the grass that had carried frequent fires
+
+B\. Rainfall had greatly increased
+
+C\. Ranchers deliberately planted brush
+
+D\. Wolves had eaten most of the grazing animals
+
+E\. Copper mining had poisoned the grasses
+
+21\. (Section 1.4) In the 1880s, each rancher in the San Pedro Valley kept adding cattle to the shared, unfenced range until it was badly overgrazed and the herds collapsed during the drought of 1891–93. This is an example of…
+
+A\. The land ethic
+
+B\. The precautionary principle
+
+C\. Environmental justice
+
+D\. A sustainable ethic
+
+E\. The tragedy of the commons
+
+22\. (Section 1.4) Aldo Leopold’s experience killing a wolf in Arizona’s Apache National Forest in 1909 later led him to argue that…
+
+A\. Predators should be removed to protect deer herds
+
+B\. Forests should be managed only for timber
+
+C\. Removing predators can upset an ecosystem, leading to overgrazed mountains
+
+D\. Wolves cannot survive in the Southwest
+
+E\. National forests should be closed to all visitors
+
+23\. (Section 1.4) Mexican gray wolves, the species Leopold once hunted, were reintroduced to the Blue Range of eastern Arizona in…
+
+A\. 1909
+
+B\. 1998
+
+C\. 1924
+
+D\. 1949
+
+E\. 2015
+
+24\. (Section 1.5) A national study by Mohai and Saha (2015) of hazardous waste facilities sited from 1966 to 1995 found that…
+
+A\. Minority residents usually moved near facilities after they were built
+
+B\. There were no racial or income differences near facilities
+
+C\. Facilities were sited at random
+
+D\. Facilities were often sited in neighborhoods that were already disproportionately poor and nonwhite
+
+E\. Only geology determined where facilities were built
+
+25\. (Section 1.5) The 1987 closure of the copper smelter in Douglas, Arizona, best illustrates that…
+
+A\. Air pollution never crosses international borders
+
+B\. Smelters produce no sulfur dioxide
+
+C\. Environmental protection never affects jobs
+
+D\. Environmental justice concerns only rural areas
+
+E\. Pollution crossing the U.S.–Mexico border required international cooperation, and cleaner air came with economic trade-offs
+
+*See Appendix for answers*
+
+::: {.callout-tip collapse="true"}
+## Answers to review questions 11–25
+
+11\. B   12. C   13. D   14. A   15. E   16. C   17. B   18. A   19. D   20. A   21. E   22. C   23. B   24. D   25. E
+
+Answers to questions 1–10 are in Fisher’s Appendix: 1. A, 2. D, 3. E, 4. B, 5. A, 6. C, 7. C, 8. A, 9. B, 10. B.
+
+:::
+
+::: {.callout-tip}
+## Apply it locally
+
+- **Climb a Sky Island.** Choose a mountain range you can see from home or campus (for example, the Huachuca, Dragoon, or Chiricahua Mountains). List the plant communities you would pass through from the valley floor to the peak. Predict how each might change if average temperatures rose by 2 °C.
+
+- **Design an experiment.** Using the Portal Project as a model, design an experiment to answer a local question, such as whether keeping cattle out of a wash changes grass cover. State your hypothesis and prediction, and identify the experimental variable, the controlled variables, and the control group.
+
+- **Measure your footprint.** Use the Global Footprint Network’s online calculator to estimate your ecological footprint. Compare it with the U.S. average (about 8 global hectares) and the biocapacity available per person worldwide (about 1.5 global hectares). Which part of your lifestyle contributes most?
+
+- **Read the landscape.** Visit Murray Springs, the San Pedro River, Fort Bowie, or Cochise Stronghold. Describe one way people have changed the land there, and explain which ethic (frontier, sustainable, or land ethic) best describes how it is managed today.
+
+:::
+
+#### Attributions
+
+EEA. (1997). *Towards sustainable development for local authorities - approaches, experiences and sources*. Retrieved from <http://www.eea.europa.eu/publications/GH-07-97-191-EN-C>. Available under Creative Commons Attribution License 3.0 (CC BY 4.0). Modified from Original.
+
+Kriebel, D., Tickner, J., Epstein, P., Lemons, J., Levins, R., Loechler, E. L., … Stoto, M. (2001). The precautionary principle in environmental science. *Environmental Health Perspectives*, *109*(9), 871–876. Retrieved from <http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1240435/>.
+
+NSF. (2009). *Transitions and tipping points in complex environmental systems*. Retrieved September 24, 2015 from <http://www.nsf.gov/geo/ere/ereweb/ac-ere/nsf6895_ere_report_090809.pdf>. Modified from original.
+
+Nuckols, J. R., Ward, M. H., & Jarup, L. (2004). Using geographic information systems for exposure assessment in environmental epidemiology studies. *Environmental Health Perspectives*, *112*(9), 1007–1015. doi:10.1289/ehp.6738.
+
+Theis, T. & Tomkin, J. (Eds.). (2015). *Sustainability: A comprehensive foundation.* Retrieved from <https://open.umn.edu/opentextbooks/textbooks/sustainability-a-comprehensive-foundation>. Available under Creative Commons Attribution 4.0 International License. (CC BY 4.0). Modified from original.
+
+University of California College Prep. (2012). *AP environmental science*. Retrieved from <https://archive.org/details/cnx-org-col10548> (OpenStax archive copy). Available under Creative Commons Attribution 4.0 International License. (CC BY 4.0). Modified from original.
+
+Page attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. "Review Questions" is licensed under CC BY 4.0 by Matthew R. Fisher.

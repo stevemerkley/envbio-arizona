@@ -1,0 +1,1044 @@
+# Chapter 4: Community & Population Ecology
+
+## 4.1 Population Demographics & Dynamics
+
+Imagine sailing down a river in a small motorboat on a weekend afternoon; the water is smooth, and you are enjoying the sunshine and cool breeze when suddenly you are hit in the head by a 20-pound silver carp. This is a risk now on many rivers and canal systems in Illinois and Missouri because of the presence of invasive carp. This fish—actually a group of species including the silver, black, grass, and bighead carp—has been farmed and eaten in China for over 1,000 years. It is one of the most important aquaculture food resources worldwide. In the United States, however, these carp are considered a dangerous invasive species that disrupts ecological community structure to the point of threatening native species. The effects of invasive species (such as invasive carp, kudzu vine, predatory snakehead fish, and zebra mussel) are just one aspect of what ecologists study to understand how populations interact within ecological communities, and what impact natural and human-induced disturbances have on the characteristics of communities.
+
+::: {.callout-note}
+## Update: Invasive carp and other aquatic invaders
+
+The U.S. Fish and Wildlife Service and its partners use the name invasive carp for four species: bighead, black, grass, and silver carp. In 2022 Illinois went a step further and rebranded the fish as a food, **“Copi,”** hoping that a market for the fish would pay commercial fishers to remove them from the Illinois River.
+
+Invasive carp are still spreading through the Mississippi River basin, and keeping them out of the Great Lakes remains a major management goal.
+
+**Arizona connection.** Arizona has its own aquatic invaders. Quagga mussels were found in Lake Mead in 2007 and have since spread down the Colorado River and into the Central Arizona Project canal, where they clog pipes and pumps. Grass carp are an interesting twist: Arizona allows **sterile (triploid) grass carp** to be stocked in canals and some lakes to eat aquatic weeds; the Salt River Project has used them in metro Phoenix canals since 1989. Because they cannot reproduce, they control weeds without founding an invasive population.
+
+*Sources: U.S. Fish and Wildlife Service, “Invasive Carp”; Illinois Department of Natural Resources, Copi campaign (2022); Arizona Game and Fish Department, aquatic invasive species and White Amur stocking license pages; Salt River Project, “Stocking our canals.”*
+
+:::
+
+Populations are dynamic entities. Their size and composition fluctuate in response to numerous factors, including seasonal and yearly changes in the environment, natural disasters such as forest fires and volcanic eruptions, and competition for resources between and within species. The study of populations is called **demography.**
+
+### Population Size and Density
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Australian mammals show a typical inverse relationship between population density and body size. As this graph shows, population density typically decreases with increasing body size. Why do you think this is the case?*
+
+:::
+
+Populations are characterized by their population size (total number of individuals) and their population density (number of individuals per unit area). A population may have a large number of individuals that are distributed densely, or sparsely. There are also populations with small numbers of individuals that may be dense or very sparsely distributed in a local area. Population size can affect potential for adaptation because it affects the amount of genetic variation present in the population. Density can have effects on interactions within a population such as competition for food and the ability of individuals to find a mate. Smaller organisms tend to be more densely distributed than larger organisms (Figure 1).
+
+### Estimating Population Size
+
+The most accurate way to determine population size is to count all of the individuals within the area. However, this method is usually not logistically or economically feasible, especially when studying large areas. Thus, scientists usually study populations by sampling a representative portion of each habitat and use this sample to make inferences about the population as a whole. The methods used to sample populations to determine their size and density are typically tailored to the characteristics of the organism being studied. For immobile organisms such as plants, or for very small and slow-moving organisms, a quadrat may be used. A **quadrat** is a square structure that is randomly located on the ground and used to count the number of individuals that lie within its boundaries. To obtain an accurate count using this method, the square must be placed at random locations within the habitat enough times to produce an accurate estimate.
+
+For smaller mobile organisms, such as mammals, a technique called **mark and recapture** is often used. This method involves marking captured animals and releasing them back into the environment to mix with the rest of the population. Later, a new sample is captured and scientists determine how many of the marked animals are in the new sample. This method assumes that the larger the population, the lower the percentage of marked organisms that will be recaptured since they will have mixed with more unmarked individuals. For example, if 80 field mice are captured, marked, and released into the forest, then in a second trapping 100 field mice are captured and 20 of them are marked, the population size (*N*) can be determined using the following equation:
+
+N = (number marked first catch x total number of second catch)/number marked second catch
+
+Using our example, the equation would be:
+
+(80 x 100)/20 = 400
+
+These results give us an estimate of 400 total individuals in the original population. The true number usually will be a bit different from this because of chance errors and possible bias caused by the sampling methods.
+
+::: {.callout-tip}
+## Arizona connection: Mark and recapture at the Portal Project
+
+One of the longest-running population studies in the world is in Cochise County. Since 1977, scientists at the **Portal Project**, 6 km northeast of the town of Portal in the San Simon Valley (see Section 1.2), have trapped desert rodents on 24 fenced plots about once a month. Each animal caught is identified, individually marked, measured, and released, so researchers can recognize it when it is caught again. Plants are also counted in permanent quadrats on every plot.
+
+The same logic used for the field mice above works here. Suppose researchers catch and mark 30 Merriam’s kangaroo rats one month, and the next month they catch 25 kangaroo rats, 15 of which are already marked:
+
+N = (30 × 25) / 15 = 50 kangaroo rats
+
+The estimate depends on assumptions: marks are not lost, marked and unmarked animals are equally likely to be caught, and few animals are born, die, or move in or out between trapping sessions. Portal traps are set around the new moon. Many desert rodents are less active on bright moonlit nights, when owls and other predators can see them more easily, so trapping on dark nights helps keep catch rates comparable from month to month.
+
+**Think about it.** If marked kangaroo rats learned to avoid the traps (“trap-shy”), would the population estimate be too high or too low? Why?
+
+*Sources: Ernest et al. (2020), “The Portal Project: a long-term study of a Chihuahuan Desert ecosystem,” bioRxiv 332783; Ernest, Valone & Brown (2009), Ecology 90:1708.*
+
+:::
+
+### Species Distribution
+
+In addition to measuring size and density, further information about a population can be obtained by looking at the distribution of the individuals throughout their range. A species distribution pattern is the distribution of individuals within a habitat at a particular point in time—broad categories of patterns are used to describe them.
+
+Individuals within a population can be distributed at random, in groups, or equally spaced apart (more or less). These are known as **random, clumped, and uniform distribution patterns**, respectively (Figure 2). Different distributions reflect important aspects of the biology of the species. They also affect the mathematical methods required to estimate population sizes. An example of random distribution occurs with dandelion and other plants that have wind-dispersed seeds that germinate wherever they happen to fall in favorable environments. A clumped distribution may be seen in plants that drop their seeds straight to the ground, such as oak trees; it can also be seen in animals that live in social groups (schools of fish or herds of elephants). Uniform distribution is observed in plants that secrete substances inhibiting the growth of nearby individuals (such as the release of toxic chemicals by sage plants). It is also seen in territorial animal species, such as penguins that maintain a defined territory for nesting. The territorial defensive behaviors of each individual create a regular pattern of distribution of similar-sized territories and individuals within those territories. Thus, the distribution of the individuals within a population provides more information about how they interact with each other than does a simple density measurement. Just as lower density species might have more difficulty finding a mate, solitary species with a random distribution might have a similar difficulty when compared to social species clumped together in groups.
+
+::: {.callout-tip}
+## Arizona connection: Counting clumped cranes in the Sulphur Springs Valley
+
+Every winter, from about October to February, tens of thousands of sandhill cranes from breeding grounds far to the north spend the season in the Sulphur Springs Valley. They are a textbook example of a **clumped distribution**. At night the cranes roost together, standing in shallow water at places such as the Whitewater Draw Wildlife Area near McNeal and the Willcox Playa, where water helps protect them from predators. At dawn they fly out in large flocks to feed on waste grain in harvested farm fields, then return to the roosts.
+
+The clumping makes cranes easier to count. Each January, the Arizona Game and Fish Department and volunteers count cranes at the main roosts. Counts have been kept since 1978. In recent winters they have topped 40,000 birds, with a record of 47,401 in January 2021, and about half of the cranes were at Whitewater Draw alone. Game and Fish reports that wintering cranes have increased dramatically since the 1950s, most likely because of corn left in fields after harvest, a reminder that human land use can change both the size and the distribution of a population.
+
+**Think about it.** A roost count happens at one place and one time. What could make the January count too low or too high compared with the true number of cranes in the valley? Visit Whitewater Draw at sunrise in winter to see the clumped pattern for yourself.
+
+*Sources: Arizona Game and Fish Department annual crane counts, as reported by KGUN 9 (2022) and Cronkite News/KJZZ (March 2021); Arizona Game and Fish Department, Whitewater Draw Wildlife Area; Wings Over Willcox Birding and Nature Festival.*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: Why creosote bushes look evenly spaced
+
+Drive across the valley floors near Willcox, Douglas, or the San Simon Valley and you will see stands of **creosote bush** (*Larrea tridentata*) that look almost planted, with bare ground between shrubs. This is close to a **uniform distribution**, and researchers have spent decades working out why.
+
+- **Competition for water.** When Fonteyn and Mahall (1981) removed neighboring shrubs, the remaining shrubs had better water status, showing that neighbors compete for the little water available.
+
+- **Roots that avoid each other.** By digging up creosote roots in the Chihuahuan Desert of New Mexico, Brisson and Reynolds (1994) found that a shrub’s roots grow less toward close neighbors, so root systems divide up the soil like territories.
+
+- **Chemical signals.** Mahall and Callaway (1991) found that creosote roots release a substance that slows the growth of nearby roots, a below-ground form of the chemical inhibition described above.
+
+The pattern is clearest in older, undisturbed stands; young stands and shrubs on disturbed ground are often random or clumped. The sage example in the text has a cautionary history: the bare zones around California sage shrubs were first explained by toxic chemicals, but later experiments showed that rabbits and rodents sheltering in the shrubs, and eating plants near them, also create those zones (Bartholomew 1970). A neat pattern can have more than one cause, and testing each idea is how ecologists find out.
+
+**Think about it.** How could you use a quadrat or a measuring tape to test whether creosote bushes near campus are uniform, random, or clumped?
+
+*Sources: Fonteyn & Mahall (1981), Journal of Ecology 69:883; Mahall & Callaway (1991), PNAS 88:874; Brisson & Reynolds (1994), Ecology 75:1693; Bartholomew (1970), Science 170:1210.*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. Species may have a random, clumped, or uniform distribution. Plants such as (a) dandelions with wind-dispersed seeds tend to be randomly distributed. Animals such as (b) elephants that travel in groups exhibit a clumped distribution. Territorial birds such as (c) penguins tend to have a uniform distribution. (credit a: modification of work by Rosendahl; credit b: modification of work by Rebecca Wood; credit c: modification of work by Ben Tubby)*
+
+:::
+
+<!-- IMAGE FIX NEEDED: In Fisher’s image file the panels run (a) penguins, (b) dandelions, (c) elephants, but this caption lists (a) dandelions, (b) elephants, (c) penguins. Re-letter the caption to match the image (or rebuild the figure, ideally with local examples: creosote bush for uniform, sandhill cranes for clumped). -->
+
+**Life tables** provide important information about the life history of an organism and the life expectancy of individuals at each age. They are modeled after actuarial tables used by the insurance industry for estimating human life expectancy. Life tables may include the probability of each age group dying before their next birthday, the percentage of surviving individuals dying at a particular age interval, their mortality rate, and their life expectancy at each interval. An example of a life table is shown in Table 1 from a study of Dall mountain sheep, a species native to northwestern North America. Notice that the population is divided into age intervals (column A).
+
+As can be seen from the mortality rate data (column D), a high death rate occurred when the sheep were between six months and a year old, and then increased even more from 8 to 12 years old, after which there were few survivors. The data indicate that if a sheep in this population were to survive to age one, it could be expected to live another 7.7 years on average, as shown by the life-expectancy numbers in column E.
+
+*Table 1. This life table of Ovis dalli shows the number of deaths, number of survivors, mortality rate, and life expectancy at each age interval for Dall mountain sheep.*
+
+| **Life Table of Dall Mountain Sheep^1^** |  |  |  |  |
+|---|---|---|---|---|
+| **Age interval (years) (A)** | **Number dying in age interval out of 1000 born (B)** | **Number surviving at beginning of age interval out of 1000 born (C)** | **Mortality rate per 1000 alive at beginning of age interval (D)** | **Life expectancy or mean lifetime remaining to those attaining age interval (E)** |
+| 0–0.5 | 54 | 1000 | 54.0 | 7.06 |
+| 0.5–1 | 145 | 946 | 153.3 | — |
+| 1–2 | 12 | 801 | 15.0 | 7.7 |
+| 2–3 | 13 | 789 | 16.5 | 6.8 |
+| 3–4 | 12 | 776 | 15.5 | 5.9 |
+| 4–5 | 30 | 764 | 39.3 | 5.0 |
+| 5–6 | 46 | 734 | 62.7 | 4.2 |
+| 6–7 | 48 | 688 | 69.8 | 3.4 |
+| 7–8 | 69 | 640 | 107.8 | 2.6 |
+| 8–9 | 132 | 571 | 231.2 | 1.9 |
+| 9–10 | 187 | 439 | 426.0 | 1.3 |
+| 10–11 | 156 | 252 | 619.0 | 0.9 |
+| 11–12 | 90 | 96 | 937.5 | 0.6 |
+| 12–13 | 3 | 6 | 500.0 | 1.2 |
+| 13–14 | 3 | 3 | 1000 | 0.7 |
+
+^1^ Data adapted from Edward S. Deevey Jr., “Life Tables for Natural Populations of Animals,” The Quarterly Review of Biology 22, no. 4 (December 1947): 283–314. \[Footnote restored from the OpenStax original; it is missing in Fisher.\]
+
+::: {.callout-note}
+## Update: Where the Dall sheep numbers come from
+
+The life table is built from skulls. In 1937–1941, biologist Adolph Murie collected the skulls of hundreds of Dall sheep that had died in Denali National Park, Alaska, and estimated each sheep’s age at death from its horns. In 1947 Edward Deevey converted those ages into this life table, scaled to 1,000 newborns.
+
+Later work added a caveat. Murphy and Whitten (1976) showed that the sheep population was not stable while those skulls piled up, which a life table built this way assumes. The table is still a good teaching example, but modern wildlife biologists prefer to follow marked animals (a **cohort**) through their lives, often with GPS collars.
+
+*Sources: Murie (1944), The Wolves of Mount McKinley, National Park Service Fauna Series No. 5; Deevey (1947), Quarterly Review of Biology 22:283; Murphy & Whitten (1976), Journal of Wildlife Management 40:597.*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Survivorship curves show the distribution of individuals in a population according to age. Humans and most mammals have a Type I survivorship curve, because death primarily occurs in the older years. Birds have a Type II survivorship curve, as death at any age is equally probable. Trees have a Type III survivorship curve because very few survive the younger years, but after a certain age, individuals are much more likely to survive.*
+
+:::
+
+Another tool used by population ecologists is a **survivorship curve**, which is a graph of the number of individuals surviving at each age interval versus time. These curves allow us to compare the life histories of different populations (Figure 3). There are three types of survivorship curves. In a type I curve, mortality is low in the early and middle years and occurs mostly in older individuals. Organisms exhibiting a type I survivorship typically produce few offspring and provide good care to the offspring increasing the likelihood of their survival. Humans and most mammals exhibit a type I survivorship curve. In type II curves, mortality is relatively constant throughout the entire life span, and mortality is equally likely to occur at any point in the life span. Many bird populations provide examples of an intermediate or type II survivorship curve. In type III survivorship curves, early ages experience the highest mortality with much lower mortality rates for organisms that make it to advanced years. Type III organisms typically produce large numbers of offspring, but provide very little or no care for them. Trees and marine invertebrates exhibit a type III survivorship curve because very few of these organisms survive their younger years, but those that do make it to an old age are more likely to survive for a relatively long period of time.
+
+#### Attribution
+
+Population Demography by OpenStax is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 4.2 Population Growth and Regulation
+
+Population ecologists make use of a variety of methods to model population dynamics. An accurate model should be able to describe the changes occurring in a population and predict future changes.
+
+### Population Growth
+
+The two simplest models of population growth use deterministic equations (equations that do not account for random events) to describe the rate of change in the size of a population over time. The first of these models, **exponential growth**, describes populations that increase in numbers without any limits to their growth. The second model, **logistic growth**, introduces limits to reproductive growth that become more intense as the population size increases. Neither model adequately describes natural populations, but they provide points of comparison.
+
+### Exponential Growth
+
+Charles Darwin, in developing his theory of natural selection, was influenced by the English clergyman Thomas Malthus. Malthus published his book in 1798 stating that populations with abundant natural resources grow very rapidly. However, they limit further growth by depleting their resources. The early pattern of accelerating population size is called exponential growth (Figure 1).
+
+The best example of exponential growth in organisms is seen in bacteria. Bacteria are prokaryotes that reproduce quickly, about an hour for many species. If 1000 bacteria are placed in a large flask with an abundant supply of nutrients (so the nutrients will not become quickly depleted), the number of bacteria will have doubled from 1000 to 2000 after just an hour. In another hour, each of the 2000 bacteria will divide, producing 4000 bacteria. After the third hour, there should be 8000 bacteria in the flask. The important concept of exponential growth is that the growth rate—the number of organisms added in each reproductive generation—is itself increasing; that is, the population size is increasing at a greater and greater rate. After 24 of these cycles, the population would have increased from 1000 to more than 16 billion bacteria. When the population size, *N*, is plotted over time, a J-shaped growth curve is produced (Figure 1).
+
+The bacteria-in-a-flask example is not truly representative of the real world where resources are usually limited. However, when a species is introduced into a new habitat that it finds suitable, it may show exponential growth for a while. In the case of the bacteria in the flask, some bacteria will die during the experiment and thus not reproduce; therefore, the growth rate is lowered from a maximal rate in which there is no mortality.
+
+::: {.callout-tip}
+## Arizona connection: Africanized honey bees, a population explosion in a new habitat
+
+The text notes that a species introduced into a suitable new habitat may grow exponentially for a while. Southern Arizona watched this happen in the 1990s. Africanized honey bees descend from African honey bees brought to Brazil in 1956; swarms escaped in 1957 and spread north through South and Central America, reaching Mexico in the mid-1980s and Texas in 1990.
+
+- **June 1993:** the first Africanized colony in Arizona was confirmed in Tucson.
+
+- **September 1993:** colonies were confirmed in Cochise County, on the west side of Douglas and west of Bisbee. By the end of 1993, 57 colonies had been confirmed in the state.
+
+- **1994 to 1997:** in a study of swarms trapped around Tucson, the share that were Africanized jumped from about 15 percent to about 90 percent in three years.
+
+Africanized colonies grow fast and split off new swarms often, so their numbers can double quickly when there are empty nest cavities and plenty of flowers. That growth could not continue forever: once suitable cavities in walls, rock crevices, and old irrigation boxes were filled, and the European colonies had largely been replaced, the population leveled off. That is the S-shaped curve in Figure 1. Africanized bees are now a permanent part of the wild bee population across southern Arizona.
+
+**Safety note.** Africanized bees look like ordinary honey bees but defend their nests more aggressively. Stay away from swarms and hives, and if you are chased, run to a building or vehicle.
+
+**Think about it.** What resource most likely set the carrying capacity for wild honey bee colonies in a Cochise County town?
+
+*Sources: University of Arizona Cooperative Extension, Africanized Honey Bees: “The First 25 Finds of Africanized Honey Bees in Arizona”; USDA Agricultural Research Service, Carl Hayden Bee Research Center (2004); U.S. Geological Survey, Africanized Bees in North America.*
+
+:::
+
+### Logistic Growth
+
+Extended exponential growth is possible only when infinite natural resources are available; this is not the case in the real world. Charles Darwin recognized this fact in his description of the “struggle for existence,” which states that individuals will compete, with members of their own or other species, for limited resources. The successful ones are more likely to survive and pass on the traits that made them successful to the next generation at a greater rate (natural selection). To model the reality of limited resources, population ecologists developed the logistic growth model.
+
+#### Carrying Capacity and the Logistic Model
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. When resources are unlimited, populations exhibit (a) exponential growth, shown in a J-shaped curve. When resources are limited, populations exhibit (b) logistic growth. In logistic growth, population expansion decreases as resources become scarce, and it levels off when the carrying capacity of the environment is reached. The logistic growth curve is S-shaped.*
+
+:::
+
+In the real world, with its limited resources, exponential growth cannot continue indefinitely. Exponential growth may occur in environments where there are few individuals and plentiful resources, but when the number of individuals gets large enough, resources will be depleted and the growth rate will slow down. Eventually, the growth rate will plateau or level off (Figure 1). This population size, which is determined by the maximum population size that a particular environment can sustain, is called the **carrying capacity**, symbolized as *K*. In real populations, a growing population often overshoots its carrying capacity and the death rate increases beyond the birth rate causing the population size to decline back to the carrying capacity or below it. Most populations usually fluctuate around the carrying capacity in an undulating fashion rather than existing right at it.
+
+A graph of logistic growth yields the S-shaped curve (Figure 1). It is a more realistic model of population growth than exponential growth. There are three different sections to an S-shaped curve. Initially, growth is exponential because there are few individuals and ample resources available. Then, as resources begin to become limited, the growth rate decreases. Finally, the growth rate levels off at the carrying capacity of the environment, with little change in population number over time.
+
+#### Examples of Logistic Growth
+
+Yeast, a unicellular fungus used to make bread and alcoholic beverages, exhibits the classical S-shaped curve when grown in a test tube (Figure 2a). Its growth levels off as the population depletes the nutrients that are necessary for its growth. In the real world, however, there are variations to this idealized curve. Examples in wild populations include sheep and harbor seals (Figure 2b). In both examples, the population size exceeds the carrying capacity for short periods of time and then falls below the carrying capacity afterwards. This fluctuation in population size continues to occur as the population oscillates around its carrying capacity. Even with this oscillation, the logistic model still describes the overall pattern.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. (a) Yeast grown in ideal conditions in a test tube shows a classical S-shaped logistic growth curve, whereas (b) a natural population of seals shows real-world fluctuation. The yeast is visualized using differential interference contrast light micrography. (credit a: scale-bar data from Matt Russell)*
+
+:::
+
+**Population Dynamics and Regulation**
+
+The logistic model of population growth, while valid in many natural populations and a useful model, is a simplification of real-world population dynamics. Implicit in the model is that the carrying capacity of the environment does not change, which is not the case. The carrying capacity varies annually. For example, some summers are hot and dry whereas others are cold and wet; in many areas, the carrying capacity during the winter is much lower than it is during the summer. Also, natural events such as earthquakes, volcanoes, and fires can alter an environment and hence its carrying capacity. Additionally, populations do not usually exist in isolation. They share the environment with other species, competing with them for the same resources (interspecific competition). These factors are also important to understanding how a specific population will grow.
+
+#### Why Did the Woolly Mammoth Go Extinct?
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. The three images include: (a) 1916 mural of a mammoth herd from the American Museum of Natural History, (b) the only stuffed mammoth in the world is in the Museum of Zoology located in St. Petersburg, Russia, and (c) a one-month-old baby mammoth, named Lyuba, discovered in Siberia in 2007. (credit a: modification of work by Charles R. Knight; credit b: modification of work by “Tanapon”/Flickr; credit c: modification of work by Matt Howry)*
+
+:::
+
+Most populations of woolly mammoths went extinct about 10,000 years ago, after humans had spread across northern Eurasia and into North America (Figure 3). A mammoth population survived on Wrangel Island, in the East Siberian Sea, and was isolated from human contact until about 4,000 years ago (roughly 2000 BC). We know a lot about these animals from carcasses found frozen in the ice of Siberia and other northern regions.
+
+It is commonly thought that climate change and human hunting led to their extinction. A 2008 study estimated that climate change reduced the mammoth’s range from 3,000,000 square miles 42,000 years ago to 310,000 square miles 6,000 years ago.^2^ Through archaeological evidence of kill sites, it is also well documented that humans hunted these animals. A 2012 study concluded that no single factor was exclusively responsible for the extinction of these magnificent creatures.^3^ In addition to climate change and reduction of habitat, scientists demonstrated another important factor in the mammoth’s extinction was the migration of human hunters across the Bering land bridge to North America during the last ice age, at least 20,000 years ago.
+
+^2^ David Nogués-Bravo et al., “Climate Change, Humans, and the Extinction of the Woolly Mammoth,” PLoS Biology 6 (April 2008): e79. ^3^ Glen M. MacDonald et al., “Pattern of Extinction of the Woolly Mammoth in Beringia,” Nature Communications 3 (June 2012): 893. \[Footnotes restored from the OpenStax original; Fisher’s links to them point to the retired cnx.org site.\]
+
+The maintenance of stable populations was and is very complex, with many interacting factors determining the outcome. It is important to remember that humans are also part of nature. Once we contributed to a species’ decline using primitive hunting technology only.
+
+::: {.callout-note}
+## Update: New evidence on the last mammoths and the first Americans
+
+**The last mammoths.** Radiocarbon dates show that mammoths survived on Wrangel Island until about 4,000 years ago, when the Egyptian pyramids already stood. A 2024 study of 21 mammoth genomes found that the island population was founded by at most eight animals about 10,000 years ago, when rising seas cut the island off. It then grew to about 200 to 300 animals within about 20 generations and stayed near that size for about 6,000 years, as if it had reached the island’s carrying capacity. The mammoths were inbred, but the study found that this did not doom them; the final extinction seems to have been sudden, and its cause is still unknown.
+
+**The first Americans.** Human footprints in White Sands National Park, New Mexico, have been dated to 21,000 to 23,000 years ago, a result confirmed in 2023 with two independent dating methods. People were in North America thousands of years before the Clovis mammoth hunters of about 13,000 years ago and lived alongside mammoths for millennia, which makes a simple “people arrived and the mammoths quickly vanished” story harder to defend.
+
+*Sources: Dehasque et al. (2024), Cell 187:3531; Bennett et al. (2021), Science 373:1528; Pigati et al. (2023), Science 382:73; U.S. Geological Survey news release (Oct. 5, 2023).*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: A population model born in the San Pedro Valley
+
+Cochise County has some of the best evidence that people hunted mammoths. Mammoth bones eroding out of Greenbush Draw near Naco were reported in 1951 by local residents Fred and Marc Navarrete. When archaeologist Emil Haury excavated the site in 1952, he found eight Clovis spear points with the skeleton of a single Columbian mammoth, a southern relative of the woolly mammoth. The nearby Lehner and Murray Springs sites hold more Clovis kills (see Section 1.3).
+
+Sites like these inspired University of Arizona ecologist Paul Martin to propose the **overkill hypothesis**. In 1975 Martin and statistician James Mosimann turned it into a population model. They started a small band of hunters at the edge of the continent, let the human population grow exponentially, and let a wave of hunters sweep south, killing prey faster than it could reproduce. In their simulations, mammoths and other large animals could be wiped out in less than about 1,000 years, quickly enough to leave few kill sites behind.
+
+The model is a good example of how ecologists use growth equations to test an idea, and of how new evidence tests the model. Critics point out that its result depends on the growth and kill rates chosen, and the White Sands footprints (see the blue box) show that people were here long before Clovis, which a fast “blitzkrieg” does not predict. Most researchers now think hunting and rapid climate change worked together.
+
+**Think about it.** In a model like Martin’s, what would happen to the mammoths if the hunters’ population grew more slowly? What if the mammoths’ habitat were also shrinking?
+
+*Sources: Mosimann & Martin (1975), “Simulating overkill by Paleoindians,” American Scientist 63:304; Haury, Antevs & Lance (1953), “Artifacts with mammoth remains, Naco, Arizona,” American Antiquity 19:1; Haynes & Huckell (2007), Murray Springs (University of Arizona Press).*
+
+:::
+
+### Demographic-Based Population Models
+
+Population ecologists have hypothesized that suites of characteristics may evolve in species that lead to particular adaptations to their environments. These adaptations impact the kind of population growth their species experience. Life history characteristics such as birth rates, age at first reproduction, the numbers of offspring, and even death rates evolve just like anatomy or behavior, leading to adaptations that affect population growth. Population ecologists have described a continuum of life-history “strategies” with *K*-selected species on one end and *r*-selected species on the other. ***K*-selected species** are adapted to stable, predictable environments. Populations of *K*-selected species tend to exist close to their carrying capacity. These species tend to have larger, but fewer, offspring and contribute large amounts of resources to each offspring. Elephants would be an example of a *K*-selected species. ***r*-selected species** are adapted to unstable and unpredictable environments. They have large numbers of small offspring. Animals that are *r*-selected do not provide a lot of resources or parental care to offspring, and the offspring are relatively self-sufficient at birth. Examples of *r*-selected species are marine invertebrates such as jellyfish and plants such as the dandelion. The two extreme strategies are at two ends of a continuum on which real species life histories will exist. In addition, life history strategies do not need to evolve as suites, but can evolve independently of each other, so each species may have some characteristics that trend toward one extreme or the other.
+
+::: {.callout-tip}
+## Arizona connection: Two answers to the monsoon
+
+In Cochise County, the summer monsoon sets the carrying capacity for many animals: a wet summer means more plants, insects, and water, and a dry one means less. Two animals that come out with the first big storms show the two ends of the life-history continuum.
+
+- **Couch’s spadefoot (toward r).** These frogs spend 8 to 10 months buried underground. The rumble of a monsoon storm brings them to the surface, and they breed in rain pools that may last only days. Each female lays a large number of small eggs with no parental care. At warm water temperatures the eggs can hatch in about 15 hours, and tadpoles can become froglets in as little as a week or so, the shortest tadpole stage known for any frog. In very dry summers, they may not breed at all.
+
+- **Desert box turtle (toward K).** These turtles of the semidesert grasslands are also most active in July and August. Females lay small clutches, averaging about three eggs a year; the turtles grow for about 10 years before reaching full size; and they can live for decades. Losing even a few adults, for example to cars on rainy-day roads, can take years to make up.
+
+Ecologists now treat r and K as a convenient shorthand rather than a complete theory. Modern life-history research explains traits like these mainly by which ages face the highest risk of death. Spadefoot tadpoles face drying pools, while adult box turtles, protected by their shells, face little risk once grown.
+
+**Think about it.** After two drought summers in a row, which population would you expect to bounce back faster when a wet monsoon finally arrives? Why?
+
+*Sources: Arizona-Sonora Desert Museum, A Natural History of the Sonoran Desert (Couch’s spadefoot; box turtle); reptilesofaz.org; Germano (2014), Chelonian Conservation and Biology 13:56; Reznick, Bryant & Bashey (2002), Ecology 83:1509.*
+
+:::
+
+#### Attribution
+
+Population Dynamics and Regulation by OpenStax is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 4.3 The Human Population
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. Human population growth since 1000 AD is exponential.*
+
+:::
+
+Concepts of animal population dynamics can be applied to human population growth. Humans are not unique in their ability to alter their environment. For example, beaver dams alter the stream environment where they are built. Humans, however, have the ability to alter their environment to increase its carrying capacity, sometimes to the detriment of other species. Earth’s human population and their use of resources are growing rapidly, to the extent that some worry about the ability of Earth’s environment to sustain its human population. Long-term exponential growth carries with it the potential risks of famine, disease, and large-scale death, as well as social consequences of crowding such as increased crime.
+
+Human technology and particularly our harnessing of the energy contained in fossil fuels have caused unprecedented changes to Earth’s environment, altering ecosystems to the point where some may be in danger of collapse. Changes on a global scale including depletion of the ozone layer, desertification and topsoil loss, and global climate change are caused by human activities. (The ozone layer is now slowly recovering because the 1987 Montreal Protocol phased out ozone-destroying chemicals; it is expected to return to 1980 levels by about 2040 over most of the world and by about 2066 over Antarctica.)
+
+### Human population Growth
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. The time between the addition of each billion human beings to Earth decreases over time. (credit: modification of work by Ryan T. Cragun)*
+
+:::
+
+<!-- IMAGE CHECK: Fisher’s chart predates the 8-billion milestone (reached November 2022). If it stops at 7 billion, replace it with a chart built from current UN World Population Prospects data. -->
+
+The fundamental cause of the acceleration of growth rate for humans in the past 200 years has been the reduced death rate due to changes in public health and sanitation. Clean drinking water and proper disposal of sewage has drastically improved health in developed nations. Also, medical innovations such as the use of antibiotics and vaccines have decreased the ability of infectious disease to limit human population growth. In the past, diseases such as the bubonic plague of the fourteenth century killed between 30 and 60 percent of Europe’s population and reduced the overall world population by as many as one hundred million people. Naturally, infectious disease continues to have an impact on human population growth, especially in poorer nations. For example, life expectancy in sub-Saharan Africa, which had been rising since 1950, stalled and then fell from the late 1980s into the early 2000s, largely as a result of HIV/AIDS mortality. The reduction in life expectancy caused by HIV/AIDS was estimated to be 7 years for 2005. As antiretroviral treatment became widely available, life expectancy in the region rose again, from about 56 years in 2010 to about 61 years in 2023. Technological advances of the industrial age have also supported population growth through urbanization and advances in agriculture. These advances in technology were possible, in part, due to the exploitation of fossil fuels.
+
+### Age Structure, Population Growth, and Economic Development
+
+The age structure of a population is an important factor in population dynamics. **Age structure** is the proportion of a population in different age classes. Models that incorporate age structure allow better prediction of population growth, plus the ability to associate this growth with the level of economic development in a region. Countries with rapid growth have a pyramidal shape in their age structure diagrams, showing a preponderance of younger individuals, many of whom are of reproductive age (Figure 3). This pattern is most often observed in underdeveloped countries where individuals do not live to old age because of less-than-optimal living conditions, and there is a high birth rate. Age structures of areas with slow growth, including developed countries such as the United States, still have a pyramidal structure, but with many fewer young and reproductive-aged individuals and a greater proportion of older individuals. Other developed countries, such as Italy and Japan, now have more deaths than births each year, and their populations are slowly shrinking. The age structure of these populations is more conical, with an even greater percentage of middle-aged and older individuals. The actual growth rates in different countries are shown in Figure 4, with the highest rates tending to be in the less economically developed countries of Africa and Asia.
+
+::: {.callout-tip}
+## Arizona connection: Cochise County’s age structure
+
+You do not have to look overseas to see how age structure shapes a population. Compare Cochise County with the state and the nation:
+
+- **Growth.** Cochise County had about 126,300 people in 2025, almost exactly the same as in 2020 (up about 0.7 percent). Over the same years Arizona grew about 6.5 percent, one of the fastest rates in the country, and the United States grew about 3 percent.
+
+- **Age.** The county’s median age is about 43, compared with about 39 for the United States. About 26 percent of county residents are 65 or older, compared with about 20 percent of Arizonans and 18 percent of all Americans.
+
+An age structure diagram for Cochise County looks more like the “stable” diagram in Figure 3 than the “rapid growth” one: a fairly narrow base of young children and a wide top of older adults, many of them retirees and military veterans drawn by the mild winters. Look also for a bump of adults in their late teens and twenties. Many of them are soldiers stationed or training at Fort Huachuca, who often move away after a few years. Because so many residents are past childbearing age, the county’s population changes mainly through people moving in and out rather than through births.
+
+Age structure matters for planning: an older population needs more health care and fewer new schools, and every new resident, young or old, adds to the demand on the region’s groundwater (see Chapter 7).
+
+**Think about it.** Use the U.S. Census Bureau’s QuickFacts or data.census.gov to compare your own town with Cochise County and Arizona. Sketch the age structure diagram you would expect for each place. Which looks most like the “rapid growth” shape?
+
+*Sources: U.S. Census Bureau, QuickFacts for Cochise County, Sierra Vista, Arizona, and the United States (Vintage 2025 population estimates; 2020–2024 American Community Survey); Census Bureau, 2024 ACS median age.*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. Typical age structure diagrams are shown. The rapid growth diagram narrows to a point, indicating that the number of individuals decreases rapidly with age. In the slow growth model, the number of individuals decreases steadily with age. Stable population diagrams are rounded on the top, showing that the number of individuals per age group decreases gradually, and then increases for the older part of the population.*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. The percent growth rate of population in different countries is shown. Notice that the highest growth is occurring in less economically developed countries in Africa and Asia.*
+
+:::
+
+<!-- IMAGE FIX NEEDED: the growth-rate map is undated and more than a decade old. Replace it with a current map (for example, UN World Population Prospects 2024 or the World Bank population growth indicator, both openly licensed). -->
+
+### Long-Term Consequences of Exponential Human Population Growth
+
+Many dire predictions have been made about the world’s population leading to a major crisis called the “population explosion.” In the 1968 book *The Population Bomb*, biologist Paul R. Ehrlich wrote,
+
+*“The battle to feed all of humanity is over. In the 1970s hundreds of millions of people will starve to death in spite of any crash programs embarked upon now. At this late date nothing can prevent a substantial increase in the world death rate.”*
+
+While these predictions obviously didn't bear fruit, the laws of exponential population growth are still in effect, and unchecked human population growth cannot continue indefinitely. Efforts to slow population growth led to the **one-child policy** in China, which from 1980 to 2015 imposed fines on urban couples who had more than one child. Because some couples wanted a male heir, many Chinese couples still had more than one child. The effectiveness of the policy in limiting overall population growth is controversial, as is the policy itself. Moreover, there are stories of female infanticide having occurred in some of the more rural areas of the country. Family planning education programs in other countries have had highly positive effects on limiting population growth rates and increasing standards of living.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Link to Learning: Explore the United Nations’ World Population Prospects (<https://population.un.org/wpp/>) to see how the population of any country has changed since 1950 and is projected to change through 2100.*
+
+:::
+
+In spite of population control policies, the human population continues to grow. The United Nations’ most recent projections (World Population Prospects 2024) suggest that the world population, about 8.3 billion in 2026, will peak at about 10.3 billion in the mid-2080s and then decline slightly, to about 10.2 billion by 2100. There is no way to know whether human population growth will moderate to the point where the crisis described by Dr. Ehrlich will be averted. Another consequence of population growth is the change and degradation of the natural environment. Many countries have attempted to reduce the human impact on climate change by limiting their emission of greenhouse gases. In 2015 nearly every nation joined the Paris Agreement, but each country sets its own emission targets and the targets are not legally binding. Many developing countries trying to improve their economic condition may be less likely to agree with such provisions without compensation if it means slowing their economic development. Furthermore, the role of human activity in causing climate change has become a hotly debated socio-political issue in some developed countries, including the United States, despite the overwhelming scientific evidence. The United States left the Paris Agreement in 2020, rejoined in 2021, announced its withdrawal again in January 2025, and formally left in January 2026. Thus, we enter the future with considerable uncertainty about our ability to curb human population growth and protect our environment to maintain the carrying capacity for the human species.
+
+::: {.callout-note}
+## Update: World population growth is slowing
+
+The world population passed **8 billion** in November 2022 and is about 8.3 billion in 2026. But growth is slowing. The annual growth rate peaked at about 2.2 percent in the 1960s and is now under 1 percent. Worldwide, women now have about 2.2 children on average, close to the replacement level of about 2.1, and more than half of all countries are already below replacement.
+
+- **Population momentum.** The world keeps growing even as fertility falls because the large generations born in recent decades are now having children of their own. This is why the UN projects growth until the mid-2080s.
+
+- **China and India.** India passed China as the most populous country in 2023. China ended its one-child policy in 2016, allowed three children in 2021, and now pays families to have children, yet its population has fallen every year since 2022, to about 1.405 billion at the end of 2025.
+
+- **The United States.** About 3.6 million babies were born in the United States in 2025, and the fertility rate fell to a record low of about 1.6 children per woman. U.S. growth now depends mostly on immigration.
+
+These trends do not end concern about the human footprint. A population of 10 billion, many of them consuming more than people do today, will still put heavy demands on water, land, and climate.
+
+*Sources: United Nations, World Population Prospects 2024; China National Bureau of Statistics (January 2026); CDC National Center for Health Statistics, Births: Provisional Data for 2025 (April 2026).*
+
+:::
+
+#### Attribution
+
+Human Population Growth by OpenStax is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 4.4 Community Ecology
+
+Populations typically do not live in isolation from other species. Populations that interact within a given habitat form a **community**. The number of species occupying the same habitat and their relative abundance is known as the **diversity** of the community. Areas with low species diversity, such as the glaciers of Antarctica, still contain a wide variety of living organisms, whereas the diversity of tropical rainforests is so great that it cannot be accurately assessed. Scientists study ecology at the community level to understand how species interact with each other and compete for the same resources.
+
+### Predation and Herbivory
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 1. The cycling of snowshoe hare and lynx populations in Northern Ontario is an example of predator-prey dynamics.*
+
+:::
+
+Perhaps the classical example of species interaction is the predator-prey relationship. The narrowest definition of **predation** describes individuals of one population that kill and then consume the individuals of another population. Population sizes of predators and prey in a community are not constant over time, and they may vary in cycles that appear to be related. The most often cited example of predator-prey population dynamics is seen in the cycling of the lynx (predator) and the snowshoe hare (prey), using 100 years of trapping data from North America (Figure 1). This cycling of predator and prey population sizes has a period of approximately ten years, with the predator population lagging one to two years behind the prey population. An apparent explanation for this pattern is that as the hare numbers increase, there is more food available for the lynx, allowing the lynx population to increase as well. When the lynx population grows to a threshold level, however, they kill so many hares that hare numbers begin to decline, followed by a decline in the lynx population because of scarcity of food. When the lynx population is low, the hare population size begins to increase due, in part, to low predation pressure, starting the cycle anew. Long-term field experiments in Canada’s Yukon later showed that the cycle depends on both predators and the hares’ food supply, so lynx alone do not drive it.
+
+#### Defense Mechanisms against Predation and Herbivory
+
+Predation and predator avoidance are strongly influenced by natural selection. Any heritable character that allows an individual of a prey population to better evade its predators will be represented in greater numbers in later generations. Likewise, traits that allow a predator to more efficiently locate and capture its prey will lead to a greater number of offspring and an increase in the commonness of the trait within the population. Such ecological relationships between specific populations lead to adaptations that are driven by reciprocal evolutionary responses in those populations. Species have evolved numerous mechanisms to escape predation (including **herbivory**, the consumption of plants for food). Defenses may be mechanical, chemical, physical, or behavioral.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 2. The (a) honey locust tree uses thorns, a mechanical defense, against herbivores, while the (b) foxglove uses a chemical defense: toxins produced by the plant can cause nausea, vomiting, hallucinations, convulsions, or death when consumed. (credit a: modification of work by Huw Williams; credit b: modification of work by Philip Jägenstedt)*
+
+:::
+
+Mechanical defenses, such as the presence of armor in animals or thorns in plants, discourage predation and herbivory by discouraging physical contact (Figure 2a). Many animals produce or obtain chemical defenses from plants and store them to prevent predation. Many plant species produce secondary plant compounds that serve no function for the plant except that they are toxic to animals and discourage consumption. For example, the foxglove produces several compounds, including digitalis, that are extremely toxic when eaten (Figure 2b). (Biomedical scientists have repurposed the chemical produced by foxglove as a heart medication, which has saved lives for many decades.)
+
+Many species use their body shape and coloration to avoid being detected by predators. The tropical walking stick is an insect with the coloration and body shape of a twig, which makes it very hard to see when it is stationary against a background of real twigs (Figure 3a). In another example, the chameleon can change its color to match its surroundings (Figure 3b).
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 3. (a) The tropical walking stick and (b) the chameleon use their body shape and/or coloration to prevent detection by predators. (credit a: modification of work by Linda Tanner; credit b: modification of work by Frank Vassen)*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 4. The fire-bellied toad has bright coloration on its belly that serves to warn potential predators that it is toxic. (credit: modification of work by Roberto Verzo)*
+
+:::
+
+Some species use coloration as a way of warning predators that they are distasteful or poisonous. For example, the monarch butterfly caterpillar sequesters poisons from its food (milkweed plants) to make itself poisonous or distasteful to potential predators. The caterpillar is striped in yellow, black, and white to advertise its toxicity. The caterpillar is also able to pass the sequestered toxins on to the adult monarch, which is also dramatically colored orange and black as a warning to potential predators. Fire-bellied toads produce toxins that make them distasteful to their potential predators (Figure 4). They have bright red or orange coloration on their bellies, which they display to a potential predator to advertise their poisonous nature and discourage an attack. Warning coloration only works if a predator uses eyesight to locate prey and can learn—a naïve predator must experience the negative consequences of eating one before it will avoid other similarly colored individuals.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 5. One form of mimicry is when a harmless species mimics the coloration of a harmful species, as is seen with the (a) wasp (Polistes sp.) and the (b) hoverfly (Syrphus sp.). (credit: modification of work by Tom Ings)*
+
+:::
+
+While some predators learn to avoid eating certain potential prey because of their coloration, other species have evolved mechanisms to mimic this coloration to avoid being eaten, even though they themselves may not be unpleasant to eat or contain toxic chemicals. In some cases of **mimicry**, a harmless species imitates the warning coloration of a harmful species. This is called Batesian mimicry. Assuming they share the same predators, this coloration then protects the harmless ones. Many insect species mimic the coloration of wasps, which are stinging, venomous insects, thereby discouraging predation (Figure 5).
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 6. Several unpleasant-tasting Heliconius butterfly species share a similar color pattern with better-tasting varieties, an example of mimicry. (credit: Joron M, Papa R, Beltrán M, Chamberlain N, Mavárez J, et al.)* **CAPTION FIX NEEDED: the caption calls this mimicry between unpleasant-tasting and “better-tasting” species (Batesian), but the text and the Heliconius research describe species that are all distasteful (Müllerian). Suggested caption: “Several unpleasant-tasting Heliconius butterfly species share similar color patterns, an example of Müllerian mimicry.”**
+
+:::
+
+In other cases of mimicry, multiple species share the same warning coloration, but all of them actually have defenses. This is called Müllerian mimicry. The commonness of the signal improves the compliance of all the potential predators. Figure 6 shows a variety of foul-tasting butterflies with similar coloration.
+
+::: {.callout-tip}
+## Arizona connection: Defenses on display in Cochise County
+
+Every defense described above can be found within a short drive of campus.
+
+- **Mechanical.** Cholla and prickly pear spines, and the thorns of mesquite and catclaw acacia, keep many grazers away. Watch cattle and javelina pick their way around them.
+
+- **Chemical.** Creosote bush leaves are coated in a sticky, bitter resin that few herbivores will eat. That resin gives the desert its famous smell after rain.
+
+- **Camouflage and more.** Horned lizards blend into gravel and soil. If camouflage fails, the Texas horned lizard of our grasslands can squirt a stream of blood from the corners of its eyes. The blood carries distasteful chemicals, which seem to come from the harvester ants the lizards eat, and the lizards use it mainly against coyotes, foxes, and other canines. Much of this was worked out by Wade Sherbrooke, longtime director of the American Museum of Natural History’s Southwestern Research Station near Portal.
+
+- **Warning coloration.** The Sonoran coral snake, found in parts of the county, advertises its venom with red, yellow, and black bands. The harmless Sonoran mountain kingsnake of the Sky Islands has similar banding and is often considered a Batesian mimic. Do not rely on rhymes about band order; they do not hold for every species or region.
+
+- **Müllerian mimicry.** Velvet ants are not ants but wingless wasps with a famously painful sting. Dozens of species across the deserts of North America share a few look-alike color patterns, forming one of the largest Müllerian mimicry complexes known. In our area, look for fuzzy red-and-black velvet ants, and for the white “thistledown” velvet ants that resemble the fuzzy fruits of creosote bush.
+
+**Think about it.** A coyote that has been squirted by one horned lizard may avoid horned lizards afterward. How is this like warning coloration, even though the lizard is camouflaged?
+
+*Sources: Arizona-Sonora Desert Museum, A Natural History of the Sonoran Desert; Sherbrooke & Middendorf (2001), Copeia 2001:1114; Sherbrooke & Kimball (2024), on the harvester-ant origin of the blood chemicals; Wilson et al. (2012), Nature Communications 3:1272; Wilson et al. (2015), Current Biology 25:R704; reptilesofaz.org.*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Link to Learning: See examples of Batesian, Müllerian, and other kinds of mimicry in Encyclopaedia Britannica’s article on mimicry (<https://www.britannica.com/science/mimicry)>.*
+
+:::
+
+### Competitive Exclusion Principle
+
+Resources are often limited within a habitat and multiple species may compete to obtain them. Ecologists have come to understand that all species have an **ecological niche**: the unique set of resources used by a species, which includes its interactions with other species. The **competitive exclusion principle** states that two species cannot occupy the exact same niche in a habitat. In other words, different species cannot coexist in a community if they are competing for all the same resources. It is important to note that competition is bad for both competitors because it wastes energy. The competitive exclusion principle works because if there is competition between two species for the same resources, then natural selection will favor traits that lessen reliance on the shared resource, thus reducing competition. If either species is unable to evolve to reduce competition, then the species that most efficiently exploits the resource will drive the other species to extinction. An experimental example of this principle is shown in Figure 7 with two protozoan species: *Paramecium aurelia* and *Paramecium caudatum*. When grown individually in the laboratory, they both thrive. But when they are placed together in the same test tube (habitat), *P. aurelia* outcompetes *P. caudatum* for food, leading to the latter’s eventual extinction.
+
+::: {.callout-tip}
+## Arizona connection: Competition among seed-eaters at the Portal Project
+
+The Portal Project (see Section 4.1) was started in 1977 to test competition. Kangaroo rats, the largest seed-eating rodents, were kept out of some fenced plots with gates too small for them, while smaller seed-eaters such as pocket mice could still pass through.
+
+For almost 20 years, the smaller rodents on those plots increased only a little and left most of the kangaroo rats’ share of seeds unused. Then, in 1995, **Bailey’s pocket mouse**, a larger pocket mouse that had not lived on the site before, moved in. Within a few years it used most of the resources that the missing kangaroo rats would have eaten, almost completely making up for their absence.
+
+The experiment shows both sides of competition: the kangaroo rats had been holding back their competitors, and a competitor with the right niche could replace them only when it finally arrived.
+
+**Think about it.** Why did the small rodents already on the plots not simply take over the kangaroo rats’ niche? What does that suggest about how similar two species’ niches must be for one to replace the other?
+
+*Sources: Ernest & Brown (2001), “Delayed compensation for missing keystone species by colonization,” Science 292:101; Ernest et al. (2020), Portal Project data paper, bioRxiv 332783.*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 7. Paramecium aurelia and Paramecium caudatum grow well individually, but when they compete for the same resources, the P. aurelia outcompetes the P. caudatum.*
+
+:::
+
+### Symbiosis
+
+**Symbiotic relationships** are close, long-term interactions between individuals of different species. Symbioses may be commensal, in which one species benefits while the other is neither harmed nor benefited; mutualistic, in which both species benefit; or parasitic, in which the interaction harms one species and benefits the other.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 8. The southern masked-weaver is starting to make a nest in a tree in Zambezi Valley, Zambia. This is an example of a commensal relationship, in which one species (the bird) benefits, while the other (the tree) neither benefits nor is harmed. (credit: “Hanay”/Wikimedia Commons)*
+
+:::
+
+**Commensalism** occurs when one species benefits from a close prolonged interaction, while the other neither benefits nor is harmed. Birds nesting in trees provide an example of a commensal relationship (Figure 8). The tree is not harmed by the presence of the nest among its branches. The nests are light and produce little strain on the structural integrity of the branch, and most of the leaves, which the tree uses to get energy by photosynthesis, are above the nest so they are unaffected. The bird, on the other hand, benefits greatly. If the bird had to nest in the open, its eggs and young would be vulnerable to predators. Many potential commensal relationships are difficult to identify because it is difficult to prove that one partner does not derive some benefit from the presence of the other.
+
+A second type of symbiotic relationship is called **mutualism**, in which two species benefit from their interaction. For example, termites have a mutualistic relationship with protists that live in the insect’s gut (Figure 9a). The termite benefits from the ability of the protists to digest cellulose. However, the protists are able to digest cellulose only because of the presence of symbiotic bacteria within their cells that produce the cellulase enzyme. The termite itself cannot do this; without the protozoa, it would not be able to obtain energy from its food (cellulose from the wood it chews and eats). The protozoa benefit by having a protective environment and a constant supply of food from the wood chewing actions of the termite. In turn, the protists benefit from the enzymes provided by their bacterial endosymbionts, while the bacteria benefit from a doubly protective environment and a constant source of nutrients from two hosts. Lichens are a mutualistic relationship between a fungus and photosynthetic algae or cyanobacteria (Figure 9b). The glucose produced by the algae provides nourishment for both organisms, whereas the physical structure of the lichen protects the algae from the elements and makes certain nutrients in the atmosphere more available to the algae. The algae of lichens can live independently given the right environment, but many of the fungal partners are unable to live on their own.
+
+::: {.callout-tip}
+## Arizona connection: Partners and parasites in southeastern Arizona
+
+- **Agaves and bats (mutualism).** In late summer, lesser long-nosed bats migrate north from Mexico and feed on nectar from the tall flower stalks of Palmer’s agave in the grasslands and foothills. The bats get food; the agaves get pollinated. In 2018 the lesser long-nosed bat became the first bat ever removed from the U.S. endangered species list because it had recovered. Southern Arizona residents helped by reporting the bats that visit hummingbird feeders at night.
+
+- **Yuccas and yucca moths (obligate mutualism).** A female yucca moth gathers pollen from one yucca flower, flies to another, and deliberately packs the pollen onto its stigma. She then lays eggs in the flower’s ovary, and her caterpillars eat some, but not all, of the developing seeds. Neither partner can reproduce without the other.
+
+- **Mistletoe and phainopeplas (parasitism plus mutualism).** Clumps of desert mistletoe in mesquite trees are parasites that tap into the tree’s water and nutrients. Phainopeplas, glossy black or gray birds common in mesquite thickets in winter, eat the mistletoe berries and leave the sticky seeds on new branches, so the bird and the parasite are partners.
+
+**Think about it.** Is the relationship between a phainopepla and a mesquite tree commensal, mutualistic, or parasitic? Explain your answer.
+
+*Sources: U.S. Fish and Wildlife Service (April 17, 2018), “Bi-national Success – Lesser Long-nosed Bat Has Recovered”; Arizona-Sonora Desert Museum, A Natural History of the Sonoran Desert (yuccas; desert mistletoe; phainopepla).*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 9. (a) Termites form a mutualistic relationship with symbiotic protozoa in their guts, which allow both organisms to obtain energy from the cellulose the termite consumes. (b) Lichen is a fungus that has symbiotic photosynthetic algae living in close association. (credit a: modification of work by Scott Bauer, USDA; credit b: modification of work by Cory Zanker)*
+
+:::
+
+A parasite is an organism that feeds off another without immediately killing the organism it is feeding on. In **parasitism**, the parasite benefits, but the organism being fed upon, the host, is harmed. The host is usually weakened by the parasite as it siphons resources the host would normally use to maintain itself. Parasites may kill their hosts, but there is usually selection to slow down this process to allow the parasite time to complete its reproductive cycle before it or its offspring are able to spread to another host. Parasitism is a form of predation.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Link to Learning: To learn more about “Symbiosis in the Sea,” watch this webisode of Jonathan Bird’s Blue World.*
+
+:::
+
+The reproductive cycles of parasites are often very complex, sometimes requiring more than one host species. A tapeworm causes disease in humans when contaminated and under-cooked meat such as pork, fish, or beef is consumed (Figure 10). The tapeworm can live inside the intestine of the host for several years, benefiting from the host’s food, and it may grow to be over 50 feet long by adding segments. The parasite moves from one host species to a second host species in order to complete its life cycle.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 10. This diagram shows the life cycle of the tapeworm, a human worm parasite. (credit: modification of work by CDC)*
+
+:::
+
+**Characteristics of Communities**
+
+Communities are complex systems that can be characterized by their structure (the number and size of populations and their interactions) and dynamics (how the members and their interactions change over time). Understanding community structure and dynamics allows us to minimize impacts on ecosystems and manage ecological communities we benefit from.
+
+Ecologists have extensively studied one of the fundamental characteristics of communities: **biodiversity**. One measure of biodiversity used by ecologists is the number of different species in a particular area and their relative abundance. The area in question could be a habitat, a biome, or the entire biosphere. **Species richness** is the term used to describe the number of species living in a habitat or other unit. Species richness varies across the globe (Figure 11). Species richness is related to latitude: the greatest species richness occurs near the equator and the lowest richness occurs near the poles. The exact reasons for this are not clearly understood.  Other factors besides latitude influence species richness as well. For example, ecologists studying islands found that biodiversity varies with island size and distance from the mainland.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 11. The greatest species richness for mammals in North America is found at the lowest (southernmost) latitudes. (credit: modification of work by NASA, CIESIN, Columbia University)*
+
+:::
+
+**Relative abundance** is the number of individuals in a species relative to the total number of individuals in all species within a system. Foundation species, described below, often have the highest relative abundance of species.
+
+**Foundation species** are considered the “base” or “bedrock” of a community, having the greatest influence on its overall structure. They are often primary producers, and they are typically an abundant organism. For example, kelp, a species of brown algae, is a foundation species that forms the basis of the kelp forests off the coast of California.
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 12. Coral is the foundation species of coral reef ecosystems. (credit: Jim E. Maragos, USFWS)*
+
+:::
+
+Foundation species may physically modify the environment to produce and maintain habitats that benefit the other organisms that use them. Examples include the kelp described above or tree species found in a forest. The photosynthetic corals of the coral reef also provide structure by physically modifying the environment (Figure 12). The exoskeletons of living and dead coral make up most of the reef structure, which protects many other species from waves and ocean currents.
+
+A **keystone species** is one whose presence has inordinate influence in maintaining the prevalence of various species in an ecosystem, the ecological community’s structure, and sometimes its biodiversity. *Pisaster ochraceus*, the intertidal sea star, is a keystone species in the northwestern portion of the United States (Figure 13). Studies have shown that when this organism is removed from communities, mussel populations (their natural prey) increase, which completely alters the species composition and reduces biodiversity. Another keystone species is the banded tetra, a fish in tropical streams, which supplies nearly all of the phosphorus, a necessary inorganic nutrient, to the rest of the community. The banded tetra feeds largely on insects from the terrestrial ecosystem and then excretes phosphorus into the aquatic ecosystem. The relationships between populations in the community, and possibly the biodiversity, would change dramatically if these fish were to become extinct.
+
+::: {.callout-note}
+## Update: The keystone sea stars’ decade of disease
+
+Since 2013, **sea star wasting disease** has killed billions of sea stars of more than 20 species from Mexico to Alaska, including the keystone *Pisaster* described above. The disease causes lesions and “melts” a sea star’s tissues within about two weeks. The worst-hit species, the sunflower sea star, lost about 90 percent of its population. In 2025 researchers identified the cause: a strain of the bacterium *Vibrio pectenicida*.
+
+The die-off became a real-world keystone experiment. Sunflower sea stars eat sea urchins, and where the stars disappeared, urchin numbers exploded and the urchins grazed away large areas of kelp forest, the foundation species described above. Scientists are now breeding sunflower sea stars in captivity and testing ways to restore them.
+
+*Sources: Prentice et al. (2025), Nature Ecology & Evolution, “Vibrio pectenicida strain FHCF-3 is a causative agent of sea star wasting disease”; University of Washington News (Aug. 4, 2025); U.S. Geological Survey.*
+
+:::
+
+::: {.callout-tip}
+## Arizona connection: Keystones and engineers on our own ground
+
+**Kangaroo rats.** At the Portal Project, the kangaroo rats turned out to be keystone species. Twelve years after they were fenced out, tall grasses on those plots had become about three times as dense, and grassland rodents had moved in. By eating large seeds and constantly digging, kangaroo rats help keep this transition zone a desert shrubland rather than a grassland.
+
+**Beavers.** A beaver is an **ecosystem engineer**, a species that changes the physical environment. Its dams slow water, raise the water table, and create ponds and wetlands used by fish, frogs, birds, and willows. Beavers were once so common on the San Pedro River that trappers in the 1800s called it “Beaver River,” but trapping wiped them out. Starting in 1999, wildlife agencies released about 15 beavers into the San Pedro Riparian National Conservation Area. A binational survey led by Watershed Management Group, with help from Cochise College faculty and community volunteers, has counted them each year since 2021. In fall 2025 it estimated 21 to 30 beavers in about three or four family groups on the Arizona side.
+
+![](images/ch04/ch04_4-4_box_beaver-san-pedro_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="A beaver swims across the San Pedro River carrying a branch in its mouth, its back and tail just above the rippling water."}
+
+*A beaver carries a branch across the San Pedro River in the San Pedro Riparian National Conservation Area, February 2026. (credit: Steve Merkley, CC BY-NC 4.0)*
+
+**Think about it.** If beavers disappeared from the San Pedro again, which other species would you expect to decline? Which might increase?
+
+*Sources: Brown & Heske (1990), Science 250:1705; Watershed Management Group, Bi-National Beaver Survey of the San Pedro River reports (2021–2025); Arizona Republic (April 9, 2021).*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 13. Sea stars are keystone species of the intertidal zone.*
+
+:::
+
+#### BIOLOGY IN ACTION
+
+**Invasive species** are non-native organisms that, when introduced to an area out of its native range, alter the community they invade. In the United States, invasive species like the purple loosestrife (*Lythrum salicaria*) and the zebra mussel (*Dreissena polymorpha*) have drastically altered the ecosystems they invaded. Some well-known invasive animals include the emerald ash borer (*Agrilus planipennis*) and the European starling (*Sturnus vulgaris*). Whether enjoying a forest hike, taking a summer boat trip, or simply walking down an urban street, you have likely encountered an invasive species.
+
+One of the many recent proliferations of an invasive species concerns invasive carp in the United States. These carp were introduced to the United States in the 1970s by fisheries (commercial catfish ponds) and by sewage treatment facilities that used the fish’s excellent filter feeding abilities to clean their ponds of excess plankton. Some of the fish escaped, and by the 1980s they had colonized many waterways of the Mississippi River basin, including the Illinois and Missouri Rivers.
+
+Voracious feeders and rapid reproducers, invasive carp may outcompete native species for food and could lead to their extinction. One species, the grass carp, feeds on phytoplankton and aquatic plants. It competes with native species for these resources and alters nursery habitats for other fish by removing aquatic plants. In some parts of the Illinois River, invasive carp constitute 95 percent of the community's biomass. Although edible, the fish is bony and has not been popular in the United States; Illinois now markets it as “Copi” to encourage people to eat it (see Section 4.1).
+
+The Great Lakes and their prized salmon and lake trout fisheries are threatened by invasive carp. Bighead and silver carp have not established populations in the Great Lakes, and attempts are being made to prevent their access to the lakes through the Chicago Ship and Sanitary Canal, which is the only connection between the Mississippi River and Great Lakes basins. To prevent the carp from leaving the canal, a series of electric barriers have been used to discourage their migration; however, the threat is significant enough that several Great Lakes states sued, unsuccessfully, to have the Chicago channel permanently cut off from Lake Michigan. In 2025 the U.S. Army Corps of Engineers began building a new line of defense, the Brandon Road Interbasin Project near Joliet, Illinois, which layers underwater sound, an air-bubble curtain, an electric barrier, and a flushing lock to turn carp back. Construction was paused twice for federal reviews and resumed in September 2026. Local and national politicians have weighed in on how to solve the problem. In general, governments have been ineffective in preventing or slowing the introduction of invasive species.
+
+::: {.callout-tip}
+## Arizona connection: Bullfrogs, crayfish, and the Chiricahua leopard frog
+
+Cochise County has its own invasive-species story. American bullfrogs, native to the eastern United States, were brought to Arizona from the 1920s through the 1980s for food and sport. Along with nonnative crayfish and fish, they now live in many of the region’s streams, ciénegas, ponds, and stock tanks. Bullfrogs eat almost anything they can swallow, including native frogs, tadpoles, and young Mexican gartersnakes, and they can spread chytrid fungus, a disease that kills amphibians.
+
+The **Chiricahua leopard frog**, listed as threatened in 2002, has disappeared from most of its natural habitat, largely because of these invaders. Recovery work has been centered in Cochise County. Since the 1990s, biologists at the San Bernardino National Wildlife Refuge east of Douglas have removed bullfrogs by trapping, netting, and draining ponds. Ranchers have kept bullfrog-free stock tanks as refuges for leopard frogs and have even hauled water to keep them from drying up in drought.
+
+**Think about it.** Fisher writes that governments have generally been ineffective at slowing invasions. What does the leopard frog story suggest about what does work?
+
+*Sources: U.S. Fish and Wildlife Service, “Landscape-scale eradication of bullfrogs” and “Private partnerships to remove bullfrogs” project pages; University of Arizona Cooperative Extension (2023), Chiricahua Leopard Frog Management in Southern Arizona (az2022); High Country News (1998).*
+
+:::
+
+### Community Dynamics
+
+**Community dynamics** are the changes in community structure and composition over time, often following environmental disturbances such as volcanoes, earthquakes, storms, fires, and climate change. Communities with a relatively constant number of species are said to be at equilibrium. The equilibrium is dynamic with species identities and relationships changing over time, but maintaining relatively constant numbers. Following a disturbance, the community may or may not return to the equilibrium state.
+
+**Succession** describes the sequential appearance and disappearance of species in a community over time after a severe disturbance. In primary succession, newly exposed or newly formed rock is colonized by living organisms. In **secondary succession**, a part of an ecosystem is disturbed and remnants of the previous community remain. In both cases, there is a sequential change in species until a more or less permanent community develops.
+
+#### Primary Succession and Pioneer Species
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 14. During primary succession in lava on Maui, Hawaii, succulent plants are the pioneer species. (credit: Forest and Kim Starr)*
+
+:::
+
+**Primary succession** occurs when new land is formed, or when the soil and all life is removed from pre-existing land. An example of the former is the eruption of volcanoes on the Big Island of Hawaii, which results in lava that flows into the ocean and continually forms new land. The 1983–2018 Puʻu ʻŌʻō eruption added about 440 acres of new land to the Big Island, and the 2018 eruption in the lower East Rift Zone added about 875 acres more in only four months. An example of pre-existing soil being removed is through the activity of glaciers. The massive weight of the glacier scours the landscape down to the bedrock as the glacier moves. This removes any original soil and leaves exposed rock once the glacier melts and retreats.
+
+In both cases, the ecosystem starts with bare rock that is devoid of life. New soil is slowly formed as weathering and other natural forces break down the rock and lead to the establishment of hardy organisms, such as lichens and some plants, which are collectively known as **pioneer species** (Figure 14) because they are the first to appear. These species help to further break down the mineral-rich rock into soil where other, less hardy but more competitive species, such as grasses, shrubs, and trees, will grow and eventually replace the pioneer species. Over time the area will reach an equilibrium state, with a set of organisms quite different from the pioneer species.
+
+#### Secondary succession
+
+A classic example of secondary succession occurs in forests cleared by wildfire, or by clearcut logging (Figure 15). Wildfires will burn most vegetation, and unless the animals can flee the area, they are killed. Their nutrients, however, are returned to the ground in the form of ash. Thus, although the community has been dramatically altered, there is a soil ecosystem present that provides a foundation for rapid recolonization.
+
+Before the fire, the vegetation was dominated by tall trees with access to the major plant energy resource: sunlight. Their height gave them access to sunlight while also shading the ground and other low-lying species. After the fire, though, these trees are no longer dominant. Thus, the first plants to grow back are usually annual plants followed within a few years by quickly growing and spreading grasses and other pioneer species. Due, at least in part, to changes in the environment brought on by the growth of grasses and forbs, over many years, shrubs emerge along with small trees. These organisms are called intermediate species. Eventually, over 150 years or more, the forest will reach its equilibrium point and resemble the community before the fire. This equilibrium state is referred to as the **climax community**, which will remain until the next disturbance. The climax community is typically characteristic of a given climate and geology. Although the community in equilibrium looks the same once it is attained, the equilibrium is a dynamic one with constant changes in abundance and sometimes species identities.
+
+::: {.callout-tip}
+## Arizona connection: Will the Chiricahua forests come back?
+
+On May 8, 2011, a human-caused fire started in Horseshoe Canyon near Portal. Before it was put out in late June, the **Horseshoe 2 Fire** had burned about 223,000 acres, most of the Chiricahua Mountains, including nearly all of what is now Chiricahua National Park.
+
+Tree rings show that, before 1900, low-intensity surface fires burned through many Chiricahua canyons every decade or so, keeping the forests open. A century of putting out every fire let fuel build up, so recent fires have burned much hotter. Researchers who sampled the same plots before and after the 1994 Rattlesnake Fire and the 2011 Horseshoe 2 Fire found that where the fire burned at high severity, pine-oak forest has turned into **oak shrubland and grassland**. Oaks resprout from their roots after a fire, but the pines must regrow from seed, and few seeds survive a crown fire. Sheltered drainages, where the fire burned less severely, still hold pines.
+
+This is secondary succession, but it may not lead back to the “climax” forest described in the text, at least not on a human time scale. In a hotter, drier climate with more frequent fires, the shrubland may persist as a new, stable community. Many ecologists now think of communities as having more than one possible stable state rather than a single climax.
+
+**Think about it.** Visit the Faraway Ranch or Echo Canyon trails in Chiricahua National Park. What signs of the 2011 fire can you still see, and which plants are growing back first?
+
+*Sources: Southwest Fire Science Consortium, 2011 Horseshoe 2 Fire fact sheets (2012, 2017); Barton & Poulos (2018), Forest Ecology and Management 414:28; National Park Service, “Sky Island Fire Ecology.”*
+
+:::
+
+::: {.figure-placeholder}
+
+*Figure to be placed.* *Figure 15. Secondary succession is seen in an oak and hickory forest after a forest fire. A sequence of the community present at three successive times at the same location is depicted.*
+
+:::
+
+#### Attribution
+
+Community Ecology by OpenStax is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
+
+## 4.5 Chapter Resources
+
+### Summary
+
+Populations are individuals of a species that live in a particular habitat. Ecologists measure characteristics of populations: size, density, and distribution pattern. Life tables are useful to calculate life expectancies of individual population members. Survivorship curves show the number of individuals surviving at each age interval plotted versus time. Populations with unlimited resources grow exponentially—with an accelerating growth rate. When resources become limiting, populations follow a logistic growth curve in which population size will level off at the carrying capacity. Humans have increased their carrying capacity through technology, urbanization, and harnessing the energy of fossil fuels. Unchecked human population growth could have dire long-term effects on human welfare and Earth’s ecosystems. Communities include all the different species living in a given area. The variety of these species is referred to as biodiversity. Species may form symbiotic relationships such as commensalism, mutualism, or parasitism. Community structure is described by its foundation and keystone species. Communities respond to environmental disturbances by succession: the predictable appearance of different types of plant species, until a relatively stable community is established, which may or may not resemble the community that was there before the disturbance.
+
+::: {.callout-note}
+## Update: Key corrections and updates in this chapter
+
+- Construction of the Brandon Road barrier to keep invasive carp out of the Great Lakes began in 2025 (Sections 4.1 and 4.4).
+
+- The last woolly mammoths died out on Wrangel Island about 4,000 years ago, and footprints at White Sands show that people were in North America by 21,000 to 23,000 years ago (Section 4.2).
+
+- The world population is about 8.3 billion (2026) and is projected to peak at about 10.3 billion in the mid-2080s. China’s population has fallen every year since 2022, and the U.S. fertility rate reached a record low in 2025 (Section 4.3).
+
+- Sea star wasting disease, which has killed billions of sea stars since 2013, is caused by a strain of *Vibrio* bacteria identified in 2025. The lynx–hare cycle depends on the hares’ food supply as well as on predators (Section 4.4).
+
+:::
+
+::: {.callout-tip}
+## Summary of local connections
+
+Population ecology is on display across Cochise County. Researchers at the Portal Project have marked and recaptured desert rodents every month since 1977. Sandhill cranes crowd into roosts at Whitewater Draw in a clumped distribution, while creosote bushes on the valley floors space themselves almost evenly as their roots compete for water. Africanized honey bees, which arrived in 1993, showed how a population can explode in a new habitat and then level off. Spadefoots and box turtles respond to the same monsoon with opposite life histories, and Clovis hunters at Naco, Lehner, and Murray Springs inspired one of the first computer models of human-caused extinction. Our own county is older and growing more slowly than Arizona as a whole.
+
+Community ecology is just as close to home. Coral snakes, velvet ants, and horned lizards show how prey defend themselves. Kangaroo rats are a keystone guild, and beavers are ecosystem engineers on the San Pedro. Agaves depend on bats and yuccas on moths, while invasive bullfrogs threaten the Chiricahua leopard frog. After the 2011 Horseshoe 2 Fire, succession in parts of the Chiricahuas is producing oak shrubland rather than the pine-oak forest that burned.
+
+:::
+
+### Review Questions
+
+1\. You are working as a biologist and perform the “mark and recapture” technique to estimate the number of endangered lemurs living within a particular habitat. You initially capture 37 lemurs, marking them all before releasing them. Two months later, you capture 49 lemurs, of which 11 are those originally captured and marked. What is the estimated size of the lemur population, rounded to the nearest whole number?
+
+A\. 60
+
+B\. 86
+
+C\. 97
+
+D\. 165
+
+E\. 407
+
+2\. Which one of the following measuring techniques would best enable you to determine the distribution pattern of a population of zebra?
+
+A\. Track how many and which individuals use a central watering hole
+
+B\. Use a drone to capture aerial photographs of their habitat range
+
+C\. Employ a camera trap in the middle of their habitat
+
+D\. Use the mark-recapture method
+
+E\. Collect and analyze DNA from hair samples collected at 2 locations
+
+3\. A species that you are studying has a type III survivorship curve. Which one of the following describes this type of curve?
+
+A\. Survivorship rates are lowest during early parts of its lifecycle
+
+B\. Survivorship rates are lowest during the late parts of its lifecycle
+
+C\. Survivorship rates are highest during early parts of its lifecycle
+
+D\. Survivorship rates are consistent through the lifecycle
+
+E\. Survivorship rates are highest in the early and middle parts of its lifecycle
+
+4\. A population has unlimited resources and exhibits rapid and sustained population growth. This type of growth would be best described by which one of the following?
+
+A\. Exponential
+
+B\. Logistic
+
+C\. Sigmoidal
+
+D\. Parabolic
+
+E\. Inverse
+
+5\. What single factor has most strongly contributed to the rapid population growth in the human population witnessed over the last 150 years?
+
+A\. Increased fertility rates
+
+B\. Reduced death rates
+
+C\. Longer life spans
+
+D\. Economic growth
+
+E\. Increased morbidity
+
+6\. Which one of the following age groups would most likely lead to rapid population growth in the future if it contained the greatest relative abundance within that population?
+
+A\. 0-15 years old
+
+B\. 16-30 years old
+
+C\. 31-45 years old
+
+D\. 46-60 years old
+
+E\. 61 years old and greater
+
+7\. Two species have the same ecological niche. If they lived in the same habitat, both would compete until one species became predominant and the other became locally extinct. This process is summarized by which one of the following?
+
+A\. Niche warfare
+
+B\. Competitive exclusion principle
+
+C\. Species selection principle
+
+D\. Exclusion through competition theorem
+
+E\. Exclusive ecological fractioning
+
+8\. Which form of symbiosis benefits one member of the interaction, but neither benefits nor harms the other member?
+
+A\. Parasitism
+
+B\. Commensalism
+
+C\. Sequentialism
+
+D\. Mutualism
+
+E\. Natural selection
+
+9\. Biologists examined the effects of reintroducing wolves into Yellowstone National Park of the United States. They found that by preying on elk, wolves altered the foraging behavior of the elk; the elk spent less time browsing near streambanks. This allowed the regrowth of important vegetation, which had large positive impacts on the ecosystem at large. When a relatively small number of individuals, like wolves, have disproportionate impacts on the ecosystem, they are referred to as a…
+
+A\. Foundation species
+
+B\. Portal species
+
+C\. Keystone species
+
+D\. Cornerstone species
+
+E\. Pivotal species
+
+10\. The 1980 volcanic explosion of Mt. St. Helens in the United States devastated the north side of the mountain and its forests. The forests were demolished and replaced with volcanic debris that formed the new soil, free of any remnants of the previous ecosystem (such as seeds stored in the soil). Such an event would lead to which one of the following processes?
+
+A\. Primary succession
+
+B\. Secondary succession
+
+C\. Tertiary succession
+
+D\. Quaternary succession
+
+E\. Pioneering succession
+
+11\. (Section 4.1) At the Portal Project, researchers mark 40 kangaroo rats. A month later they catch 30 kangaroo rats, and 12 of them are marked. What is the estimated population size?
+
+A\. 52
+
+B\. 82
+
+C\. 100
+
+D\. 120
+
+E\. 360
+
+12\. (Section 4.1) Each winter night, thousands of sandhill cranes crowd together to roost in shallow water at Whitewater Draw. This is an example of which distribution pattern?
+
+A\. Clumped
+
+B\. Uniform
+
+C\. Random
+
+D\. Exponential
+
+E\. Logistic
+
+13\. (Section 4.1) Mature creosote bushes on the valley floors often appear almost evenly spaced. The best explanation is that…
+
+A\. Their seeds are carried by the wind
+
+B\. Sandhill cranes plant them in rows
+
+C\. They grow in social groups for protection
+
+D\. Their seeds fall straight down under the parent plant
+
+E\. Their roots compete for scarce water and inhibit the roots of close neighbors
+
+14\. (Section 4.2) After Africanized honey bees arrived in Arizona in 1993, their numbers grew very rapidly and then leveled off once suitable nest sites were filled. This pattern is best described as…
+
+A\. J-shaped growth that never slows
+
+B\. Exponential growth followed by logistic (S-shaped) growth
+
+C\. A type I survivorship curve
+
+D\. Zero population growth
+
+E\. Competitive exclusion
+
+15\. (Section 4.2) Which traits make the Couch’s spadefoot a good example of an r-selected species?
+
+A\. A few large eggs and extensive parental care
+
+B\. A long life span with slow growth
+
+C\. Waiting about 10 years to reproduce
+
+D\. Many small eggs, very fast development, and no parental care
+
+E\. One egg a year laid in a protected burrow
+
+16\. (Section 4.2) Genome studies suggest the Wrangel Island mammoth population grew from at most eight founders to about 200–300 animals and then stayed near that size for about 6,000 years. The 200–300 level best represents the island’s…
+
+A\. Carrying capacity for mammoths
+
+B\. Survivorship curve
+
+C\. Keystone species
+
+D\. Exponential growth rate
+
+E\. Age structure
+
+17\. (Section 4.2) Human footprints at White Sands, New Mexico, dated to 21,000–23,000 years ago, challenge a simple version of the overkill hypothesis because they show that…
+
+A\. Mammoths had already died out before people arrived
+
+B\. No people lived in North America during the last ice age
+
+C\. People lived alongside mammoths and other large animals for thousands of years before Clovis times
+
+D\. Only mammoths left footprints at White Sands
+
+E\. Climate change had no effect on mammoths
+
+18\. (Section 4.3) Compared with the United States as a whole, Cochise County’s population is…
+
+A\. Much younger, with most residents under 20
+
+B\. Growing rapidly because of a high birth rate
+
+C\. The fastest growing in Arizona
+
+D\. Shaped like the “rapid growth” age pyramid
+
+E\. Older, with about a quarter of residents aged 65 or over
+
+19\. (Section 4.3) The world population is still growing even though global fertility is close to the replacement level. The main reason is…
+
+A\. Rising death rates
+
+B\. Migration between countries
+
+C\. The one-child policy
+
+D\. Population momentum: large young generations are now having children of their own
+
+E\. Longer winters
+
+20\. (Section 4.3) Which statement about China’s population is correct?
+
+A\. It began growing faster after the one-child policy ended
+
+B\. It has declined every year since 2022
+
+C\. It passed 2 billion in 2025
+
+D\. The one-child policy is still in effect
+
+E\. China overtook India as the most populous country in 2023
+
+21\. (Section 4.4) Dozens of velvet-ant species across the deserts of North America share a few similar color patterns, and all of them can deliver a painful sting. This is an example of…
+
+A\. Batesian mimicry
+
+B\. Camouflage
+
+C\. Commensalism
+
+D\. Competitive exclusion
+
+E\. Müllerian mimicry
+
+22\. (Section 4.4) When Bailey’s pocket mouse moved onto Portal Project plots in 1995, it used most of the seeds that the excluded kangaroo rats would have eaten. This best illustrates that…
+
+A\. Species with similar niches compete, and a new competitor can fill a vacant niche
+
+B\. Pocket mice and kangaroo rats are mutualists
+
+C\. Primary succession was under way
+
+D\. Pocket mice are Batesian mimics of kangaroo rats
+
+E\. Kangaroo rats and pocket mice are commensals
+
+23\. (Section 4.4) Lesser long-nosed bats drink nectar from Palmer’s agave and carry pollen from plant to plant. This relationship is an example of…
+
+A\. Parasitism
+
+B\. Mutualism
+
+C\. Commensalism
+
+D\. Predation
+
+E\. Competition
+
+24\. (Section 4.4) Beavers on the San Pedro River build dams that raise the water table and create ponds used by many other species. Beavers are therefore best described as…
+
+A\. Pioneer species
+
+B\. Parasites
+
+C\. r-selected species
+
+D\. Ecosystem engineers
+
+E\. Invasive species
+
+25\. (Section 4.4) Where the 2011 Horseshoe 2 Fire burned at high severity, some Chiricahua pine-oak forest has become oak shrubland. Why?
+
+A\. Oaks cannot survive any fire
+
+B\. Primary succession started on bare lava rock
+
+C\. Oaks resprout from their roots, but pines must regrow from seed, and few seeds survive a crown fire
+
+D\. Bullfrogs ate the pine seeds
+
+E\. The fire added new soil that only oaks can use
+
+*See Appendix for answers*
+
+::: {.callout-tip collapse="true"}
+## Answers to review questions 11–25
+
+11\. C   12. A   13. E   14. B   15. D   16. A   17. C   18. E   19. D   20. B   21. E   22. A   23. B   24. D   25. C
+
+Answers to questions 1–10 are in Fisher’s Appendix: 1. D, 2. B, 3. A, 4. A, 5. B, 6. A, 7. B, 8. B, 9. C, 10. A.
+
+:::
+
+::: {.callout-tip}
+## Apply it locally
+
+- **Measure a distribution pattern.** In a stand of creosote bush or mesquite, measure the distance from each of 20 shrubs to its nearest neighbor. Are the distances similar (uniform), mixed short and long (random), or mostly very short with large gaps (clumped)?
+
+- **Count cranes.** On a winter morning (December to February), watch sandhill cranes leave the roost at Whitewater Draw. Estimate a flock by counting a block of 10 birds and judging how many such blocks are in the flock. Compare your estimate with the Arizona Game and Fish Department’s January count.
+
+- **Build an age pyramid.** Use data.census.gov to build an age structure diagram for your town, and compare its shape with those in Figure 3 of Section 4.3.
+
+- **Find four interactions.** Photograph examples of predation, mutualism, parasitism, and commensalism near home or campus (for example, mistletoe in a mesquite or bees on flowers). Post them to iNaturalist and explain how each species is affected.
+
+- **Read a burn scar.** At Chiricahua National Park, compare a slope that burned severely in 2011 with a sheltered canyon. Which plants dominate each place, and is the forest coming back?
+
+:::
+
+### Attributions
+
+OpenStax College. (2013). *Concepts of biology*. Retrieved from <https://openstax.org/details/books/concepts-biology>. Available under Creative Commons Attribution 4.0 International License (CC BY 4.0).  Modified from Original.
+
+Page attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. "Review Questions" is licensed under CC BY 4.0 by Matthew R. Fisher.

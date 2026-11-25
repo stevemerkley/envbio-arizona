@@ -1,0 +1,6 @@
+_book/
+.quarto/
+*_files/
+.DS_Store
+
+/.quarto/
