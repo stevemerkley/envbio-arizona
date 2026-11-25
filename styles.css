@@ -10,3 +10,6 @@
 /* Arizona connection boxes (callout-tip) use green; updates (callout-note) use blue */
 .callout-tip.callout { border-left-color: #2e7d32 !important; }
 .callout-note.callout { border-left-color: #1f5fa8 !important; }
+
+/* Keep tall photos and portraits from filling the whole screen */
+main img { max-height: 32rem; width: auto; max-width: 100%; }

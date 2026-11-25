@@ -1,5 +1,9 @@
 # Chapter 1: Environmental Science
 
+![](images/ch01/ch01_opener_environmental-protection_ejaugsburg-CC0.jpg){fig-alt="A small green tree growing inside a cracked glass sphere of soil, set on a blurred background framed by leaves."}
+
+*“Environmental Protection” by ejaugsburg (Pixabay), public domain (CC0).*
+
 ## 1.1 The Earth, Humans, & the Environment
 
 ### What is Environmental Science?
@@ -29,11 +33,9 @@ Nearly every topic in this book plays out close to home: monsoon storms and the 
 
 #### Perspectives: A brief history of planet Earth:
 
-::: {.figure-placeholder}
+{{< video https://www.youtube.com/watch?v=JGXi_9A__Vc title="Everything You Need to Know About Planet Earth" >}}
 
-*Figure to be placed.* *Video: “Everything You Need to Know About Planet Earth” (YouTube embed, Kurzgesagt)*
-
-:::
+*Video: [“Everything You Need to Know About Planet Earth”](https://www.youtube.com/watch?v=JGXi_9A__Vc) by Kurzgesagt – In a Nutshell (YouTube).*
 
 #### Attribution
 
@@ -41,19 +43,15 @@ The Earth, Humans, and the Environment by Alexandra Geddes is licensed under�
 
 ## 1.2 The Process of Science
 
-::: {.figure-placeholder}
+![](images/ch01/ch01_1-2_fig1_cyanobacteria-stromatolites_ConceptsBio-1.14.jpg){fig-alt="Two photos: (a) round blue-green colonies of cyanobacteria under a light microscope; (b) dome-shaped stromatolites in shallow water along a lakeshore."}
 
-*Figure to be placed.* *Figure 1. (a) The cyanobacteria seen through a light microscope are some of Earth’s oldest life forms. These (b) stromatolites along the shores of Lake Thetis in Western Australia are ancient structures formed by the layering of cyanobacteria in shallow waters. (Credit a: modification of work by NASA; scale-bar data from Matt Russell; credit b: modification of work by Ruth Ellison)*
-
-:::
+*Figure 1. (a) The cyanobacteria seen through a light microscope are some of Earth’s oldest life forms. These (b) stromatolites along the shores of Lake Thetis in Western Australia are ancient structures formed by the layering of cyanobacteria in shallow waters. (credit a: modification of work by NASA; scale-bar data from Matt Russell; credit b: modification of work by Ruth Ellison; OpenStax, *Concepts of Biology*, Fig. 1.14. CC BY 4.0. Access for free at openstax.org.)*
 
 Like other natural sciences, environmental science is a science that gathers knowledge about the natural world. The methods of science include careful observation, record keeping, logical and mathematical reasoning, experimentation, and submitting conclusions to the scrutiny of others. Science also requires considerable imagination and creativity; a well-designed experiment is commonly described as elegant or beautiful. Science has considerable practical implications and some science is dedicated to practical applications, such as the prevention of disease (figure 2). Other science proceeds largely motivated by curiosity. Whatever its goal, there is no doubt that science has transformed human existence and will continue to do so.
 
-::: {.figure-placeholder}
+![](images/ch01/ch01_1-2_fig2_e-coli_ConceptsBio-1.15.jpg){fig-alt="Colorized scanning electron micrograph of a cluster of rod-shaped E. coli bacteria."}
 
-*Figure to be placed.* *Figure 2. Biologists may choose to study Escherichia coli (E. coli), a bacterium that is a normal resident of our digestive tracts but which is also sometimes responsible for disease outbreaks. In this micrograph, the bacterium is visualized using a scanning electron microscope and digital colorization. (credit: Eric Erbe; digital colorization by Christopher Pooley, USDA-ARS)*
-
-:::
+*Figure 2. Biologists may choose to study* Escherichia coli *(*E. coli*), a bacterium that is a normal resident of our digestive tracts but which is also sometimes responsible for disease outbreaks. In this micrograph, the bacterium is visualized using a scanning electron microscope and digital colorization. (credit: Eric Erbe; digital colorization by Christopher Pooley, USDA-ARS; OpenStax, *Concepts of Biology*, Fig. 1.15. CC BY 4.0. Access for free at openstax.org.)*
 
 ### The Nature of Science
 
@@ -96,13 +94,9 @@ Both types of logical thinking are related to the two main pathways of scientifi
 
 Biologists study the living world by posing questions about it and seeking science-based responses. This approach is common to other sciences as well and is often referred to as the scientific method. The scientific method was used even in ancient times, and it is often credited to England’s Sir Francis Bacon (1561–1626), who set out inductive methods for scientific inquiry. Earlier scholars had already used experiments to test ideas; for example, Ibn al-Haytham (c. 965–1040) used controlled experiments in his studies of light and vision. The scientific method is not exclusively used by biologists but can be applied to almost anything as a logical problem-solving method.
 
-::: {.figure-placeholder}
+![](images/ch01/ch01_1-2_fig3_francis-bacon_ConceptsBio-1.17.jpg){fig-alt="Full-length painted portrait of Sir Francis Bacon in dark robes, a tall black hat, and a white ruffled collar."}
 
-*Figure to be placed.* *Figure 3. Sir Francis Bacon is often credited with being the first to document the scientific method.*
-
-:::
-
-<!-- IMAGE FIX NEEDED: Fisher’s link to this portrait (on the retired OpenStax CNX site) no longer loads. A public-domain portrait of Bacon is available on Wikimedia Commons. -->
+*Figure 3. Sir Francis Bacon is often credited with being the first to document the scientific method. (OpenStax, *Concepts of Biology*, Fig. 1.17. CC BY 4.0. Access for free at openstax.org.)*
 
 The scientific process typically starts with an observation (often a problem to be solved) that leads to a question. Let’s think about a simple problem that starts with an observation and apply the scientific method to solve the problem. One Monday morning, a student arrives at class and quickly discovers that the classroom is too warm. That is an observation that also describes a problem: the classroom is too warm. The student then asks a question: “Why is the classroom so warm?”
 
@@ -137,11 +131,9 @@ The project is still running. Researchers trap rodents on every plot about once 
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch01/ch01_1-2_fig4_scientific-method_ConceptsBio-1.18.png){fig-alt="Flowchart of the scientific method: make an observation, ask a question, form a hypothesis that answers the question, make a prediction based on the hypothesis, do an experiment to test the prediction, and analyze the results. If the hypothesis is supported, report results; if not, try again with a new hypothesis."}
 
-*Figure to be placed.* *Figure 4. The scientific method is a series of defined steps that include experiments and careful observation. If a hypothesis is not supported by data, a new hypothesis can be proposed.*
-
-:::
+*Figure 4. The scientific method is a series of defined steps that include experiments and careful observation. If a hypothesis is not supported by data, a new hypothesis can be proposed. (OpenStax, *Concepts of Biology*, Fig. 1.18. CC BY 4.0. Access for free at openstax.org.)*
 
 In the example below, the scientific method is used to solve an everyday problem. Which part in the example below is the hypothesis? Which is the prediction? Based on the results of the experiment, is the hypothesis supported? If it is not supported, propose some alternative hypotheses.
 
@@ -173,11 +165,9 @@ One example of how basic and applied science can work together to solve practica
 
 Another example of the link between basic and applied research is the Human Genome Project, a study in which each human chromosome was analyzed and mapped to determine the precise sequence of the DNA code and the exact location of each gene. (The gene is the basic unit of heredity; an individual’s complete collection of genes is his or her genome.) Other organisms have also been studied as part of this project to gain a better understanding of human chromosomes. The Human Genome Project (Figure 5) relied on basic research carried out with non-human organisms and, later, with the human genome. An important end goal eventually became using the data for applied research seeking cures for genetic diseases.
 
-::: {.figure-placeholder}
+![](images/ch01/ch01_1-2_fig5_human-genome-project_ConceptsBio-1.19.jpg){fig-alt="Human Genome Project logo: a human silhouette wrapped in a DNA double helix, inside a ring naming biology, physics, ethics, informatics, engineering, and chemistry."}
 
-*Figure to be placed.* *Figure 5. The Human Genome Project was a 13-year collaborative effort among researchers working in several different fields of science. The project was declared complete in 2003; the last gaps in the sequence were filled in 2022. (credit: the U.S. Department of Energy Genome Programs)*
-
-:::
+*Figure 5. The Human Genome Project was a 13-year collaborative effort among researchers working in several different fields of science. The project was declared complete in 2003; the last gaps in the sequence were filled in 2022. (credit: the U.S. Department of Energy Genome Programs; OpenStax, *Concepts of Biology*, Fig. 1.19. CC BY 4.0. Access for free at openstax.org.)*
 
 ::: {.callout-note}
 ## Update
@@ -310,15 +300,13 @@ The concept of sustainability, however, can be traced back much farther to the o
 
 ### Environmental Equity
 
-While much progress is being made to improve resource efficiency, far less progress has been made to improve resource distribution. Currently, just one-fifth of the global population is consuming three-quarters of the earth’s resources (Figure 1). If the remaining four-fifths were to exercise their right to grow to the level of the rich minority it would result in ecological devastation. So far, global income inequalities and lack of purchasing power have prevented poorer countries from reaching the standard of living (and also resource consumption/waste emission) of the industrialized countries.
+While much progress is being made to improve resource efficiency, far less progress has been made to improve resource distribution. Currently, just one-fifth of the global population is consuming three-quarters of the earth’s resources. If the remaining four-fifths were to exercise their right to grow to the level of the rich minority it would result in ecological devastation. So far, global income inequalities and lack of purchasing power have prevented poorer countries from reaching the standard of living (and also resource consumption/waste emission) of the industrialized countries.
 
-::: {.figure-placeholder}
+![](images/ch01/ch01_1-3_co2-per-capita-china-brazil-india-malaysia_OWID-CC-BY-4.0.png){fig-alt="Line chart of carbon dioxide emissions per person from 1750 to 2025. The United States rises to about 20 tonnes in the 1970s to 2000s and falls to about 14 tonnes. China and Malaysia climb steeply after 1990 to about 8.5 tonnes, above the world average of about 5 tonnes. Brazil and India stay near 2 tonnes."}
 
-*Figure to be placed.* *Figure 1 (no caption in Fisher). Graphic comparing resource consumption between wealthy and poor countries. No credit is given.* **VISUAL UPDATE CANDIDATE: this graphic is undated and uncredited, so its license cannot be confirmed. Replace it with a current chart, such as consumption-based CO₂ emissions per person by country from Our World in Data (CC BY).**
+*Figure 1. Carbon dioxide emissions per person from fossil fuels and industry, 1750–2025. The average American still emits about three times the world average, but emissions per person in China and Malaysia have climbed past the world average since 2000. Our World in Data, data from Global Carbon Budget (2026). CC BY 4.0. [ourworldindata.org/grapher/co-emissions-per-capita](https://ourworldindata.org/grapher/co-emissions-per-capita).*
 
-:::
-
-Countries such as China, Brazil, India, and Malaysia are, however, catching up fast. In such a situation, global consumption of resources and energy needs to be drastically reduced to a point where it can be repeated by future generations. But who will do the reducing? Poorer nations want to produce and consume more. Yet so do richer countries: their economies demand ever greater consumption-based expansion. Such stalemates have prevented any meaningful progress towards equitable and sustainable resource distribution at the international level. These issues of fairness and distributional justice remain unresolved.
+Countries such as China, Brazil, India, and Malaysia are, however, catching up fast (Figure 1). In such a situation, global consumption of resources and energy needs to be drastically reduced to a point where it can be repeated by future generations. But who will do the reducing? Poorer nations want to produce and consume more. Yet so do richer countries: their economies demand ever greater consumption-based expansion. Such stalemates have prevented any meaningful progress towards equitable and sustainable resource distribution at the international level. These issues of fairness and distributional justice remain unresolved.
 
 ::: {.callout-note}
 ## Update
@@ -488,11 +476,9 @@ His wolves have returned. Mexican gray wolves were reintroduced to the Blue Rang
 
 In 1913, the Hetch Hetchy Valley - located in Yosemite National Park in California - was the site of a conflict between two factions, one with an anthropocentric ethic and the other, a biocentric ethic. As the last American frontiers were settled, the rate of forest destruction started to concern the public.
 
-::: {.figure-placeholder}
+![](images/ch01/ch01_1-4_fig1_chiricahua-hoodoos_SonoranDesertNPS-CC-BY-2.0.jpg){fig-alt="Hundreds of stone hoodoos (rock spires) rise from a hillside covered in pine and oak trees in Chiricahua National Park."}
 
-*Figure to be placed.* *Figure 1. Yosemite valley, California, USA.* **VISUAL UPDATE CANDIDATE: this photo is uncredited, and it shows Yosemite Valley rather than Hetch Hetchy. Consider a public-domain historical photo of Hetch Hetchy Valley before and after the dam (Library of Congress or Wikimedia Commons).**
-
-:::
+*Figure 1. Hoodoos along the Massai Nature Trail in Chiricahua National Park, near Willcox. Like Yosemite, the Chiricahuas were protected for their scenery: first as a national monument in 1924, and as a national park since October 2026. (credit: “Hoodoos, Massai Nature Trail, Chiricahua National Park” by SonoranDesertNPS, National Park Service, via Wikimedia Commons, CC BY 2.0)*
 
 The conservation movement gained momentum, but quickly broke into two factions. One faction, led by Gifford Pinchot, Chief Forester under Teddy Roosevelt, advocated utilitarian conservation (i.e., conservation of resources for the good of the public). The other faction, led by John Muir, advocated preservation of forests and other wilderness for their inherent value. Both groups rejected the first tenet of frontier ethics, the assumption that resources are limitless. However, the conservationists agreed with the rest of the tenets of frontier ethics, while the preservationists agreed with the tenets of the sustainable ethic.
 
@@ -605,11 +591,9 @@ The Gwich’in call the coastal plain “the sacred place where life begins,” 
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch01/ch01_1-5_fig1_inupiaq-woman-nome-1907_LomenBros-PD.jpg){fig-alt="Black-and-white portrait of an Inupiaq woman wearing a parka with a wide fur-lined hood."}
 
-*Figure to be placed.* *Figure 1. An Inupiaq woman, Nome, Alaska, c. 1907. Credit: This work is in the Public Domain, CC0*
-
-:::
+*Figure 1. An Inupiaq woman, Nora (Nowadluk) Ootenna, Nome, Alaska, about 1907. (credit: Lomen Bros., Nome; via Wikimedia Commons; public domain)*
 
 The heart of most environmental conflicts faced by governments usually involves what constitutes proper and sustainable levels of development. For many indigenous peoples, sustainable development constitutes an integrated wholeness, where no single action is separate from others. They believe that sustainable development requires the maintenance and continuity of life, from generation to generation and that humans are not isolated entities, but are part of larger communities, which include the seas, rivers, mountains, trees, fish, animals and ancestral spirits. These, along with the sun, moon and cosmos, constitute a whole. From the point of view of indigenous people, sustainable development is a process that must integrate spiritual, cultural, economic, social, political, territorial and philosophical ideals.
 
