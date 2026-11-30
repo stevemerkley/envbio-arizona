@@ -1,5 +1,9 @@
 # Chapter 7: Water Availability and Use
 
+![](images/ch07/ch07_opener_san-pedro-riparian_BLM-PD.jpg){fig-alt="A pale ribbon of leafless cottonwood trees winds across brown desert grassland under a pink evening sky, with low mountains on the horizon."}
+
+*The San Pedro River's path across the desert is traced by its ribbon of cottonwood trees, seen here in winter in the San Pedro Riparian National Conservation Area. Section 7.6 tells the river's story. (credit: Bureau of Land Management, via Wikimedia Commons, public domain)*
+
 ## 7.1 Water Cycle and Fresh Water Supply
 
 Water, air, and food are the most important natural resources to people. Humans can live only a few minutes without oxygen, less than a week without water, and about a month without food. Water also is essential for our oxygen and food supply. Plants break down water and use it to create oxygen during the process of photosynthesis.
@@ -14,19 +18,15 @@ One of the most important environmental goals is to provide clean water to all p
 
 Water is the only common substance that occurs naturally on earth in three forms: solid, liquid and gas. It is distributed in various locations, called water reservoirs. The oceans are by far the largest of the reservoirs with about 97% of all water but that water is too saline for most human uses (Figure 1). Ice caps and glaciers are the largest reservoirs of fresh water but this water is inconveniently located, mostly in Antarctica and Greenland. Shallow groundwater is the largest reservoir of usable fresh water. Although rivers and lakes are the most heavily used water resources, they represent only a tiny amount of the world's water. If all of world's water was shrunk to the size of 1 gallon, then the total amount of fresh water would be about 1/3 cup, and the amount of readily usable fresh water would be 2 tablespoons.
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-1_fig1_earths-water-distribution_USGS-PD.png){fig-alt="Three bar charts titled Where is Earth's Water. Total global water: oceans 96.5 percent, other saline water 0.9 percent, freshwater 2.5 percent. Freshwater: glaciers and ice caps 68.7 percent, groundwater 30.1 percent, surface and other freshwater 1.2 percent. Surface and other freshwater: ground ice and permafrost 69 percent, lakes 20.9 percent, soil moisture 3.8 percent, atmosphere 3 percent, swamps and marshes 2.6 percent, rivers 0.49 percent, living things 0.26 percent."}
 
-*Figure to be placed.* *Figure 1. Earth's Water Reservoirs. Bar chart Distribution of Earth’s water including total global water, fresh water, and surface water and other fresh water and Pie chart Water usable by humans and sources of usable water. Source: United States Geological Survey; Igor Shiklomanov's chapter "World fresh water resources" in Peter H. Gleick (editor), 1993, Water in Crisis: A Guide to the World's Fresh Water Resources*
-
-:::
+*Figure 1. Earth's Water Reservoirs. Oceans hold 96.5% of Earth's water, and freshwater makes up only 2.5%. Most freshwater is locked in glaciers and ice caps or stored as groundwater; lakes, rivers, soil moisture, and the atmosphere hold only a tiny share. (credit: U.S. Geological Survey, data from Igor Shiklomanov, “World fresh water resources,” in Peter H. Gleick (ed.), [Water in Crisis: A Guide to the World's Fresh Water Resources]{.ital} (1993), via Wikimedia Commons, public domain)*
 
 The **water** (or hydrologic) **cycle** (that was covered in Chapter 3.2) shows the movement of water through different reservoirs, which include oceans, atmosphere, glaciers, groundwater, lakes, rivers, and biosphere. Solar energy and gravity drive the motion of water in the water cycle. Simply put, the water cycle involves water moving from oceans, rivers, and lakes to the atmosphere by evaporation, forming clouds. From clouds, it falls as precipitation (rain and snow) on both water and land. The water on land can either return to the ocean by surface runoff, rivers, glaciers, and subsurface groundwater flow, or return to the atmosphere by evaporation or **transpiration** (loss of water by plants to the atmosphere).
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-1_fig2_water-cycle-2022_USGS-PD.jpg){fig-alt="Detailed illustrated landscape cutaway from ocean to mountains, with blue arrows showing water moving among the ocean, atmosphere, ice and snow, lakes, rivers, wetlands, soil moisture, and groundwater, plus farms, cities, and reservoirs that use and return water. Labeled USGS The Water Cycle with explanatory text below."}
 
-*Figure to be placed.* *Figure 2. The Water Cycle. Arrows depict movement of water to different reservoirs located above, at, and below Earth’s surface. Source: United States Geological Survey*
-
-:::
+*Figure 2. The Water Cycle. Arrows show water moving among pools above, at, and below Earth's surface. This 2022 diagram also shows that people are part of the water cycle: farms, cities, and reservoirs withdraw, store, and return water. (credit: H. Corson-Dosch, C. Nell, R. Volentine, and others, U.S. Geological Survey, 2022, public domain)*
 
 An important part of the water cycle is how water varies in salinity, which is the abundance of dissolved ions in water. The saltwater in the oceans is highly saline, with about 35,000 mg of dissolved ions per liter of seawater. **Evaporation** (where water changes from liquid to gas at ambient temperatures) is a distillation process that produces nearly pure water with almost no dissolved ions. As water vaporizes, it leaves the dissolved ions in the original liquid phase. Eventually, **condensation** (where water changes from gas to liquid) forms clouds and sometimes precipitation (rain and snow). After rainwater falls onto land, it dissolves minerals in rock and soil, which increases its salinity. Most lakes, rivers, and near-surface groundwater have a relatively low salinity and are called freshwater. The next several sections discuss important parts of the water cycle relative to fresh water resources.
 
@@ -34,11 +34,9 @@ An important part of the water cycle is how water varies in salinity, which is t
 
 Precipitation levels are unevenly distributed around the globe, affecting fresh water availability (Figure 3). More precipitation falls near the equator, whereas less precipitation tends to fall near 30 degrees north and south latitude, where the world's largest deserts are located. These rainfall and climate patterns are related to global wind circulation cells. The intense sunlight at the equator heats air, causing it to rise and cool, which decreases the ability of the air mass to hold water vapor and results in frequent rainstorms. Around 30 degrees north and south latitude, descending air conditions produce warmer air, which increases its ability to hold water vapor and results in dry conditions. Both the dry air conditions and the warm temperatures of these latitude belts favor evaporation. Global precipitation and climate patterns are also affected by the size of continents, major ocean currents, and mountains.
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-1_fig3_world-precipitation-1951-2000_DWD-GPCC.png){fig-alt="World map of average yearly precipitation over land, colored from yellow (under 250 millimeters) through green and blue to purple (over 3,000 millimeters). The wettest areas are the Amazon, Central America, western Africa, and Southeast Asia; the driest are North Africa, the Middle East, Central Asia, Australia's interior, and the southwestern United States."}
 
-*Figure to be placed.* *Figure 3. World Rainfall Map. The false-color map above shows the amount of rain that falls around the world. Areas of high rainfall include Central and South America, western Africa, and Southeast Asia. Since these areas receive so much rainfall, they are where most of the world's rainforests grow. Areas with very little rainfall usually turn into deserts. The desert areas include North Africa, the Middle East, western North America, and Central Asia. Source: United States Geological Survey Earth Forum, Houston Museum Natural Science*
-
-:::
+*Figure 3. World Rainfall Map. Average yearly precipitation over land, 1951–2000, in millimeters. Areas of high rainfall include Central and South America, western Africa, and Southeast Asia. Since these areas receive so much rainfall, they are where most of the world's rainforests grow. Areas with very little rainfall usually turn into deserts. The desert areas include North Africa, the Middle East, western North America, and Central Asia. (credit: E. Rustemeier, A. Becker, P. Finger, U. Schneider, and M. Ziese, GPCC Climatology Version 2020, Global Precipitation Climatology Centre, Deutscher Wetterdienst, via Wikimedia Commons, attribution license)*
 
 ::: {.callout-tip}
 ## Arizona connection: Two rainy seasons at 31° north
@@ -55,19 +53,15 @@ Under the 1971–2000 normals, July and August averaged about 3.0 and 3.9 inches
 
 ### Surface Water Resources: Rivers, Lakes, Glaciers
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-1_fig4_flash-flood-tucson_CC-BY-3.0.jpg){fig-alt="Muddy brown floodwater flows across a paved road in the desert, with mesquite trees and mountains behind."}
 
-*Figure to be placed.* *Figure 4. Surface Runoff Surface runoff, part of overland flow in the water cycle Source: James M. Pease at Wikimedia Commons*
-
-:::
+*Figure 4. Surface Runoff. Flash flooding of the Brawley Wash over Manville Road near Tucson. When a monsoon storm drops rain faster than dry desert soil can absorb it, the water runs off over the surface and into washes. (credit: Owen Kelly, via Wikimedia Commons, CC BY 3.0)*
 
 Flowing water from rain and melted snow on land enters river channels by surface runoff (Figure 4) and groundwater seepage (Figure 5). **River discharge** describes the volume of water moving through a river channel over time (Figure 6). The relative contributions of surface runoff vs. groundwater seepage to river discharge depend on precipitation patterns, vegetation, topography, land use, and soil characteristics. Soon after a heavy rainstorm, river discharge increases due to surface runoff. The steady normal flow of river water is mainly from groundwater that discharges into the river. Gravity pulls river water downhill toward the ocean. Along the way the moving water of a river can erode soil particles and dissolve minerals. Groundwater also contributes a large amount of the dissolved minerals in river water. The geographic area drained by a river and its tributaries is called a **drainage basin** or **watershed**. The Mississippi River drainage basin includes approximately 40% of the U.S., a measure that includes the smaller drainage basins, such as the Ohio River and Missouri River that help to comprise it. Rivers are an important water resource for irrigation of cropland and drinking water for many cities around the world. Rivers that have had international disputes over water supply include the Colorado (Mexico, southwest U.S.), Nile (Egypt, Ethiopia, Sudan), Euphrates (Iraq, Syria, Turkey), Ganges (Bangladesh, India), and Jordan (Israel, Jordan, Syria).
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-1_fig5_box-canyon-idaho_WaterArchives-CC-BY-SA-2.0.jpg){fig-alt="Black-and-white photograph of a steep-walled basalt canyon with a shallow stream and shrubs on the canyon floor."}
 
-*Figure to be placed.* *Figure 5. Groundwater Seepage. Groundwater seepage can be seen in Box Canyon in Idaho, where approximately 10 cubic meters per second of seepage emanates from its vertical headwall. Source: NASA*
-
-:::
+*Figure 5. Groundwater Seepage. Box Canyon, on the Snake River near Wendell, Idaho, about 1915. Approximately 10 cubic meters of groundwater per second seeps from the canyon's vertical headwall and feeds the stream. (credit: “Snake River – Box Canyon” (IDAHO-B-0122), WaterArchives.org, via Wikimedia Commons, CC BY-SA 2.0)*
 
 In addition to rivers, lakes can also be an excellent source of freshwater for human use. They usually receive water from surface runoff and groundwater discharge. They tend to be short-lived on a geological time-scale because they are constantly filling in with sediment supplied by rivers. Lakes form in a variety of ways including glaciation, recent tectonic uplift (e.g., Lake Tanganyika, Africa), and volcanic eruptions (e.g., Crater Lake, Oregon). People also create artificial lakes (**reservoirs**) by damming rivers. Large changes in climate can result in major changes in a lake's size. As Earth was coming out of the last Ice Age about 15,000 years ago, the climate in the western U.S. changed from cool and moist to warm and arid, which caused more than 100 large lakes to disappear. The Great Salt Lake in Utah is a remnant of a much larger lake called Lake Bonneville.
 
@@ -86,19 +80,15 @@ The playa became a National Natural Landmark in 1966 for its buried fossil polle
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-1_fig6_colorado-river-horseshoe-bend_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="Seen from a high cliff edge, the blue-green Colorado River loops in a tight horseshoe around a massive red sandstone butte, with sheer canyon walls on both sides."}
 
-*Figure to be placed.* *Figure 6. River Discharge Colorado River, U.S.. Rivers are part of overland flow in the water cycle and an important surface water resource. Source: Gonzo fan2007 at Wikimedia Commons.*
-
-:::
+*Figure 6. River Discharge. The Colorado River at Horseshoe Bend, near Page, Arizona, in June 2019. Rivers are part of overland flow in the water cycle and an important surface water resource. The water here is clear because it was just released from Glen Canyon Dam, a few miles upstream, and the river's sediment has settled out in Lake Powell. (credit: Steve Merkley, June 2019, CC BY-NC 4.0)*
 
 Although **glaciers** represent the largest reservoir of fresh water, they generally are not used as a water source because they are located too far from most people (Figure 7). Melting glaciers do provide a natural source of river water and groundwater. During the last Ice Age there was as much as 50% more water in glaciers than there is today, which caused sea level to be about 100 m lower. Over the past century, sea level has been rising in part due to melting glaciers. If Earth's climate continues to warm, the melting glaciers will cause an additional rise in sea level.
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-1_fig7_perito-moreno-glacier_Galuzzi-CC-BY-SA-2.5.jpg){fig-alt="A wall of jagged white and blue glacier ice meets a lake filled with floating ice, with snowy mountains behind."}
 
-*Figure to be placed.* *Figure 7. Mountain Glacier in Argentina Glaciers are the largest reservoir of fresh water but they are not used much as a water resource directly by society because of their distance from most people. Source: Luca Galuzzi - www.galuzzi.it*
-
-:::
+*Figure 7. Mountain Glacier in Argentina. Perito Moreno Glacier, Patagonia. Glaciers are the largest reservoir of fresh water, but they are not used much as a water resource directly by society because of their distance from most people. (credit: Luca Galuzzi, www.galuzzi.it, via Wikimedia Commons, CC BY-SA 2.5)*
 
 ::: {.callout-note}
 ## Update
@@ -176,11 +166,9 @@ Attribution: Essentials of Environmental Science by Kamala Doršner is licensed 
 
 As groundwater is pumped from water wells, there usually is a localized drop in the water table around the well called a cone of depression. When there are a large number of wells that have been pumping water for a long time, the regional water table can drop significantly. This is called **groundwater mining**, which can force the drilling of deeper, more expensive wells that commonly encounter more saline groundwater. Rivers, lakes, and artificial lakes (reservoirs) can also be depleted due to overuse. Some large rivers, such as the Colorado in the U.S. and Yellow in China, run dry in some years. The case history of the Aral Sea discussed later in this chapter involves depletion of a lake. Finally, glaciers are being depleted due to accelerated melting associated with global warming over the past century.
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-2_fig1_cone-of-depression_USGS-PD.png){fig-alt="Cross-section diagram of soil above a confining unit. A pumping well draws the water table down into a cone shape around the well, labeled cone of depression and drawdown; rain recharges the groundwater nearby."}
 
-*Figure to be placed.* *Figure 1. Formation of a Cone of Depression around a Pumping Water Well Source: Fayette County Groundwater Conservation District, TX*
-
-:::
+*Figure 1. Formation of a Cone of Depression around a Pumping Water Well. Pumping lowers the water table around the well (drawdown), forming a cone-shaped dip in the water table. (credit: Tara Gross, U.S. Geological Survey, public domain)*
 
 Another water resource problem associated with groundwater mining is saltwater intrusion, where overpumping of fresh water aquifers near ocean coastlines causes saltwater to enter fresh water zones. The drop of the water table around a **cone of depression** in an unconfined aquifer can change the direction of regional groundwater flow, which could send nearby pollution toward the pumping well instead of away from it. Finally, problems of **subsidence** (gradual sinking of the land surface over a large area) and **sinkholes** (rapid sinking of the land surface over a small area) can develop due to a drop in the water table.
 
@@ -225,11 +213,9 @@ Fisher’s paragraph draws on a 2006 UN Development Programme report. Newer UN-a
 
 The current and future water crisis described above requires multiple approaches to extending our fresh water supply and moving towards sustainability. Some of the longstanding traditional approaches include dams and aqueducts.
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-2_fig3_lake-mead-bathtub-ring_ChristianDavid-CC-BY-SA-4.0.jpg){fig-alt="Deep blue water of Lake Mead fills a rugged desert canyon; a wide band of white mineral-stained rock rises well above the waterline on the canyon walls."}
 
-*Figure to be placed.* *Figure 3. Hoover Dam, Nevada, U.S. Hoover Dam, Nevada, U.S.. Behind the dam is Lake Mead, the largest reservoir in U.S.. White band reflects the lowered water levels in the reservoir due to drought conditions from 2000 – 2010. Source: Cygnusloop99 at Wikimedia Commons*
-
-:::
+*Figure 3. Lake Mead, upstream of Hoover Dam on the Arizona–Nevada border, in April 2026. Lake Mead is the largest reservoir in the U.S. The white band on the canyon walls marks where the water once stood; drought since 2000 has lowered the reservoir far below that line. (credit: Christian David, via Wikimedia Commons, CC BY-SA 4.0)*
 
 **Reservoirs** that form behind dams in rivers can collect water during wet times and store it for use during dry spells. They also can be used for urban water supplies. Other benefits of dams and reservoirs are hydroelectricity, flood control, and recreation. Some of the drawbacks are evaporative loss of water in arid climates, downstream river channel erosion, and impact on the ecosystem including a change from a river to lake habitat and interference with migration and spawning of fish.
 
@@ -238,9 +224,9 @@ The current and future water crisis described above requires multiple approaches
 ::: {.callout-tip}
 ## Arizona connection: Lake Mead, the CAP canal, and Arizona’s water cuts
 
-**Lake Mead and the 2027–2028 cuts.** Figure 3 shows the white “bathtub ring” left on Lake Mead by the 2000–2010 drought. The decline has continued: by summer 2026, combined storage in Lake Mead and Lake Powell had fallen to its lowest level since Lake Powell began filling in 1963. The shortage rules adopted in 2007 expire at the end of 2026, and on August 21, 2026, the U.S. Department of the Interior adopted new operating guidelines for 2027 and 2028. They declare a shortage at Lake Mead in both years and cut the Colorado River water available to Arizona, California, and Nevada by a combined 1.25 million acre-feet a year. Arizona takes the largest cut, 760,000 acre-feet a year, about 27% of its 2.8-million-acre-foot allocation. Nevada sued to block the new rules three days later.
+**Lake Mead and the 2027–2028 cuts.** Figure 3 shows the white “bathtub ring” that drought since 2000 has left on Lake Mead’s canyon walls. By summer 2026, combined storage in Lake Mead and Lake Powell had fallen to its lowest level since Lake Powell began filling in 1963. The shortage rules adopted in 2007 expire at the end of 2026, and on August 21, 2026, the U.S. Department of the Interior adopted new operating guidelines for 2027 and 2028. They declare a shortage at Lake Mead in both years and cut the Colorado River water available to Arizona, California, and Nevada by a combined 1.25 million acre-feet a year. Arizona takes the largest cut, 760,000 acre-feet a year, about 27% of its 2.8-million-acre-foot allocation. Nevada sued to block the new rules three days later.
 
-**Arizona’s aqueduct.** Arizona’s counterpart to the California Aqueduct in Figure 4 is the Central Arizona Project (CAP), a 336-mile canal system that carries Colorado River water from Lake Havasu to Maricopa, Pinal, and Pima counties, home to more than 80% of the state’s population. Cochise County lies outside the CAP service area, and its communities, including Sierra Vista, rely mainly on groundwater. That is one reason the groundwater questions in Section 7.6 matter so much here: there is no canal to fall back on.
+**Arizona’s aqueduct.** Figure 4 shows Arizona’s own aqueduct, the Central Arizona Project (CAP), a 336-mile canal system that carries Colorado River water from Lake Havasu to Maricopa, Pinal, and Pima counties, home to more than 80% of the state’s population. Cochise County lies outside the CAP service area, and its communities, including Sierra Vista, rely mainly on groundwater. That is one reason the groundwater questions in Section 7.6 matter so much here: there is no canal to fall back on.
 
 **Think about it.** An acre-foot is about 326,000 gallons, enough to cover one acre (about three-quarters of a football field) one foot deep. Convert Arizona’s 760,000-acre-foot cut to gallons. Why might cuts to CAP deliveries still matter to people in Cochise County, even though the county does not receive CAP water?
 
@@ -250,11 +236,9 @@ The current and future water crisis described above requires multiple approaches
 
 One method that can actually increase the amount of fresh water on Earth is **desalination**, which involves removing dissolved salt from seawater or saline groundwater. There are several ways to desalinate seawater including boiling, filtration, and electrodialysis. All of these procedures are moderately to very expensive and require considerable energy input, making the water produced much more expensive than fresh water from conventional sources. In addition, the process creates highly saline wastewater, which must be disposed of and creates significant environmental impact. Desalination is most common in the Middle East, where energy from oil is abundant but water is scarce.
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-2_fig4_CAP-canal_PD.jpg){fig-alt="Aerial view of a concrete-lined canal winding for miles across flat brown desert past a dark volcanic hill."}
 
-*Figure to be placed.* *Figure 4. The California Aqueduct California Aqueduct in southern California, U.S. Source: David Jordan at en.wikipedia*
-
-:::
+*Figure 4. The Central Arizona Project canal crossing the desert in Pima County, Arizona. Its 336 miles of canals, tunnels, and pumping plants carry Colorado River water from Lake Havasu to central and southern Arizona. (credit: U.S. Bureau of Reclamation, via Wikimedia Commons, public domain)*
 
 **Conservation** means using less water and using it more efficiently. Around the home, conservation can involve both engineered features, such as high-efficiency clothes washers and low-flow showers and toilets, as well as behavioral decisions, such as growing native vegetation that require little irrigation in desert climates, turning off the water while you brush your teeth, and fixing leaky faucets.
 
@@ -272,21 +256,17 @@ The global water crisis also involves water pollution. For water to be useful fo
 
 In addition to the global waterborne disease crisis, chemical pollution from agriculture, industry, cities, and mining threatens global water quality. Some chemical pollutants have serious and well-known health effects, whereas many others have poorly known long-term health effects. In the U.S. currently more than 40,000 water bodies fit the definition of “impaired” set by EPA, which means they could neither support a healthy ecosystem nor meet water quality standards. In Gallup public polls Americans consistently put water pollution and water supply as the top environmental concerns over issues such as air pollution, deforestation, species extinction, and global warming. In March 2026, 56% of Americans told Gallup they worry “a great deal” about pollution of drinking water.
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-3_fig1_unsafe-water-death-rate-map_OWID-CC-BY-4.0.png){fig-alt="World map titled Death rate from unsafe water sources, 2023, shaded from pale yellow (under 10 deaths per 100,000 people) to dark orange-brown (over 100). The darkest countries are in sub-Saharan Africa, especially Chad, Niger, Nigeria, and the Central African Republic, along with India and Pakistan; the Americas, Europe, and Australia are palest."}
 
-*Figure to be placed.* *Figure 1. Deaths of children under 5 attributable to unsafe water, sanitation, and hygiene (2004). This work was created by the World Health Organization.* **VISUAL UPDATE CANDIDATE: this map shows 2004 data. Consider replacing it with a current WHO map of deaths attributable to unsafe water, sanitation, and hygiene, checking the license first.**
-
-:::
+*Figure 1. Death rate from unsafe water sources, 2023. Estimated deaths per 100,000 people each year that are attributed to unsafe drinking water, adjusted for differences in age between countries. Rates are highest in sub-Saharan Africa and South Asia. (credit: Our World in Data, data from IHME, Global Burden of Disease (2025). CC BY 4.0. [ourworldindata.org/clean-water](https://ourworldindata.org/clean-water))*
 
 Any natural water contains dissolved chemicals, some of which are important human nutrients while others can be harmful to human health. The concentration of a water pollutant is commonly given in very small units such as parts per million (**ppm**) or even parts per billion (**ppb**). An arsenic concentration of 1 ppm means 1 part of arsenic per million parts of water. This is equivalent to one drop of arsenic in 50 liters of water. To give you a different perspective on appreciating small concentration units, converting 1 ppm to length units is 1 cm (0.4 in) in 10 km (6 miles) and converting 1 ppm to time units is 30 seconds in a year. **Total dissolved solids** (TDS) represent the total amount of dissolved material in water. Average TDS values for rainwater, river water, and seawater are about 4 ppm, 120 ppm, and 35,000 ppm, respectively.
 
 ### Water Pollution Overview
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-3_fig2_water-pollution_Codrington-CC-BY-2.5.jpg){fig-alt="A child in a small wooden boat on water choked with floating plastic, trash, and debris beside stilt houses."}
 
-*Figure to be placed.* *Figure 2. Water Pollution. Obvious water pollution in the form of floating debris; invisible water pollutants sometimes can be much more harmful than visible ones. Source: Stephen Codrington at Wikimedia Commons*
-
-:::
+*Figure 2. Water Pollution. Obvious water pollution in the form of floating debris; invisible water pollutants sometimes can be much more harmful than visible ones. (credit: “Obvious water pollution” by Stephen Codrington, via Wikimedia Commons, CC BY 2.5)*
 
 **Water pollution** is the contamination of water by an excess amount of a substance that can cause harm to human beings and/or the ecosystem. The level of water pollution depends on the abundance of the pollutant, the ecological impact of the pollutant, and the use of the water. Pollutants are derived from biological, chemical, or physical processes. Although natural processes such as volcanic eruptions or evaporation sometimes can cause water pollution, most pollution is derived from human, land-based activities (Figure 2). Water pollutants can move through different water reservoirs, as the water carrying them progresses through stages of the water cycle (Figure 3). **Water residence time** (the average time that a water molecule spends in a water reservoir) is very important to pollution problems because it affects pollution potential. Water in rivers has a relatively short residence time, so pollution usually is there only briefly. Of course, pollution in rivers may simply move to another reservoir, such as the ocean, where it can cause further problems. Groundwater is typically characterized by slow flow and longer residence time, which can make groundwater pollution particularly problematic. Finally, **pollution residence time** can be much greater than the water residence time because a pollutant may be taken up for a long time within the ecosystem or absorbed onto sediment.
 
@@ -305,17 +285,13 @@ Under a 2007 mitigation order with the Arizona Department of Environmental Quali
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-3_fig3_pesticide-pathways_USGS-PD.png){fig-alt="Block diagram of a landscape with houses, farms, a stream, and groundwater. Arrows show pesticide application and runoff into the stream, seepage into groundwater, groundwater discharge to streams, withdrawal from wells, and evaporation, spray drift, and wind erosion carrying chemicals into the air for regional transport and return in precipitation."}
 
-*Figure to be placed.* *Figure 3. Sources of Water Contamination. Sources of some water pollutants and movement of pollutants into different water reservoirs of the water cycle. Source: U.S. Geological Survey*
+*Figure 3. Sources of Water Contamination. Pathways that pesticides, a common water pollutant, follow through the water cycle. Runoff and seepage carry them from farms and homes into streams and groundwater, and evaporation, spray drift, and wind carry them into the air and back down in precipitation. (credit: U.S. Geological Survey, modified from Barbash and Resek (1996), public domain)*
 
-:::
+![](images/ch07/ch07_7-3_fig4_cafo-missouri_SRAP-CC-BY-4.0.jpg){fig-alt="A row of long, low, white confinement barns stretches across a field behind autumn trees."}
 
-::: {.figure-placeholder}
-
-*Figure to be placed.* *Figure 4. Large animal farms are often referred to as concentrated feeding operations (CFOs). These farms are considered potential point sources of pollution because untreated animal waste may enter nearby waterbodies as untreated sewage. Credit: ehp.gov*
-
-:::
+*Figure 4. Large animal farms are often called concentrated animal feeding operations (CAFOs), like this one near Unionville, Missouri, in 2013. These farms are considered potential point sources of pollution because untreated animal waste may enter nearby waterbodies. (credit: Socially Responsible Agricultural Project, via Wikimedia Commons, CC BY 4.0)*
 
 Pollutants enter water supplies from **point sources**, which are readily identifiable and relatively small locations, or **nonpoint sources**, which are large and more diffuse areas. Point sources of pollution include animal factory farms (Figure 4) that raise a large number and high density of livestock such as cows, pigs, and chickens. Also included are pipes from factories or sewage treatment plants. Combined sewer systems that have a single set of underground pipes to collect both sewage and storm water runoff from streets for wastewater treatment can be major point sources of pollutants. During heavy rain, storm water runoff may exceed sewer capacity, causing it to back up and spilling untreated sewage directly into surface waters (Figure 5).
 
@@ -340,11 +316,9 @@ Between 2003 and 2012, Freeport removed sulfide-rich material from the channel, 
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-3_fig5_combined-sewer_Cleanwaterguru24-CC-BY-SA-3.0.jpg){fig-alt="Diagram labeled wet weather: rain enters a stormwater inlet and a downspout, mixing with sewage from a house in one underground pipe. A dam in the pipe is overtopped, and stormwater, diluted sewage, and pollutants overflow through an outfall pipe into a river instead of going to the treatment plant."}
 
-*Figure to be placed.* *Figure 5. Combined Sewer System A combined sewer system is a possible major point source of water pollution during heavy rain due to overflow of untreated sewage. During dry weather (and small storms), all flows are handled by the publicly owned treatment works (POTW). During large storms, the relief structure allows some of the combined stormwater and sewage to be discharged untreated to an adjacent water body. Source: U.S. Environmental Protection Agency at Wikimedia Commons*
-
-:::
+*Figure 5. Combined Sewer System. A combined sewer system carries stormwater and sewage in the same pipe. In dry weather (and small storms), all flows go to the treatment plant. During large storms (shown), the flow tops a dam in the pipe and a mix of stormwater, untreated sewage, and pollutants overflows into a nearby river, making it a possible major point source of water pollution. (credit: Cleanwaterguru24, via Wikimedia Commons, CC BY-SA 3.0)*
 
 ### Types of Water Pollutants
 
@@ -369,11 +343,9 @@ WHO now estimates that unsafe drinking water, sanitation, and hygiene caused abo
 
 **Oil spills** are another kind of organic pollution. Oil spills can result from supertanker accidents such as the Exxon Valdez in 1989, which spilled 10 million gallons of oil into the rich ecosystem of coastal Alaska and killed massive numbers of animals. The largest marine oil spill was the Deepwater Horizon disaster, which began with a natural gas explosion (Figure 6) at an oil well 65 km offshore of Louisiana and flowed for 3 months in 2010, releasing an estimated 200 million gallons of oil. The worst oil spill ever occurred during the Persian Gulf war of 1991, when Iraq deliberately dumped approximately 200 million gallons of oil in offshore Kuwait and set more than 700 oil well fires that released enormous clouds of smoke and acid rain for over nine months.
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-3_fig6_deepwater-horizon_USCG-PD.jpg){fig-alt="Fireboats spray water at an offshore drilling rig engulfed in orange flames and a towering column of black smoke."}
 
-*Figure to be placed.* *Figure 6. Deepwater Horizon Explosion Boats fighting the fire from an explosion at the Deepwater Horizon drilling rig in Gulf of Mexico offshore Louisiana on April 20, 2010. Source: United States Coast Guard via Wikimedia Commons*
-
-:::
+*Figure 6. Deepwater Horizon Explosion. Boats fighting the fire from an explosion at the Deepwater Horizon drilling rig in the Gulf of Mexico offshore Louisiana on April 20, 2010. (credit: U.S. Coast Guard, via Wikimedia Commons, public domain)*
 
 During an oil spill on water, oil floats to the surface because it is less dense than water, and the lightest hydrocarbons evaporate, decreasing the size of the spill but polluting the air. Then, bacteria begin to decompose the remaining oil, in a process that can take many years. After several months only about 15% of the original volume may remain, but it is in thick asphalt lumps, a form that is particularly harmful to birds, fish, and shellfish. Cleanup operations can include skimmer ships that vacuum oil from the water surface (effective only for small spills), controlled burning (works only in early stages before the light, ignitable part evaporates but also pollutes the air), **dispersants** (detergents that break up oil to accelerate its decomposition, but some dispersants may be toxic to the ecosystem), and bioremediation (adding microorganisms that specialize in quickly decomposing oil, but this can disrupt the natural ecosystem).
 
@@ -408,11 +380,9 @@ The main purpose of **sewage (wastewater) treatment** is to remove organic matte
 
 The concentrated organic solid produced during primary and secondary treatment is called **sludge**, which is treated in a variety of ways including landfill disposal, incineration, use as fertilizer, and anaerobic bacterial decomposition, which is done in the absence of oxygen. Anaerobic decomposition of sludge produces methane gas, which can be used as an energy source. To reduce water pollution problems, separate sewer systems (where street runoff goes to rivers and only wastewater goes to a wastewater treatment plant) are much better than combined sewer systems, which can overflow and release untreated sewage into surface waters during heavy rain. Some cities such as Chicago, Illinois have constructed large underground caverns and also use abandoned rock quarries to hold storm sewer overflow. After the rain stops, the stored water goes to the sewage treatment plant for processing.
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-4_fig1_wastewater-treatment-steps_AZ-original-CC-BY-NC-4.0.png){fig-alt="Diagram titled From drain to aquifer. Wastewater flows from a house through five numbered steps, getting cleaner at each: pretreatment with screens and a grit chamber, primary settling, secondary treatment with air and bacteria, advanced treatment with filters and UV disinfection, and wetlands plus recharge basins where water soaks down to the aquifer. A callout notes that Sierra Vista's Environmental Operations Park uses wetlands and recharge basins."}
 
-*Figure to be placed.* *Figure 1. Steps at a Sewage Treatment Plant The numerous processing steps at a conventional sewage treatment plant include pretreatment (screening and removal of sand and gravel), primary treatment (settling or flotation to remove organic solids, fat, and grease), secondary treatment (aerobic bacterial decomposition of organic solids), tertiary treatment (bacterial decomposition of nutrients and filtration), disinfection (treatment with chlorine, ozone, ultraviolet light, or bleach), and either discharge to surface waters (usually a local river) or reuse for some other purpose, such as irrigation, habitat preservation, and artificial groundwater recharge. Source: Leonard G. via Wikipedia*
-
-:::
+*Figure 1. Steps at a Sewage Treatment Plant. Wastewater gets cleaner at each step: (1) pretreatment, where screens catch trash and grit settles out; (2) primary settling, where heavy solids (sludge) sink and grease floats; (3) secondary treatment, where bacteria break down dissolved organic waste in aerated basins; (4) advanced treatment, where filters remove fine particles and ultraviolet light or chlorine kills remaining germs; and (5) wetlands and recharge basins, where plants polish the water before it soaks back into the aquifer. Many plants instead discharge to a river or reuse the water for irrigation. (credit: original figure for the Arizona Edition, CC BY-NC 4.0)*
 
 ::: {.callout-tip}
 ## Arizona connection: Follow your water — Sierra Vista’s Environmental Operations Park
@@ -433,11 +403,9 @@ Why recharge instead of discharging to the river? Sierra Vista has no surface wa
 
 A **septic tanksystem** is an individual sewage treatment system for homes in typically rural settings. The basic components of a septic tank system (Figure 2) include a sewer line from the house, a septic tank (a large container where sludge settles to the bottom and microorganisms decompose the organic solids anaerobically), and the drain field (network of perforated pipes where the clarified water seeps into the soil and is further purified by bacteria). Water pollution problems occur if the septic tank malfunctions, which usually occurs when a system is established in the wrong type of soil or maintained poorly.
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-4_fig2_septic-system_Penciljockey-CC0.jpg){fig-alt="Hand-drawn cross-section of a septic tank: wastewater enters through an inlet pipe, a scum layer floats on top, sludge settles on the bottom, a baffle divides the tank, and water exits to the drain field. An inspection and cleanout port sits on top."}
 
-*Figure to be placed.* *Figure 2. Septic System Septic tank system for sewage treatment. Source: United States Geological Survey*
-
-:::
+*Figure 2. Septic System. A septic tank holds household wastewater long enough for heavy solids to settle as sludge and grease to float as scum. The partly treated water then flows to a drain field, where the soil filters it further. Many rural homes in Cochise County use septic systems. (credit: “Septic Tank Typical Arrangement” by Penciljockey, via Wikimedia Commons, CC0)*
 
 For many developing countries, financial aid is necessary to build adequate sewage treatment facilities. The World Health Organization estimates a cost savings of between \$3 and \$34 for every \$1 invested in clean water delivery and sanitation. The cost savings are from health care savings, gains in work and school productivity, and prevented deaths. Simple and inexpensive techniques for treating water at home include chlorination, filters, and solar disinfection. Another alternative is to use constructed wetlands technology (marshes built to treat contaminated water), which is simpler and cheaper than a conventional sewage treatment plant.
 
@@ -454,11 +422,9 @@ A newer reason to think twice about bottled water: in 2024, Columbia and Rutgers
 
 ### Clean Water Act
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-4_fig3_cuyahoga-republic-steel-1973_EPA-Documerica-PD.jpg){fig-alt="Rust-brown water pours from a large arched outfall at the base of a concrete industrial wall into a murky river."}
 
-*Figure to be placed.* *Figure 3. Cuyahoga River on fire. Source: National Oceanic and Atmospheric Administration*
-
-:::
+*Figure 3. Republic Steel discharges wastewater into the Cuyahoga River in Cleveland, Ohio, in May 1973. Industrial waste and oil like this made the river catch fire many times, most famously in 1969. (credit: Frank John Aleksandrowicz, EPA DOCUMERICA project, U.S. National Archives, public domain)*
 
 During the early 1900s rapid industrialization in the U.S. resulted in widespread water pollution due to free discharge of waste into surface waters. The Cuyahoga River in northeast Ohio caught fire numerous times, including a famous fire in 1969 that caught the nation’s attention. In 1972 Congress passed one of the most important environmental laws in U.S. history, the Federal Water Pollution Control Act, which is more commonly called the **Clean Water Act**. The purpose of the Clean Water Act and later amendments is to maintain and restore water quality, or in simpler terms to make our water swimmable and fishable. It became illegal to dump pollution into surface water unless there was formal permission and U.S. water quality improved significantly as a result. More progress is needed because currently the EPA considers over 40,000 U.S. water bodies as impaired, most commonly due to pathogens, metals, plant nutrients, and oxygen depletion. Another concern is protecting groundwater quality, which is not yet addressed sufficiently by federal law.
 
@@ -492,27 +458,21 @@ Attribution: Essentials of Environmental Science by Kamala Doršner is licensed 
 
 ## 7.5 Case Study: The Aral Sea – Going, Going, Gone
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-5_fig1_aral-sea-1989-2014_NASA-PD.jpg){fig-alt="Two satellite images side by side. In 1989 the Aral Sea is a large dark blue lake; by 2014 most of it is pale dry lakebed, with only a small northern lake and a thin strip of water on the western edge."}
 
-*Figure to be placed.* *A comparison of the Aral Sea in 1989 (left) and 2014 (right). Credit: This work is in the Public Domain, CC0*
-
-:::
+*Figure 1. The Aral Sea in 1989 (left) and 2014 (right), seen from NASA satellites. (credit: NASA; collage by Producercunningham, via Wikimedia Commons, public domain)*
 
 The Aral Sea is a lake located east of the Caspian Sea between Uzbekistan and Kazakhstan in central Asia. This area is part of the Turkestan desert, which is the fourth largest desert in the world; it is produced from a rain shadow effect by Afghanistan’s high mountains to the south. Due to the arid and seasonally hot climate there is extensive evaporation and limited surface waters in general. Summer temperatures can reach 60°C (140°F)! The water supply to the Aral Sea is mainly from two rivers, the Amu Darya and Syr Darya, which carry snow melt from mountainous areas. In the early 1960s, the then-Soviet Union diverted the Amu Darya and Syr Darya Rivers for irrigation of one of the driest parts of Asia to produce rice, melons, cereals, and especially cotton. The Soviets wanted cotton or white gold to become a major export. They were successful, and, today Uzbekistan is one of the world’s largest exporters of cotton. Unfortunately, this action essentially eliminated any river inflow to the Aral Sea and caused it to disappear almost completely.
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-5_fig2_aral-sea-watershed_Shannon1-CC-BY-SA-4.0.jpg){fig-alt="Map of Central Asia with the Aral Sea drainage basin shaded yellow across Uzbekistan, Turkmenistan, Tajikistan, Kyrgyzstan, southern Kazakhstan, and northern Afghanistan. The Amu Darya and Syr Darya rivers flow from the mountains in the southeast to the Aral Sea in the northwest."}
 
-*Figure to be placed.* *Figure 2. Map of Aral Sea Area Map shows lake size in 1960 and political boundaries of 2011. Countries in yellow are at least partially in Aral Sea drainage basin. Source: Wikimedia Commons*
-
-:::
+*Figure 2. Map of the Aral Sea Area. The shaded area is the Aral Sea's drainage basin. Its two main rivers, the Amu Darya and the Syr Darya, carry snowmelt from the mountains of Central Asia toward the sea. (credit: Shannon1, via Wikimedia Commons, CC BY-SA 4.0)*
 
 In 1960, Aral Sea was the fourth largest inland water body; only the Caspian Sea, Lake Superior, and Lake Victoria were larger. Since then, it has progressively shrunk due to evaporation and lack of recharge by rivers. Before 1965, the Aral Sea received 2060 km^3^ of fresh water per year from rivers and by the early 1980s it received none. By 2007, the Aral Sea shrank to about 10% of its original size and its salinity increased from about 1% dissolved salt to about 10% dissolved salt, which is 3 times more saline than seawater. These changes caused an enormous environmental impact. A once thriving fishing industry is dead as are the 24 species of fish that used to live there; the fish could not adapt to the more saline waters. The current shoreline is tens of kilometers from former fishing towns and commercial ports. Large fishing boats lie in the dried up lakebed of dust and salt. A frustrating part of the river diversion project is that many of the irrigation canals were poorly built, allowing abundant water to leak or evaporate. An increasing number of dust storms blow salt, pesticides, and herbicides into nearby towns causing a variety of respiratory illnesses including tuberculosis.
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-5_fig3_aral-ship_Staecker-PD.jpg){fig-alt="A large rusted ship sits on dry, scrubby ground where the Aral Sea once was; a person stands beside its hull for scale."}
 
-*Figure to be placed.* *Figure 3. This abandoned ship lies in a dried up lake bed that was the Aral Sea near Aral, Kazakhstan Source: Staecker at Wikimedia Commons*
-
-:::
+*Figure 3. This abandoned ship lies in a dried-up lake bed that was the Aral Sea near Aral, Kazakhstan. (credit: Staecker, via Wikimedia Commons, public domain)*
 
 The wetlands of the two river deltas and their associated ecosystems have disappeared. The regional climate is drier and has greater temperature extremes due to the absence of moisture and moderating influence from the lake. In 2003, some lake restoration work began on the northern part of the Aral Sea and it provided some relief by raising water levels and reducing salinity somewhat. The southern part of the Aral Sea has seen no relief and remains nearly completely dry. The destruction of the Aral Sea is one of the planet’s biggest environmental disasters and it is caused entirely by humans. Lake Chad in Africa is another example of a massive lake that has nearly disappeared for the same reasons as the Aral Sea. Aral Sea and Lake Chad are the most extreme examples of large lakes destroyed by unsustainable diversions of river water. Other lakes that have shrunk significantly due to human diversions of water include the Dead Sea in the Middle East, Lake Manchar in Pakistan, and Owens Lake and Mono Lake, both in California.
 
@@ -527,13 +487,9 @@ This section does not appear in Fisher’s original. It parallels the Aral Sea c
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch07/ch07_7-6_fig1_san-pedro-river-may-2026_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="A muddy brown river flows straight ahead between leaning willows and tall cottonwood trees, with green grasses along the right bank."}
 
-*Figure to be placed.*
-
-:::
-
-<!-- PHOTO PLACEHOLDER — San Pedro River near Sierra Vista, Arizona. Add an original or CC-licensed photo with a credit line. -->
+*Figure 1. The San Pedro River in May 2026. Fremont cottonwoods and willows, which need shallow groundwater to survive, line its banks. Compare its brown, sediment-laden water with the clear Colorado River below Glen Canyon Dam in Figure 6 of Section 7.1: the San Pedro has no dam to trap its sediment. (credit: Steve Merkley, May 2026, CC BY-NC 4.0)*
 
 The San Pedro River begins in Sonora, Mexico, and flows north through southeastern Arizona for roughly 140 miles. About 40 miles of the river, from the Mexican border past the east side of Sierra Vista to near St. David, lie within the San Pedro Riparian National Conservation Area (SPRNCA), a nearly 57,000-acre area of public land managed by the Bureau of Land Management. Congress created the SPRNCA in 1988 to protect the river and its streamside (riparian) habitat. The Nature Conservancy describes the San Pedro as one of the last major undammed rivers in the Southwest. The river provides habitat for more than 350 kinds of birds, and conservation groups say millions of migratory songbirds depend on the river corridor each year.
 
