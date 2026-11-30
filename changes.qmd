@@ -39,6 +39,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **1.6** | New review questions 11–25 on the local and updated material, tagged by section, with an answer key (Fisher’s key for 1–10 is repeated beside it). | Local addition |
 | **1.6** | “Apply it locally” box with four short-answer prompts (Sky Island zones, design an experiment, ecological footprint, reading the landscape). | Local addition |
 | **1.6** | Attributions: dead cnx.org links replaced; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Whole chapter** | Readability: long sentences split (wording kept); CO~2~ subscripted. | Edit |
 | **Figures** | Figures placed. Opener “Environmental Protection” (CC0); Section 1.2 figures from OpenStax *Concepts of Biology*; 1.3 Figure 1 a current Our World in Data chart; 1.4 Figure 1 Chiricahua National Park hoodoos; 1.5 Figure 1 Nora Ootenna, about 1907 (public domain). Videos are plain links. | Replace |
 
 ## Chapter 2: Matter, Energy, & Life
@@ -73,6 +74,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **2.5** | New review questions 11–25 on the local and updated material, tagged by section, with an answer key (Fisher’s key for 1–10 repeated beside it). | Local addition |
 | **2.5** | “Apply it locally” box with four prompts (pH testing, monsoon temperature swing, levels of organization at the San Pedro, C3/C4/CAM plants). | Local addition |
 | **2.5** | Attributions: CK-12 links marked as no longer online (CC BY-NC 3.0, compatible with this noncommercial edition); dead cnx.org link replaced; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Whole chapter** | Readability: long sentences split (wording kept); two missing spaces between sentences and a stray bold period fixed; the 2.1 heading “WATER IS CRUCIAL TO MAINTAINING LIFE” changed from all capitals; chemical formulas (O~2~, CH~4~, CO~2~) subscripted. | Edit |
 | **Figures** | Figures placed. Opener: a curve-billed thrasher in Tucson (local swap). Section 2.4 Figure 2: a Coues white-tailed deer in Ramsey Canyon (Steve Merkley). Other figures from OpenStax *Concepts of Biology*. Videos are plain links. | Replace |
 
 ## Chapter 3: Ecosystems and the Biosphere
@@ -107,6 +109,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **3.5** | New review questions 11–25 on the local and updated material, tagged by section, with an answer key (Fisher’s key for 1–10 repeated beside it). | Local addition |
 | **3.5** | “Apply it locally” box with four prompts (local food web, biomes on a mountain road, caliche vinegar test, San Pedro wet/dry reaches). | Local addition |
 | **3.5** | Attributions: dead cnx.org link replaced; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Whole chapter** | Readability: long sentences split (wording kept); two missing spaces between sentences and a stray comma fixed. | Edit |
 | **Figures** | Figures placed. Opener: an Arizona checkerspot at the San Pedro House (Steve Merkley). Figures from OpenStax *Concepts of Biology* and *Biology 2e*, plus open-licensed nitrogen-cycle, climate–biome, and tundra images. Videos are plain links. | Replace |
 
 ## Chapter 4: Community & Population Ecology
@@ -148,6 +151,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **4.5** | New review questions 11–25 on the local and updated material, tagged by section, with an answer key (Fisher’s key for 1–10 repeated beside it). | Local addition |
 | **4.5** | “Apply it locally” box with five prompts (nearest-neighbor spacing, crane count, town age pyramid, four interactions on iNaturalist, Chiricahua burn scar). | Local addition |
 | **4.5** | Attributions: dead cnx.org link replaced; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Whole chapter** | Readability: long sentences split (wording kept). | Edit |
 | **Figures** | Figures placed. Section 4.3 Figures 1 and 2 are new Arizona Edition charts (world population 1000–2100; years between each billion) and Figure 4 a 2023 growth-rate map; a beaver on the San Pedro River (Steve Merkley) in the keystone box. Other figures from OpenStax *Concepts of Biology*. | Replace |
 
 ## Chapter 5: Conservation & Biodiversity
@@ -188,6 +192,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **5.6** | New review questions 11–25 on the local and updated material, tagged by section, with an answer key (Fisher’s key for 1–10 repeated beside it). | Local addition |
 | **5.6** | “Apply it locally” box with five prompts (pollinator count, lovegrass vs. grama, visit a preserve, bats at hummingbird feeders, citizen science). | Local addition |
 | **5.6** | Attributions: dead cnx.org link replaced; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Whole chapter** | Readability: long sentences split (wording kept); a repeated “as reflected in the fossil record” removed (5.5). | Edit |
 | **Figures** | Figures placed. New or replaced: 800,000 years of CO₂ (Our World in Data); Grinnell Glacier, 1938–2021 (NPS/USGS); Chiricahua National Park (Steve Merkley); the 36-hotspot map; the ground pangolin (license corrected to CC BY-SA 2.0); El Jefe the jaguar (USFWS) and a Gila monster (Steve Merkley) in boxes. Other figures from OpenStax. | Replace |
 
 ## Chapter 6: Environmental Hazards & Human Health
@@ -227,6 +232,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **6.6** | New review questions 11–25 on the local and updated material, tagged by section, with an answer key (Fisher’s key for 1–10 repeated beside it). | Local addition |
 | **6.6** | “Apply it locally” box with five prompts (fish advisory map, your water report, mosquito patrol, radon test, heat plan). | Local addition |
 | **6.6** | Attributions: dead cnx.org, World Bank, and EPA links replaced; OSHA link marked as no longer online; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Whole chapter** | Readability: long sentences split (wording kept); 6.2 Table 1 now credits its source, World Bank, *Environmental Health* (2003). | Edit / Correction |
 | **Figures** | Figures placed. Opener: the Valley fever fungus (CDC). Table 1 retyped as a text table. New or replaced: deaths by risk factor and child stunting (Our World in Data); MRSA (CDC); MEGA-plate frames; Peña Blanca Lake; nail polish; the Love Canal danger sign (EPA). | Replace |
 
 ## Chapter 7: Water Availability and Use
@@ -261,6 +267,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **7.7** | Corrections to Fisher’s text: “2030 north and south latitude” → “30° north and south latitude” (a lost degree sign; Section 7.1 gives 30 degrees); “must by entering” → “must be entering”; “residence times of each pollutant is” → “residence times of the pollutants are”; missing space in the page attribution. | Correction |
 | **7.7** | Waterborne-disease death figure in the summary updated in the text (WHO 2023). | Update |
 | **7.7 (new)** | Arizona Edition summary box; 15 new multiple-choice review questions (11–25) on the local material in Sections 7.1–7.6, with an answer key; four “Apply it locally” short-answer prompts; Arizona Edition attribution line. | New |
+| **Whole chapter** | Readability: long sentences split (wording kept); O~2~ subscripted in 7.3. | Edit |
 | **Figures** | Figures placed. Every CK-12 thumbnail replaced with a full-size open image. Opener: the San Pedro River (BLM). Local swaps: a flash flood near Tucson, Horseshoe Bend (Steve Merkley), Lake Mead’s bathtub ring in 2026, the CAP canal, and the San Pedro River (Steve Merkley, Section 7.6). New: the “From drain to aquifer” diagram (7.4) and a 1973 EPA photo of the Cuyahoga River (7.4). The Arizona Edition charts now read CC BY-NC 4.0. | Replace |
 
 ## Chapter 8: Food & Hunger
@@ -288,6 +295,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **8.3** | New review questions 6–20 on the local and updated material, tagged by section, with an answer key (Fisher’s key for 1–5 repeated beside it). | Local addition |
 | **8.3** | “Apply it locally” box with five prompts (Map the Meal Gap, reading bioengineered labels, a Palmer amaranth hunt, native milkweed and the Southwest Monarch Study, talking to a farmer). | Local addition |
 | **8.3** | Attributions: dead CK12 link marked as no longer online; recent-science.com and World Bank links updated; CC BY-NC sources (CK12, Maghari & Ardekani) are compatible with this noncommercial edition; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **8.1–8.3** | Readability: long sentences split (wording kept); formatting of “*Bt* corn” and “super weed” fixed. Correction of fact: Dennis Gonsalves was a plant pathologist, not a plant physiologist. | Edit / Correction |
 | **Figures** | Figures placed. Opener: a Sulphur Springs Valley farm (Steve Merkley). Section 8.1 Figure 1 is a new chart of obesity and undernourishment by world region, 2024. Section 8.2: teosinte and maize (John Doebley; replaces a dead link), wild cabbage (license corrected to CC BY-SA 3.0), the FDA breeding graphic, and Golden Rice (IRRI). | Replace |
 
 ## Chapter 9: Conventional & Sustainable Agriculture
@@ -326,6 +334,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **9.6** | New review questions 11–25 on the local and updated material, tagged by section (three per section), with an answer key (Fisher’s key for 1–10 repeated beside it). | Local addition |
 | **9.6** | “Apply it locally” box with five prompts (soil detective, leaf check for iron chlorosis, Murray Springs, reading a pesticide label, talking to a grower). | Local addition |
 | **9.6** | References: dead cnx.org, AFSIC, and World Bank links updated; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Whole chapter** | Readability: long sentences split (wording kept). | Edit |
 | **Figures** | Figures placed. Opener: center-pivot irrigation in Arizona (USGS). New or replaced: an Arizona duripan; the Murray Springs “black mat”; a soil-horizons diagram; a nutrient-cycle diagram; the boll weevil (USDA); a biomagnification diagram; the “grasshopper effect” diagram (Arizona Edition); the tamarisk beetle; a pollinator strip; no-till corn (USDA NRCS). | Replace |
 
 ## Chapter 10: Air Pollution, Climate Change, & Ozone Depletion
@@ -366,6 +375,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **10.4** | Blue box: the scientific consensus, 2021–2026 (IPCC AR6; National Academies 2025 “beyond scientific dispute”; the January 2026 U.S. withdrawal from the IPCC; open scientific questions). | Update |
 | **10.4** | Corrections in the second half of 10.4: Figure 3 caption “over the course 420,000 years” → “over the course of”; “a disease the affects” → “that infects”; “the last ice age which ended several thousand years ago” → about 11,700 years ago; “Carbon dioxide can stay in the atmosphere for nearly a century” → much of it for centuries, 15–40% still present after 2,000 years. | Correction |
 | **10.4** | Updates in the text: temperature projections (2–11.5 °F by 2100 → IPCC AR6 1.4–4.4 °C by 2081–2100; 1.5 °C reached in the early 2030s in all scenarios); Arctic and Antarctic sea ice records; sea level (8–9 in. since 1880, rate doubled since 1993, IPCC 1–3 ft by 2100, NOAA 10–12 in. on U.S. coasts by 2050); ocean acidification (\~30%; planetary boundary crossed in 2025; fourth global bleaching event, cross-referenced to 3.4 and 5.4); dengue record of 14 million cases in 2024; the AR5 reading replaced with the AR6 Synthesis Report; NASA link flagged. | Update |
+| **Whole chapter** | Readability: long sentences split (wording kept); a stray bold period fixed; NO~2~ and CO~2~ subscripted. | Edit |
 | **Figures** | Figures placed. Opener: a 2011 haboob over Phoenix. New or replaced: the ozone molecule and ozone-by-altitude graph (public domain); the CFC–ozone diagram (Arizona Edition); the 2024 Antarctic ozone hole (NASA); NASA’s energy-budget diagram; 800,000 years of CO₂ (Our World in Data); the Vostok ice-core figure (OpenStax *Biology 2e*); a Mount Graham red squirrel in the Sky Islands box. | Replace |
 
 ## Chapter 11: Conventional & Sustainable Energy
@@ -409,4 +419,5 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **11.2** | Green box: Arizona’s coal plants and the communities that depended on them (Black Mesa, the Kayenta Mine, and the Navajo Generating Station; the slurry pipeline and the N-aquifer; 2019 closures and Navajo and Hopi revenue losses; Cholla closed in 2025; three coal plants left). | Local addition |
 | **11.2** | Corrections in the second half of 11.2: nuclear power comes from fission, not “radioactive decay”; “19.1 trillion kWh” (world total electricity, not nuclear) and “9% of U.S. electricity” (nuclear supplies about 18% of U.S. electricity, 9% of total energy) fixed; “are omitted” → “are emitted”; “does not produce ash or toxic emissions” qualified. | Correction |
 | **11.2** | Updates in the text: natural gas shares (\~25% world, 36% U.S.); methane leaks (oil and gas the largest industrial source; 2.3% leak rate); shale gas growth (record \~43 Tcf in 2025; \~90 years of resources); methane’s 20-year warming effect; fracking wastewater earthquakes in Oklahoma; electricity mix 2010 vs. 2025; net gas exporter since 2017 and largest LNG exporter since 2023; spent fuel storage and Yucca Mountain; Fukushima evacuations, restarts, and the 2023 water release; reactors under construction worldwide. | Update |
+| **Whole chapter** | Readability: long sentences split (wording kept); CO~2~ subscripted. | Edit |
 | **Figures** | Figures placed. Opener: the Solana solar plant near Gila Bend (DOE). Figures renumbered (11.1: 1–2; 11.2: 1–6). Current Our World in Data charts replace the 2009–2010 EIA charts; new photos of Hoover Dam’s power plant (2026), rooftop solar in Payson, and a wind turbine near Snowflake. | Replace |
