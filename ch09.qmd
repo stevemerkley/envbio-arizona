@@ -1,14 +1,16 @@
 # Chapter 9: Conventional & Sustainable Agriculture
 
+![](images/ch09/ch09_opener_center-pivot-arizona_USGS-PD.jpg){fig-alt="A long center-pivot sprinkler on wheeled towers sprays water over rows of young green crops on red soil, with mountains in the distance."}
+
+*A center-pivot sprinkler waters a field in Arizona. Much of the irrigated farmland in Cochise County's Sulphur Springs and San Simon valleys is watered with groundwater pumped from wells (see Sections 7.1 and 9.3). (credit: U.S. Geological Survey, public domain)*
+
 ## 9.1 Soil Profiles & Processes
 
 ### What is Soil?
 
-::: {.figure-placeholder}
+![](images/ch09/ch09_9-1_fig1_duripan-arizona_PD.jpg){fig-alt="A soil pit about a meter deep with a measuring tape down its face, showing a brown surface layer over darker and lighter bands of soil."}
 
-*Figure to be placed.* *Figure 1. Soil Profile. Photograph shows a soil profile from South Dakota with A, E, and Bt horizons. The yellow arrows symbolize translocation of fine clays to the Bt horizon. The scale is in feet. Source: University of Idaho and modified by D. Grimley.*
-
-:::
+*Figure 1. A soil profile in Arizona. The pit shows distinct horizons, including a duripan: a layer cemented hard by silica that roots and water have trouble getting through. Dry-climate soils often build hard layers like this one and caliche (see the Arizona connection in this section). (credit: U.S. government, via Wikimedia Commons, public domain)*
 
 The word "**soil**" has been defined differently by different scientific disciplines. In agriculture and horticulture, soil generally refers to the medium for plant growth, typically material within the upper meter or two (Figure 1). We will use this definition in this chapter. Soil consists predominantly of mineral matter, but also contains organic matter (**humus**) and living organisms. The pore spaces between mineral grains are filled with varying proportions of water and air.
 
@@ -21,7 +23,7 @@ Some of the most famous buried soils in North America lie along the San Pedro Ri
 
 Geologist C. Vance Haynes of the University of Arizona showed that the black mat formed at the start of the **Younger Dryas**, a sudden return to near-glacial conditions about 12,900 years ago, and found similar black layers at dozens of sites across the United States. Bones of mammoths, horses, camels, and other Ice Age animals occur below the black mat but not within or above it, so the layer marks the end of North America’s Ice Age megafauna. Scientists still debate what caused the extinctions; a hypothesis that a comet impact triggered them used samples from Murray Springs, but other researchers, including Haynes, found little support for it there.
 
-Like the paleosol in Figure 2, these layers show that a soil profile is also a history book: a dark, buried soil records a long period when the land surface was stable and plants grew, while layers of sand and gravel record floods and erosion.
+These layers (Figure 2) show that a soil profile is also a history book: a dark, buried soil records a long period when the land surface was stable and plants grew, while layers of sand and gravel record floods and erosion.
 
 **Try it.** Walk the short interpretive trail at the Murray Springs Clovis Site (BLM), and look for the black mat in the banks of the arroyo. What does its color tell you about how it formed?
 
@@ -31,11 +33,9 @@ Like the paleosol in Figure 2, these layers show that a soil profile is also a h
 
 ### Importance of Soil
 
-::: {.figure-placeholder}
+![](images/ch09/ch09_9-1_fig2_murray-springs-black-mat_Ammodramus-CC0.jpg){fig-alt="A steep earthen bank of an arroyo seen through bare winter shrubs, with layers of reddish-brown sediment and a grayish band low in the bank."}
 
-*Figure to be placed.* *Figure 2. Modern versus Buried Soil Profiles. A buried soil profile, or paleosol (above geologist’s head), represents soil development during the last interglacial period. A modern soil profile (Alfisol) occurs near the land surface. Source: D. Grimley.*
-
-:::
+*Figure 2. A buried layer at the Murray Springs Clovis Site near Sierra Vista. A sign at the site identifies the dark layer in this arroyo bank as the “black mat,” which buried Clovis campsites and mammoth bones about 12,900 years ago (see the Arizona connection below). (credit: Ammodramus, via Wikimedia Commons, CC0)*
 
 Soil is important to our society primarily because it provides the foundation of agriculture and forestry. Of course, soil is also a critical component for terrestrial ecosystems, and thus important to animals, plants, fungi, and microorganisms.
 
@@ -62,11 +62,9 @@ Soil plays a role in nearly all biogeochemical cycles on the Earth's surface. Gl
 
 The fundamental factors that affect soil genesis can be categorized into five elements: climate, organisms, relief, parent material, and time. One could say that the relief, climate, and organisms dictate the local soil environment and act together to cause weathering and mixing of the soil parent material over time. As soil is formed it often has distinct layers, which are formally described as "horizons." Upper horizons (labeled as the A and O horizons) are richer in organic material and so are important in plant growth, while deeper layers (such as the B and C horizons) retain more of the original features of the bedrock below (Figure 3).
 
-::: {.figure-placeholder}
+![](images/ch09/ch09_9-1_fig3_soil-horizons_Wilsonbiggs-EssensStrassen-CC-BY-SA-4.0.png){fig-alt="Illustrated cross-section of soil with labeled horizons from top to bottom: organic O with grass, surface A, subsoil B with roots, substratum C with rock fragments, and bedrock R, with approximate depths in inches."}
 
-*Figure to be placed.* *Figure 3. This image shows the different horizons, or layers, in soil. This work by Wilsonbiggs is licensed under CC BY-SA 4.0*
-
-:::
+*Figure 3. The horizons, or layers, in a soil profile: organic (O), surface (A), subsoil (B), substratum (C), and bedrock (R). Depths are approximate, and not every soil has every horizon. (credit: original by Wilsonbiggs, vector version by EssensStrassen, via Wikimedia Commons, CC BY-SA 4.0)*
 
 ### Climate
 
@@ -117,11 +115,9 @@ Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 
 
 Soil plays a key role in plant growth. Beneficial aspects to plants include providing physical support, water, heat, nutrients, and oxygen (Figure 1). Mineral nutrients from the soil can dissolve in water and then become available to plants.  Although many aspects of soil are beneficial to plants, excessively high levels of trace metals (either naturally occurring or anthropogenically added) or applied herbicides can be toxic to some plants.
 
-::: {.figure-placeholder}
+![](images/ch09/ch09_9-2_fig1_nutrient-cycle_Kayau-CC-BY-SA-3.0.png){fig-alt="Diagram with three circles: biomass, litter, and soil. Arrows show littering from biomass to litter, decomposition from litter to soil, and plant uptake from soil to biomass. Rainfall adds nutrients to the litter and weathering of parent rock adds them to the soil; surface runoff and leaching remove them."}
 
-*Figure to be placed.* *Figure 1. Soil-Plant Nutrient Cycle. This figure illustrates the uptake of nutrients by plants in the forest-soil ecosystem. Source: U.S. Geological Survey.*
-
-:::
+*Figure 1. Soil–plant nutrient cycle. Nutrients enter from rainfall and the weathering of parent rock. Plants take them up into their biomass and return them to the ground as litter, and decomposition releases them back into the soil. Some are lost by surface runoff and leaching. (credit: Kayau, via Wikimedia Commons, CC BY-SA 3.0)*
 
 The ratio of solids/water/air in soil is also critically important to plants for proper oxygenation levels and water availability. Too much porosity with air space, such as in sandy or gravelly soils, can lead to less available water to plants, especially during dry seasons when the water table is low. Too much water, in poorly drained regions, can lead to anoxic conditions in the soil, which may be toxic to some plants.
 
@@ -186,11 +182,9 @@ Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 
 
 The prevailing agricultural system, variously called "**conventional farming**," "modern agriculture," or "industrial farming," has delivered tremendous gains in productivity and efficiency. Food production worldwide has risen in the past 50 years; the World Bank estimates that between 70 percent and 90 percent of the recent increases in food production are the result of conventional agriculture rather than greater acreage under cultivation. U.S. consumers have come to expect abundant and inexpensive food.
 
-::: {.figure-placeholder}
+![](images/ch09/ch09_9-3_fig1_cotton-harvester_KimberlyVardeman-CC-BY-2.0.jpg){fig-alt="A large green cotton harvester moves through rows of white, open cotton bolls under a partly cloudy sky."}
 
-*Figure to be placed.* *Figure 1. Conventional agriculture is dependent on large investments in mechanized equipment powered mostly by fossil fuels. This has made agriculture efficient, but has had an impact on the environment. Cotton Harvest by Kimberly Vardeman is licensed under CC BY 4.0.*
-
-:::
+*Figure 1. Conventional agriculture is dependent on large investments in mechanized equipment powered mostly by fossil fuels. This has made agriculture efficient, but has had an impact on the environment. (credit: “Cotton Harvest” by Kimberly Vardeman, via Wikimedia Commons, CC BY 2.0)*
 
 Conventional farming systems vary from farm to farm and from country to country. However, they share many characteristics such as rapid technological innovation, large capital investments in equipment and technology, large-scale farms, single crops (**monocultures**); uniform high-yield hybrid crops, dependency on agribusiness, mechanization of farm work, and extensive use of pesticides, fertilizers, and herbicides. In the case of livestock, most production comes from systems where animals are highly concentrated and confined.
 
@@ -290,13 +284,9 @@ Ecologists now see the same animal very differently. Prairie dogs are a **keysto
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch09/ch09_9-4_fig1_boll-weevil_USDA-ARS-PD.jpg){fig-alt="Close-up of a brown, long-snouted boll weevil climbing on a green cotton bud."}
 
-*Figure to be placed.* *Figure 1. The cotton boll weevil is considered a major pest because of the damage it does to cotton plants. This work by Jimmy Smith is licensed under CC BY-NC-ND 4.0.*
-
-:::
-
-<!-- IMAGE FLAG: this photo is licensed CC BY-NC-ND 4.0, which does not allow changes or commercial use. Replace it before publishing (a public-domain USDA ARS boll weevil photo would work). -->
+*Figure 1. The cotton boll weevil ([Anthonomus grandis]{.ital}) is considered a major pest because of the damage it does to cotton plants. (credit: USDA Agricultural Research Service, via Wikimedia Commons, public domain)*
 
 ### Pest Control is a Common Tool
 
@@ -354,19 +344,15 @@ The relationship between exposure to environmental contaminants such as POPs and
 
 As with humans, animals are exposed to POPs in the environment through air, water and food. POPs can remain in sediments for years, where bottom-dwelling creatures consume them; these animals are then eaten by larger fish. Because tissue concentrations can increase or biomagnify at each level of the food chain, top predators (like largemouth bass or walleye) may have a million times greater concentrations of POPs than the water itself. The animals most exposed to PBT contaminants are those higher up the food web such as marine mammals including whales, seals, polar bears, and birds of prey in addition to fish species such as tuna, swordfish and bass (Figure 2). Once POPs are released into the environment, they may be transported within a specific region and across international boundaries transferring among air, water, and land.
 
-::: {.figure-placeholder}
+![](images/ch09/ch09_9-4_fig2_biomagnification_Dreamcabbage-CC0.png){fig-alt="Food-chain diagram: many tiny plankton at the bottom each hold one or two orange dots of toxin, four small fish above each hold several dots, and one large fish at the top holds many dots."}
 
-*Figure to be placed.* *Figure 2. Bioaccumulation and biomagnification. U.S. EPA. Great Lakes: The Great Lakes Atlas: Chapter Four the Great Lakes Today - Concerns. January 2009*
-
-:::
+*Figure 2. Bioaccumulation and biomagnification. Each organism stores fat-soluble toxins such as POPs in its tissues faster than it gets rid of them (bioaccumulation). Each predator eats many prey, so the concentration rises at each step up the food chain (biomagnification). Each orange dot is one unit of toxin. (credit: Dreamcabbage, via Wikimedia Commons, CC0)*
 
 ### “Grasshopper Effect”
 
-::: {.figure-placeholder}
+![](images/ch09/ch09_9-4_fig3_pops-grasshopper-effect_AZ-original-CC-BY-NC-4.0.png){fig-alt="Diagram titled The grasshopper effect. Pollutants from factories, pesticide spraying, and burning waste in warm regions evaporate, ride the winds, and condense in colder places in a series of hops toward the poles, where they stop evaporating and build up. A side panel on biomagnification shows the pollutant increasing from water to plankton, fish, seals, and polar bears and people."}
 
-*Figure to be placed.* *Figure 3. How POPs move throughout the environment. Source: Environment Canada. The Science and the Environment Bulletin. May/June 1998*
-
-:::
+*Figure 3. How POPs move through the environment. In the “grasshopper effect,” persistent pollutants evaporate in warm places, ride the winds, and settle again in cooler ones, hopping toward the poles. Once in cold regions they build up and biomagnify in food chains. (credit: original figure for the Arizona Edition, CC BY-NC 4.0)*
 
 While generally banned or restricted, POPs make their way into and throughout the environment on a daily basis through a cycle of long-range air transport and deposition called the “**grasshopper effect.**” The “grasshopper” processes, illustrated in Figure 3, begin with the release of POPs into the environment. When POPs enter the atmosphere, they can be carried with wind currents, sometimes for long distances.
 
@@ -432,18 +418,16 @@ By 2006 growers were spraying only about **1.3 times** a season, and the amount 
 
 #### Biological Control
 
-::: {.figure-placeholder}
+![](images/ch09/ch09_9-5_fig1_tamarisk-beetle-larva_JudyGallagher-CC-BY-2.0.jpg){fig-alt="Close-up of a striped yellow-and-black beetle larva with small spines, crawling on a green tamarisk twig."}
 
-*Figure to be placed.* *Figure 1. Young larvae of the leaf-beetle feed in and on the developing buds of plants, often destroying them. This may stunt plant growth and delay or prevent flowering. Adults (shown) and older larvae feed on leaves and cause severe defoliation. Leaf-beetles can be used as biocontrol for invasive plants such as purple loosestrife.*
-
-:::
+*Figure 1. A larva of the northern tamarisk beetle ([Diorhabda carinulata]{.ital}) on tamarisk, photographed in Nevada. Larvae and adults eat tamarisk leaves, and repeated defoliation can kill the plant. Leaf beetles like this one are used as biocontrol for invasive plants (see the Arizona connection below). (credit: Judy Gallagher, via Wikimedia Commons, CC BY 2.0)*
 
 **Biological control** (biocontrol) is the use of one biological species to reduce populations of a different species. There has been a substantial increase in commercialization of biocontrol products, such as beneficial insects, cultivated predators and natural or non-toxic pest control products. Biocontrol is being mainstreamed to major agricultural commodities, such as cotton, corn and most commonly vegetable crops. Biocontrol is also slowly emerging in vector control in public health and in areas that for a long time mainly focused on chemical vector control in mosquito/malaria—and black fly/onchocerciasis—control programs. Successful and commercialized examples of biocontrol include ladybugs to depress aphid populations, parasitic wasps to reduce moth populations, use of the bacterium *Bacillus thuringiensis* to kill mosquito and moth larvae, and introduction of fungi, such as Trichoderma, to suppress fungal-caused plant diseases, leaf beetle (*Galerucella calmariensis*) to suppress purple loosestrife, a noxious weed (Figure 1). In all of these cases, the idea is not to completely destroy the pathogen or pest, but rather to reduce the damage below economically significant values.
 
 ::: {.callout-tip}
 ## Arizona connection: Biocontrol can surprise us: the tamarisk beetle
 
-Like the leaf beetle in Figure 1, the **tamarisk leaf beetle** (*Diorhabda*) was brought to North America to control an invasive plant. Tamarisk, or saltcedar, is a shrubby tree from Eurasia that has crowded out native cottonwoods and willows along many southwestern rivers. After years of testing to make sure the beetles would eat only tamarisk, USDA began releasing them in Nevada and other western states in 2001.
+The **tamarisk leaf beetle** (*Diorhabda*) in Figure 1 was brought to North America to control an invasive plant. Tamarisk, or saltcedar, is a shrubby tree from Eurasia that has crowded out native cottonwoods and willows along many southwestern rivers. After years of testing to make sure the beetles would eat only tamarisk, USDA began releasing them in Nevada and other western states in 2001.
 
 There was a catch. In parts of Arizona, the endangered **southwestern willow flycatcher**, a small songbird, nests in tamarisk thickets where native trees have disappeared. Releases were allowed only far from flycatcher habitat, but a county agency released beetles in southern Utah in 2006, and the beetles spread down the Virgin River toward Arizona. USDA ended its release program in 2010. The beetles kept spreading anyway and have evolved to tolerate hotter, more southern conditions than scientists expected; by 2019 they had reached the Verde River and the lower Colorado River. When the beetles strip the leaves from tamarisk in early summer, flycatcher nests lose their shade and cover.
 
@@ -457,11 +441,9 @@ Biologists are now planting native cottonwoods and willows to replace tamarisk b
 
 #### Intercropping Promotes Plant Interactions
 
-::: {.figure-placeholder}
+![](images/ch09/ch09_9-5_fig2_pollinator-strip_USDA-NRCS-PD.jpg){fig-alt="A strip of tall grasses and yellow and white wildflowers runs between two fields of grain under a blue sky with clouds."}
 
-*Figure to be placed.* *Figure 2. Intercropping alyssum (the flowering plants shown center left) with organic romaine lettuce for aphid control.*
-
-:::
+*Figure 2. A pollinator strip of native wildflowers between two fields at Vilicus Farms, Hill County, Montana, in July 2012. Flowering strips like this, or rows of alyssum planted among lettuce, feed and shelter beneficial insects that eat crop pests such as aphids. (credit: USDA Natural Resources Conservation Service, via Wikimedia Commons, public domain)*
 
 **Intercropping** means growing two or more crops in close proximity to each other during part or all of their life cycles to promote soil improvement, biodiversity, and pest management. Incorporating intercropping principles into an agricultural operation increases diversity and interaction between plants, arthropods, mammals, birds and microorganisms resulting in a more stable crop-ecosystem and a more efficient use of space, water, sunlight, and nutrients (Figure 2). This collaborative type of crop management mimics nature and is subject to fewer pest outbreaks, improved nutrient cycling and crop nutrient uptake, and increased water infiltration and moisture retention. Soil quality, water quality and wildlife habitat all benefit.
 
@@ -471,11 +453,9 @@ In modern agricultural practices, heavy machinery is used to prepare the seedbed
 
 Alternative practices generally encourage **minimal tillage** or **no tillage methods**. With proper planning, this can simultaneously limit compaction, protect soil organisms, reduce costs (if performed correctly), promote water infiltration, and help to prevent topsoil erosion (Figure 3).
 
-::: {.figure-placeholder}
+![](images/ch09/ch09_9-5_fig3_no-till-corn-residue_USDA-NRCS-PD.jpg){fig-alt="Ground-level view of young corn plants growing up through a mat of dry straw and stalks left from the previous crop."}
 
-*Figure to be placed.* *Figure 3. No-till farming leaves crop residue on the soil surface, which reduces erosion and the loss of soil moisture.*
-
-:::
+*Figure 3. Corn growing through the residue of the previous crop in South Dakota. No-till farming leaves crop residue on the soil surface, which reduces erosion and the loss of soil moisture. (credit: “Corn in Residue with Healthy Soil,” USDA NRCS South Dakota, via Wikimedia Commons, public domain)*
 
 Tillage of fields does help to break up clods that were previously compacted, so best practices may vary at sites with different soil textures and composition. Another aspect of soil tillage is that it may lead to more rapid decomposition of organic matter due to greater soil aeration. Over large areas of farmland, this has the unintended consequence of releasing more carbon dioxide and nitrous oxide (greenhouse gases) into the atmosphere, thereby contributing to global warming effects. No-till farming can store more carbon near the soil surface, although studies disagree about how much it increases the total carbon stored deeper in the soil. Thus, no-till farming may be advantageous to sustainability issues on the local scale and the global scale. No-till systems of conservation farming have proved a major success in Latin America and are being used in South Asia and Africa.
 
