@@ -1,5 +1,9 @@
 # Chapter 8: Food & Hunger
 
+![](images/ch08/ch08_opener_sulphur-springs-valley-farm_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="Long rows of leafy green vegetables on a farm, some under white fabric row covers weighted with black sandbags, with drip lines along the beds and a mountain range on the horizon."}
+
+*Spring greens on a farm in the Sulphur Springs Valley, Cochise County. Fabric row covers protect young plants from frost and wind, and drip lines deliver water straight to the roots. (credit: Steve Merkley, March 2019, CC BY-NC 4.0)*
+
 ## 8.1 Food Security
 
 Progress continues in the fight against hunger, yet an unacceptably large number of people lack the food they need for an active and healthy life. In 2024 an estimated 673 million people, about 1 in 12, faced chronic hunger, and about 2.3 billion faced moderate or severe food insecurity. Even more people live in extreme poverty: in 2025 the World Bank raised its international poverty line from \$2.15 to \$3.00 per day, and about 800 million people, roughly 1 in 10, live below it. Poverty—not food availability—is the major driver of food insecurity. Improvements in agricultural productivity are necessary to increase rural household incomes and access to available food but are insufficient to ensure food security. Evidence indicates that poverty reduction and food security do not necessarily move in tandem. The main problem is lack of economic (social and physical) access to food at national and household levels and inadequate nutrition (or hidden hunger). Food security not only requires an adequate supply of food but also entails availability, access, and utilization by all—people of all ages, gender, ethnicity, religion, and socioeconomic levels.
@@ -56,11 +60,9 @@ Food **stability** is when a population, household, or individual has access to
 
 Obesity means having too much body fat. It is not the same as overweight, which means weighing too much. Obesity has become a significant global health challenge, yet is preventable and reversible. Over the past 20 years, a global overweight/obesity epidemic has emerged, initially in industrial countries and now increasingly in low- and middle-income countries, particularly in urban settings, resulting in a triple burden of undernutrition, micronutrient deficiency, and overweight/obesity. There is significant variation by region; some have very high rates of undernourishment and low rates of obesity, while in other regions the opposite is true (Figure 1).
 
-::: {.figure-placeholder}
+![](images/ch08/ch08_8-1_fig1_obesity-undernourishment-by-region_OWID-data_ArizonaEdition-CC-BY-NC-4.0.png){fig-alt="Horizontal bar chart comparing adult obesity and undernourishment in seven world regions in 2024. Obesity: North America 40 percent, Latin America and Caribbean 32, Middle East, North Africa, Afghanistan and Pakistan 28, Europe and Central Asia 24, Sub-Saharan Africa 11, East Asia and Pacific 10, South Asia 8. Undernourishment: Sub-Saharan Africa 22 percent, Middle East group 12, South Asia 10, Latin America 5, East Asia 4, North America and Europe under 3."}
 
-*Figure to be placed.* *Figure 1. Obesity and undernourishment by region.*
-
-:::
+*Figure 1. Obesity and undernourishment by region, 2024. In most regions, adults with obesity now outnumber people who are undernourished; only in Sub-Saharan Africa and South Asia is undernourishment more common. (credit: chart made for the Arizona Edition, CC BY-NC 4.0, from WHO and FAO data via Our World in Data, CC BY 4.0)*
 
 However, obesity has increased to the extent that the number of overweight people now exceeds the number of underweight people worldwide. In 2022, about 2.5 billion adults, 43% of the world’s adults, were overweight, and 890 million of them were living with obesity. Counting children and adolescents, more than 1 billion people worldwide now live with obesity, and adult obesity has more than doubled since 1990.
 
@@ -104,11 +106,9 @@ Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 
 
 ## 8.2 Biotechnology and Genetic Engineering
 
-::: {.figure-placeholder}
+![](images/ch08/ch08_8-2_fig1_papaya-ringspot_PD.jpg){fig-alt="Two photos: (a) a papaya tree with stunted, yellowed, misshapen leaves; (b) a yellow-green papaya fruit covered with dark green rings."}
 
-*Figure to be placed.* *Figure 1. The symptoms of papaya ringspot virus are shown on the tree (a) and fruit (b). "This work" is in the Public Domain, CC0.*
-
-:::
+*Figure 1. The symptoms of papaya ringspot virus are shown on the tree (a) and fruit (b). (credit: American Phytopathological Society, via Wikimedia Commons, public domain)*
 
 In the early 1990s, an emerging disease was destroying Hawaii’s production of papaya and threatening to decimate the \$11 million industry (Figure 1). Fortunately, a man named Dennis Gonsalves, who was raised on a sugar plantation and then became a plant physiologist at Cornell University, would develop papaya plants genetically engineered to resist the deadly virus. By the end of the decade, the Hawaiian papaya industry and the livelihoods of many farmers were saved thanks to the free distribution of Dr. Gonsalves’s seeds. The development of a new strain of crop is an example of **agricultural biotechnology:** a range of tools that include both traditional breeding techniques and more modern lab-based methods. Traditional methods date back thousands of years, whereas biotechnology uses the tools of genetic engineering developed over the last few decades. **Genetic engineering** is the name for the methods that scientists use to introduce new traits to an organism. This process results in **genetically modified organisms,** or **GMO**. For example, plants may be genetically engineered to produce characteristics to enhance the growth or nutritional profile of food crops.  GMO that are crop species are commonly called **genetically engineered crops**, or **GE crops** for short.
 
@@ -116,17 +116,13 @@ In the early 1990s, an emerging disease was destroying Hawaii’s production of 
 
 Nearly all the fruits and vegetables found in your local market would not occur naturally. In fact, they exist only because of human intervention that began thousands of years ago. Humans created the vast majority of crop species by using traditional breeding practices on naturally-occurring, wild plants. These practices rely upon **selective breeding** (human assisted-breeding of individuals with desirable traits). Traditional breeding practices, although low-tech and simple to perform, have the practical outcome of modifying an organism’s genetic information, thus producing new traits. An interesting example is maize (corn). Biologists have discovered that maize was developed from a wild plant called teosinte. Through traditional breeding practices, humans living about 9,000 years ago in what is now southern Mexico (the Balsas River valley) began selecting for desirable traits until they were able to transform the plant into what is now known as maize. In doing so, they permanently (and unknowingly) altered its genetic instructions, allowing for new traits to emerge. Considering this history, we might ask the question: is there really such a thing as "non-GMO" maize?
 
-::: {.figure-placeholder}
+![](images/ch08/ch08_8-2_fig2_maize-teosinte_Doebley-CC-BY-3.0.jpg){fig-alt="Three ears on a red background: a thin teosinte ear with a few hard seeds at top, a larger teosinte–maize hybrid ear in the middle, and a full ear of maize with many rows of kernels at bottom."}
 
-*Figure to be placed.* *Figure 2. A wild grass called teosinte was genetically modified through selective breeding to produce what is now known as maize (corn). This process of transformation started thousands of years ago by indigenous people of what is now Mexico. "This work" by Nicolle Rager Fuller, National Science Foundation is in the Public Domain, CC0.*
+*Figure 2. A wild grass called teosinte (top) was genetically modified through selective breeding to produce what is now known as maize, or corn (bottom); a teosinte–maize hybrid is in the middle. This transformation began about 9,000 years ago with Indigenous people in what is now southern Mexico. (credit: John Doebley, via Wikimedia Commons, CC BY 3.0)*
 
-:::
+![](images/ch08/ch08_8-2_fig3_wild-cabbage_Kulac-CC-BY-SA-3.0.jpg){fig-alt="A wild cabbage plant with a rosette of gray-green leaves and tall stalks of small yellow flowers growing on rocky red soil."}
 
-::: {.figure-placeholder}
-
-*Figure to be placed.* *Figure 3. Brassica oleracea is a plant in the mustard family and is known as wild cabbage. From it were developed many familiar crops, such as cauliflower, broccoli, Brussels sprouts, and of course, cabbage."Brassica oleracea wild" by Kulac is licensed under CC BY-SA 4.0*
-
-:::
+*Figure 3. [Brassica oleracea]{.ital}, wild cabbage, is a plant in the mustard family. From it were developed many familiar crops, such as cauliflower, broccoli, Brussels sprouts, kale, and of course, cabbage. (credit: “Brassica oleracea wild” by Kulac, via Wikimedia Commons, CC BY-SA 3.0)*
 
 This history of genetic modification is common to nearly all crop species. For example, cabbage, broccoli, Brussels sprouts, cauliflower, kohlrabi, and kale were all developed from a single species of wild mustard plant (Figure 3). Tomatoes, eggplant, chile peppers, tobacco, and potatoes all belong to the nightshade family (Solanaceae), but each was domesticated from its own wild ancestors. Potatoes, for example, were domesticated in the Andes of South America about 7,000–10,000 years ago, and wild potatoes and wild chiles still grow in the mountains of southeastern Arizona (see Section 5.3).
 
@@ -166,23 +162,17 @@ To produce new traits in livestock, pets, crops, or other type of organism, ther
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch08/ch08_8-2_fig4_methods-of-plant-breeding_PD.jpg){.tall fig-alt="Infographic titled Methods of Plant Breeding. Traditional: a donor DNA strand with a desired gene plus a recipient strand produces a new variety that carries many donor genes along with the desired one. Genetic engineering: only the desired gene is copied from the donor and inserted into the recipient's DNA."}
 
-*Figure to be placed.* *Figure 4 image (Fisher places its caption in the paragraph that follows): “Methods of Plant Breeding,” Michael J. Ermarth, via Wikimedia Commons.*
-
-:::
-
-Figure 4. Both traditional breeding and modern genetic engineering produce genetic modifications. Genetic engineering allows for fewer and more precise genetic modifications. FDA graphic by Michael J. Ermarth (Methods of Plant Breeding) \[CC0 Public Domain\], via Wikimedia Commons.
+*Figure 4. Both traditional breeding and modern genetic engineering produce genetic modifications. Genetic engineering allows for fewer and more precise genetic modifications. (credit: “Methods of Plant Breeding,” U.S. Food and Drug Administration graphic by Michael J. Ermarth, via Wikimedia Commons, public domain)*
 
 ### Potential Benefits of Genetic Engineering
 
 ### Enhanced nutrition
 
-::: {.figure-placeholder}
+![](images/ch08/ch08_8-2_fig5_golden-rice_IRRI-CC-BY-2.0.jpg){fig-alt="Two hands pour rice into two bowls: ordinary white rice on the left and yellow-orange Golden Rice on the right."}
 
-*Figure to be placed.* *Figure 5. White rice and Golden rice. Genetically engineered “Golden Rice” contains up to 35 μg β-carotene per gram of rice. It was developed to help fight vitamin A deficiency, which causes an estimated 250,000–500,000 children to go blind each year.*
-
-:::
+*Figure 5. White rice (left) and Golden Rice (right). Genetically engineered Golden Rice contains up to 35 μg β-carotene per gram of rice. It was developed to help fight vitamin A deficiency, which causes an estimated 250,000–500,000 children to go blind each year. (credit: International Rice Research Institute, via Wikimedia Commons, CC BY 2.0)*
 
 Advances in biotechnology may provide consumers with foods that are nutritionally enriched (Figure 5), longer-lasting, or that contain lower levels of certain naturally occurring toxins present in some food plants. For example, developers are using biotechnology to try to reduce saturated fats in cooking oils, reduce allergens in foods, and increase disease-fighting nutrients in foods. Biotechnology may also be used to conserve natural resources, enable animals to more effectively use nutrients present in feed, decrease nutrient runoff into rivers and bays, and help meet the increasing world food and land demands.
 
