@@ -1,5 +1,9 @@
 # Chapter 10: Air Pollution, Climate Change, & Ozone Depletion
 
+![](images/ch10/ch10_opener_phoenix-dust-storm_AlanStark-CC-BY-SA-2.0.jpg){fig-alt="Panorama from a rocky desert ridge: a towering brown wall of dust under dark storm clouds rolls across the valley and swallows the neighborhoods below."}
+
+*A haboob, a wall of dust pushed ahead of a monsoon thunderstorm, rolls toward the Ahwatukee neighborhood of Phoenix on July 31, 2011, seen from South Mountain. Dust storms load the air with particulate matter (Section 10.1) and can carry the spores that cause Valley fever. (credit: “Phoenix Dust Storm” by Alan Stark, via Wikimedia Commons, CC BY-SA 2.0)*
+
 ## 10.1 Atmospheric Pollution
 
 **Air pollution** occurs in many forms but can generally be thought of as gaseous and particulate contaminants that are present in the earth’s atmosphere. Chemicals discharged into the air that have a direct impact on the environment are called **primary pollutants**. These primary pollutants sometimes react with other chemicals in the air to produce **secondary pollutants**.
@@ -42,7 +46,7 @@ Under the Clean Air Act, places that do not meet a national air quality standard
 
 The most commonly found air pollutants are *particulate matter*, *ground-level ozone*, *carbon monoxide,* *sulfur oxides*, *nitrogen oxides*, and *lead*. These pollutants can harm health and the environment, and cause property damage. Of the six pollutants, particle pollution and ground-level ozone are the most widespread health threats. The U.S. Environmental Protection Agency (EPA) regulates them by developing criteria based on considerations of human and environmental health.
 
-**Ground-levelozone** is not emitted directly into the air, but is created by chemical reactions between oxides of nitrogen (NOx) and volatile organic compounds (VOC) in the presence of sunlight. Emissions from industrial facilities and electric utilities, motor vehicle exhaust, gasoline vapors, and chemical solvents are some of the major sources of NOx and VOC. Breathing ozone can trigger a variety of health problems, particularly for children, the elderly, and people of all ages who have lung diseases such as asthma. Ground level ozone can also have harmful effects on sensitive vegetation and ecosystems. (Ground-level ozone should not be confused with the ozone layer, which is high in the atmosphere and protects Earth from ultraviolet light; ground-level ozone provides no such protection).
+**Ground-level ozone** is not emitted directly into the air, but is created by chemical reactions between oxides of nitrogen (NOx) and volatile organic compounds (VOC) in the presence of sunlight. Emissions from industrial facilities and electric utilities, motor vehicle exhaust, gasoline vapors, and chemical solvents are some of the major sources of NOx and VOC. Breathing ozone can trigger a variety of health problems, particularly for children, the elderly, and people of all ages who have lung diseases such as asthma. Ground level ozone can also have harmful effects on sensitive vegetation and ecosystems. (Ground-level ozone should not be confused with the ozone layer, which is high in the atmosphere and protects Earth from ultraviolet light; ground-level ozone provides no such protection).
 
 **Particulate matter**, also known as particle pollution, is a complex mixture of extremely small particles and liquid droplets. Particle pollution is made up of a number of components, including acids (such as nitrates and sulfates), organic chemicals, metals, and soil or dust particles. The size of particles is directly linked to their potential for causing health problems. EPA is concerned about particles that are 10 micrometers in diameter or smaller because those are the particles that generally pass through the throat and nose and enter the lungs. Fine particles 2.5 micrometers or smaller (PM₂.₅), about one-thirtieth the width of a human hair, are the most dangerous because they reach deep into the lungs and can even enter the bloodstream. Once inhaled, these particles can affect the heart and lungs and cause serious health effects.
 
@@ -83,29 +87,21 @@ Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 
 
 ### The Ozone Layer
 
-::: {.figure-placeholder}
+![](images/ch10/ch10_10-2_fig1_ozone-molecule_BenMills-PD.png){fig-alt="Ball-and-stick model of an ozone molecule: three red oxygen balls joined in a bent chain, with dashed lines showing that the bonds are shared."}
 
-*Figure to be placed.* *Figure 1. The ozone molecule is comprised of three oxygen atoms covalently bonded. "Ozone" by UCAR (Randy Russell)  is licensed under CC BY-SA.*
-
-:::
+*Figure 1. The ozone molecule (O~3~) is made of three oxygen atoms covalently bonded. (credit: Ben Mills, via Wikimedia Commons, public domain)*
 
 **Ozone** (O~3~) is a gaseous molecule that occurs in different parts of the atmosphere (Figure 1). It is very reactive chemically and is dangerous to plant and animal life when present in the lower portions of the atmosphere. This type of ozone, called **ground-level ozone**, is a significant hazard to human health and is associated with pollution from vehicle exhaust and other anthropogenic emissions (see section 10.1). Ozone that occurs in the upper atmosphere is naturally occurring and beneficial to life due to its role in blocking harmful radiation from the sun. This type of ozone is called **stratospheric ozone**. Ozone in the stratosphere (Figure 2) forms when the two oxygen atoms in an O~2~ molecule are broken apart by the energy of sunlight. Each lone oxygen atom can then combine with a different O~2~ molecule to form O~3~, ozone. The **ozone layer** is the portion of the stratosphere where ozone molecules are present, mixed in among the other gases that comprise the atmosphere (Figure 2).
 
-::: {.figure-placeholder}
+![](images/ch10/ch10_10-2_fig2_atmospheric-ozone-altitude_NASA-PD.png){fig-alt="Graph titled Atmospheric Ozone showing ozone amount against altitude. Ozone is low near the ground, with a small smog ozone bump at the surface, and peaks between about 20 and 30 kilometers. Labels say stratospheric ozone, the ozone layer, holds 90 percent of atmospheric ozone and shields life from UV, while tropospheric ozone holds 10 percent and is harmful to people and plants."}
 
-*Figure to be placed.* *Figure 2. The ozone layer occurs in the region of the atmosphere called the stratosphere. This Photo by NC Climate Office is licensed under CC BY-SA.*
-
-:::
+*Figure 2. The ozone layer occurs in the region of the atmosphere called the stratosphere. About 90% of the atmosphere's ozone lies there, roughly 15 to 35 km up; the other 10% is in the troposphere, including ground-level “smog” ozone. (credit: NASA, Earth Observing System Science Plan, redrawn by RedAndr, via Wikimedia Commons, public domain)*
 
 Radiation from the sun is also called electromagnetic radiation, or simply referred to as light. The sun emits different types of light including but not limited to x-rays, visible light, microwaves, and ultraviolet light. The various types of light are distinguished by their different wavelengths. As wavelength decreases, the amount of energy in that light increases. **Ultraviolet light**, for example, has shorter wavelengths than visible light and is thus more energetic. Ozone molecules absorb ultraviolet (UV) light, which is advantageous for life on Earth because UV light can break down important biomolecules such as DNA, which can lead to cell death and mutations. **Ozone Depletion** Unfortunately, the ozone layer that protects life on Earth from harmful UV light has been depleted due to human activities. The ozone depletion process begins when **CFCs** (chlorofluorocarbons) and other **ozone-depleting substances** (ODS) are emitted into the atmosphere. CFCs were used by industry as refrigerants, degreasing solvents, and propellants. In the lower atmosphere, CFC molecules are extremely stable chemically and do not dissolve in rain, and thus can linger for long periods. After several years, ODS molecules eventually reach the ozone layer in the stratosphere, which begins about 10 to 15 kilometers above Earth’s surface; most of the ozone lies between about 15 and 35 kilometers up.
 
-::: {.figure-placeholder}
+![](images/ch10/ch10_10-2_fig3_cfc-ozone-cycle_AZ-original-CC-BY-NC-4.0.png){fig-alt="Illustrated diagram. At ground level, spray cans, foam insulation, old refrigerators, and air conditioners leak CFCs that drift up into the stratosphere. There, UV light splits a chlorine atom off a CFC molecule. In a loop, the chlorine pulls one oxygen atom off ozone, leaving chlorine monoxide and O2; the chlorine monoxide meets a free oxygen atom, forming O2 and setting the chlorine free to start again. A callout says one chlorine atom can destroy thousands of ozone molecules, and the net reaction is O3 plus O makes two O2."}
 
-*Figure to be placed.* *Figure 3. CFCs destroy ozone (O3) when a chlorine atom breaks loose from the CFC and interacts with the oxygen atoms in the ozone molecule. This Photo by UCAR is licensed under CC BY-SA-NC.*
-
-:::
-
-<!-- IMAGE FLAG: “CC BY-SA-NC” is not a standard license name (probably CC BY-NC-SA). A noncommercial image must be replaced before any commercial use; check the source. -->
+*Figure 3. How CFCs destroy ozone (O~3~). UV light in the stratosphere breaks a chlorine atom loose from a CFC molecule. The chlorine pulls an oxygen atom off an ozone molecule, and then is set free again to attack another, so one chlorine atom can destroy thousands of ozone molecules. (credit: original figure for the Arizona Edition, CC BY-NC 4.0)*
 
 Once in the stratosphere, CFCs and other ODS destroy ozone molecules. In the case of CFCs, UV light in the stratosphere knocks loose a chlorine atom from the molecule, which can then destroy numerous ozone molecules, as shown in Figure 3. In effect, ODS are removing ozone faster than it is created by natural processes (as described above), and this leads to a thinning of the ozone layer. This thinning represents a reduction in concentration of ozone molecules in a particular portion of the stratosphere. Areas where the ozone layer has thinned are commonly referred to as holes, although this is not entirely accurate because ozone is still present, it just exists at concentrations much lower than normal.
 
@@ -126,11 +122,9 @@ Tackling the issue of ozone layer destruction is an example of global cooperatio
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch10/ch10_10-2_fig4_ozone-hole-2024_NASA-EO-PD.jpg){fig-alt="Globe centered on Antarctica, shaded by ozone amount: a red and orange patch of thin ozone covers most of Antarctica, surrounded by yellow and blue areas with more ozone. A color key shows Dobson units from 100 to 500."}
 
-*Figure to be placed.* *Figure 4. Ozone levels over North America decreased between 1974 and 2009. Models of the future predict what ozone levels would have been if CFCs were not being phased out. Warmer colors indicate more ozone.*
-
-:::
+*Figure 4. The Antarctic ozone hole in 2024. Red and orange show where ozone is thinnest. During the peak of the season, from September 7 through October 13, the 2024 hole ranked as the seventh-smallest since recovery began in 1992, when the Montreal Protocol began to take effect. (credit: NASA Earth Observatory image by Lauren Dauphin, using data from NASA Ozone Watch, public domain)*
 
 The Montreal Protocol was a success and scientists have found that the ozone layer is recovering and the size of the ozone “holes” are shrinking, thanks to a drastic reduction in emission of ODS like CFCs. The recovery process is slow, however, because CFCs take many years to reach the stratosphere and can survive there a long time before they break down and are rendered harmless. Thus, it will take many more decades for the ozone layer to fully recover. Constant vigilance and monitoring are needed, however, as illegal production and emission of CFCs and other ODS threaten recovery efforts. In 2018, scientists from the US National Oceanic and Atmospheric Administration reported that emissions of a particular type of CFC had increased 25% since 2012. Follow-up studies traced about half of the increase to eastern China, where CFC-11 was being made illegally and used to produce insulating foam. After the discovery was publicized and Chinese authorities cracked down, emissions fell back to earlier levels by 2019, so the ozone layer’s recovery was not significantly delayed.
 
@@ -151,11 +145,9 @@ The Montreal Protocol was a success and scientists have found that the ozone lay
 
 ### Health and Environmental Effects of Ozone Layer Depletion
 
-::: {.figure-placeholder}
+![](images/ch10/ch10_10-2_fig5_ozone-uv-absorption_NASA-PD.jpg){fig-alt="Diagram of the sun's UV-A, UV-B, and UV-C rays coming down through the stratosphere. The ozone layer stops all of the UV-C and most of the UV-B, while UV-A reaches the ground, where smog ozone hangs over a city in the troposphere."}
 
-*Figure to be placed.* *Figure 5. The ozone layer absorbs UV-B and UV-C light, protecting life on Earth from its harmful effects. This Photo by NASA is licensed under CC0 Public Domain.*
-
-:::
+*Figure 5. The ozone layer absorbs UV-B and UV-C light, protecting life on Earth from its harmful effects. (credit: NASA, public domain)*
 
 There are three types of UV light, each distinguished by their wavelengths: UV-A, UV-B, and UV-C. Stratospheric ozone molecules absorb all of the sun’s UV-C light and most of its UV-B light (Figure 5). Reductions in stratospheric ozone levels led to higher levels of UV-B reaching the Earth's surface, which is a serious hazard to human health. Studies have shown that in the Antarctic the amount of UV-B measured at the surface can double due to thinning of the ozone layer. UV-B is harmful to cells because it can interact with biomolecules like DNA and damage it. This can lead to mutations and cell death. UV-B cannot penetrate multicellular organisms very far and thus tends to only affect cells near the surface, such as in the skin of animals. Microbes like bacteria, however, are composed of only one cell and can therefore be killed by UV-B. Laboratory and epidemiological studies demonstrate that UV-B causes certain types of skin cancers in humans and plays a major role in development of malignant melanoma (a particularly dangerous form of skin cancer). In addition, UV-B causes cataracts, a clouding of the lens in the eye that can lead to poor vision or even blindness. It is important to note that all sunlight contains some UV-B light, even with normal stratospheric ozone levels. Therefore, it is important to protect your skin and eyes from the sun. Ozone layer depletion increases the amount of UV-B and the risk of health effects.
 
@@ -180,11 +172,9 @@ Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 
 
 ## 10.3 Acid Rain
 
-::: {.figure-placeholder}
+![](images/ch10/ch10_10-3_fig1_acid-rain-origins_EPA-PD.png){fig-alt="Diagram of acid deposition. Factories, power plants, homes, and natural sources release sulfur dioxide, nitrogen oxides, volatile organic compounds, and mercury. These become gases and particles in the atmosphere and pollutants in cloud water, then fall on forests, lakes, and land as dry deposition or as wet deposition in precipitation."}
 
-*Figure to be placed.* *Figure 1. Processes involved in acid deposition.*
-
-:::
+*Figure 1. Processes involved in acid deposition. Sulfur dioxide (SO~2~) and nitrogen oxides (NO~x~) from human and natural sources react in the atmosphere and return to Earth as wet deposition (acid rain, snow, or fog) or dry deposition (gases and particles). (credit: U.S. Environmental Protection Agency, via Wikimedia Commons, public domain)*
 
 Acid rain is a term referring to a mixture of wet and dry deposition (deposited material) from the atmosphere containing higher than normal amounts of nitric and sulfuric acids. The precursors, or chemical forerunners, of acid rain formation result from both natural sources, such as volcanoes and decaying vegetation, and man-made sources, primarily emissions of sulfur dioxide (SO~2~) and nitrogen oxides (NO~x~) resulting from fossil fuel combustion. Acid rain occurs when these gases react in the atmosphere with water, oxygen, and other chemicals to form various acidic compounds. The result is a mild solution of sulfuric acid and nitric acid. When sulfur dioxide and nitrogen oxides are released from power plants and other sources, prevailing winds blow these compounds across state and national borders, sometimes over hundreds of miles.
 
@@ -237,11 +227,9 @@ Why hasn’t acid rain damaged southeastern Arizona the way it damaged lakes in 
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch10/ch10_10-3_fig2_acid-rain-gargoyle_NinoBarbieri-CC-BY-2.5.jpg){fig-alt="Close-up of a pale limestone gargoyle with an open mouth; its carved features are pitted, crumbling, and worn away."}
 
-*Figure to be placed.* *Figure 2. A gargoyle that has been damaged by acid rain.*
-
-:::
+*Figure 2. A limestone gargoyle on the New Town Hall (Neues Rathaus) in Munich, Germany, damaged by acid rain. (credit: Nino Barbieri, via Wikimedia Commons, CC BY 2.5)*
 
 Acid rain and the dry deposition of acidic particles contribute to the corrosion of **metals** (such as bronze) and the deterioration of paint and stone (such as marble and limestone). These effects significantly reduce the societal value of buildings, bridges, cultural objects (such as statues, monuments, and tombstones), and cars (Figure 2).
 
@@ -290,11 +278,9 @@ The same phenomenon happens inside a car on a sunny day. Have you ever noticed h
 |---|
 | Global warming refers to the recent and ongoing rise in global average temperature near Earth's surface. It is caused mostly by increasing concentrations of greenhouse gases in the atmosphere. Global warming is causing climate patterns to change. However, global warming itself represents only one aspect of climate change.<br>**What is Climate Change?**<br>Climate change refers to any significant change in the measures of climate lasting for an extended period of time. In other words, climate change includes major changes in temperature, precipitation, or wind patterns, among other effects, that occur over several decades or longer. |
 
-::: {.figure-placeholder}
+![](images/ch10/ch10_10-4_fig1_earth-energy-budget-greenhouse_NASA-PD.png){fig-alt="Diagram of Earth's energy budget. Yellow arrows show incoming sunlight, 340 watts per square meter, with 29 percent reflected by clouds, the atmosphere, and the surface, 23 percent absorbed by the atmosphere, and 48 percent absorbed by the surface. Red arrows show heat leaving the surface and back radiation of 100 percent from greenhouse gases returning to the surface, with 71 percent of the energy finally radiated to space."}
 
-*Figure to be placed.* *Figure 1. Enhanced Greenhouse Effect*
-
-:::
+*Figure 1. Earth's energy budget and the greenhouse effect. Some sunlight is reflected back to space, and the rest is absorbed by the atmosphere and the surface. The warm surface radiates heat, and greenhouse gases absorb much of it and send it back down, keeping the surface warmer. Adding more greenhouse gases strengthens this effect: the enhanced greenhouse effect. (credit: Robert Simmon, NASA, via Wikimedia Commons, public domain)*
 
 #### The Main Greenhouse Gases
 
@@ -302,11 +288,9 @@ The most important GHGs directly emitted by humans include CO~2~ along with meth
 
 Atmospheric CO~2~ concentrations have increased by more than 50% since pre-industrial times, from approximately 280 parts per million (ppm) in the 18th century to a global average of 426.8 ppm in 2025. At Mauna Loa Observatory in Hawaiʻi, the monthly average reached a record 432 ppm in May 2026. The current CO~2~ level is higher than it has been in at least 800,000 years, based on evidence from ice cores that preserve ancient atmospheric gases. Human activities currently release about 42 billion metric tons of CO~2~ into the atmosphere every year: in 2025, about 38 billion tons from burning fossil fuels and making cement, plus about 4 billion tons from land-use change such as deforestation.  While some volcanic eruptions released large quantities of CO~2~ in the distant past, the U.S. Geological Survey (USGS) reports that human activities now emit more than 135 times as much CO~2~ as volcanoes each year. This human-caused build-up of CO~2~ in the atmosphere is like a tub filling with water, where more water flows from the faucet than the drain can take away.
 
-::: {.figure-placeholder}
+![](images/ch10/ch10_10-4_fig2_co2-800000-years_OWID-CC-BY-4.0.png){fig-alt="Line graph of atmospheric carbon dioxide over the past 800,000 years. Levels swing up and down between about 170 and 300 parts per million in natural cycles, then shoot straight up in the last two centuries to more than 420 parts per million."}
 
-*Figure to be placed.* *Figure 2. This graph, based on the comparison of atmospheric samples contained in ice cores and more recent direct measurements, provides evidence that atmospheric CO2 has increased since the Industrial Revolution. (Credit: Vostok ice core data/J.R. Petit et al.; NOAA Mauna Loa CO2 record.)*
-
-:::
+*Figure 2. Ice cores and direct measurements show that atmospheric CO~2~ has risen sharply since the Industrial Revolution. For 800,000 years it rose and fell between about 170 and 300 parts per million (ppm); it is now above 420 ppm (the same chart appears as Figure 1 in Section 5.4). (credit: Our World in Data, data from NOAA Global Monitoring Laboratory (2026) and EPA (2022). CC BY 4.0. [ourworldindata.org/climate-change](https://ourworldindata.org/climate-change))*
 
 **Methane** (CH~4~) is produced through both natural and human activities. For example, wetlands, agricultural activities, and fossil fuel extraction and transport all emit CH~4~. Methane is more abundant in Earth’s atmosphere now than at any time in at least the past 800,000 years.  Due to human activities, CH~4~ concentrations increased sharply during most of the 20th century. They leveled off from about 1999 to 2006 but have climbed again since then, reaching a record 1,948 parts per billion in 2025, about 2.7 times pre-industrial levels. From 2020 to 2022, methane rose faster than at any time since measurements began (see the blue box below).
 
@@ -387,11 +371,9 @@ Additionally, the major scientific agencies of the United States, including the 
 
 Greenhouse gas concentrations in the atmosphere will continue to increase unless the billions of tons of anthropogenic emissions each year decrease substantially. Increased concentrations are expected to:
 
-::: {.figure-placeholder}
+![](images/ch10/ch10_10-4_fig3_vostok-co2-temperature_Bio2e-44.27.jpg){.tall fig-alt="Two stacked line graphs covering 400,000 years before present to today. Top: temperature change, swinging between about 9 degrees Celsius below and 3 degrees above today's, with four warm peaks. Bottom: carbon dioxide, swinging between about 180 and 300 parts per million, with peaks at the same times as the warm peaks."}
 
-*Figure to be placed.* *Figure 3. Ice at the Russian Vostok station in East Antarctica was laid down over the course of 420,000 years and reached a depth of over 3,000 m. By measuring the amount of CO2 trapped in the ice, scientists have determined past atmospheric CO2 concentrations. Temperatures relative to modern day were determined from the amount of deuterium (an isotope of hydrogen) present.*
-
-:::
+*Figure 3. Ice at the Russian Vostok station in East Antarctica was laid down over the course of 420,000 years and reached a depth of over 3,000 m. By measuring the amount of CO~2~ trapped in the ice, scientists have determined past atmospheric CO~2~ concentrations. Temperatures relative to modern day were determined from the amount of deuterium (an isotope of hydrogen) present. Notice that temperature and CO~2~ rise and fall together. (credit: OpenStax, [Biology 2e]{.ital}, Fig. 44.27. CC BY 4.0. Access for free at openstax.org.)*
 
 Increase Earth's average temperature,
 
@@ -507,6 +489,10 @@ Our lives are connected to the climate**.** Human societies have adapted to the
 As the climate warms, many species shift uphill to stay within the temperatures they can tolerate. On a Sky Island this is sometimes called the **escalator effect**: species near the top of a mountain have nowhere higher to go, and the desert “sea” around the mountain keeps them from moving to another range. At the end of the last ice age, woodlands could retreat upslope over thousands of years, as packrat middens show (Section 2.1). Today’s warming is happening in decades, on mountains whose tops are already occupied.
 
 The **Mount Graham red squirrel**, found only in the high spruce-fir forest of the Pinaleño Mountains, shows how this plays out. Drought, warmer temperatures, insect outbreaks, and decades of fire suppression weakened the forest, and the 2017 Frye Fire left only about 35 squirrels in the wild. The December 2025 survey estimated 232 squirrels, about the same as the year before despite a very dry year. But nearly ten years after the fire, many burned areas are not growing back as conifer forest, and biologists say they are no longer squirrel habitat.
+
+![](images/ch10/ch10_10-4_box_mt-graham-red-squirrel_AlinaMartin-CC-BY-4.0.jpg){fig-alt="A small reddish-brown squirrel with a white eye ring and a bushy gray-tipped tail crouches on a lichen-covered conifer branch."}
+
+*A Mount Graham red squirrel ([Tamiasciurus fremonti grahamensis]{.ital}) on a conifer branch in the Pinaleño Mountains, July 2023. (credit: Alina Martin, via iNaturalist and Wikimedia Commons, CC BY 4.0)*
 
 In the Chiricahuas, the 2011 Horseshoe 2 Fire burned about 223,000 acres, including nearly all of what is now Chiricahua National Park. Where it burned hottest, pine-oak forest has turned into oak shrubland (see the Horseshoe 2 box in Section 4.4). Hotter, drier conditions make it more likely that severe fires will convert more mountain forests in the same way.
 
