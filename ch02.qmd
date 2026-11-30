@@ -159,8 +159,6 @@ Carbon can form four covalent bonds with other atoms or molecules. The simplest
 
 #### Additional Resources:
 
-{{< video https://www.youtube.com/watch?v=_lNF3_30lUE title="How Small Is An Atom? Spoiler: Very Small." >}}
-
 *Figure 7. A video about the size of atoms: [“How Small Is An Atom? Spoiler: Very Small.”](https://www.youtube.com/watch?v=_lNF3_30lUE) by Kurzgesagt – In a Nutshell (YouTube).*
 
 #### Attribution
@@ -805,8 +803,6 @@ Answers to questions 1–10 are in Fisher’s Appendix: 1. B, 2. B, 3. C, 4. B, 
 :::
 
 #### Additional Materials:
-
-{{< video https://www.youtube.com/watch?v=2XkV6IpV2Y0 title="The History and Future of Everything -- Time" >}}
 
 *Figure 1. A video that puts time, history, life, and the universe in perspective: [“The History and Future of Everything -- Time”](https://www.youtube.com/watch?v=2XkV6IpV2Y0) by Kurzgesagt – In a Nutshell (YouTube).*
 

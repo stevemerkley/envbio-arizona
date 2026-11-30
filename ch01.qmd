@@ -33,8 +33,6 @@ Nearly every topic in this book plays out close to home: monsoon storms and the 
 
 #### Perspectives: A brief history of planet Earth:
 
-{{< video https://www.youtube.com/watch?v=JGXi_9A__Vc title="Everything You Need to Know About Planet Earth" >}}
-
 *Video: [“Everything You Need to Know About Planet Earth”](https://www.youtube.com/watch?v=JGXi_9A__Vc) by Kurzgesagt – In a Nutshell (YouTube).*
 
 #### Attribution

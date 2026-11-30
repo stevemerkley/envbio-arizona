@@ -1,5 +1,9 @@
 # Chapter 6: Environmental Hazards & Human Health
 
+![](images/ch06/ch06_opener_coccidioides-spherule_CDC-PHIL-480-PD.jpg){fig-alt="Microscope view of pink-stained lung tissue with a large round spherule, its wall enclosing many small spores, among smaller dark cells."}
+
+*[Coccidioides]{.ital}, the soil fungus that causes Valley fever, forms round spherules packed with spores inside infected lung tissue. The fungus lives in the desert soils of southern Arizona, and people breathe in its spores with dust (see Section 5.1). (credit: Dr. Lucille K. Georg, CDC Public Health Image Library #480, public domain)*
+
 ## 6.1 The Impacts of Environmental Conditions
 
 Our industrialized society dumps huge amounts of pollutants and toxic wastes into the earth's biosphere without fully considering the consequences. Such actions seriously degrade the health of the earth's ecosystems, and this degradation ultimately affects the health and well-being of human populations.
@@ -59,11 +63,9 @@ ADEQ and Arizona Game and Fish use a color code. **Green** means eat normal amou
 
 #### ENVIRONMENTAL PERSISTENCE OF DDT
 
-::: {.figure-placeholder}
+![](images/ch06/ch06_6-1_fig1_ddt-spraying_Fisher-OpenStax.jpg){fig-alt="An old metal can of insect spray labeled “containing 50% DDT” and “destroys many common insects,” for use on potatoes, peas, corn, fruits, and ornamentals."}
 
-*Figure to be placed.* *Figure 1. DDT was a commonly-used pesticide. "This work" by OpenStax is licensed under CC BY 4.0.*
-
-:::
+*Figure 1. DDT was a commonly used pesticide. (credit: OpenStax, CC BY 4.0)*
 
 The pesticide DDT was widely used for decades. It was seen as an ideal pesticide because it is inexpensive and breaks down slowly in the environment. Unfortunately, the latter characteristic allows this chemical agent to biomagnify through the food chain. Populations of bird species at the top of the food chain, e.g., eagles and pelicans, are greatly affected by DDT in the environment. In these birds, DDE, a breakdown product of DDT, makes eggshells so thin that many eggs break during incubation, and few chicks hatch. After the EPA banned nearly all uses of DDT in the United States in 1972, affected bird populations recovered. The peregrine falcon was removed from the endangered species list in 1999, the bald eagle in 2007, and the brown pelican in 2009.
 
@@ -90,21 +92,27 @@ Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 
 
 **Environmental health** is concerned with preventing disease, death and disability by reducing exposure to adverse environmental conditions and promoting behavioral change. It focuses on the direct and indirect causes of diseases and injuries, and taps resources inside and outside the health care system to help improve health outcomes.
 
-::: {.figure-placeholder}
+| Underlying cause | Possible health and safety consequences |
+|---|---|
+| Too little or unsafe water, poor sanitation (removal of wastewater and human waste), poor solid-waste disposal, and poor hygiene (for example, no handwashing) | Diarrheal diseases and diseases spread by vectors, such as malaria, schistosomiasis, and dengue |
+| Poor management of water resources in cities and rural areas, including poor drainage | Vector-borne diseases, such as malaria and schistosomiasis |
+| Crowded housing and poorly ventilated indoor smoke | Acute and chronic respiratory diseases, including lung cancer (from coal and tobacco smoke) |
+| Exposure to air pollution from vehicles and industry | Respiratory diseases, some cancers, and lower IQ in children |
+| Population movement, land clearing, and construction that change where vectors such as mosquitoes feed and breed | Vector-borne diseases (malaria, schistosomiasis, dengue); can also help spread other infectious diseases, such as HIV/AIDS and Ebola |
+| Exposure to naturally occurring toxic substances | Poisoning, for example from arsenic, manganese, or fluoride |
+| Degraded natural resources (for example, mudslides, poor drainage, erosion) | Injury and death from mudslides and flooding |
+| Climate change, driven largely by burning fossil fuels for transportation, industry, homes, and businesses | Injury and death from extreme heat or cold, storms, floods, and fires; indirect effects include the spread of vector-borne diseases, worse respiratory disease, people forced from their homes, and water pollution from sea-level rise |
+| Ozone depletion from industrial and commercial chemicals | Skin cancer and cataracts; indirect effects include reduced food production |
 
-*Figure to be placed.* *Table 1. Typical Environmental Health Issues: Determinants and Health Consequences.*
-
-:::
+: Table 1. Typical environmental health issues: underlying causes and possible health consequences. {tbl-colwidths="[45,55]"}
 
 ### Poverty, Health and Environment
 
 Environmental health risks can be grouped into two broad categories. **Traditional hazards** are related to poverty and the lack of development and mostly affect developing countries and poor people. In a World Bank analysis from the 2000s, their impact exceeded that of modern health hazards by 10 times in Africa, 5 times in Asian countries (except for China), and 2.5 times in Latin America and Middle East (Figure 1). Water-related diseases caused by inadequate water supply and sanitation impose an especially large health burden in Africa, Asia, and the Pacific region. Diarrhea still kills about 444,000 children under 5 each year, most of them in South Asia and sub-Saharan Africa. In Africa, malaria causes more than half a million deaths a year. About 2.1 billion people still rely on *solid fuels*, particularly biomass (crop residues, wood, and dung) for cooking and heating in inefficient stoves without  proper ventilation, exposing people—mainly poor women and children—to high levels of household (indoor) air pollution. Household air pollution causes about 3.2 million deaths each year.
 
-::: {.figure-placeholder}
+![](images/ch06/ch06_6-2_fig1_deaths-by-risk-factor_OWID-CC-BY-4.0.png){fig-alt="Horizontal bar chart of deaths worldwide in 2023 by risk factor. High blood pressure leads with 11.0 million, followed by air pollution (outdoor and indoor) at 7.9 million, smoking 5.8 million, and high blood sugar 5.3 million. Indoor air pollution causes 2.8 million deaths, unsafe water 755,000, unsafe sanitation 534,000, and no access to handwashing 416,000."}
 
-*Figure to be placed.* *Figure 1. Traditional environmental health hazards prevail in developing countries but modern risks are also significant.*
-
-:::
+*Figure 1. Deaths attributed to each risk factor worldwide, 2023. Modern risks such as high blood pressure, smoking, and outdoor air pollution lead the list, but traditional environmental hazards (smoke from indoor cooking fires, unsafe water, poor sanitation, and no place to wash hands) still kill millions of people a year, mostly in low- and middle-income countries. (Our World in Data, data from IHME Global Burden of Disease (2025). CC BY 4.0. [ourworldindata.org/causes-of-death](https://ourworldindata.org/causes-of-death))*
 
 **Modern hazards**, caused by technological development, prevail in industrialized countries where exposure to traditional hazards is low. The contribution of modern environmental risks to the disease burden in most developing countries is similar to – and in quite a few countries, greater than – that in rich countries. Urban air pollution, for example, is now worst in South Asia (especially India, Pakistan, and Bangladesh) and parts of Africa and the Middle East. China’s cities, once among the most polluted, have cleaned their air considerably since 2013. Poor people increasingly experience a “**double burden**” of traditional and modern environmental health risks. Their total burden of illness and death from all causes per million people is about twice that in rich countries, and the disease burden from environmental risks is 10 times greater.
 
@@ -129,11 +137,9 @@ Heat is a “modern” environmental hazard in Fisher’s sense: it is made wors
 
 ### Environmental Health and Child Survival
 
-::: {.figure-placeholder}
+![](images/ch06/ch06_6-2_fig2_child-stunting-map_OWID-CC-BY-4.0.png){fig-alt="World map shaded by the share of children under five who are stunted in 2024, from under 10 percent (pale yellow) to over 40 percent (dark red). The highest rates are in parts of sub-Saharan Africa, South Asia, and Southeast Asia."}
 
-*Figure to be placed.* *Figure 2. Malnourished children in Niger, during the 2005 famine.*
-
-:::
+*Figure 2. Share of children under five who are stunted, 2024. Stunting, being too short for one’s age, is a sign of long-term undernutrition and repeated infections, which are often linked to unsafe water and poor sanitation. Rates are highest in parts of sub-Saharan Africa and South Asia. (Our World in Data, data from WHO Global Health Observatory (2026). CC BY 4.0. [ourworldindata.org/hunger-and-undernourishment](https://ourworldindata.org/hunger-and-undernourishment))*
 
 Worldwide, the leading infectious killers of children under five are pneumonia and other acute respiratory infections (made worse by indoor air pollution); diarrheal diseases (mostly from poor water, sanitation, and hygiene); and infectious diseases such as malaria. Children are especially susceptible to environmental factors that put them at risk of developing illness early in life. **Malnutrition** (the condition that occurs when body does not get enough nutrients) is an important contributor to child mortality—malnutrition and environmental infections are inextricably linked. In 2008 the World Health Organization (WHO) concluded that about 50% of the consequences of malnutrition are in fact caused by inadequate water and sanitation provision and poor hygienic practices. In 2024, about 4.9 million children died before their fifth birthday, nearly half of them newborns, and infectious diseases caused about 43% of these deaths.
 
@@ -210,19 +216,15 @@ The response is a model of **One Health**, the idea that human, animal, and envi
 
 **Antibiotics** and similar drugs, together called antimicrobial agents, have been used for more than 80 years to treat patients who have infectious diseases. Since the 1940s, these drugs have greatly reduced illness and death from infectious diseases. However, these drugs have been used so widely and for so long that the infectious organisms the antibiotics are designed to kill have adapted to them, making the drugs less effective. **Antibiotic resistance** occurs when bacteria change in a way that reduces the effectiveness of drugs, chemicals, or other agents designed to cure or prevent infections. This is caused by the process of evolution through natural selection (Figure 3). The antibiotic-resistant bacteria survive and continue to multiply, causing more harm.
 
-::: {.figure-placeholder}
+![](images/ch06/ch06_6-2_fig3_MRSA_CDC-JaniceCarr-PD.jpg){fig-alt="Scanning electron micrograph of a mass of round, gold-colored bacteria."}
 
-*Figure to be placed.* *Figure 3. Antibiotic resistance is of increasing concern to medical professionals.*
-
-:::
+*Figure 3. Antibiotic resistance is of increasing concern to medical professionals. This scanning electron micrograph shows clusters of methicillin-resistant [Staphylococcus aureus]{.ital} (MRSA), gold. (credit: Janice Haney Carr, CDC Public Health Image Library #10046, public domain)*
 
 New forms of antibiotic resistance can cross international boundaries and spread between continents with ease. Many forms of resistance spread with remarkable speed. In the United States, the CDC now estimates that drug-resistant bacteria and fungi cause about 9.7 million infections and more than 50,000 deaths each year (2023 data). Its 2019 estimate was 2.8 million infections and 35,000 deaths; part of the increase reflects better tracking. Many more die from other conditions that were complicated by an antibiotic-resistant infection. The use of antibiotics is the single most important factor leading to antibiotic resistance around the world.
 
-::: {.figure-placeholder}
+![](images/ch06/ch06_6-2_fig4_megaplate_KishonyLab-CC-BY-SA-3.0.jpg){.tall fig-alt="Three frames from a time-lapse of a giant petri dish. (a) A diagram of the dish divided into nine vertical bands labeled 0, 1, 10, 100, 1000, 100, 10, 1, 0 from left to right. (b) Early on, white bacterial growth fills only the two outer bands; the inner bands are dark. (c) Later, white growth has spread inward through the 1 and 10 bands into the 100 bands, leaving only the center dark."}
 
-*Figure to be placed.* *Figure 4. Click here for a video link to an experiment done at Harvard Medical school, where they show bacteria adapting very quickly to apparently deadly conditions.* **FLAG: The video link does not work in print or in this file. The experiment is the Harvard “MEGA-plate” study (Baym et al. 2016, Science 353:1147). Embed or link the video in the Quarto edition.**
-
-:::
+*Figure 4. The Harvard “MEGA-plate” experiment. (a) A giant dish, about 2 by 4 feet, is divided into bands with no antibiotic at the outer edges and higher concentrations of the antibiotic trimethoprim (labeled 1, 10, 100, and 1,000) toward the center. (b) Early on, bacteria (white) grow only in the antibiotic-free outer bands. (c) Mutants that can survive more antibiotic spread into each new band. Within about 11 days, bacteria reached the center, surviving a dose 1,000 times higher than the starting population could (Baym and others, 2016, [Science]{.ital} 353:1147). Watch the time-lapse: [“The Evolution of Bacteria on a ‘Mega-Plate’ Petri Dish”](https://www.youtube.com/watch?v=plVk4NVIUh8), Harvard Medical School (YouTube). (credit: frames from the Kishony Lab video, Harvard Medical School and Technion, via Wikimedia Commons, CC BY-SA 3.0; labels added)*
 
 Antibiotics are among the most commonly prescribed drugs used in human medicine, but at least 28% of the antibiotics prescribed in U.S. doctors’ offices, urgent care centers, and emergency rooms are not needed.
 
@@ -334,11 +336,9 @@ Arizona’s arsenic is mostly natural. It comes from volcanic rocks and the sedi
 
 Although fish and shellfish have many nutritional benefits, consuming large quantities of fish increases a person’s exposure to mercury. Pregnant women who eat fish high in mercury on a regular basis run the risk of permanently damaging their developing fetuses. Children born to these mothers may exhibit motor difficulties, sensory problems and cognitive deficits. Figure 1 identifies the typical (average) amounts of mercury in commonly consumed commercial and sport-caught fish.
 
-::: {.figure-placeholder}
+![](images/ch06/ch06_6-3_fig1_pena-blanca-lake_BurleyPackwood-CC-BY-SA-4.0.jpg){fig-alt="A small lake surrounded by green trees and rocky, grassy hills under a blue sky."}
 
-*Figure to be placed.* *Figure 1. Mercury concentrations in fish can reach potentially dangerous levels (published by the Maine Center for Disease Control and Prevention).*
-
-:::
+*Figure 1. Mercury concentrations in fish can reach potentially dangerous levels. Peña Blanca Lake, near Nogales, is one of three southern Arizona lakes where the state advised people in 2022 not to eat certain fish because of mercury (see the Arizona connection in Section 6.1). (credit: “Peña Blanca Lake, Arizona” by Burley Packwood, via Wikimedia Commons, CC BY-SA 4.0)*
 
 **Bisphenol A (BPA)** is a chemical synthesized in large quantities for use primarily in the production of polycarbonate plastics and epoxy resins. Polycarbonate plastics have many applications including use in some food and drink packaging, e.g., water and infant bottles, compact discs, impact-resistant safety equipment, and medical devices. Epoxy resins are used as lacquers to coat metal products such as food cans, bottle tops, and water supply pipes. Some dental sealants and composites may also contribute to BPA exposure. The primary source of exposure to BPA for most people is through the diet. Bisphenol A can leach into food from the protective internal epoxy resin coatings of canned foods and from consumer products such as polycarbonate tableware, food storage containers, water bottles, and baby bottles. The degree to which BPA leaches from polycarbonate bottles into liquid may depend more on the temperature of the liquid or bottle, than the age of the container. BPA can also be found in breast milk. In 2012 the U.S. Food and Drug Administration (FDA) stopped allowing BPA in baby bottles and sippy cups, and in 2013 in infant formula packaging. In 2023 the European Food Safety Authority lowered its estimate of a safe daily intake of BPA about 20,000-fold, and the European Union then banned BPA in all food-contact materials; most of the ban took effect in July 2026.
 
@@ -390,11 +390,9 @@ Under the **Bisbee Soil Program**, Freeport Minerals Corporation (the current ow
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch06/ch06_6-3_fig2_nail-polish_JoeShlabotnik-CC-BY-2.0.jpg){fig-alt="Rows of small nail polish bottles in shades of red, pink, and brown on a store display."}
 
-*Figure to be placed.* *Figure 2. Nail products are known to contain toxic chemicals, such as dibutyl phthalate (DBP), toluene, and formaldehyde.*
-
-:::
+*Figure 2. Nail products are known to contain toxic chemicals, such as dibutyl phthalate (DBP), toluene, and formaldehyde. (credit: “Nail Polish bottles” by Joe Shlabotnik, via Wikimedia Commons, CC BY 2.0)*
 
 **Formaldehyde** is a colorless, flammable gas or liquid that has a pungent, suffocating odor. It is a volatile organic compound, which is an organic compound that easily becomes a vapor or gas. It is also naturally produced in small, harmless amounts in the human body. The primary way we can be exposed to formaldehyde is by breathing air containing it. Releases of formaldehyde into the air occur from industries using or manufacturing formaldehyde, wood products (such as particle-board, plywood, and furniture), automobile exhaust, cigarette smoke, paints and varnishes, and carpets and permanent press fabrics. Nail polish, and commercially applied floor finish emit formaldehyde.
 
@@ -431,11 +429,9 @@ Probably one of the most useful and interesting examples of the use of prokaryot
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch06/ch06_6-4_fig1_oil-spill_Fisher-OpenStax.jpg){fig-alt="Two photos: (a) workers in yellow rain gear spraying hot water on oil-coated rocks along a shore; (b) a seabird completely coated in black oil standing on an oily beach."}
 
-*Figure to be placed.* *Figure 1. (a) Cleaning up oil after the Valdez spill in Alaska, the workers hosed oil from beaches and then used a floating boom to corral the oil, which was finally skimmed from the water surface. Some species of bacteria are able to solubilize and degrade the oil. (b) One of the most catastrophic consequences of oil spills is the damage to fauna. (credit a: modification of work by NOAA; credit b: modification of work by GOLUBENKOV, NGO: Saving Taman)*
-
-:::
+*Figure 1. (a) Cleaning up oil after the Valdez spill in Alaska, the workers hosed oil from beaches and then used a floating boom to corral the oil, which was finally skimmed from the water surface. Some species of bacteria are able to solubilize and degrade the oil. (b) One of the most catastrophic consequences of oil spills is the damage to fauna. (credit a: modification of work by NOAA; credit b: modification of work by GOLUBENKOV, NGO: Saving Taman; OpenStax, CC BY 4.0)*
 
 There are a number of cost/efficiency advantages to bioremediation, which can be employed in areas that are inaccessible without excavation. For example, hydrocarbon spills (specifically, oil spills) or certain chlorinated solvents may contaminate groundwater, which can be easier to treat using bioremediation than more conventional approaches.  This is typically much less expensive than excavation followed by disposal elsewhere, incineration, or other off-site treatment strategies.  It also reduces or eliminates the need for "pump and treat", a practice common at sites where hydrocarbons have contaminated clean groundwater. Using prokaryotes for bioremediation of hydrocarbons also has the advantage of breaking down contaminants at the molecular level, as opposed to simply chemically dispersing the contaminant.
 
@@ -477,11 +473,9 @@ In greenhouse trials, native **buffalo grass, mesquite, catclaw acacia**, and qu
 
 One of the most famous and important examples of groundwater pollution in the U.S. is the **Love Canal tragedy** in Niagara Falls, New York. It is important because the pollution disaster at Love Canal, along with similar pollution calamities at that time (Times Beach, Missouri and Valley of Drums, Kentucky), helped to create **Superfund**, a federal program instituted in 1980 and designed to identify and clean up the worst of the hazardous chemical waste sites in the U.S.
 
-::: {.figure-placeholder}
+![](images/ch06/ch06_6-5_fig1_love-canal-danger-sign_PD.jpg){fig-alt="A yellow sign reading “Danger, Hazardous Area, Unauthorized Personnel Keep Out,” seen through a chain-link fence with tall grass behind it."}
 
-*Figure to be placed.* *Figure 1. Love Canal. Source: US Environmental Protection Agency*
-
-:::
+*Figure 1. A “Danger, Hazardous Area” sign on the fence around the Love Canal containment zone. (credit: U.S. Environmental Protection Agency, via University at Buffalo Libraries and Wikimedia Commons, public domain)*
 
 Love Canal is a neighborhood in Niagara Falls named after a large ditch (approximately 15 m wide, 3–12 m deep, and 1600 m long) that was dug in the 1890s for hydroelectric power. The ditch was abandoned before it actually generated any power and went mostly unused for decades, except for swimming by local residents. In the 1920s Niagara Falls began dumping urban waste into Love Canal, and in the 1940s the U.S. Army reportedly dumped waste from World War II there, including waste from the frantic effort to build a nuclear bomb. Hooker Chemical began using the canal as a chemical dump in 1942 and lined it with clay. Then, the company put into Love Canal an estimated 21,000 tons of hazardous chemical waste, including the carcinogens benzene, dioxin, and PCBs in large metal barrels and covered them with clay. In 1953, Hooker sold the land to the Niagara Falls school board for \$1, and included a clause in the sales contract that both described the land use (filled with chemical waste) and absolved them from any future damage claims from the buried waste. The school board promptly built a public school on the site and sold the surrounding land for a housing project that built 200 or so homes along the canal banks and another 1,000 in the neighborhood (Figure 1). During construction, the canal’s clay cap and walls were breached, damaging some of the metal barrels.
 
