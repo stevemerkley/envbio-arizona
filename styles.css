@@ -1,20 +1,143 @@
+/* ===== Arizona Edition look (matches the Chapter 8 sample) =====
+   Colors and fonts are set in arizona.scss; the page structure (hero, figures,
+   callout tags, section numbers) is added by _scripts/postrender.py. */
+
 /* Placeholder for figures that will be placed from the images folder */
 .figure-placeholder {
-  border: 2px dashed #b0b0b0;
-  background: #f6f6f6;
-  padding: 0.6em 1em;
-  margin: 1em 0;
-  font-size: 0.9em;
-  color: #555;
+  border: 2px dashed #b0b0b0; background: #f6f6f6;
+  padding: 0.6em 1em; margin: 1em 0; font-size: 0.9em; color: #555;
 }
-/* Arizona connection boxes (callout-tip) use green; updates (callout-note) use blue */
-.callout-tip.callout { border-left-color: #2e7d32 !important; }
-.callout-note.callout { border-left-color: #1f5fa8 !important; }
-
-/* Keep tall photos and portraits from filling the whole screen */
-main img { max-height: 32rem; width: auto; max-width: 100%; }
-main img.tall { max-height: none; }
 
 /* Titles and scientific names inside italic captions switch back to upright type */
 .ital { font-style: italic; }
 em .ital { font-style: normal; }
+
+/* ---------- headings ---------- */
+h1, h2, h3, h4, h5, h6, .title { font-family: var(--az-display); text-wrap: balance; }
+main h2.sec, main h2 {
+  font-weight: 800; font-size: 2rem; line-height: 1.1;
+  margin: 3.4rem 0 1rem; padding-top: 1.2rem;
+  border-top: 3px solid var(--az-ink); border-bottom: none;
+}
+main h2 .secnum { color: var(--az-dusk); }
+main h3 { font-weight: 700; font-size: 1.3rem; margin: 2.2rem 0 .6rem; }
+main h4 { font-weight: 700; font-size: 1rem; margin: 1.6rem 0 .5rem; }
+.callout h2, .callout h3, .callout h4 { border-top: none; padding-top: 0; margin-top: .6rem; font-size: 1.05rem; }
+
+/* ---------- chapter hero ---------- */
+header.az-hero-header { margin-bottom: 0; }
+figure.hero { position: relative; margin: 0 0 .5rem; }
+figure.hero img {
+  display: block; width: 100%; max-width: 100%;
+  height: clamp(260px, 38vw, 440px); max-height: none;
+  object-fit: cover; object-position: center 60%; border-radius: 10px;
+}
+figure.hero .ttl {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 70px 36px 24px;
+  border-radius: 0 0 10px 10px; color: #fff;
+  background: linear-gradient(to top, rgba(10,20,28,.82), rgba(10,20,28,0));
+}
+figure.hero .kick {
+  font-family: var(--az-display); font-weight: 700; letter-spacing: .14em;
+  text-transform: uppercase; font-size: 13px; color: #ffd7b8;
+}
+figure.hero h1.title {
+  font-family: var(--az-display); font-weight: 800; color: #fff;
+  font-size: clamp(32px, 4.6vw, 52px); line-height: 1.02; margin: 6px 0 0;
+}
+main .kick { /* chapters without an opener photo */
+  font-family: var(--az-display); font-weight: 700; letter-spacing: .14em;
+  text-transform: uppercase; font-size: 13px; color: var(--az-dusk);
+}
+p.hero-cap {
+  font-family: var(--az-display); font-size: 14px; line-height: 1.5;
+  color: var(--az-muted); margin: .4rem 0 0;
+}
+.az-intro {
+  margin: 1.3rem 0 .4rem; padding: 12px 16px; border: 1px solid var(--az-rule);
+  border-radius: 10px; background: var(--az-surface);
+  font-family: var(--az-display); font-size: 14px; color: var(--az-muted);
+  display: flex; flex-wrap: wrap; gap: 6px 18px;
+}
+.az-intro b { color: var(--az-ink); }
+.az-intro .key { display: inline-flex; align-items: center; gap: 6px; }
+.az-intro .key i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+.az-intro .k-upd { background: var(--az-sky); }
+.az-intro .k-az { background: var(--az-mesquite); }
+
+/* ---------- figures ---------- */
+main img { max-height: 32rem; width: auto; max-width: 100%; }
+main img.tall { max-height: none; }
+figure.fig { margin: 1.9rem 0; padding: 0; }
+figure.fig .imgs { display: flex; gap: 12px; justify-content: center; }
+figure.fig img {
+  max-width: 100%; object-fit: contain; border-radius: 8px;
+  background: var(--az-surface); box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
+figure.fig figcaption, main figcaption {
+  font-family: var(--az-display); font-size: 14.5px; line-height: 1.5;
+  color: var(--az-muted); margin: 10px 0 0; text-align: left;
+}
+figure.fig figcaption b { color: var(--az-ink); }
+.credit { display: block; margin-top: 4px; font-size: 12.5px; opacity: .9; }
+.callout figure.fig { margin: 1rem 0; }
+
+/* ---------- callouts: Updated (blue) and Arizona connection (green) ---------- */
+div.callout {
+  border: none !important; border-left: 6px solid !important; border-radius: 12px !important;
+  margin: 1.75rem 0; font-size: .92rem; line-height: 1.6; box-shadow: none;
+}
+div.callout.callout-note, div.callout.upd { border-left-color: var(--az-sky) !important; background: var(--az-sky-wash); }
+div.callout.callout-tip, div.callout.az { border-left-color: var(--az-mesquite) !important; background: var(--az-mesquite-wash); }
+div.callout .callout-header { background: transparent !important; border: none !important; padding: 16px 20px 0 !important; }
+div.callout .callout-icon-container { display: none; }
+div.callout .callout-body-container { background: transparent !important; padding: 6px 20px 8px !important; }
+div.callout .ctag {
+  font-family: var(--az-display); font-size: 11.5px; font-weight: 800;
+  letter-spacing: .12em; text-transform: uppercase;
+}
+div.callout.callout-note .ctag { color: var(--az-sky); }
+div.callout.callout-tip .ctag { color: var(--az-mesquite); }
+div.callout .ctitle {
+  font-family: var(--az-display); font-size: 1.15rem; font-weight: 700;
+  color: var(--az-ink); margin: 2px 0 4px; line-height: 1.25;
+}
+div.callout p em { font-size: .86rem; color: var(--az-muted); }
+div.callout table { font-family: var(--az-display); font-size: .82rem; }
+
+/* ---------- sidebar and table of contents ---------- */
+#quarto-sidebar { font-family: var(--az-display); font-size: 14px; }
+#quarto-sidebar .sidebar-title a { line-height: 1.25; text-decoration: none; }
+#quarto-sidebar .sidebar-title .bk { font-weight: 800; color: var(--az-ink); }
+#quarto-sidebar .sidebar-title .ed { font-weight: 700; color: var(--az-mesquite); font-size: .9em; }
+#quarto-sidebar .sidebar-item-container a { color: var(--az-muted); border-radius: 6px; padding: 4px 8px; }
+#quarto-sidebar .sidebar-item-container a.active,
+#quarto-sidebar .sidebar-link.active { background: var(--az-mesquite-wash); color: var(--az-ink) !important; font-weight: 700; }
+#quarto-sidebar .cn {
+  display: inline-block; width: 1.4em; text-align: right; margin-right: .5em;
+  font-variant-numeric: tabular-nums; color: var(--az-dusk); font-weight: 700;
+}
+#TOC, #toc-title { font-family: var(--az-display); }
+#toc-title { font-size: 11px !important; letter-spacing: .12em; text-transform: uppercase; color: var(--az-muted); }
+#TOC .nav-link.active { color: var(--az-sky) !important; border-left-color: var(--az-sky) !important; }
+
+/* ---------- tables, misc ---------- */
+main table { font-family: var(--az-display); font-size: .85rem; }
+main blockquote { border-left: 4px solid var(--az-rule); color: var(--az-muted); }
+
+@media (max-width: 767px) {
+  figure.hero .ttl { padding: 50px 18px 16px; }
+  main h2.sec, main h2 { font-size: 1.6rem; }
+}
+
+/* sidebar: number column with a hanging indent */
+#quarto-sidebar span.chapter-title { display: flex; gap: .45em; }
+#quarto-sidebar .cn { flex: none; margin-right: 0; }
+
+/* tables: let columns size to their content; keep short first columns on one line */
+main table colgroup col { width: auto !important; }
+main table td:first-child { white-space: nowrap; }
+
+/* book front page */
+figure.book-hero img { object-position: center 40%; }
+#title-block-header .description { margin-top: 1.1rem; }

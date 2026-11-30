@@ -1,6 +1,9 @@
 project:
   type: book
   output-dir: _book
+  post-render: _scripts/postrender.py
+  resources:
+    - images/front/banner_dragoon-mountains_2400x800.jpg
 
 book:
   title: "Environmental Biology: Arizona Edition"
@@ -32,8 +35,11 @@ number-sections: false
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: [cosmo, arizona.scss]
+      dark: [cosmo, arizona-dark.scss]
     css: styles.css
     toc: true
     toc-depth: 3
+    toc-title: "In this chapter"
     smooth-scroll: true

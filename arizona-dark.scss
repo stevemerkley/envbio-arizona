@@ -1,0 +1,44 @@
+/*-- scss:defaults --*/
+// Arizona Edition theme, DARK mode (colors from the Chapter 8 sample's dark scheme).
+@import url('https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Archivo:wght@500;600;700;800&display=swap');
+
+$az-paper:      #141a1f;
+$az-surface:    #1b232a;
+$az-ink:        #e4e9ec;
+$az-muted:      #9fb0bb;
+$az-rule:       #2d3842;
+$az-sky:        #7fb4e3;   // Updated boxes: desert-sky blue
+$az-sky-wash:   #18293a;
+$az-mesquite:   #9dcb7f;   // Arizona boxes: mesquite green
+$az-mesquite-wash: #1b2a1c;
+$az-dusk:       #f0a27a;   // accent: chapter number, section numbers
+
+$font-family-sans-serif: "Literata", Georgia, "Times New Roman", serif;
+$headings-font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
+$font-size-root: 18px;
+$line-height-base: 1.65;
+$body-bg: $az-paper;
+$body-color: $az-ink;
+$link-color: $az-sky;
+$headings-color: $az-ink;
+$border-color: $az-rule;
+$primary: $az-sky;
+$success: $az-mesquite;
+$sidebar-bg: $az-paper;
+$toc-color: $az-muted;
+$grid-body-width: 760px;
+$input-bg: $az-surface;
+$input-color: $az-ink;
+$table-color: $az-ink;
+$code-bg: $az-surface;
+$navbar-bg: $az-paper;
+
+/*-- scss:rules --*/
+:root {
+  --az-paper: #{$az-paper}; --az-surface: #{$az-surface}; --az-ink: #{$az-ink};
+  --az-muted: #{$az-muted}; --az-rule: #{$az-rule};
+  --az-sky: #{$az-sky}; --az-sky-wash: #{$az-sky-wash};
+  --az-mesquite: #{$az-mesquite}; --az-mesquite-wash: #{$az-mesquite-wash};
+  --az-dusk: #{$az-dusk};
+  --az-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
