@@ -1,0 +1,6 @@
+# Python packages used to build the book (installed by the GitHub workflow).
+beautifulsoup4
+playwright
+pypdf
+pillow
+pikepdf

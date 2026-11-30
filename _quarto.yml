@@ -15,6 +15,9 @@ book:
   date-format: "MMMM D, YYYY"
   description: "A localized, annually updated edition of Matthew R. Fisher's Environmental Biology, with examples from southeastern Arizona and Cochise County."
   license: "CC BY-NC"
+  site-url: "https://stevemerkley.github.io/envbio-arizona/"
+  repo-url: "https://github.com/stevemerkley/envbio-arizona"
+  repo-actions: [issue]
   chapters:
     - index.qmd
     - ch01.qmd
@@ -43,3 +46,6 @@ format:
     toc-depth: 3
     toc-title: "In this chapter"
     smooth-scroll: true
+
+language:
+  repo-action-links-issue: "Suggest a correction or update"
