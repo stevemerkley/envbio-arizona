@@ -1,5 +1,9 @@
 # Chapter 5: Conservation & Biodiversity
 
+![](images/ch05/ch05_opener_amazon-deforestation_ConceptsBio-21.1.jpg){fig-alt="Satellite view of the Amazon rainforest in Brazil, dark green forest cut by a branching pattern of light brown cleared land along roads."}
+
+*Habitat destruction through deforestation, especially of tropical rainforests as seen in this satellite view of Amazon rainforests in Brazil, is a major cause of the current decline in biodiversity. (credit: modification of work by Jesse Allen and Robert Simmon, NASA Earth Observatory; OpenStax, [Concepts of Biology]{.ital}, Fig. 21.1. CC BY 4.0. Access for free at openstax.org.)*
+
 ## 5.1 Introduction to Biodiversity
 
 Earth is home to an impressive array of life forms. From single-celled organisms to creatures made of many trillions of cells, life has taken on many wonderful shapes and evolved countless strategies for survival. Recall that cell theory dictates that all living things are made of one or more cells. Some organisms are made of just a single cell, and are thus referred to as **unicellular**. Organisms containing more than one cell are said to be **multicellular.** Despite the wide range of organisms, there exist only two fundamental cell plans: prokaryotic and eukaryotic. The main difference between these two cell plans is that eukaryotic cells have internal, membrane-bound structures called organelles (see Section 2.3). Thus, if you were to microscopically analyze the cells of any organism on Earth, you would find either prokaryotic or eukaryotic cells depending on the type of organism. Biologists name, group, and classify organisms based on similarities in genetics and morphology. This branch of biological science is known as **taxonomy**. Taxonomists group organisms into categories that range from very broad to very specific (Figure 1). The broadest category is called **domain** and the most specific are **species** and subspecies (notice the similarities between the words *specific* and *species*). Currently, taxonomists recognize three domains: Bacteria, Archaea, and Eukarya. All life forms are classified within these three domains.
@@ -19,21 +23,17 @@ Species like these, found only on a few mountaintops, are especially vulnerable 
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-1_fig1_taxonomic-groups_Fisher-OpenStax.png){.tall fig-alt="A pyramid of taxonomic levels from domain at the bottom to subspecies at the top, each with a row of example animal photos that narrows to a single dog at the top: domain Eukarya, kingdom Animalia, phylum Chordata, class Mammalia, order Carnivora, family Canidae, genus Canis, species Canis lupus, and subspecies Canis lupus familiaris."}
 
-*Figure to be placed.* *Figure 1. This illustration shows the taxonomic groups, in sequence, with examples. This illustration by OpenStax is licensed under CC BY 4.0*
-
-:::
+*Figure 1. This illustration shows the taxonomic groups, in sequence, with examples. (credit: OpenStax, CC BY 4.0)*
 
 ### Domain Bacteria
 
 **Domain Bacteria** includes prokaryotic, unicellular organisms (Figure 2). They are incredibly abundant and found in nearly every imaginable type of habitat, including your body. While many people view bacteria only as disease-causing organisms, most species are actually either benign or beneficial to humans. While it is true that some bacteria may cause disease in people, this is more the exception than the rule. Bacteria are well-known for their metabolic diversity. **Metabolism** is a general term describing the complex biochemistry that occurs inside of cells. Many species of bacteria are **autotrophs**, meaning they can create their own food source without having to eat other organisms. Most autotrophic bacteria do this by using photosynthesis, a process that converts light energy into chemical energy that can be utilized by cells. A well-known and ecologically-important group of photosynthetic bacteria is **cyanobacteria**. These are sometimes referred to as blue-green algae, but this name is not appropriate because, as you will see shortly, algae are organisms that belong to domain Eukarya.  Cyanobacteria play important roles in food webs of aquatic systems, such as lakes. Other species of bacteria are **heterotrophs**, meaning that they need to acquire their food by eating other organisms. This classification includes the bacteria that cause disease in humans (*during an infection, the bacteria is eating you*). However, most heterotrophic bacteria are harmless to humans. In fact, you have hundreds of species of bacteria living on your skin and in your large intestine that do you no harm. Beyond your body, heterotrophic bacteria play vital roles in ecosystems, especially soil-dwelling bacteria that decompose living matter and make nutrients available to plants.
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-1_fig2_prokaryote-shapes_Fisher-OpenStax.jpg){fig-alt="Three electron micrographs of bacteria: (a) round cocci; (b) rod-shaped bacilli; (c) corkscrew-shaped spirilla."}
 
-*Figure to be placed.* *Figure 2. Many prokaryotes fall into three basic categories based on their shape: (a) cocci, or spherical; (b) bacilli, or rod-shaped; and (c) spirilla, or spiral-shaped. (credit a: modification of work by Janice Haney Carr, Dr. Richard Facklam, CDC; credit c: modification of work by Dr. David Cox, CDC; scale-bar data from Matt Russell). This figure by OpenStax is licensed under CC BY 4.0*
-
-:::
+*Figure 2. Many prokaryotes fall into three basic categories based on their shape: (a) cocci, or spherical; (b) bacilli, or rod-shaped; and (c) spirilla, or spiral-shaped. (credit a: modification of work by Janice Haney Carr, Dr. Richard Facklam, CDC; credit c: modification of work by Dr. David Cox, CDC; scale-bar data from Matt Russell; OpenStax, CC BY 4.0)*
 
 ### Domain Archaea
 
@@ -54,13 +54,11 @@ DNA has reshaped the eukaryote branch as well. Fungi turn out to be more closely
 
 ### Domain Eukarya
 
-This domain is most familiar to us because it includes humans and other animals, along with plants, fungi, and a lesser-known group, the protists. Unlike the other domains, **DomainEukarya** contains multicellular organisms, in addition to unicellular species. The domain is characterized by the presence of eukaryotic cells. For this domain, you will be introduced to several of its kingdoms. **Kingdom** is the taxonomic grouping immediately below domain (see Figure 1). **Kingdom Animalia** is comprised of multicellular, heterotrophic organisms. This kingdom includes humans and other primates, insects, fish, reptiles, and many other types of animals. **Kingdom Plantae** includes multicellular, autotrophic organisms. Except for a few species that are parasites, plants use photosynthesis to meet their energy demands.
+This domain is most familiar to us because it includes humans and other animals, along with plants, fungi, and a lesser-known group, the protists. Unlike the other domains, **Domain Eukarya** contains multicellular organisms, in addition to unicellular species. The domain is characterized by the presence of eukaryotic cells. For this domain, you will be introduced to several of its kingdoms. **Kingdom** is the taxonomic grouping immediately below domain (see Figure 1). **Kingdom Animalia** is comprised of multicellular, heterotrophic organisms. This kingdom includes humans and other primates, insects, fish, reptiles, and many other types of animals. **Kingdom Plantae** includes multicellular, autotrophic organisms. Except for a few species that are parasites, plants use photosynthesis to meet their energy demands.
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-1_fig3_fungi_Fisher-OpenStax.jpg){fig-alt="Three images of fungi: (a) a cluster of tan mushrooms; (b) bright yellow, finger-like coral fungus; (c) an electron micrograph of the round, spore-bearing head of Aspergillus."}
 
-*Figure to be placed.* *Figure 3. The (a) familiar mushroom is only one type of fungus. The brightly colored fruiting bodies of this (b) coral fungus are displayed. This (c) electron micrograph shows the spore-bearing structures of Aspergillus, a type of toxic fungi found mostly in soil and plants. (credit a: modification of work by Chris Wee; credit b: modification of work by Cory Zanker; credit c: modification of work by Janice Haney Carr, Robert Simmons, CDC; scale-bar data from Matt Russell). This work by OpenStax is licensed under CC BY 4.0.*
-
-:::
+*Figure 3. The (a) familiar mushroom is only one type of fungus. The brightly colored fruiting bodies of this (b) coral fungus are displayed. This (c) electron micrograph shows the spore-bearing structures of [Aspergillus]{.ital}, a type of toxic fungi found mostly in soil and plants. (credit a: modification of work by Chris Wee; credit b: modification of work by Cory Zanker; credit c: modification of work by Janice Haney Carr, Robert Simmons, CDC; scale-bar data from Matt Russell; OpenStax, CC BY 4.0)*
 
 **Kingdom Fungi** includes multicellular and unicellular, heterotrophic fungi. Fungi are commonly mistaken for plants because some species of fungi grow in the ground. Fungi are fundamentally different from plants in that they do not perform photosynthesis and instead absorb nutrients from other organisms, living or dead. Another misconception is that all fungi are mushrooms. A mushroom is a temporary reproductive structure used by some fungal species, but not all. Some fungi take the form of molds and mildews, which are commonly seen on rotting food. Lastly, **yeast** are unicellular fungi. Many species of yeast are important to humans, especially baker’s and brewer’s yeast. Through their metabolism, these yeast produce CO₂ gas and alcohol. The former makes bread rise and the latter is the source for all alcoholic beverages. **Protists** refer to a highly disparate group that was formerly its own kingdom until recent genetic analysis indicated that it should be split into many kingdoms (Figure 4). As a group, protists are very diverse and include unicellular, multicellular, heterotrophic, and autotrophic organisms. The term ‘protist’ was used as a catchall for any eukaryote that was neither animal, plant, nor fungus. Examples of protists include macroalgae such as kelps and seaweeds, microalgae such as diatoms and dinoflagellates, and important disease-causing microbes such as *Plasmodium*, the parasite that causes malaria.  Sadly, malaria kills hundreds of thousands of people every year. In 2024 the World Health Organization estimated 282 million malaria cases and about 610,000 deaths, most of them young children in Africa.
 
@@ -79,11 +77,9 @@ Arizona has about two-thirds of the U.S. cases. In 2024 the state reported nearl
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-1_fig4_protists_Fisher-OpenStax.jpg){fig-alt="Three images of protists: (a) a round single cell with long, thin spines radiating outward; (b) an oval ciliate covered in hair-like cilia; (c) an underwater forest of tall brown kelp with fish swimming through it."}
 
-*Figure to be placed.* *Figure 4. Protists range from the microscopic, single-celled (a) Acanthocystis turfacea and the (b) ciliate Tetrahymena thermophila to the enormous, multicellular (c) kelps (brown algae, part of a large group of protists called the SAR supergroup) that extend for hundreds of feet in underwater “forests.” (credit a: modification of work by Yuiuji Tsukii; credit b: modification of work by Richard Robinson, Public Library of Science; credit c: modification of work by Kip Evans, NOAA; scale-bar data from Matt Russell). This work by OpenStax is licensed under CC BY 4.0*
-
-:::
+*Figure 4. Protists range from the microscopic, single-celled (a) [Acanthocystis turfacea]{.ital} and the (b) ciliate [Tetrahymena thermophila]{.ital} to the enormous, multicellular (c) kelps (brown algae, part of a large group of protists called the SAR supergroup) that extend for hundreds of feet in underwater “forests.” (credit a: modification of work by Yuiuji Tsukii; credit b: modification of work by Richard Robinson, Public Library of Science; credit c: modification of work by Kip Evans, NOAA; scale-bar data from Matt Russell; OpenStax, CC BY 4.0)*
 
 With this cursory and fundamental understanding of biological diversity, you are now better equipped to study the role of biodiversity in the biosphere and in human economics, health, and culture. Each life form, even the smallest microbe, is a fascinating and complex living machine. This complexity means we will likely never fully understand each organism and the myriad ways they interact with each other, with us, and with their environment. Thus, it is wise to value biodiversity and take measures to conserve it.
 
@@ -93,11 +89,9 @@ This work by Matthew R. Fisher is licensed under CC BY 4.0.
 
 ## 5.2 Origin of Biodiversity
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-2_fig1_diversity-of-life_ConceptsBio-11.1.jpg){fig-alt="A collage of organisms: a gray wolf, a tall tree, coral, a mushroom, a lionfish, a bumblebee on a flower, and microscopic organisms."}
 
-*Figure to be placed.* *Figure 1. The diversity of life on Earth is the result of evolution, a continuous process that is still occurring. (credit “wolf”: modification of work by Gary Kramer, USFWS; credit “coral”: modification of work by William Harrigan, NOAA; credit “river”: modification of work by Vojtěch Dostál; credit “protozoa”: modification of work by Sharon Franklin, Stephen Ausmus, USDA ARS; credit “fish” modification of work by Christian Mehlführer; credit “mushroom”, “bee”: modification of work by Cory Zanker; credit “tree”: modification of work by Joseph Kranak)*
-
-:::
+*Figure 1. The diversity of life on Earth is the result of evolution, a continuous process that is still occurring. (credit “wolf”: modification of work by Gary Kramer, USFWS; credit “coral”: modification of work by William Harrigan, NOAA; credit “river”: modification of work by Vojtěch Dostál; credit “protozoa”: modification of work by Sharon Franklin, Stephen Ausmus, USDA ARS; credit “fish” modification of work by Christian Mehlführer; credit “mushroom”, “bee”: modification of work by Cory Zanker; credit “tree”: modification of work by Joseph Kranak; OpenStax, [Concepts of Biology]{.ital}, Fig. 11.1. CC BY 4.0. Access for free at openstax.org.)*
 
 ### What biological process is responsible for biodiversity?
 
@@ -109,11 +103,9 @@ The theory of evolution by natural selection describes a mechanism for how speci
 
 ### Charles Darwin and Natural Selection
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-2_fig2_darwin-finches_ConceptsBio-11.2.jpg){fig-alt="Drawings of the heads of four Galápagos finches, numbered 1 to 4, with beaks ranging from large, thick, and seed-crushing to small and slender."}
 
-*Figure to be placed.* *Figure 2. Darwin observed that beak shape varies among finch species. He postulated that the beak of an ancestral species had adapted over time to equip the finches to acquire different food sources. This illustration shows the beak shapes for four species of Darwin’s finches: 1. Geospiza magnirostris (the large ground finch), 2. G. fortis (the medium ground finch), 3. Camarhynchus parvulus (the small tree finch), and 4. Certhidea olivacea (the green warbler-finch).*
-
-:::
+*Figure 2. Darwin observed that beak shape varies among finch species. He postulated that the beak of an ancestral species had adapted over time to equip the finches to acquire different food sources. This illustration shows the beak shapes for four species of Darwin’s finches: 1. Geospiza magnirostris (the large ground finch), 2. G. fortis (the medium ground finch), 3. Camarhynchus parvulus (the small tree finch), and 4. Certhidea olivacea (the green warbler-finch). (OpenStax, [Concepts of Biology]{.ital}, Fig. 11.2. CC BY 4.0. Access for free at openstax.org.)*
 
 Natural selection as a mechanism for evolution was independently conceived of and described by two naturalists, Charles Darwin and Alfred Russel Wallace, in the mid-nineteenth century. Importantly, each spent years exploring the natural world on expeditions to the tropics. From 1831 to 1836, Darwin traveled around the world on *H.M.S. Beagle*, visiting South America, Australia, and the southern tip of Africa. Wallace traveled to Brazil to collect insects in the Amazon rainforest from 1848 to 1852 and to the Malay Archipelago from 1854 to 1862. Darwin’s journey, like Wallace’s later journeys in the Malay Archipelago, included stops at several island chains, among them the Galápagos Islands (west of Ecuador). On these islands, Darwin observed species of organisms on different islands that were clearly similar, yet had distinct differences. For example, the ground finches inhabiting the Galápagos Islands comprised several species that each had a unique beak shape (Figure 2). He observed both that these finches closely resembled another finch species on the mainland of South America and that the group of species in the Galápagos formed a graded series of beak sizes and shapes, with very small differences between the most similar. Darwin imagined that the island species might be all species modified from one original mainland species. In the 1845 edition of his account of the voyage, he wrote, “Seeing this gradation and diversity of structure in one small, intimately related group of birds, one might really fancy that from an original paucity of birds in this archipelago, one species had been taken and modified for different ends.” Wallace and Darwin both observed similar patterns in other organisms and independently conceived a mechanism to explain how and why such changes could take place. Darwin called this mechanism natural selection. Natural selection, Darwin argued, was an inevitable outcome of three principles that operated in nature. First, there exists variation in traits among individuals within a population, and these traits are inherited, or passed from parent to offspring. Second, more offspring are produced than are able to survive; in other words, resources for survival and reproduction are limited. And lastly, there is a competition for those resources in each generation. Out of these three principles, Darwin and Wallace reasoned that offspring with inherited characteristics that allow them to best compete for limited resources will survive and have more offspring than those individuals with variations that are less able to compete. Because characteristics are inherited, these traits will be better represented in the next generation. This will lead to change in populations over generations in a process that Darwin called “**descent with modification**.” In sum, we can define **natural selection** as a process that causes beneficial traits to become more common in a population over time, causing the population to evolve.
 
@@ -149,11 +141,9 @@ Darwin’s islands were separated by ocean; ours are separated by desert. During
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-2_fig3_darwin-wallace_ConceptsBio-11.3.jpg){fig-alt="Two portraits: (a) a photograph of Charles Darwin in middle age; (b) an engraving of Alfred Russel Wallace with a full beard."}
 
-*Figure to be placed.* *Figure 3. (a) Charles Darwin and (b) Alfred Wallace wrote scientific papers on natural selection that were presented together before the Linnean Society in 1858.*
-
-:::
+*Figure 3. (a) Charles Darwin and (b) Alfred Wallace wrote scientific papers on natural selection that were presented together before the Linnean Society in 1858. (OpenStax, [Concepts of Biology]{.ital}, Fig. 11.3. CC BY 4.0. Access for free at openstax.org.)*
 
 Papers by Darwin and Wallace (Figure 3) presenting the idea of natural selection were read together in 1858 before the Linnean Society in London. The following year Darwin’s book, *On the Origin of Species,* was published, which outlined in considerable detail his arguments for evolution by natural selection. Natural selection can only take place if there is **variation**, or differences, among individuals in a population. Importantly, these differences must have some genetic basis, otherwise natural selection would not lead to change in the next generation because there would be no way to transmit those traits from one generation to the next. Genetic diversity in a population comes from two main sources: mutation and sexual reproduction. Mutation, a permanent change in DNA sequence, is the ultimate source of new genetic variation in any population. An individual that has a mutated gene might have a different trait than other individuals in the population. Without variation in traits, nature would not be able to select the traits that are best adapted for the organisms' environment at that particular time.
 
@@ -212,11 +202,9 @@ Biologists estimate that species extinctions are currently 500–1000 times the 
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-3_fig1_madagascar-rainforest_ConceptsBio-21.2.jpg){fig-alt="A dense, moss-covered tropical forest with a small stream running among rocks and fallen logs."}
 
-*Figure to be placed.* *Figure 1. This tropical lowland rainforest in Madagascar is an example of a high biodiversity habitat. This particular location is protected within a national forest, yet only 10 percent of the original coastal lowland forest remains, and research suggests half the original biodiversity has been lost. (credit: Frank Vassen)*
-
-:::
+*Figure 1. This tropical lowland rainforest in Madagascar is an example of a high biodiversity habitat. This particular location is protected within a national forest, yet only 10 percent of the original coastal lowland forest remains, and research suggests half the original biodiversity has been lost. (credit: Frank Vassen; OpenStax, [Concepts of Biology]{.ital}, Fig. 21.2. CC BY 4.0. Access for free at openstax.org.)*
 
 **Biodiversity** is a broad term for biological variety, and it can be measured at a number of organizational levels. Traditionally, ecologists have measured biodiversity by taking into account both the number of species and the number of individuals of each species (known as **relative abundance**). However, biologists are using different measures of biodiversity, including genetic diversity, to help focus efforts to preserve the biologically and technologically important elements of biodiversity.
 
@@ -232,11 +220,9 @@ Genetic diversity is one alternate concept of biodiversity. **Genetic diversity*
 
 It is also useful to define **ecosystem diversity**: the number of different ecosystems on Earth or in a geographical area. The loss of an ecosystem means the loss of the interactions between species and the loss of biological productivity that an ecosystem is able to create. An example of a largely extinct ecosystem in North America is the prairie ecosystem (Figure 2). Prairies once spanned central North America from the boreal forest in northern Canada down into Mexico. They are now all but gone, replaced by crop fields, pasture lands, and suburban sprawl. Many of the species survive, but the hugely productive ecosystem that was responsible for creating our most productive agricultural soils is now gone. As a consequence, their soils are now being depleted unless they are maintained artificially at great expense. The decline in soil productivity occurs because the interactions in the original ecosystem have been lost.
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-3_fig2_ecosystem-variety_ConceptsBio-21.3.jpg){fig-alt="Two photos: a colorful coral reef in clear water and a golden prairie of tall grass stretching to the horizon."}
 
-*Figure to be placed.* *Figure 2. The variety of ecosystems on Earth—from coral reef to prairie—enables a great diversity of species to exist. (credit “coral reef”: modification of work by Jim Maragos, USFWS; credit: “prairie”: modification of work by Jim Minnerath, USFWS)*
-
-:::
+*Figure 2. The variety of ecosystems on Earth—from coral reef to prairie—enables a great diversity of species to exist. (credit “coral reef”: modification of work by Jim Maragos, USFWS; credit: “prairie”: modification of work by Jim Minnerath, USFWS; OpenStax, [Concepts of Biology]{.ital}, Fig. 21.3. CC BY 4.0. Access for free at openstax.org.)*
 
 ### Current Species Diversity
 
@@ -270,11 +256,9 @@ Lake Huron contains about 79 species of fish, all of which are found in many oth
 
 There are three main fields of study under the heading of biogeography: ecological biogeography, historical biogeography (called paleobiogeography), and conservation biogeography. Ecological biogeography studies the current factors affecting the distribution of plants and animals. Historical biogeography, as the name implies, studies the past distribution of species. Conservation biogeography, on the other hand, is focused on the protection and restoration of species based upon the known historical and current ecological information.
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-3_fig3_amphibian-richness-map_ConceptsBio-21.4.jpg){fig-alt="World map colored by the number of amphibian species, with the highest numbers in the tropics of South America, Central Africa, and Southeast Asia and few or none toward the poles."}
 
-*Figure to be placed.* *Figure 3. This map illustrates the number of amphibian species across the globe and shows the trend toward higher biodiversity at lower latitudes. A similar pattern is observed for most taxonomic groups.*
-
-:::
+*Figure 3. This map illustrates the number of amphibian species across the globe and shows the trend toward higher biodiversity at lower latitudes. A similar pattern is observed for most taxonomic groups. (OpenStax, [Concepts of Biology]{.ital}, Fig. 21.4. CC BY 4.0. Access for free at openstax.org.)*
 
 One of the oldest observed patterns in ecology is that biodiversity typically increases as latitude declines. In other words, biodiversity increases closer to the equator (Figure 3).
 
@@ -290,11 +274,9 @@ Many medications are derived from natural chemicals made by a diverse group of o
 
 Modern pharmaceutical science also recognizes the importance of these plant compounds. Examples of significant medicines derived from plant compounds include aspirin, codeine, digoxin, atropine, and vincristine (Figure 4). Many medications were once derived from plant extracts but are now synthesized. It is estimated that, at one time, 25 percent of modern drugs contained at least one plant extract. That number has probably decreased to about 10 percent as natural plant ingredients are replaced by synthetic versions of the plant compounds. Antibiotics, which are responsible for extraordinary improvements in health and lifespans in developed countries, are compounds largely derived from fungi and bacteria.
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-3_fig4_madagascar-periwinkle_ConceptsBio-21.5.jpg){fig-alt="A Madagascar periwinkle with glossy green leaves and pink and white five-petaled flowers."}
 
-*Figure to be placed.* *Figure 4. Catharanthus roseus, the Madagascar periwinkle, has various medicinal properties. Among other uses, it is a source of vincristine, a drug used in the treatment of lymphomas. (credit: Forest and Kim Starr)*
-
-:::
+*Figure 4. [Catharanthus roseus]{.ital}, the Madagascar periwinkle, has various medicinal properties. Among other uses, it is a source of vincristine, a drug used in the treatment of lymphomas. (credit: Forest and Kim Starr; OpenStax, [Concepts of Biology]{.ital}, Fig. 21.5. CC BY 4.0. Access for free at openstax.org.)*
 
 In recent years, animal venoms and poisons have excited intense research for their medicinal potential. By 2007, the FDA had approved five drugs based on animal toxins to treat diseases such as hypertension, chronic pain, and diabetes. Another five drugs are undergoing clinical trials and at least six drugs are being used in other countries. Other toxins under investigation come from mammals, snakes, lizards, various amphibians, fish, snails, octopuses, and scorpions.
 
@@ -348,11 +330,9 @@ Some of the wild species that plant breeders depend on grow in southeastern Ariz
 
 Since the 1920s, government agriculture departments have maintained seed banks of crop varieties as a way to maintain crop diversity. This system has flaws because over time seed varieties are lost through accidents and there is no way to replace them. In 2008, the Svalbard Global Seed Vault, located on Spitsbergen island, Norway, (Figure 5) began storing seeds from around the world as a backup system to the regional seed banks. By mid-2026 it held more than 1.4 million seed samples from about 130 genebanks. Its first withdrawal came in 2015, when a genebank forced out of Aleppo by the Syrian civil war retrieved its backup seeds to rebuild its collection. If a regional seed bank stores varieties in Svalbard, losses can be replaced from Svalbard should something happen to the regional seeds. The Svalbard seed vault is deep into the rock of the arctic island. Conditions within the vault are maintained at ideal temperature and humidity for seed survival, but the deep underground location of the vault in the arctic means that failure of the vault’s systems will not compromise the climatic conditions inside the vault.
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-3_fig5_svalbard-seed-vault_ConceptsBio-21.6.jpg){fig-alt="The entrance to the Svalbard Global Seed Vault, a concrete wedge sticking out of a snowy hillside."}
 
-*Figure to be placed.* *Figure 5. The Svalbard Global Seed Vault is a storage facility for seeds of Earth’s diverse crops. (credit: Mari Tefre, Svalbard Global Seed Vault)*
-
-:::
+*Figure 5. The Svalbard Global Seed Vault is a storage facility for seeds of Earth’s diverse crops. (credit: Mari Tefre, Svalbard Global Seed Vault; OpenStax, [Concepts of Biology]{.ital}, Fig. 21.6. CC BY 4.0. Access for free at openstax.org.)*
 
 Although crops are largely under our control, our ability to grow them is dependent on the biodiversity of the ecosystems in which they are grown. Crops are grown in soil and although some agricultural soils are rendered sterile using controversial pesticide treatments, most contain a huge diversity of organisms that maintain nutrient cycles—breaking down organic matter into nutrient compounds that crops need for growth. These organisms also maintain soil texture that affects water and oxygen dynamics in the soil that are necessary for plant growth. Replacing the work of these organisms is not practically possible. These kinds of processes are called ecosystem services. They occur within ecosystems, such as soil ecosystems, as a result of the diverse metabolic activities of the organisms living there, but they provide benefits to human food production, drinking water availability, and breathable air.
 
@@ -396,11 +376,9 @@ Importance of Biodiversity by OpenStax is licensed under CC BY 4.0. Modified fro
 
 ## 5.4 Threats to Biodiversity
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-4_fig1_co2-800000-years_OWID-CC-BY-4.0.png){fig-alt="Line graph of atmospheric carbon dioxide over the past 800,000 years. Levels swing up and down between about 170 and 300 parts per million in natural cycles, then shoot straight up in the last two centuries to more than 420 parts per million."}
 
-*Figure to be placed.* *Figure 1. Atmospheric carbon dioxide levels fluctuate in a cyclical manner. However, the burning of fossil fuels in recent history has caused a dramatic increase in the levels of carbon dioxide in the Earth’s atmosphere, which have now reached levels never before seen on Earth. Scientists predict that the addition of this “greenhouse gas” to the atmosphere is resulting in climate change that will significantly impact biodiversity in the coming century.*
-
-:::
+*Figure 1. For 800,000 years, atmospheric carbon dioxide rose and fell in natural cycles, staying between about 170 and 300 parts per million (ppm). The burning of fossil fuels has now pushed it above 420 ppm, far higher than at any point in that record. The climate change that results is expected to significantly affect biodiversity in the coming century. (Our World in Data, data from NOAA Global Monitoring Laboratory (2026) and EPA (2022). CC BY 4.0. [ourworldindata.org/climate-change](https://ourworldindata.org/climate-change))*
 
 The core threat to biodiversity on the planet, and therefore a threat to human welfare, is the combination of human population growth and the resources used by that population. The human population requires resources to survive and grow, and many of those resources are being removed unsustainably from the environment. The three greatest proximate threats to biodiversity are habitat loss, overharvesting, and introduction of exotic species. The first two of these are a direct result of human population growth and resource use. The third results from increased mobility and trade. A fourth major cause of extinction, **anthropogenic** (human-caused) climate change, is already affecting species around the world and is expected to become one of the leading causes of extinction this century. Global climate change is also a consequence of human population needs for energy and the use of fossil fuels to meet those needs (Figure 1). Pollution, including pesticides, excess nutrients, and plastics, is also a major threat; a 2019 global assessment ranked it ahead of invasive species.
 
@@ -429,11 +407,9 @@ Climate change is moving up the list quickly. The years 2015 through 2025 were t
 
 Humans rely on technology to modify their environment and make it habitable. Other species cannot do this. Elimination of their habitat—whether it is a forest, coral reef, grassland, or flowing river—will kill the individuals in the species. Remove the entire habitat and the species will become extinct, unless they are among the few species that do well in human-built environments. Human destruction of habitats (**habitat** generally refers to the part of the ecosystem required by a particular species) accelerated in the latter half of the twentieth century.
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-4_fig2_oil-palm-plantation_ConceptsBio-21.8.jpg){fig-alt="Rows of oil palms covering rolling hills to the horizon, with a strip of remaining forest in the foreground."}
 
-*Figure to be placed.* *Figure 2. An oil palm plantation in Sabah province Borneo, Malaysia, replaces native forest habitat that a variety of species depended on to live. (credit: Lian Pin Koh)*
-
-:::
+*Figure 2. An oil palm plantation in Sabah province Borneo, Malaysia, replaces native forest habitat that a variety of species depended on to live. (credit: Lian Pin Koh; OpenStax, [Concepts of Biology]{.ital}, Fig. 21.8. CC BY 4.0. Access for free at openstax.org.)*
 
 Consider the exceptional biodiversity of Sumatra: it is home to two species of orangutan, including the Tapanuli orangutan, the rarest great ape, which was described in 2017, a species of critically endangered elephant, and the Sumatran tiger, but half of Sumatra’s forest is now gone. The neighboring island of Borneo, home to the other species of orangutan, has lost a similar area of forest. Forest loss continues in protected areas of Borneo. The orangutan in Borneo is listed as critically endangered by the International Union for Conservation of Nature (IUCN), but it is simply the most visible of thousands of species that will not survive the disappearance of the forests of Borneo. The forests are removed for timber and to plant palm oil plantations (Figure 2). Palm oil is used in many products including food products, cosmetics, and biodiesel in Europe. A 5-year estimate of global forest cover loss for the years from 2000 to 2005 was 3.1%. Much loss (2.4%) occurred in the tropics where forest loss is primarily from timber extraction. These losses certainly also represent the extinction of species unique to those areas.
 
@@ -452,6 +428,10 @@ Habitat loss does not always mean that habitat disappears; it can also be cut in
 
 The Sky Islands depend on movement between mountain ranges and between the United States and Mexico. Since 1996, a small number of male jaguars have been photographed in southern Arizona, including El Jefe in the Santa Rita Mountains, a jaguar in the Huachucas, and one in the Chiricahuas. The most recent, a male nicknamed **Cinco**, was first photographed in November 2025 and has been recorded more than a dozen times since. These cats almost certainly come from the breeding population in Sonora, Mexico.
 
+![](images/ch05/ch05_5-4_box_jaguar-el-jefe-santa-rita-2013_USFWS-PD.jpg){fig-alt="A spotted jaguar walks to the left across rocky ground at night, its whole body and ringed tail lit by the flash of a wildlife camera."}
+
+*El Jefe, the male jaguar that lived in the Santa Rita Mountains, photographed by a motion-activated wildlife camera in 2013. (credit: U.S. Fish and Wildlife Service, public domain)*
+
 Most of the border in Cochise County, including the crossings of the San Pedro River and San Bernardino National Wildlife Refuge, was walled with 30-foot steel bollards in 2019–2020. In 2025 the Department of Homeland Security waived dozens of environmental laws to build about 27 more miles of wall through the **San Rafael Valley**, a grassland between the Huachuca and Patagonia mountains where more jaguars have been documented than anywhere else in the United States. Construction began in September 2025, and conservation groups have challenged it in court. Small animals can pass between the bollards, but jaguars, mountain lions, bears, deer, and javelina cannot.
 
 **Think about it.** Why would cutting a population off from a larger population in another country make it more likely to disappear, even if the habitat on each side stays the same?
@@ -464,21 +444,15 @@ Most of the border in Cochise County, including the crossings of the San Pedro R
 
 Overharvesting is a serious threat to many species, but particularly to aquatic species. There are many examples of regulated fisheries (including hunting of marine mammals and harvesting of crustaceans and other species) monitored by fisheries scientists that have nevertheless collapsed. The western Atlantic cod fishery is the most spectacular recent collapse. While it was a hugely productive fishery for 400 years, the introduction of modern factory trawlers in the 1980s and the pressure on the fishery led to it becoming unsustainable. The causes of fishery collapse are both economic and political in nature. Canada closed its northern cod fishery in 1992, putting tens of thousands of people out of work. The stock has never fully recovered, although Canada reopened a limited commercial fishery in 2024.
 
-::: {.figure-placeholder}
-
-*Figure to be placed.* *Link to Learning: Link to Learning: Explore a U.S. Fish &amp; Wildlife Service interactive map of critical habitat for endangered and threatened species in the United States. To begin, select “Visit the online mapper.”*
-
-:::
+**Link to Learning:** Explore a U.S. Fish & Wildlife Service [interactive map of critical habitat](https://openstax.org/l/habitat_map2) for endangered and threatened species in the United States.
 
 Most fisheries are managed as a common resource, available to anyone willing to fish, even when the fishing territory lies within a country’s territorial waters. Common resources are subject to an economic pressure known as the tragedy of the commons, in which fishers have little motivation to exercise restraint in harvesting a fishery when they do not own the fishery. The general outcome of harvests of resources held in common is their overexploitation. While large fisheries are regulated to attempt to avoid this pressure, it still exists in the background. This overexploitation is exacerbated when access to the fishery is open and unregulated and when technology gives fishers the ability to overfish. In a few fisheries, it is more profitable to continue overfishing than to wait for the fishery to recover. In these cases—whales are an example—economic forces will drive toward fishing the population to extinction.
 
 Coral reefs are extremely diverse marine ecosystems that face peril from several processes. Reefs are home to 1/3 of the world’s marine fish species—about 4000 species—despite making up only one percent of marine habitat. The fourth global coral bleaching event (2023–2025) exposed about 84 percent of the world’s reef area to bleaching-level heat (see Section 3.4). Most home marine aquaria house coral reef species that are wild-caught organisms—not cultured organisms. Although no marine species is known to have been driven extinct by the pet trade, there are studies showing that populations of some species have declined in response to harvesting, indicating that the harvest is not sustainable at those levels. There are also concerns about the effect of the pet trade on some terrestrial species such as turtles, amphibians, birds, plants, and even the orangutans.
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-4_fig3_ground-pangolin_DavidBrossard-CC-BY-SA-2.0.jpg){fig-alt="A ground pangolin, an animal covered in overlapping brown scales, walking on bare ground."}
 
-*Figure to be placed.* *Figure 3. Harvesting of pangolins for their scales and meat, and as curiosities, has led to a drastic decline in population size for this fascinating creature. This work by David Brossard is licensed under CC BY 4.0*
-
-:::
+*Figure 3. Harvesting of pangolins for their scales and meat, and as curiosities, has led to a drastic decline in population size for this fascinating creature. Shown here is a ground pangolin ([Smutsia temminckii]{.ital}). (credit: David Brossard, via U.S. Fish and Wildlife Service and Wikimedia Commons, CC BY-SA 2.0)*
 
 **Bush meat** is the generic term used for wild animals killed for food. Hunting is practiced throughout the world, but hunting practices, particularly in equatorial Africa and parts of Asia, are believed to threaten several species with extinction. Traditionally, bush meat in Africa was hunted to feed families directly. However, recent commercialization of the practice now has bush meat available in grocery stores, which has increased harvest rates to the level of unsustainability. Additionally, human population growth has increased the need for protein foods that are not being met from agriculture. Species threatened by the bush meat trade are mostly mammals including many monkeys and the great apes living in the Congo basin.
 
@@ -505,21 +479,17 @@ Experiments with prescribed fire on the Santa Rita Experimental Range south of T
 
 Lakes and islands are particularly vulnerable to extinction threats from introduced species. In Lake Victoria, the intentional introduction of the Nile perch was largely responsible for the extinction of about 200 species of cichlids. The accidental introduction of the brown tree snake via aircraft (Figure 4) to Guam shortly after World War II, probably from Manus Island in Papua New Guinea, has wiped out 10 of Guam’s 12 native forest bird species, six of its 11 native lizards, and two of its three native bats. Some, such as the Guam rail, survive only because of captive breeding. Several other species are still threatened. The brown tree snake is adept at exploiting human transportation as a means to migrate; one was even found on an aircraft arriving in Corpus Christi, Texas. Constant vigilance on the part of airport, military, and commercial aircraft personnel is required to prevent the snake from moving from Guam to other islands in the Pacific, especially Hawaii. Islands do not make up a large area of land on the globe, but they do contain a disproportionate number of endemic species because of their isolation from mainland ancestors.
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-4_fig4_brown-tree-snake_ConceptsBio-21.9.jpg){fig-alt="A brown tree snake with its head raised and forked tongue out, against a black background."}
 
-*Figure to be placed.* *Figure 4. The brown tree snake, Boiga irregularis, is an exotic species that has caused numerous extinctions on the island of Guam since its accidental introduction in 1950. (credit: NPS)*
-
-:::
+*Figure 4. The brown tree snake, [Boiga irregularis]{.ital}, is an exotic species that has caused numerous extinctions on the island of Guam since its accidental introduction in 1950. (credit: NPS; OpenStax, [Concepts of Biology]{.ital}, Fig. 21.9. CC BY 4.0. Access for free at openstax.org.)*
 
 Many introductions of aquatic species, both marine and freshwater, have occurred when ships have dumped ballast water taken on at a port of origin into waters at a destination port. Water from the port of origin is pumped into tanks on a ship empty of cargo to increase stability. The water is drawn from the ocean or estuary of the port and typically contains living organisms such as plant parts, microorganisms, eggs, larvae, or aquatic animals. The water is then pumped out before the ship takes on cargo at the destination port, which may be on a different continent. The zebra mussel was introduced to the Great Lakes from Europe prior to 1988 in ballast water. The zebra mussels in the Great Lakes have created millions of dollars in clean-up costs to maintain water intakes and other facilities. The mussels have also altered the ecology of the lakes dramatically. They threaten native mollusk populations, but have also benefited some species, such as smallmouth bass. The mussels are filter feeders and have dramatically improved water clarity, which in turn has allowed aquatic plants to grow along shorelines, providing shelter for young fish where it did not exist before. The European green crab, *Carcinus maenas*, was first found in San Francisco Bay in 1989, likely in ship ballast water, and has spread north along the coast to Washington. The crabs have been found to dramatically reduce the abundance of native clams and crabs with resulting increases in the prey species of those native crabs.
 
 Invading exotic species can also be disease organisms. It now appears that the global decline in amphibian species recognized in the 1990s is, in some part, caused by the fungus *Batrachochytrium dendrobatidis*, which causes the disease chytridiomycosis (Figure 5). There is evidence that the fungus is native to Africa and may have been spread throughout the world by transport of a commonly used laboratory and pet species: the African clawed frog, *Xenopus laevis*. It may well be that biologists themselves are responsible for spreading this disease worldwide. However, a 2018 genetic study of Bd from around the world traced it to the Korean peninsula, suggesting that it spread out of East Asia through the global trade in amphibians during the twentieth century. The North American bullfrog, *Rana catesbeiana*, which has also been widely introduced as a food animal but which easily escapes captivity, survives most infections of *B. dendrobatidis* and can act as a reservoir for the disease.
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-4_fig5_harlequin-frog-chytrid_ConceptsBio-21.10.jpg){fig-alt="A dead harlequin frog lying on a leaf, with red lesions on its legs and belly."}
 
-*Figure to be placed.* *Figure 5. This Limosa harlequin frog (Atelopus limosus), an endangered species from Panama, died from a fungal disease called chytridiomycosis. The red lesions are symptomatic of the disease. (credit: Brian Gratwicke)*
-
-:::
+*Figure 5. This Limosa harlequin frog ([Atelopus limosus]{.ital}), an endangered species from Panama, died from a fungal disease called chytridiomycosis. The red lesions are symptomatic of the disease. (credit: Brian Gratwicke; OpenStax, [Concepts of Biology]{.ital}, Fig. 21.10. CC BY 4.0. Access for free at openstax.org.)*
 
 Early evidence suggests that another fungal pathogen, *Pseudogymnoascus destructans*, introduced from Europe is responsible for white-nose syndrome, which infects cave-hibernating bats in eastern North America and has spread from eastern New York State, where it was first photographed near Albany in 2006 (Figure 6). The disease has decimated bat populations and threatens extinction of species already listed as endangered: the Indiana bat, *Myotis sodalis*, and potentially the Virginia big-eared bat, *Corynorhinus townsendii virginianus*. How the fungus was introduced is unknown, but one logical presumption would be that recreational cavers unintentionally brought the fungus on clothes or equipment from Europe.
 
@@ -551,11 +521,9 @@ Caves are closed to visitors at some times of year to protect hibernating and nu
 
 ### Climate Change
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-4_fig6_white-nose-bat_ConceptsBio-21.11.jpg){fig-alt="A small brown bat hanging on a cave wall, with white fungus on its muzzle."}
 
-*Figure to be placed.* *Figure 6. This little brown bat in Greeley Mine, Vermont, March 26, 2009, was found to have white-nose syndrome. (credit: modification of work by Marvin Moriarty, USFWS).*
-
-:::
+*Figure 6. This little brown bat in Greeley Mine, Vermont, March 26, 2009, was found to have white-nose syndrome. (credit: modification of work by Marvin Moriarty, USFWS). (OpenStax, [Concepts of Biology]{.ital}, Fig. 21.11. CC BY 4.0. Access for free at openstax.org.)*
 
 Climate change, and specifically the anthropogenic warming trend presently underway, is recognized as a major extinction threat, particularly when combined with other threats such as habitat loss. Anthropogenic warming of the planet has been observed and is due to past and continuing emission of greenhouse gases, primarily carbon dioxide and methane, into the atmosphere caused by the burning of fossil fuels and deforestation. Scientists overwhelmingly agree the present warming trend is caused by humans and some of the likely effects include dramatic and dangerous climate changes in the coming decades. Scientists predict that climate change will alter regional climates, including rainfall and snowfall patterns, making habitats less hospitable to the species living in them. The warming trend will shift colder climates toward the north and south poles, forcing species to move (if possible) with their adapted climate norms.
 
@@ -565,11 +533,9 @@ Other shifts in range have been observed. For example, one study indicates that 
 
 Climate gradients will also move up mountains, eventually crowding species higher in altitude and eliminating the habitat for those species adapted to the highest elevations. Some climates will completely disappear. The rate of warming appears to be accelerated in the arctic, which is recognized as a serious threat to polar bear populations that require sea ice to hunt seals during the winter months. Seals are a critical source of protein for polar bears. A trend to decreasing sea ice coverage has occurred since observations began in the mid-twentieth century. The rate of decline observed in recent years is far greater than previously predicted by climate models.
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-4_fig7_grinnell-glacier-1938-2021_USGS-NPS-PD.jpg){fig-alt="Four photos of Grinnell Glacier taken from the summit of Mount Gould in 1938, 1998, 2019, and 2021. The broad sheet of ice in 1938 shrinks to a small remnant by 2021, and a turquoise meltwater lake grows in its place."}
 
-*Figure to be placed.* *Figure 7. The effect of global warming can be seen in the continuing retreat of Grinnell Glacier. The mean annual temperature in Glacier National Park has increased 1.33°C since 1900. The loss of a glacier results in the loss of summer meltwaters, sharply reducing seasonal water supplies and severely affecting local ecosystems. (credit: USGS, GNP Archives)*
-
-:::
+*Figure 7. The effect of global warming can be seen in the continuing retreat of Grinnell Glacier, photographed from the summit of Mount Gould in 1938, 1998, 2019, and 2021. The mean annual temperature in Glacier National Park has increased 1.33°C since 1900. The loss of a glacier results in the loss of summer meltwaters, sharply reducing seasonal water supplies and severely affecting local ecosystems. (credit: U.S. Geological Survey and National Park Service, public domain)*
 
 Finally, global warming will raise ocean levels due to meltwater from glaciers and the greater volume occupied by warmer water. Shorelines will be inundated, reducing island size, which will have an effect on some species, and a number of islands will disappear entirely. Additionally, the gradual melting and subsequent refreezing of the poles, glaciers, and higher elevation mountains—a cycle that has provided freshwater to environments for centuries—will be altered. This could result in an overabundance of salt water and a shortage of fresh water.
 
@@ -591,11 +557,9 @@ Preserving biodiversity is an extraordinary challenge that must be met by greate
 
 The number of species on the planet, or in any geographical area, is the result of an equilibrium of two evolutionary processes that are ongoing: speciation and extinction. When speciation rates begin to outstrip extinction rates, the number of species will increase. Likewise, the reverse is true when extinction rates begin to overtake speciation rates. Throughout the history of life on Earth, as reflected in the fossil record, these two processes have fluctuated to a greater or lesser extent, sometimes leading to dramatic changes in the number of species on the planet as reflected in the fossil record (Figure 1).
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-5_fig1_extinction-intensity_ConceptsBio-21.13.jpg){fig-alt="Graph of extinction occurrences over the past 540 million years, with five tall spikes labeled end-Ordovician, end-Devonian, end-Permian (the highest), end-Triassic, and end-Cretaceous."}
 
-*Figure to be placed.* *Figure 1. Extinction intensity as reflected in the fossil record has fluctuated throughout Earth’s history. Sudden and dramatic losses of biodiversity, called mass extinctions, have occurred five times.*
-
-:::
+*Figure 1. Extinction intensity as reflected in the fossil record has fluctuated throughout Earth’s history. Sudden and dramatic losses of biodiversity, called mass extinctions, have occurred five times. (OpenStax, [Concepts of Biology]{.ital}, Fig. 21.13. CC BY 4.0. Access for free at openstax.org.)*
 
 Paleontologists have identified five layers in the fossil record that appear to show sudden and dramatic losses in biodiversity. These are called **mass extinctions** and are characterized by more than half of all species disappearing from the fossil record. There are many lesser, yet still dramatic, extinction events, but the five mass extinctions have attracted the most research into their causes. An argument can be made that the five mass extinctions are only the five most extreme events in a continuous series of large extinction events throughout the fossil record (since \~540 million years ago). The most recent extinction in geological time, about 66 million years ago, saw the disappearance of most dinosaur species (except birds) and many other species. Most scientists now agree the main cause of this extinction was the impact of a large asteroid in the present-day Yucatán Peninsula and the subsequent energy release and global climate changes caused by dust ejected into the atmosphere.
 
@@ -605,11 +569,9 @@ Many biologists say that we are currently experiencing a sixth mass extinction a
 
 One of the earlier and popularly known examples is the dodo bird. The dodo bird lived in the forests of Mauritius, an island in the Indian Ocean. The dodo bird became extinct around 1662. It was hunted for its meat by sailors and was easy prey because the dodo, which did not evolve with humans, would approach people without fear. Introduced pigs, rats, and dogs brought to the island by European ships also killed dodo young and eggs (Figure 2).
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-5_fig2_dodo_ConceptsBio-21.14.jpg){fig-alt="A museum model of a dodo, a plump gray bird with a large hooked beak and short legs."}
 
-*Figure to be placed.* *Figure 2. The dodo bird was hunted to extinction around 1662. (credit: Ed Uthman, taken in Natural History Museum, London, England)*
-
-:::
+*Figure 2. The dodo bird was hunted to extinction around 1662. (credit: Ed Uthman, taken in Natural History Museum, London, England; OpenStax, [Concepts of Biology]{.ital}, Fig. 21.14. CC BY 4.0. Access for free at openstax.org.)*
 
 Steller’s sea cow became extinct in 1768; it was related to the manatee and probably once lived along the northwest coast of North America. Steller’s sea cow was discovered by Europeans in 1741, and it was hunted for meat and oil. A total of 27 years elapsed between the sea cow’s first contact with Europeans and extinction of the species. The last Steller’s sea cow was killed in 1768. In another example, the last living passenger pigeon died in a zoo in Cincinnati, Ohio, in 1914. This species had once migrated in the millions but declined in numbers because of overhunting and loss of habitat through the clearing of forests for farmland.
 
@@ -623,11 +585,9 @@ The **background extinction rate** is estimated to be about 1 per million specie
 
 One contemporary extinction-rate estimate uses the extinctions in the written record since the year 1500. For birds alone, this method yields an estimate of 26 E/MSY, about 26 times the background rate. More recent studies suggest that the true background rate is closer to 0.1 E/MSY, which would make the recent rate more than 200 times higher than normal. However, this value may be underestimated for three reasons. First, many existing species would not have been described until much later in the time period and so their loss would have gone unnoticed. Second, we know the number is higher than the written record suggests because now extinct species are being described from skeletal remains that were never mentioned in written history. And third, some species are probably already extinct even though conservationists are reluctant to name them as such. Taking these factors into account raises the estimated extinction rate to nearer 100 E/MSY. The predicted rate by the end of the century is 1500 E/MSY.
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-5_fig3_species-area-curve_ConceptsBio-21.15.jpg){fig-alt="Graph of the number of species against forest area from 0 to 100 square kilometers. The curve rises steeply at first and then levels off; dashed lines show that 10 percent of the area holds about 50 percent of the species."}
 
-*Figure to be placed.* *Figure 3. A typical species-area curve shows the cumulative number of species found as more and more area is sampled. The curve has also been interpreted to show the effect on species numbers of destroying habitat; a reduction in habitat of 90 percent from 100 km2 to 10 km2 reduces the number of species supported by about 50 percent.*
-
-:::
+*Figure 3. A typical species-area curve shows the cumulative number of species found as more and more area is sampled. The curve has also been interpreted to show the effect on species numbers of destroying habitat; a reduction in habitat of 90 percent from 100 km2 to 10 km2 reduces the number of species supported by about 50 percent. (OpenStax, [Concepts of Biology]{.ital}, Fig. 21.15. CC BY 4.0. Access for free at openstax.org.)*
 
 A second approach to estimating present-time extinction rates is to correlate species loss with habitat loss, and it is based on measuring forest-area loss and understanding species–area relationships. The species-area relationship is the rate at which new species are seen when the area surveyed is increased (Figure 3). Likewise, if the habitat area is reduced, the number of species seen will also decline. This kind of relationship is also seen in the relationship between an island’s area and the number of species present on the island: as one increases, so does the other, though not in a straight line. Estimates of extinction rates based on habitat loss and species–area relationships have suggested that with about 90 percent of habitat loss an expected 50 percent of species would become extinct. Figure 3 shows that reducing forest area from 100 km^2^ to 10 km^2^, a decline of 90 percent, reduces the number of species by about 50 percent. Species–area estimates have led to estimates of present-day species extinction rates of about 1000 E/MSY and higher.
 
@@ -635,11 +595,7 @@ A second approach to estimating present-time extinction rates is to correlate sp
 
 The threats to biodiversity have been recognized for some time. Today, the main efforts to preserve biodiversity involve legislative approaches to regulate human and corporate behavior, setting aside protected areas, and habitat restoration.
 
-::: {.figure-placeholder}
-
-*Figure to be placed.* *Link to Learning: Go to this website for an interactive exploration of endangered and extinct species, their ecosystems, and the causes of their endangerment or extinction.*
-
-:::
+**Link to Learning:** Go to [this website](https://openstax.org/l/whats_missing2) for an interactive exploration of endangered and extinct species, their ecosystems, and the causes of their endangerment or extinction.
 
 ### Changing Human Behavior
 
@@ -666,11 +622,9 @@ Global warming is expected to be a major driver of biodiversity loss. Many gover
 
 ### Conservation in Preserves
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-5_fig4_chiricahua-national-park_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="A huge boulder balanced on a narrow rock pedestal beside a hiking trail, with a canyon full of rock spires and pine-oak woodland behind it under a clear blue sky."}
 
-*Figure to be placed.* *Figure 4. National parks, such as Grand Teton National Park in Wyoming, help conserve biodiversity. (credit: Don DeBold)*
-
-:::
+*Figure 4. National parks, such as Chiricahua National Park in southeastern Arizona, help conserve biodiversity. The park’s rock spires and balanced rocks rise above pine-oak woodland in the Chiricahua Mountains, one of the Sky Islands. (credit: Steve Merkley, November 2026, CC BY-NC 4.0)*
 
 Establishment of wildlife and ecosystem preserves is one of the key tools in conservation efforts (Figure 4). A **preserve** is an area of land set aside with varying degrees of protection for the organisms that exist within the boundaries of the preserve. In 2003, the IUCN World Parks Congress estimated that 11.5 percent of Earth’s land surface was covered by preserves of various kinds. By 2024, protected and conserved areas covered 17.6 percent of the world’s land and inland waters and 8.4 percent of the ocean. This area is large but only represents 9 out of 14 recognized major biomes and research has shown that 12 percent of all species live outside preserves.
 
@@ -689,23 +643,15 @@ The hotspot holds about 5,300 species of flowering plants, nearly 4,000 of them 
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-5_fig5_biodiversity-hotspots-36_ConservationIntl-CC-BY-SA-4.0.jpg){fig-alt="World map with 36 biodiversity hotspots shaded in orange, including the Madrean Pine-Oak Woodlands in Mexico and the southwestern United States, the California Floristic Province, the North American Coastal Plain, the Tropical Andes, the Atlantic Forest, Madagascar, the Mediterranean Basin, the Himalaya, Sundaland, and the Forests of East Australia."}
 
-*Figure to be placed.* *Figure 5. Conservation International has identified 34 biodiversity hotspots. Although these cover only 2.3 percent of the Earth’s surface, 42 percent of the terrestrial vertebrate species and 50 percent of the world’s plants are endemic to those hotspots.*
-
-:::
-
-<!-- IMAGE FIX NEEDED: the map shows 34 hotspots; there are now 36 (the Forests of East Australia and the North American Coastal Plain were added). Replace with the current CEPF/Conservation International map. -->
+*Figure 5. Conservation International recognizes 36 biodiversity hotspots. Their remaining natural habitat covers only about 2.5 percent of Earth’s land surface, yet more than half of the world’s plant species and about 43 percent of bird, mammal, reptile, and amphibian species are found only in hotspots. One of them, the Madrean Pine-Oak Woodlands, reaches into Cochise County. (credit: Conservation International, “Biodiversity Hotspots Map 2017,” via Wikimedia Commons, CC BY-SA 4.0)*
 
 There has been extensive research into optimal preserve designs for maintaining biodiversity. The fundamental principles behind much of the research have come from the seminal theoretical work of Robert H. MacArthur and Edward O. Wilson published in 1967 on island biogeography.^1^ This work sought to understand the factors affecting biodiversity on islands. Conservation preserves can be seen as “islands” of habitat within “an ocean” of non-habitat. In general, large preserves are better because they support more species, including species with large home ranges; they have more core area of optimal habitat for individual species; they have more niches to support more species; and they attract more species because they can be found and reached more easily. One large preserve is better than the same area of several smaller preserves because there is more core habitat unaffected by less hospitable ecosystems outside the preserve boundary. For this same reason, preserves in the shape of a square or circle will be better than a preserve with many thin “arms.” If preserves must be smaller, then providing **wildlife corridors** (narrow strips of protected land) between two preserves is important so that species and their genes can move between them. All of these factors are taken into consideration when planning the nature of a preserve before the land is set aside.
 
 In addition to the physical specifications of a preserve, there are a variety of regulations related to the use of a preserve. These can include anything from timber extraction, mineral extraction, regulated hunting, human habitation, and nondestructive human recreation. Many of the decisions to include these other uses are made based on political pressures rather than conservation considerations. On the other hand, in some cases, wildlife protection policies have been so strict that subsistence-living indigenous populations have been forced from ancestral lands that fell within a preserve. In other cases, even if a preserve is designed to protect wildlife, if the protections are not or cannot be enforced, the preserve status will have little meaning in the face of illegal poaching and timber extraction. This is a widespread problem with preserves in the tropics.
 
-::: {.figure-placeholder}
-
-*Figure to be placed.* *Link to Learning: Check out this interactive global data system of protected areas. Review data about specific protected areas by location or study statistics on protected areas by country or region.*
-
-:::
+**Link to Learning:** Check out [this interactive global data system of protected areas](https://openstax.org/l/protected_area2). Review data about specific protected areas by location or study statistics on protected areas by country or region.
 
 Climate change will create inevitable problems with the location of preserves as the species within them migrate to higher latitudes as the habitat of the preserve becomes less favorable. Planning for the effects of global warming on future preserves, or adding new preserves to accommodate the changes expected from global warming is in progress, but will only be as effective as the accuracy of the predictions of the effects of global warming on future habitats.
 
@@ -734,21 +680,17 @@ The Malpai approach answers the concern at the end of the text: conservation doe
 
 **Habitat restoration** is the process of bringing an area back to its natural state, before it was impacted through destructive human activities. It holds considerable promise as a mechanism for maintaining or restoring biodiversity. Reintroducing wolves, a top predator, to Yellowstone National Park in 1995 led to dramatic changes in the ecosystem that increased biodiversity. The wolves (Figure 6) function to suppress elk and coyote populations and provide more abundant resources to the detritivores. Reducing elk populations has allowed revegetation of riparian (the areas along the banks of a stream or river) areas, which has increased the diversity of species in that habitat. Reduction of coyote populations by wolves has increased the prey species previously suppressed by coyotes. In this habitat, the wolf is a **keystone species**, meaning a species that is instrumental in maintaining diversity within an ecosystem. Removing a keystone species from an ecological community causes a collapse in diversity. The results from the Yellowstone experiment suggest that restoring a keystone species effectively can have the effect of restoring biodiversity in the community. Ecologists have argued for the identification of keystone species where possible and for focusing protection efforts on these species. It makes sense to return the keystone species to the ecosystems where they have been removed. Ecologists still debate how strong the Yellowstone effects are: some long-term studies find that willows and aspens have recovered strongly in places, while others conclude that drought, bison, and human hunting of elk explain much of the change.
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-5_fig6_yellowstone-wolves_ConceptsBio-21.18.jpg){fig-alt="A pack of gray and black wolves walking across deep snow."}
 
-*Figure to be placed.* *Figure 6. This photograph shows the Gibbon wolf pack in Yellowstone National Park, March 1, 2007. Wolves have been identified as a keystone species. (credit: Doug Smith, NPS)*
-
-:::
+*Figure 6. This photograph shows the Gibbon wolf pack in Yellowstone National Park, March 1, 2007. Wolves have been identified as a keystone species. (credit: Doug Smith, NPS; OpenStax, [Concepts of Biology]{.ital}, Fig. 21.18. CC BY 4.0. Access for free at openstax.org.)*
 
 Other large-scale restoration experiments underway involve dam removal. In the United States, since the mid-1980s, many aging dams are being considered for removal rather than replacement because of shifting beliefs about the ecological value of free-flowing rivers. The measured benefits of dam removal include restoration of naturally fluctuating water levels (often the purpose of dams is to reduce variation in river flows), which leads to increased fish diversity and improved water quality. In the Pacific Northwest of the United States, dam removal projects are expected to increase populations of salmon, which is considered a keystone species because it transports nutrients to inland ecosystems during its annual spawning migrations. In other regions, such as the Atlantic coast, dam removal has allowed the return of other spawning anadromous fish species (species that are born in fresh water, live most of their lives in salt water, and return to fresh water to spawn). The Elwha and Glines Canyon dams on Washington’s Olympic Peninsula were removed between 2011 and 2014, and salmon quickly returned to the upper river. In 2023–2024, four dams on the Klamath River in Oregon and California were taken out in the largest dam removal in history; within weeks, Chinook salmon were swimming above the old dam sites for the first time in about a century. The large-scale ecological experiments that these removal projects constitute will provide valuable data for other dam projects slated either for removal or construction.
 
 ### The Role of Zoos and Captive Breeding
 
-::: {.figure-placeholder}
+![](images/ch05/ch05_5-5_fig7_golden-lion-tamarin_ConceptsBio-21.19.jpg){fig-alt="A golden lion tamarin, a small monkey with a bright orange-gold mane around a dark face."}
 
-*Figure to be placed.* *Figure 7. Zoos and captive breeding programs help preserve many endangered species, such as this golden lion tamarin. (credit: Garrett Ziegler)*
-
-:::
+*Figure 7. Zoos and captive breeding programs help preserve many endangered species, such as this golden lion tamarin. (credit: Garrett Ziegler; OpenStax, [Concepts of Biology]{.ital}, Fig. 21.19. CC BY 4.0. Access for free at openstax.org.)*
 
 Zoos have sought to play a role in conservation efforts both through captive breeding programs and education (Figure 7). The transformation of the missions of zoos from collection and exhibition facilities to organizations that are dedicated to conservation is ongoing. In general, it has been recognized that, except in some specific targeted cases, captive breeding programs for endangered species are inefficient and often prone to failure when the species are reintroduced to the wild. Zoo facilities are far too limited to contemplate captive breeding programs for the numbers of species that are now at risk. Education, on the other hand, is a potential positive impact of zoos on conservation efforts, particularly given the global trend to urbanization and the consequent reduction in contacts between people and wildlife. A number of studies have been performed to look at the effectiveness of zoos on people’s attitudes and actions regarding conservation and at present, the results tend to be mixed.
 
