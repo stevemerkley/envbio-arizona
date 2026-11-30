@@ -12,6 +12,7 @@ arizona.scss can give them the look of the Chapter 8 sample:
                                       "(credit: ...)" moved to its own small line
   * callout titles                 ->  small uppercase tag + title
   * sidebar chapter list           ->  number column + short title
+  * review questions               ->  space between questions, indented smaller choices
   * light/dark toggle              ->  first visit follows the system setting
 
 Each page is marked when done, so running the script twice changes nothing.
@@ -120,6 +121,10 @@ def style_page(path):
         b = soup.new_tag('span', attrs={'class': 'bk'}); b.string = 'Environmental Biology'
         e = soup.new_tag('span', attrs={'class': 'ed'}); e.string = 'Arizona Edition'
         st.append(b); st.append(soup.new_tag('br')); st.append(e)
+        # link to the PDF edition (built by _scripts/build_pdf.py)
+        dl = BeautifulSoup('<div class="az-pdf"><a href="Environmental-Biology-Arizona-Edition.pdf" download>'
+                           '<i class="bi bi-file-earmark-pdf"></i> Download the PDF</a></div>', 'html.parser')
+        st.parent.insert_after(dl)
     for span in soup.select('#quarto-sidebar span.chapter-title, #quarto-sidebar span.menu-text'):
         m = CH_RE.match(span.get_text().strip())
         if m:
@@ -207,6 +212,21 @@ def style_page(path):
             nxt = next_tag(p)
             cap = nxt if caption_em(nxt) is not None else None
             build_figure(soup, p, cap)
+
+        # ---- review questions: question paragraphs and their A–E choices ----
+        Q_RE = re.compile(r'^\s*\d+\.\s')
+        O_RE = re.compile(r'^\s*[A-E]\.\s')
+        paras = main.find_all('p')
+        for p in paras:
+            if not O_RE.match(p.get_text()):
+                continue
+            prev = p.find_previous_sibling()
+            if prev is None or prev.name != 'p':
+                continue
+            if 'rq-opt' in prev.get('class', []) or Q_RE.match(prev.get_text()):
+                p['class'] = p.get('class', []) + ['rq-opt']
+                if Q_RE.match(prev.get_text()) and 'rq' not in prev.get('class', []):
+                    prev['class'] = prev.get('class', []) + ['rq']
 
         # ---- callouts ----
         for c in main.select('div.callout'):

@@ -141,3 +141,12 @@ main table td:first-child { white-space: nowrap; }
 /* book front page */
 figure.book-hero img { object-position: center 40%; }
 #title-block-header .description { margin-top: 1.1rem; }
+
+/* PDF download link under the book title in the sidebar */
+#quarto-sidebar .az-pdf { margin: .5rem 0 .2rem; font-size: 13px; }
+#quarto-sidebar .az-pdf a { color: var(--az-sky); text-decoration: none; font-weight: 600; }
+#quarto-sidebar .az-pdf a:hover { text-decoration: underline; }
+
+/* review questions: a gap before each question; choices indented and a little smaller */
+main p.rq { margin: 1.5em 0 .45em; }
+main p.rq-opt { margin: 0 0 .25em 1.75em; font-size: .9em; line-height: 1.45; }
