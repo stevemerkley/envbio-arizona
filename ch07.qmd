@@ -401,7 +401,7 @@ Why recharge instead of discharging to the river? Sierra Vista has no surface wa
 
 :::
 
-A **septic tanksystem** is an individual sewage treatment system for homes in typically rural settings. The basic components of a septic tank system (Figure 2) include a sewer line from the house, a septic tank (a large container where sludge settles to the bottom and microorganisms decompose the organic solids anaerobically), and the drain field (network of perforated pipes where the clarified water seeps into the soil and is further purified by bacteria). Water pollution problems occur if the septic tank malfunctions, which usually occurs when a system is established in the wrong type of soil or maintained poorly.
+A **septic tank system** is an individual sewage treatment system for homes in typically rural settings. The basic components of a septic tank system (Figure 2) include a sewer line from the house, a septic tank (a large container where sludge settles to the bottom and microorganisms decompose the organic solids anaerobically), and the drain field (network of perforated pipes where the clarified water seeps into the soil and is further purified by bacteria). Water pollution problems occur if the septic tank malfunctions, which usually occurs when a system is established in the wrong type of soil or maintained poorly.
 
 ![](images/ch07/ch07_7-4_fig2_septic-system_Penciljockey-CC0.jpg){fig-alt="Hand-drawn cross-section of a septic tank: wastewater enters through an inlet pipe, a scum layer floats on top, sludge settles on the bottom, a baffle divides the tank, and water exits to the drain field. An inspection and cleanout port sits on top."}
 

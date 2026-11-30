@@ -1,5 +1,9 @@
 # Chapter 11: Conventional & Sustainable Energy
 
+![](images/ch11/ch11_opener_solana-solar-aerial_EnergyGov-PD.jpg){fig-alt="Long rows of curved mirrors stretch toward desert mountains at sunset, with a construction crane working at the end of one row."}
+
+*Rows of curved mirrors (parabolic troughs) at the Solana Generating Station near Gila Bend, Arizona, during construction. The mirrors focus sunlight to heat a fluid, and tanks of molten salt store the heat so the plant can make electricity after dark (see the Arizona connection on solar power in Section 11.3). (credit: U.S. Department of Energy, via Wikimedia Commons, public domain)*
+
 ## 11.1 Challenges and Impacts of Energy Use
 
 Energy for lighting, heating and cooling our buildings, manufacturing products, and powering our transportation systems comes from a variety of natural sources. The earth’s core provides geothermal energy. The gravitational pull of moon and sun create tides. The sun emits light (electromagnetic radiation), which creates wind, powers the water (hydrologic) cycle, and enables photosynthesis. Plants, algae, and cyanobacteria utilize solar energy to grow and create biomass that can be burned and used for **biofuels**, such as wood, biodiesel, bioethanol. Over the course of millions of years, biomass from photosynthetic organisms can create energy-rich **fossil fuels** through the geologic process of burial and transformation through heat and pressure.
@@ -40,14 +44,6 @@ Extraction of fossil fuels can be used as a case study because its use has signi
 
 ### Geopolitical Challenges of Fossil Fuels
 
-::: {.figure-placeholder}
-
-*Figure to be placed.* *Figure 2. Sources of United States Net Petroleum Imports, 2009 Figure illustrates that the United States imported over half of the crude oil and refined petroleum products that it consumed during 2009. Source: U.S. Energy Information Administration, Petroleum Supply Annual, 2009, preliminary data.*
-
-:::
-
-<!-- IMAGE FLAG: Figures 2–4 use 2009–2010 data and are out of date. Replace them with current EIA charts (public domain), for example U.S. petroleum imports and exports by country and U.S. energy consumption by source. Note also that 11.1 has no Figure 1; renumber the figures during the Quarto conversion. -->
-
 The use of fossil fuels has allowed much of the global population to reach a higher standard of living. However, this dependence on fossil fuels results in many significant impacts on society. Our modern technologies and services, such as transportation and plastics depend in many ways on fossil fuels. If supplies become limited or extremely costly, our economies are vulnerable. If countries do not have fossil fuel reserves of their own, they incur even more risk. For decades after U.S. oil production peaked in 1970, the United States became more and more dependent on foreign oil, and in 2009 it imported over half of the crude oil and refined petroleum products it consumed (Figure 2). Since then, horizontal drilling and hydraulic fracturing (“fracking”) of shale rock have reversed that trend (see Section 11.2). The United States has been the world’s largest oil producer since 2018, set new production records in 2023, 2024, and 2025, and has exported more petroleum than it imported every year since 2020. It still imports crude oil, mostly from Canada, because many U.S. refineries are designed to process heavier oil than U.S. shale wells produce.
 
 ::: {.callout-note}
@@ -63,15 +59,11 @@ The use of fossil fuels has allowed much of the global population to reach a hig
 
 :::
 
-The major holder of oil reserves is the **Organization of Petroleum Exporting Countries,** (OPEC) (Figure 3). OPEC had 15 member countries in 2018, but Qatar (2019), Ecuador (2020), and Angola (2024) have since left, and the United Arab Emirates announced that it would leave in May 2026. The remaining members are Algeria, Congo, Equatorial Guinea, Gabon, Iran, Iraq, Kuwait, Libya, Nigeria, Saudi Arabia, and Venezuela. OPEC attempts to influence the amount of oil available to the world by assigning production quotas to most of its members. Since 2016, it has also coordinated production with Russia and several other non-members in a larger group known as OPEC+.
+The major holder of oil reserves is the **Organization of Petroleum Exporting Countries,** (OPEC). Most OPEC members are in the Middle East, the world’s largest oil-producing region (Figure 1). OPEC had 15 member countries in 2018, but Qatar (2019), Ecuador (2020), and Angola (2024) have since left, and the United Arab Emirates announced that it would leave in May 2026. The remaining members are Algeria, Congo, Equatorial Guinea, Gabon, Iran, Iraq, Kuwait, Libya, Nigeria, Saudi Arabia, and Venezuela. OPEC attempts to influence the amount of oil available to the world by assigning production quotas to most of its members. Since 2016, it has also coordinated production with Russia and several other non-members in a larger group known as OPEC+.
 
-::: {.figure-placeholder}
+![](images/ch11/ch11_11-1_fig3_oil-production-by-region_OWID-CC-BY-4.0.png){fig-alt="Stacked area chart of oil production by world region from 1965 to 2025, in terawatt-hours. The total rises from about 18,000 to about 53,000. The Middle East is the largest band throughout; North America is next and grows quickly after about 2010; the others are the CIS, Europe, Asia Pacific, Africa, and South and Central America."}
 
-*Figure to be placed.* *Figure 3. Proven Oil Reserves Holders Pie chart shows proven oil reserves holders. Source: C. Klein-Banai using data from BP Statistical Review of World Energy (2010)*
-
-:::
-
-<!-- IMAGE FLAG: 2010 BP data (the BP Statistical Review is now published by the Energy Institute). Replace with a current reserves chart from the Energy Institute or EIA, and check its license. -->
+*Figure 1. Oil production by world region, 1965–2025. The Middle East, home to most OPEC members, produces the most oil, but North America’s output has grown quickly since about 2010 because of shale oil from fracking (Section 11.2). (credit: Our World in Data, data from Energy Institute, Statistical Review of World Energy (2026). CC BY 4.0. [ourworldindata.org/fossil-fuels](https://ourworldindata.org/fossil-fuels))*
 
 Overall compliance with these quotas is mixed since the individual countries make the actual production decisions. All of these countries have a national oil company but also allow international oil companies to operate within their borders. They can restrict the amounts of production by those oil companies. Therefore, the OPEC countries have a large influence on how much of world demand is met by OPEC and non-OPEC supply. A recent example of this is the price increases that occurred during the year 2011 after multiple popular uprisings in Arab countries, including Libya. More recent examples are the price spike after Russia invaded Ukraine in 2022 and the 2026 war with Iran (see the blue box below).
 
@@ -90,11 +82,9 @@ Even though the United States now exports more petroleum than it imports, Americ
 
 This pressure has led the United States to develop policies that would reduce reliance on foreign oil such as developing additional domestic sources and obtaining it from non-Middle Eastern countries such as Canada, Mexico, Venezuela, and Nigeria. However, since fossil fuel reserves create jobs and provide dividends to investors, a lot is at stake in a nation that has oil reserves. Oil wealth may be shared with the country’s inhabitants or retained by the oil companies and dictatorships, such as in Nigeria prior to the 1990s.
 
-::: {.figure-placeholder}
+![](images/ch11/ch11_11-1_fig4_us-co2-by-fuel_OWID-CC-BY-4.0.png){fig-alt="Stacked area chart of U.S. carbon dioxide emissions by fuel from 1750 to 2025. Emissions are near zero until the late 1800s, rise to a peak of about 6 billion tonnes in the mid-2000s, and then decline. Coal is the bottom band, oil the middle, and gas the top, with small slices for cement, flaring, and other industry."}
 
-*Figure to be placed.* *Figure 4. Fuel Type and Carbon Emissions The two charts show the relationship between fuel type and carbon emissions for U.S. energy consumption in 2010. Source: U.S. Energy Information Administration*
-
-:::
+*Figure 2. U.S. carbon dioxide emissions by fuel, 1750–2025. Coal, oil, and natural gas produce nearly all of them. Emissions peaked in the mid-2000s and have fallen since, mostly because natural gas and renewables replaced coal in power plants. (credit: Our World in Data, data from Global Carbon Budget (2026). CC BY 4.0. [ourworldindata.org/co2-and-greenhouse-gas-emissions](https://ourworldindata.org/co2-and-greenhouse-gas-emissions))*
 
 #### Attribution
 
@@ -147,13 +137,9 @@ Two-thirds of oil consumption is devoted to transportation, providing fuel for c
 
 ### Coal
 
-::: {.figure-placeholder}
+![](images/ch11/ch11_11-2_fig1_us-fossil-fuel-production_OWID-CC-BY-4.0.png){fig-alt="Line chart of U.S. coal, oil, and gas production from 1965 to 2025 in terawatt-hours. Coal rises to a peak of about 6,700 around 2008 and then falls to about 3,000. Oil and gas dip until about 2008, then climb steeply to more than 10,000 each by 2025."}
 
-*Figure to be placed.* *Figure 1. Historic U.S. Coal Production Graph shows U.S. Coal Production from 1950-2010. Source: U.S. Energy Information Administration*
-
-:::
-
-<!-- IMAGE FLAG: data end in 2010, just after the 2008 peak. Replace with a current EIA chart (public domain) showing U.S. coal production from 1950 to 2025. -->
+*Figure 1. U.S. fossil fuel production, 1965–2025. Coal production peaked around 2008 and has since fallen by more than half, while oil and natural gas production soared with fracking. (credit: Our World in Data, data from Energy Institute, Statistical Review of World Energy (2026). CC BY 4.0. [ourworldindata.org/fossil-fuels](https://ourworldindata.org/fossil-fuels))*
 
 Unlike oil, **coal** is a solid. Due to its relatively low cost and abundance, coal once generated about half of the electricity consumed in the United States, but by 2025 its share had fallen to about 17%. Natural gas has been the largest domestically produced source of energy since 2011. U.S. coal production more than doubled between 1950 and its peak in 2008 (Figure 1), but by 2025 it had fallen by more than half, to about 533 million short tons. The United States still has the world’s largest coal reserves, more than a fifth of the world total. It is a major fuel resource that the United States controls domestically.
 
@@ -176,13 +162,9 @@ Coal is plentiful and inexpensive, when looking only at the market cost relative
 
 There are also significant health effects and risks to coal miners and those living in the vicinity of coal mines. Traditional underground mining is risky to mine workers due to the risk of entrapment or death. Over the last 15 years, the U.S. Mine Safety and Health Administration has published the number of mine worker fatalities and it has varied from 18-48 per year. Twenty-nine miners died on April 6, 2010 in an explosion at the Upper Big Branch coal mine in West Virginia, contributing to the uptick in deaths between 2009 and 2010. In other countries, with less safety regulations, accidents occur more frequently. In May 2011, for example, three people died and 11 were trapped in a coalmine in Mexico for several days. There is also risk of getting **black lung disease** (pneumoconiosis). This is a disease of the lungs caused by the inhalation of coal dust over a long period of time**.** It causes coughing and shortness of breath. Black lung cannot be cured. Stopping exposure can keep milder cases from getting worse, but the complicated form, called progressive massive fibrosis, can keep progressing and is often fatal.
 
-::: {.figure-placeholder}
+![](images/ch11/ch11_11-2_fig2_mountaintop-removal-aerial_DocSearls-CC-BY-2.0.jpg){fig-alt="Aerial view of forested mountain ridges with a large pale gray scar where the tops of several ridges have been flattened and stripped bare by mining."}
 
-*Figure to be placed.* *Figure 2. Mountaintop Removal Coal Mining in Martin County, Kentucky Photograph shows mountaintop coal removal mining in Martin County, Kentucky. Source: Flashdark.*
-
-:::
-
-<!-- IMAGE FLAG: the credit (“Source: Flashdark”) gives no license. Confirm the license or replace with a public-domain image (for example, from EPA or USGS). -->
+*Figure 2. Mountaintop removal coal mining in the Appalachian Mountains of Kentucky, seen from the air in 2012. (credit: “Mountaintop Removal Mining” by Doc Searls, via Wikimedia Commons, CC BY 2.0)*
 
 **Mountaintop mining** (MTM), while less hazardous to workers, has particularly detrimental effects on land resources. MTM is a surface mining practice involving the removal of mountaintops to expose coal seams, and disposing of the associated mining waste in adjacent valleys. This form of mining is very damaging to the environment because it literally removes the tops  of mountains, destroying the existing habitat. Additionally, the debris from MTM is dumped into valleys burying streams and other important habitat. By the early 2000s, these “valley fills” had buried roughly 2,000 miles of headwater streams in Appalachia.
 
@@ -209,25 +191,17 @@ Natural gas is released into the atmosphere from coal mines, oil and gas wells,
 
 Since the mid-2000s, a huge new source of natural gas has been tapped: shale resources. The United States possesses 2,552 trillion cubic feet (Tcf) (72.27 trillion cubic meters) of potential natural gas resources, with shale resources accounting for 827 Tcf (23.42 tcm). As natural gas prices increased it has become more economical to extract the gas from shale. Figure 3 shows the past and forecasted U.S. natural gas production and the various sources. U.S. natural gas production more than doubled between 2006 and 2025, reaching a record of about 43 Tcf (marketed production) in 2025, and most of it now comes from shale. The EIA estimates that U.S. technically recoverable resources would last close to 90 years at current rates of consumption.
 
-::: {.figure-placeholder}
+![](images/ch11/ch11_11-2_fig3_us-electricity-by-source_OWID-CC-BY-4.0.png){fig-alt="Line chart of the share of U.S. electricity from each source, 1985 to 2025. Coal falls from about 57 percent to about 16 percent; gas rises from about 12 percent to about 40 percent, passing coal around 2016. Nuclear stays near 19 percent, and wind and solar rise to about 10 and 8 percent."}
 
-*Figure to be placed.* *Figure 3. U.S. Natural Gas Supply, 1990-2035 Graph shows U.S. historic and projected natural gas production from various sources. Source: U.S. Energy Information Administration*
-
-:::
-
-<!-- IMAGE FLAG: 2010 projections; actual shale gas production far exceeded them. Replace with a current EIA chart (public domain) of U.S. natural gas production by source. -->
+*Figure 3. Share of U.S. electricity by source, 1985–2025. Cheap natural gas from shale passed coal around 2016 and now generates about 40% of U.S. electricity; coal has fallen to under a fifth, while wind and solar keep growing. (credit: Our World in Data, data from Ember (2026) and other sources. CC BY 4.0. [ourworldindata.org/energy](https://ourworldindata.org/energy))*
 
 Natural gas is a preferred fossil fuel when considering its environmental impacts. Specifically, when burned, much less carbon dioxide (CO~2~), nitrogen oxides, and sulfur dioxide are emitted than from the combustion of coal or oil. It also produces almost no ash and far less mercury and other toxic air pollutants. However, methane that leaks before the gas is burned can erase much of its climate advantage over coal, because methane traps about 80 times as much heat as CO₂ over 20 years.
 
 Natural gas production can result in the production of large volumes of contaminated water. This water has to be properly handled, stored, and treated so that it does not pollute land and water supplies. Extraction of shale gas is more problematic than traditional sources due to a process nicknamed **fracking,** or fracturing of wells, since it requires large amounts of water (Figure 4). The technique uses high-pressure fluids to fracture the normally hard shale deposits and release gas and oil trapped inside the rock. To promote the flow of gas out of the rock, small particles of solids are included in the fracturing liquids to lodge in the shale cracks and keep them open after the liquids are depressurized. The considerable use of water may affect the availability of water for other uses in some regions and this can affect aquatic habitats. If mismanaged, hydraulic fracturing fluid can be released by spills, leaks, or various other exposure pathways. The fluid contains potentially hazardous chemicals such as hydrochloric acid, glutaraldehyde, petroleum distillate, and ethylene glycol. The risks of fracking have been highlighted in popular culture in the documentary, Gasland (2010). Injecting fracking wastewater deep underground can also trigger earthquakes; Oklahoma went from about two magnitude 3 or larger earthquakes a year before 2009 to more than 900 in 2015, until regulators limited wastewater injection.
 
-::: {.figure-placeholder}
+![](images/ch11/ch11_11-2_fig4_hydraulic-fracturing-wells_EPA-PD.jpg){fig-alt="Cross-section of rock layers with four wells drilled from the land surface: a vertical well into conventional oil and gas trapped under a confining layer, a vertical well into coalbed methane, a well that turns horizontal through oil- or gas-rich shale, and a well into tight sand gas."}
 
-*Figure to be placed.* *Figure 4. Graphic illustrates the process of hydraulic fracturing. Source: Al Granberg, ProPublica.*
-
-:::
-
-<!-- IMAGE FLAG: ProPublica graphics are licensed CC BY-NC-ND, which does not allow the adaptations this book makes (see publishing-plan.md). Replace with a public-domain diagram, for example from the EPA or USGS. -->
+*Figure 4. Types of oil and gas wells. A vertical well can tap a conventional deposit, where a confining layer traps oil or gas. Shale and tight sandstone hold oil and gas in tiny pores, so wells are drilled sideways through these layers and then hydraulically fractured to release it. (credit: U.S. Environmental Protection Agency, via Wikimedia Commons, public domain)*
 
 The raw gas from a well may contain many other compounds besides the methane that is being sought, including hydrogen sulfide, a very toxic gas. Natural gas with high concentrations of hydrogen sulfide is usually flared which produces CO~2~, carbon monoxide, sulfur dioxide, nitrogen oxides, and many other compounds. Natural gas wells and pipelines often have engines to run equipment and compressors, which produce additional air pollutants and noise.
 
@@ -239,11 +213,9 @@ In 2010, U.S. electricity came mostly from coal (44%) and natural gas (23%). By 
 
 The future development of coal and natural gas depend on the degree of public and regulatory concern for carbon emissions, and the relative price and supply of the two fuels. Supplies of coal are abundant in the United States, and the transportation chain from mines to power plants is well established. The primary unknown factor is the degree of public and regulatory pressure that will be placed on carbon emissions. Strong regulatory pressure on carbon emissions would favor retirement of coal and addition of natural gas power plants. This trend is reinforced by the recent dramatic expansion of shale gas reserves in the United States due to advances in drilling technology. Shale gas production increased 48% a year from 2006 to 2010 and kept climbing. As predicted, the United States became a net exporter of natural gas in 2017, and since 2023 it has been the world’s largest exporter of liquefied natural gas (LNG), shipped in tankers mainly to Europe and Asia. Meanwhile, federal limits on power plant carbon emissions have been rolled back (see the climate policy box in Section 10.4).
 
-::: {.figure-placeholder}
+![](images/ch11/ch11_11-2_fig5_carbon-cycle_DOE-PD.jpg){fig-alt="Illustration of the carbon cycle on land and in the ocean, with arrows for photosynthesis, plant respiration, decomposition, and anthropogenic carbon from a smokestack going into the air, and carbon stored in soil and ocean sediments."}
 
-*Figure to be placed.* *Figure 5. Global Carbon Cycle, 1990s The global carbon cycle for the 1990s, showing the main annual fluxes in GtC yr–1: pre-industrial ‘natural’ fluxes in black and ‘anthropogenic’ fluxes in red. Source: Climate Change 2007: The Physical Science Basis: Contribution of Working Group I to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change, Cambridge University Press, figure 7.3*
-
-:::
+*Figure 5. The global carbon cycle. Carbon moves between the atmosphere, plants, soils, and the ocean through photosynthesis, respiration, and decomposition, and is stored in soils and ocean sediments. Burning fossil fuels adds carbon to the atmosphere faster than these natural processes can remove it. (credit: U.S. Department of Energy Office of Biological and Environmental Research, via Wikimedia Commons, public domain)*
 
 ### Nuclear Power
 
@@ -279,13 +251,9 @@ Today, uranium mining near the Grand Canyon is controversial. In 2023, a new nat
 
 :::
 
-::: {.figure-placeholder}
+![](images/ch11/ch11_11-2_fig7_us-energy-by-source_OWID-CC-BY-4.0.png){fig-alt="Line chart of the share of U.S. primary energy from each source, 1965 to 2025. Oil stays highest, falling from about 48 to 38 percent; gas falls to about 24 percent around 2005, then rises to about 35 percent; coal drops from about 23 to about 10 percent after 2008; nuclear climbs to about 9 percent; wind, solar, biofuels, and hydropower are each a few percent."}
 
-*Figure to be placed.* *Figure 7. U.S. Energy Consumption by Energy Source, 2009 Renewable energy makes up 8% of U.S. energy consumption. Source: U.S. Energy Information Administration*
-
-:::
-
-<!-- IMAGE FLAG: 2009 data (renewables are now about 9% of U.S. energy). Replace with the current EIA chart. Note also that 11.2 skips Figure 6; renumber during the Quarto conversion. -->
+*Figure 6. U.S. primary energy use by source, 1965–2025. Oil and natural gas still supply most of the energy Americans use. Coal’s share has dropped sharply since 2008, and nuclear, coal, and renewables now supply roughly a tenth each. (credit: Our World in Data, data from Energy Institute (2026), Smil (2017), and U.S. EIA (2026). CC BY 4.0. [ourworldindata.org/energy](https://ourworldindata.org/energy))*
 
 There are many other regulatory precautions governing permitting, construction, operation, and decommissioning of nuclear power plants due to risks from an uncontrolled nuclear reaction. The potential for contamination of air, water and food is high should an uncontrolled reaction occur. Even when planning for worst-case scenarios, there are always risks of unexpected events. For example, the March 2011 earthquake and subsequent tsunami that hit Japan resulted in reactor meltdowns at the Fukushima Daiichi Nuclear Power Station, causing massive damage to the surrounding area. More than 150,000 people were evacuated. Japan shut down all of its reactors after the accident but has since restarted more than a dozen, and in 2023 it began gradually releasing treated, diluted cooling water from the site into the Pacific.
 
@@ -320,11 +288,9 @@ Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 
 
 ### Hydropower
 
-::: {.figure-placeholder}
+![](images/ch11/ch11_11-3_fig1_hoover-dam-power-plant_ChristianDavid-CC-BY-SA-4.0.jpg){fig-alt="View from high above the canyon: the curved concrete face of Hoover Dam, with two long powerhouse wings at its base on either side of the blue Colorado River, red rock canyon walls, power lines, and Lake Mead behind the dam."}
 
-*Figure to be placed.* *Figure 1. Hoover Power Plant View of Hoover Power Plant on the Colorado River as seen from above. Source: U.S. Department of the Interior*
-
-:::
+*Figure 1. Hoover Dam and its power plant on the Colorado River, seen from above in April 2026. The two wings of the powerhouse sit at the foot of the dam, and Lake Mead and its white “bathtub ring” lie behind it (see Section 7.2). (credit: Christian David, via Wikimedia Commons, CC BY-SA 4.0)*
 
 **Hydropower** (hydroelectric) relies on water to spin turbines and create electricity. It is considered a clean and renewable source of energy because it does not directly produce pollutants and because the source of power is regenerated. However, reservoirs can release methane as flooded plants and soils decay, especially in warm, tropical climates. Hydropower generated about 5.6% of U.S. electricity in 2025, roughly a quarter of the country’s renewable electricity. It was the largest source of renewable electricity in the United States until 2019, when wind passed it, and solar has since passed it as well.
 
@@ -332,11 +298,9 @@ Hydropower dams and the reservoirs they create can have environmental impacts. F
 
 ### Small hydropower systems
 
-::: {.figure-placeholder}
+![](images/ch11/ch11_11-3_fig2_microhydro-system_DOE-PD.png){fig-alt="Illustrated landscape: an intake diverts part of a river into a canal and forebay, a penstock pipe carries the water downhill to a small powerhouse beside the river, and power lines run to a house."}
 
-*Figure to be placed.* *Figure 2. Microhydropower system. Although there are several ways to harness the moving water to produce energy, run-of-the-river systems, which do not require large storage reservoirs, are often used for microhydro, and sometimes for small-scale hydro, projects. For run-of-the-river hydro projects, a portion of a river’s water is diverted to a channel, pipeline, or pressurized pipeline (penstock) that delivers it to a waterwheel or turbine. The moving water rotates the wheel or turbine, which spins a shaft. The motion of the shaft can be used for mechanical processes, such as pumping water, or it can be used to power an alternator or generator to generate electricity.*
-
-:::
+*Figure 2. Microhydropower system. Although there are several ways to harness the moving water to produce energy, run-of-the-river systems, which do not require large storage reservoirs, are often used for microhydro, and sometimes for small-scale hydro, projects. For run-of-the-river hydro projects, a portion of a river’s water is diverted to a channel, pipeline, or pressurized pipeline (penstock) that delivers it to a waterwheel or turbine. The moving water rotates the wheel or turbine, which spins a shaft. The motion of the shaft can be used for mechanical processes, such as pumping water, or it can be used to power an alternator or generator to generate electricity. (credit: U.S. Department of Energy, Office of Energy Efficiency and Renewable Energy, via Wikimedia Commons, public domain)*
 
 Large-scale dam hydropower projects are often criticized for their impacts on wildlife habitat, fish migration, and water flow and quality. However, small **run-of- the-river projects** are free from many of the environmental problems associated with their large-scale relatives because they use the natural flow of the river, and thus produce relatively little change in the stream channel and flow. The dams built for some run-of-the-river projects are very small and impound little water, and many projects do not require a dam at all. Thus, effects such as oxygen depletion, increased temperature, decreased flow, and impeded upstream migration are not problems for many run-of-the-river projects.
 
@@ -359,13 +323,9 @@ Small hydropower projects offer emissions-free power solutions for many remote c
 
 ### Biofuel
 
-::: {.figure-placeholder}
+![](images/ch11/ch11_11-3_fig3_woodchips_RusselWills-CC-BY-SA-2.0.jpg){fig-alt="A tall mound of pale wood chips beside a farm shed and a muddy yard."}
 
-*Figure to be placed.* *Figure 3. Woodchips Photograph shows a pile of woodchips, which are a type of biomass. Source: Ulrichulrich*
-
-:::
-
-<!-- IMAGE FLAG: credited only to “Ulrichulrich” with no license. Check the original (probably Wikimedia Commons) for its license, or replace it. -->
+*Figure 3. A large pile of wood chips, a type of biomass fuel. (credit: “Huge pile of woodchips” by Russel Wills, geograph.org.uk, via Wikimedia Commons, CC BY-SA 2.0)*
 
 **Biomass** refers to material made by organisms, such as cells and tissues. In terms of energy production, biomass is almost always derived from plants, and to a lesser extent, algae. For biomass to be a sustainable option, it usually needs to come from waste material, such as lumber mill sawdust, paper mill sludge, yard waste, or oat hulls from an oatmeal processing plant, material that would otherwise just rot. Livestock manure and human waste could also be considered biomass. The use of biomass can help mitigate climate change because when burned it adds no new carbon to the atmosphere. Thinking back to the carbon cycle (chapter 3), you will recall that photosynthesis removes CO~2~ through the process of carbon fixation. When biomass is burnt, CO~2~ is created, but this is equal to the amount of CO~2~ captured during carbon fixation.  Thus, biomass is a **carbon neutral** energy source because it doesn't add new CO~2~ to the carbon cycle. In practice, biomass is carbon neutral only if the plants that were burned are regrown, and it can take decades for a forest to recapture the carbon released when its trees are burned. Harvesting, processing, and transporting biomass also use fossil fuels. Each type of biomass must be evaluated for its environmental and social impact in order to determine if it is really advancing sustainability and reducing environmental impacts. For example, cutting down large swaths of forests just for energy production is not a sustainable option because our energy demands are so great that we would quickly deforest the world, destroying critical habitat.
 
@@ -408,13 +368,9 @@ Geothermal power plants do not burn fuel to generate electricity so their emissi
 
 ### Solar Energy
 
-::: {.figure-placeholder}
+![](images/ch11/ch11_11-3_fig4_rooftop-solar-tonto-apache-payson_EnergyGov-PD.jpg){fig-alt="Rows of dark blue solar panels on a flat hotel roof, with the building's peaked red roofs and pine-covered hills behind."}
 
-*Figure to be placed.* *Figure 4. Rooftop Solar Installations Rooftop solar installation on Douglas Hall at the University of Illinois at Chicago has no effect on land resources, while producing electricity with zero emissions. Source: Office of Sustainability, UIC*
-
-:::
-
-<!-- IMAGE FLAG: “Office of Sustainability, UIC” gives no license. Confirm the license or replace with a public-domain image (for example, NREL or DOE), ideally of an Arizona installation. -->
+*Figure 4. About 816 solar panels on the roof of the Mazatzal Hotel, on the Tonto Apache Reservation in Payson, Arizona, supply an estimated 47% of the hotel’s electricity. Rooftop solar uses no extra land and produces electricity with zero emissions. (credit: U.S. Department of Energy, via Wikimedia Commons, public domain)*
 
 **Solar power** converts the energy of light into electrical energy and has minimal impact on the environment, depending on where it is placed. In 2009, solar power supplied only about 1% of U.S. renewable electricity, and renewables supplied about 8% of all U.S. electricity. By 2025, solar generated about 9% of all U.S. electricity (counting rooftop systems), renewables supplied about a quarter, and solar was the fastest-growing source of new power (see the blue box below). The manufacturing of **photovoltaic** (PV) cells generates some hazardous waste from the chemicals and solvents used in processing. Often solar arrays are placed on roofs of buildings or over parking lots or integrated into construction in other ways. However, large systems may be placed on land and particularly in deserts where those fragile ecosystems could be damaged if care is not taken. Some solar thermal systems use potentially hazardous fluids (to transfer heat) that require proper handling and disposal. Concentrated solar systems may need to be cleaned regularly with water, which is also needed for cooling the turbine-generator. Using water from underground wells may affect the ecosystem in some arid locations.
 
@@ -435,11 +391,9 @@ Arizona has also been a testing ground. The Solana plant near Gila Bend (2013) u
 
 **Wind energy** is a renewable energy source that is clean and has very few environmental challenges. Wind turbines are becoming a more prominent sight across the United States, even in regions that are considered to have less wind potential. Wind turbines (often called windmills) do not release emissions that pollute the air or water (with rare exceptions), and they do not require water for cooling. U.S. wind capacity grew from about 40,000 megawatts (MW) at the end of 2010 to about 170,000 MW by 2025, and wind generated about 11% of U.S. electricity in 2025, more than any other renewable source. Texas, Iowa, and Oklahoma produce the most wind power, and in Iowa and South Dakota wind supplies more than half of all electricity.
 
-::: {.figure-placeholder}
+![](images/ch11/ch11_11-3_fig5_wind-turbine-snowflake-az_TLPOSCHARSKY-CC-BY-2.0.jpg){fig-alt="Silhouette of a tall three-bladed wind turbine against an orange and blue sky at dusk, with a line of power poles on the flat horizon."}
 
-*Figure to be placed.* *Figure 5. Twin Groves Wind Farm, Illinois Wind power is becoming a more popular source of energy in the United States. Source: Office of Sustainability, UIC*
-
-:::
+*Figure 5. A wind turbine at dusk near Snowflake, in northeastern Arizona, in 2010. Wind power is becoming a more popular source of energy in the United States. (credit: TLPOSCHARSKY, via Wikimedia Commons, CC BY 2.0)*
 
 Because a wind turbine has a small physical footprint relative to the amount of electricity it produces, many wind farms are located on crop and pasture land. They contribute to economic sustainability by providing extra income to farmers and ranchers, allowing them to stay in business and keep their property from being developed for other uses. For example, energy can be produced by installing wind turbines in the Appalachian mountains of the United States instead of engaging in mountain top removal for coal mining. Offshore wind turbines on lakes or the ocean may have smaller environmental impacts than turbines on land.
 
