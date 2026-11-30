@@ -404,7 +404,7 @@ While some predators learn to avoid eating certain potential prey because of the
 
 ![](images/ch04/ch04_4-4_fig6_heliconius-mimicry_ConceptsBio-19.18.jpg){fig-alt="Eight Heliconius butterflies in four pairs; within each pair, two different species share nearly identical orange, black, and yellow wing patterns."}
 
-*Figure 6. Several unpleasant-tasting [Heliconius]{.ital} butterfly species share a similar color pattern with better-tasting varieties, an example of mimicry. (credit: Joron M, Papa R, Beltrán M, Chamberlain N, Mavárez J, et al.)[ ]{.ital}[CAPTION FIX NEEDED: the caption calls this mimicry between unpleasant-tasting and “better-tasting” species (Batesian), but the text and the ]{.ital}Heliconius[ research describe species that are all distasteful (Müllerian). Suggested caption: “Several unpleasant-tasting ]{.ital}Heliconius[ butterfly species share similar color patterns, an example of Müllerian mimicry.”]{.ital} (OpenStax, [Concepts of Biology]{.ital}, Fig. 19.18. CC BY 4.0. Access for free at openstax.org.)*
+*Figure 6. Several unpleasant-tasting [Heliconius]{.ital} butterfly species share similar color patterns, an example of Müllerian mimicry. (credit: Joron M, Papa R, Beltrán M, Chamberlain N, Mavárez J, et al.; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.18. CC BY 4.0. Access for free at openstax.org.)*
 
 In other cases of mimicry, multiple species share the same warning coloration, but all of them actually have defenses. This is called Müllerian mimicry. The commonness of the signal improves the compliance of all the potential predators. Figure 6 shows a variety of foul-tasting butterflies with similar coloration.
 

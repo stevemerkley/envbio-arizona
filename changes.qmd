@@ -1,6 +1,6 @@
 # Changes from Fisher's original {.unnumbered}
 
-Every change from Fisher's original text is listed below, chapter by chapter. "Correction" fixes an error, "Update" brings facts and figures up to date, "Local addition" or "New" adds Arizona content, and "Replace" or "Visual flag" concerns figures.
+Every change from Fisher's original text is listed below, chapter by chapter. "Correction" fixes an error, "Update" brings facts and figures up to date, "Local addition" or "New" adds Arizona content, and "Replace" concerns figures, and "Resolved" marks an image problem flagged during the review that was fixed when the figures were placed (November 2026). The "Figures" row at the end of each chapter summarizes the figure changes.
 
 ## Chapter 1: Environmental Science
 
@@ -9,7 +9,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **Front** | Change log added. | New |
 | **1.1** | Green box added: Cochise County as an outdoor laboratory (Sky Islands, where mountain chains and deserts meet; plant and bird diversity; links to later chapters). | Local addition |
 | **1.2** | Typos corrected: “an proposed,” “psychology,biology,” “relies of,” “Mlodinov.” Figure reference corrected (Figure 3 → Figure 4). Parallel wording fixed (“finding a cure,” “saving animals”). | Correction |
-| **1.2** | Francis Bacon sentence and Figure 3 caption softened (“often credited”); Ibn al-Haytham added. Figure 3 flagged: its image link is broken. | Correction |
+| **1.2** | Francis Bacon sentence and Figure 3 caption softened (“often credited”); Ibn al-Haytham added. Figure 3 flagged: its image link is broken. **Resolved (Nov 2026):** Figure 3 now comes from OpenStax *Concepts of Biology* (Fig. 1.17). | Correction |
 | **1.2** | Green box: Sky Island plants moving upslope, as a real test of Fisher’s deductive-reasoning example (Brusca et al. 2013). | Local addition |
 | **1.2** | Green box: the Portal Project, a controlled experiment running since 1977 near Portal (kangaroo rat exclosures, control plots). | Local addition |
 | **1.2** | Figure 5 caption and blue box: the complete human genome (T2T, 2022), the draft pangenome (2023), and sequencing costs. | Update |
@@ -21,12 +21,12 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **1.3** | Blue box: human origins (\~300,000 years), human use of plant production (\~25%), and extinction rates (IPBES 2019) replacing the “10,000 times” figure. | Update |
 | **1.3** | Green box: Clovis mammoth hunters at Murray Springs and the debate over Ice Age extinctions. | Local addition |
 | **1.3** | Blue boxes: world population (UN WPP 2024); chemicals in commerce (\>350,000) and the Montreal and Stockholm agreements; inequality in emissions. | Update |
-| **1.3** | Figure 1 flagged: undated and uncredited; replace with a current, openly licensed chart. | Visual flag |
+| **1.3** | Figure 1 flagged: undated and uncredited; replace with a current, openly licensed chart. **Resolved (Nov 2026):** replaced with a current Our World in Data chart of CO₂ emissions per person. | Resolved |
 | **1.3** | Blue box: ecological footprint in global hectares, 1.7 Earths, Earth Overshoot Day 2026 (July 30), about five Earths at the U.S. average. | Update |
 | **1.3** | Green box: Fort Huachuca’s water conservation and the remaining aquifer deficit near Sierra Vista (efficiency vs. total demand). | Local addition |
 | **1.3** | Blue box: every global stress indicator updated (forests, soil, water, fisheries, biodiversity, atmosphere, chemicals, waste). | Update |
 | **1.3** | Green box: local indicators (megadrought, 2011 fires, groundwater, Lehmann lovegrass). | Local addition |
-| **1.4** | Corrections: “passed seven billion” → “eight billion”; “processes sand” → “and”; “it’s use” → “its use” in the Pinchot quotation. Figure 1 flagged: it is uncredited and shows Yosemite Valley rather than Hetch Hetchy. | Correction |
+| **1.4** | Corrections: “passed seven billion” → “eight billion”; “processes sand” → “and”; “it’s use” → “its use” in the Pinchot quotation. Figure 1 flagged: it is uncredited and shows Yosemite Valley rather than Hetch Hetchy. **Resolved (Nov 2026):** Figure 1 replaced with hoodoos in Chiricahua National Park (local swap). | Correction |
 | **1.4** | Green box: Aldo Leopold’s Arizona years (Apache National Forest 1909, the “fierce green fire,” his 1924 southern Arizona grass-and-fire paper, the Gila Wilderness, Mexican wolf reintroduction). | Local addition |
 | **1.4** | Green box: tragedy of the commons on the San Pedro (1880s cattle boom, 1891–93 drought die-off, arroyo cutting, grazing permits and the Taylor Grazing Act). | Local addition |
 | **1.5** | Corrections: commission name (“Racism” → “Racial Justice”); “citing” → “siting”; “Emelle County” → “Emelle, in Sumter County”; “Inupiat Eskimo” → “Iñupiat.” | Correction |
@@ -39,6 +39,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **1.6** | New review questions 11–25 on the local and updated material, tagged by section, with an answer key (Fisher’s key for 1–10 is repeated beside it). | Local addition |
 | **1.6** | “Apply it locally” box with four short-answer prompts (Sky Island zones, design an experiment, ecological footprint, reading the landscape). | Local addition |
 | **1.6** | Attributions: dead cnx.org links replaced; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Figures** | Figures placed. Opener “Environmental Protection” (CC0); Section 1.2 figures from OpenStax *Concepts of Biology*; 1.3 Figure 1 a current Our World in Data chart; 1.4 Figure 1 Chiricahua National Park hoodoos; 1.5 Figure 1 Nora Ootenna, about 1907 (public domain). Videos are plain links. | Replace |
 
 ## Chapter 2: Matter, Energy, & Life
 
@@ -46,25 +47,25 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 |---|---|---|
 | **Front** | Change log added. | New |
 | **2.1** | Corrections: element count (all 118 are now confirmed; none are “yet to be detected”); “Molecule are” → “Molecules are”; hydrogen exception clarified (ordinary hydrogen lacks neutrons); potassium-40 dates volcanic rock layers, not fossils; water’s bent shape explained correctly; blood pH range added where the text referred to an “aforementioned” range; “catalyst” → “catalysts”; “names” → “named”; DNA-in-nucleus statement limited to eukaryotes; figure numbering (8 → 7). | Correction |
-| **2.1** | Figures 3 and 5 flagged: their CNX image links are broken. | Visual flag |
+| **2.1** | Figures 3 and 5 flagged: their CNX image links are broken. **Resolved (Nov 2026):** both replaced with the same figures from OpenStax *Concepts of Biology* (Figs. 2.7 and 2.13). | Resolved |
 | **2.1** | Green box: packrat middens as radiocarbon time capsules (36,000-year record from the Peloncillo Mountains). | Local addition |
 | **2.1** | Green box: the University of Arizona–led OSIRIS-REx mission and the 2025 Bennu sample findings (amino acids, nucleobases, ancient brines). | Local addition |
 | **2.1** | Green box: why desert nights get cold (water and daily temperature range, before and during the monsoon). | Local addition |
 | **2.1** | Green box: cohesion in San Pedro cottonwoods and the groundwater depth they need (Lite & Stromberg 2005). | Local addition |
 | **2.1** | Green box: carbonic acid, limestone, and Kartchner Caverns; alkaline caliche soils vs. acidic mine drainage. | Local addition |
 | **2.2** | Corrections: thermodynamic systems redefined (open systems exchange energy and matter, closed systems exchange only energy, isolated systems exchange neither; Fisher defined a closed system as one that cannot exchange energy); stovetop example adjusted; entropy wording corrected (“low energy” → less energy available to do work). | Correction |
-| **2.2** | Figure 1 flagged (uncredited); Figure 2 flagged (broken CNX link). | Visual flag |
+| **2.2** | Figure 1 flagged (uncredited); Figure 2 flagged (broken CNX link). **Resolved (Nov 2026):** Figure 1 traced to OpenStax *Concepts of Biology* (Fig. 4.2); Figure 2 replaced from OpenStax (Fig. 4.4). | Resolved |
 | **2.2** | Blue box: incandescent vs. LED efficiency and the 2023 federal bulb standard, as an example of the second law. | Update |
 | **2.2** | Green box: potential energy and Lake Powell (minimum power pool of 3,490 ft; record low of about 3,516.6 ft in September 2026). | Local addition |
 | **2.2** | Green box: efficiency of photosynthesis (maximum 4.6% C3, 6% C4) vs. solar panels (\~20%); Fort Huachuca’s 17-MW solar array. | Local addition |
 | **2.3** | Corrections: conjugation described as gene transfer, not reproduction; four figure references corrected (nucleoid → Figure 2; organelles and animal vs. plant cells → Figures 4 and 5; thylakoids → Figure 6); note added that cyanobacteria photosynthesize without chloroplasts. | Correction |
-| **2.3** | Figures 1 and 6 flagged (broken CNX links); Figures 2–5 flagged (uncredited). | Visual flag |
+| **2.3** | Figures 1 and 6 flagged (broken CNX links); Figures 2–5 flagged (uncredited). **Resolved (Nov 2026):** all six figures now come from OpenStax *Concepts of Biology*, with credits. | Resolved |
 | **2.3** | Green box: levels of organization along the San Pedro River (cottonwood cell to biosphere), replacing Central Park as the main example. | Local addition |
 | **2.3** | Green box: biological soil crusts built by cyanobacteria (“Don’t bust the crust”). | Local addition |
 | **2.3** | Blue box: endosymbiosis and the Asgard archaea (two-domain tree of life; Eme et al. 2023). | Update |
 | **2.3** | Blue box: *Thiomargarita magnifica*, a centimeter-long bacterium (2022). | Update |
 | **2.4** | Corrections: timing of early photosynthesis updated (anoxygenic photosynthesis more than 3 billion years ago; oxygen-producing cyanobacteria by about 2.7–3 billion years ago; Great Oxidation Event about 2.4 billion years ago); added that marine phytoplankton carry out about half of global photosynthesis. | Correction / Update |
-| **2.4** | Figures 3 and 4 flagged (uncredited). | Visual flag |
+| **2.4** | Figures 3 and 4 flagged (uncredited). **Resolved (Nov 2026):** both traced to OpenStax *Concepts of Biology* (Figs. 5.5 and 5.6). | Resolved |
 | **2.4** | Green box: C4 grama grasses and CAM agaves and prickly pear in Cochise County (how each saves water; monsoon green-up; agave nectar bats). | Local addition |
 | **2.4** | Blue box: the Keeling Curve, showing yearly CO₂ “breathing” from photosynthesis on top of the long-term rise. | Update |
 | **2.5** | Review question 1 corrected: “mass number (atomic mass)” and “normal atomic mass of carbon” → “mass number,” since mass number and atomic mass are different quantities. The answer (B) is unchanged. | Correction |
@@ -72,6 +73,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **2.5** | New review questions 11–25 on the local and updated material, tagged by section, with an answer key (Fisher’s key for 1–10 repeated beside it). | Local addition |
 | **2.5** | “Apply it locally” box with four prompts (pH testing, monsoon temperature swing, levels of organization at the San Pedro, C3/C4/CAM plants). | Local addition |
 | **2.5** | Attributions: CK-12 links marked as no longer online (CC BY-NC 3.0, compatible with this noncommercial edition); dead cnx.org link replaced; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Figures** | Figures placed. Opener: a curve-billed thrasher in Tucson (local swap). Section 2.4 Figure 2: a Coues white-tailed deer in Ramsey Canyon (Steve Merkley). Other figures from OpenStax *Concepts of Biology*. Videos are plain links. | Replace |
 
 ## Chapter 3: Ecosystems and the Biosphere
 
@@ -83,20 +85,20 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **3.1** | Blue box: bald eagle recovery after the DDT ban (417 pairs in 1963; delisted 2007; about 316,700 birds in 2018–19). | Update |
 | **3.1** | Green box: mercury advisories at Parker Canyon Lake and other southern Arizona lakes; methylmercury, fish age, and the “Green Light” trout list. | Local addition |
 | **3.2** | Corrections: “subduction of the continental plates” → “tectonic plates”; “microscope openings” → “microscopic”; “(Figure below)” → “(Figure 5)”; sulfur from burning coal is released as sulfur dioxide, not hydrogen sulfide; rock-nitrogen study identified (Houlton et al. 2018); dead-zone counts updated (about 400 in 2008 to more than 500 by 2018) and Gulf record corrected (8,776 sq mi, 2017). | Correction / Update |
-| **3.2** | Figures 4 and 6 flagged (broken links; replacements available). | Visual flag |
+| **3.2** | Figures 4 and 6 flagged (broken links; replacements available). **Resolved (Nov 2026):** nitrogen cycle restored from Wikimedia Commons (CC BY-SA 3.0); dead-zone map from OpenStax. | Resolved |
 | **3.2** | Green box: caliche as stored soil carbon in Cochise County. | Local addition |
 | **3.2** | Green box: velvet mesquite as a nitrogen-fixing legume and its spread into grasslands since the late 1800s. | Local addition |
 | **3.2** | Blue box: the Haber–Bosch process and human nitrogen fixation. | Update |
 | **3.2** | Blue box: the Gulf dead zone through 2026 (1,332 sq mi; second smallest in 40 years). | Update |
 | **3.2** | Blue box: acid rain reductions since the 1990 Clean Air Act Amendments; link to the Douglas smelter. | Update |
 | **3.3** | Corrections: seven figure references fixed (Fisher’s numbers were off by one after the video figures; savanna → Figure 5, desert plants → 7, chaparral → 8, grasslands → 9, temperate forest → 10, boreal forest → 11, tundra → 12); “Mohave” → “Mojave”; grammar fix in the tropical rainforest sentence. | Correction |
-| **3.3** | Figures 1, 3, 5, and 7–11 flagged (broken CNX links); Figure 12 flagged (broken Wikimedia copy). | Visual flag |
+| **3.3** | Figures 1, 3, 5, and 7–11 flagged (broken CNX links); Figure 12 flagged (broken Wikimedia copy). **Resolved (Nov 2026):** all replaced from OpenStax *Concepts of Biology*; Figure 12 restored from Wikimedia Commons. | Resolved |
 | **3.3** | Green box: which desert is Cochise County? (Chihuahuan vs. Sonoran; monsoon rainfall; desert diversity; semidesert grassland and shrub encroachment). | Local addition |
 | **3.3** | Green box: fire and southeastern Arizona’s grasslands (prescribed burns; Appleton-Whittell Research Ranch). | Local addition |
 | **3.3** | Green box: biomes stacked on a mountain (Chiricahua life zones; Pinaleño spruce–fir; Merriam’s 1889 life zones). | Local addition |
 | **3.3** | Blue box: Arctic warming nearly four times faster than the globe, permafrost carbon, and Canada’s 2023 fire season. | Update |
 | **3.4** | Corrections: average ocean depth “4267 m” → about 3,700 m (about 12,100 ft); grammar fixes (“discusses” → “discuss”; “is vast array” → “is a vast array”). | Correction |
-| **3.4** | Figures 1–5 flagged (broken CNX links); “Link to Learning” QR code replaced with a direct link to the NOAA video. | Visual flag |
+| **3.4** | Figures 1–5 flagged (broken CNX links); “Link to Learning” QR code replaced with a direct link to the NOAA video. **Resolved (Nov 2026):** all replaced from OpenStax *Biology 2e* (Figs. 44.21–44.25). | Resolved |
 | **3.4** | Blue box: the fourth global coral bleaching event (84% of reef area, 2023–2025), IPCC coral projections, and ocean acidification. | Update |
 | **3.4** | Green box: desert rivers (perennial, intermittent, and ephemeral reaches of the San Pedro; TNC wet/dry mapping since 1999). | Local addition |
 | **3.4** | Green box: ciénegas and the Río Yaqui fishes of San Bernardino and Leslie Canyon National Wildlife Refuges. | Local addition |
@@ -105,6 +107,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **3.5** | New review questions 11–25 on the local and updated material, tagged by section, with an answer key (Fisher’s key for 1–10 repeated beside it). | Local addition |
 | **3.5** | “Apply it locally” box with four prompts (local food web, biomes on a mountain road, caliche vinegar test, San Pedro wet/dry reaches). | Local addition |
 | **3.5** | Attributions: dead cnx.org link replaced; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Figures** | Figures placed. Opener: an Arizona checkerspot at the San Pedro House (Steve Merkley). Figures from OpenStax *Concepts of Biology* and *Biology 2e*, plus open-licensed nitrogen-cycle, climate–biome, and tundra images. Videos are plain links. | Replace |
 
 ## Chapter 4: Community & Population Ecology
 
@@ -113,7 +116,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **Front** | Change log added. | New |
 | **4.1** | Corrections: “invasive carp” (current federal name) in the opening paragraph; “big head” → “bighead”; typos fixed (“marking captured animals in and releasing,” “then a second trapping,” “A clumped distribution, may be seen”). | Correction |
 | **4.1** | Table 1: column letters A–E added (the text refers to columns A, D, and E); missing data-source footnote restored (Deevey 1947). | Correction |
-| **4.1** | Figure 2 flagged: caption order (dandelions, elephants, penguins) does not match the image panels (penguins, dandelions, elephants). | Image flag |
+| **4.1** | Figure 2 flagged: caption order (dandelions, elephants, penguins) does not match the image panels (penguins, dandelions, elephants). **Resolved (Nov 2026):** the OpenStax figure now used (Fig. 19.3) shows the panels in the caption’s order. | Resolved |
 | **4.1** | Blue box: invasive carp and Illinois “Copi” (2022); Arizona invaders (quagga mussels) and sterile grass carp. | Update |
 | **4.1** | Green box: mark and recapture at the Portal Project (worked example with kangaroo rats; assumptions; new-moon trapping). | Local addition |
 | **4.1** | Green box: sandhill cranes in the Sulphur Springs Valley as a clumped distribution; AZGFD January roost counts. | Local addition |
@@ -127,12 +130,12 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **4.2** | Green box: r and K in the monsoon (Couch’s spadefoot vs. desert box turtle); note on modern life-history theory. | Local addition |
 | **4.3** | Corrections: “plaque” → “plague”; “disposal sewage” → “disposal of sewage”; sub-Saharan life expectancy timeline fixed and its recovery added (about 56 → 61 years, 2010–2023); Italy and Japan now shrinking (not “zero growth”); one-child policy put in the past tense (1980–2015). | Correction |
 | **4.3** | Updates in the text: ozone layer recovery under the Montreal Protocol; UN projection 11.2 billion by 2100 → peak of about 10.3 billion in the mid-2080s (WPP 2024); Paris Agreement (2015) and the U.S. withdrawals (2020; announced January 2025, effective January 2026). | Update |
-| **4.3** | Figures 2 and 4 and the “Link to Learning” animation flagged as out of date. | Image flag |
+| **4.3** | Figures 2 and 4 and the “Link to Learning” animation flagged as out of date. **Resolved (Nov 2026):** Figures 1 and 2 replaced with new charts of world population (1000–2100) and the years between each billion; Figure 4 replaced with a 2023 Our World in Data growth-rate map; the Link to Learning now points to the UN World Population Prospects. | Resolved |
 | **4.3** | Green box: Cochise County age structure (flat growth vs. Arizona’s 6.5 percent; median age 43; 26 percent aged 65+; Fort Huachuca and retirees). | Local addition |
 | **4.3** | Blue box: slowing world population growth (8 billion in 2022; momentum; India passes China; China’s decline; record-low U.S. fertility in 2025). | Update |
 | **4.4** | Corrections: “strong influenced,” “toxins produces,” “neither benefits or,” “Lichen are,” “hearty organisms,” “number individuals”; monarch colors and food fixed (milkweed; orange and black adult; yellow, black, and white caterpillar); Figure 11 caption (“equatorial” → southernmost latitudes); Batesian and Müllerian mimicry named. | Correction |
 | **4.4** | Updates in the text: lynx–hare cycle also depends on food (Yukon experiments); “invasive carp” (current federal name), Copi, the failed lawsuits, and the Brandon Road Interbasin Project (construction since 2025); Hawaii new land (440 acres, 1983–2018; 875 acres in 2018) replaces “32 acres a year.” | Update |
-| **4.4** | Figure 6 caption flagged (describes Batesian, shows Müllerian); “Link to Learning” links updated (UN World Population Prospects; mimicry). | Image flag |
+| **4.4** | Figure 6 caption flagged (describes Batesian, shows Müllerian); “Link to Learning” links updated (UN World Population Prospects; mimicry). **Resolved (Nov 2026):** caption corrected to Müllerian mimicry. | Resolved |
 | **4.4** | Green box: local defenses (cactus spines, creosote resin, horned-lizard blood squirting, coral snake and kingsnake, velvet-ant Müllerian rings). | Local addition |
 | **4.4** | Green box: competition at the Portal Project; Bailey’s pocket mouse replaces excluded kangaroo rats (Ernest & Brown 2001). | Local addition |
 | **4.4** | Green box: symbiosis (agave and lesser long-nosed bat, delisted 2018; yucca and yucca moth; desert mistletoe and phainopepla). | Local addition |
@@ -145,6 +148,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **4.5** | New review questions 11–25 on the local and updated material, tagged by section, with an answer key (Fisher’s key for 1–10 repeated beside it). | Local addition |
 | **4.5** | “Apply it locally” box with five prompts (nearest-neighbor spacing, crane count, town age pyramid, four interactions on iNaturalist, Chiricahua burn scar). | Local addition |
 | **4.5** | Attributions: dead cnx.org link replaced; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Figures** | Figures placed. Section 4.3 Figures 1 and 2 are new Arizona Edition charts (world population 1000–2100; years between each billion) and Figure 4 a 2023 growth-rate map; a beaver on the San Pedro River (Steve Merkley) in the keystone box. Other figures from OpenStax *Concepts of Biology*. | Replace |
 
 ## Chapter 5: Conservation & Biodiversity
 
@@ -174,7 +178,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **5.4** | Blue box: chytrid (501 species declined, about 90 extinctions) and white-nose syndrome (northern long-eared bat endangered, 2022). | Update |
 | **5.4** | Green box: chytrid and the Chiricahua leopard frog; white-nose fungus found on a cave myotis at Fort Huachuca (2024; first in Arizona); Kartchner Caverns bat colony. | Local addition |
 | **5.5** | Corrections and updates in the text: Cambrian start (\~540 million years ago); end-Cretaceous extinction 66 million years ago; extinction-rate arithmetic fixed (26 E/MSY is 26 times the 1 E/MSY background, not “three times”; newer background estimate 0.1 E/MSY); CITES (more than 40,000 species; illegal trade worth billions); Migratory Bird Treaty Act (1916 treaty with Great Britain for Canada; more than 1,000 species); Kyoto (China ratified it but had no binding target); Paris Agreement adopted 2015, U.S. withdrawal 2025–26; protected areas 17.6 percent of land and 8.4 percent of ocean (2024); 36 hotspots; Yellowstone wolf debate; Elwha and Klamath dam removals. | Correction / Update |
-| **5.5** | Figure 5 flagged: the map shows 34 hotspots; there are now 36. | Image flag |
+| **5.5** | Figure 5 flagged: the map shows 34 hotspots; there are now 36. **Resolved (Nov 2026):** replaced with Conservation International’s map of all 36 hotspots (CC BY-SA 4.0). | Resolved |
 | **5.5** | Blue box: conservation law in 2026 (ESA “harm” definition rescinded, effective Sept. 2026; 30×30 and the Kunming-Montreal framework; High Seas Treaty in force Jan. 2026). | Update |
 | **5.5** | Green box: the Madrean Pine-Oak Woodlands hotspot and the Sky Islands. | Local addition |
 | **5.5** | Green box: preserves and working ranches (San Pedro Riparian NCA, San Bernardino and Leslie Canyon NWRs, Appleton-Whittell Research Ranch, Malpai Borderlands Group). | Local addition |
@@ -184,6 +188,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **5.6** | New review questions 11–25 on the local and updated material, tagged by section, with an answer key (Fisher’s key for 1–10 repeated beside it). | Local addition |
 | **5.6** | “Apply it locally” box with five prompts (pollinator count, lovegrass vs. grama, visit a preserve, bats at hummingbird feeders, citizen science). | Local addition |
 | **5.6** | Attributions: dead cnx.org link replaced; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Figures** | Figures placed. New or replaced: 800,000 years of CO₂ (Our World in Data); Grinnell Glacier, 1938–2021 (NPS/USGS); Chiricahua National Park (Steve Merkley); the 36-hotspot map; the ground pangolin (license corrected to CC BY-SA 2.0); El Jefe the jaguar (USFWS) and a Gila monster (Steve Merkley) in boxes. Other figures from OpenStax. | Replace |
 
 ## Chapter 6: Environmental Hazards & Human Health
 
@@ -198,7 +203,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **6.1** | Green box: DDT, cotton fields, and Arizona’s eagles (1969 state ban; the Gila River pesticide advisory, 1991–2015; bald eagle and peregrine recovery). | Local addition |
 | **6.2** | Corrections: the “traditional vs. modern hazards” ratios are dated to a World Bank analysis from the 2000s; WHO’s malnutrition/WASH finding dated to 2008 (not “recently”); the leading infectious killers of young children are pneumonia and other respiratory infections, which indoor air pollution makes worse (Fisher attributes them to indoor air pollution); “sudden” → “severe” acute respiratory syndrome; garbled influenza list fixed; HIV paragraph (2002 data, “virtually unknown 20 years ago,” “leading cause of death in sub-Saharan Africa”) rewritten. | Correction |
 | **6.2** | Updates in the text: child diarrhea deaths (444,000 a year, not 700,000 in India alone); household air pollution (2.1 billion people, 3.2 million deaths, 237,000 under age 5); urban air pollution now worst in South Asia; under-5 deaths (4.9 million in 2024); WASH (2.1 billion lack safely managed water and 3.4 billion safely managed sanitation, 2024; 1.4 million WASH-attributable deaths, 2019); intestinal worms (1.5 billion people); trachoma (1.9 million); malaria (282 million cases, 610,000 deaths, 2024; malaria in pregnancy); Ebola 2014–2016 totals; HIV (41 million living with HIV, 570,000 deaths, 1.2 million new infections, 2025); U.S. antimicrobial resistance (9.7 million infections and 50,800 deaths, 2023 data); unnecessary antibiotic prescribing (at least 28%). | Update |
-| **6.2** | Flag: the Figure 4 video link (Harvard MEGA-plate experiment) does not work in print. | Flag |
+| **6.2** | Flag: the Figure 4 video link (Harvard MEGA-plate experiment) does not work in print. **Resolved (Nov 2026):** Figure 4 is now three still frames from the experiment’s open-licensed video, with the video link in the caption. | Resolved |
 | **6.2** | Green box: extreme heat as Arizona’s deadliest environmental hazard (statewide and Maricopa deaths; Cochise County; Chief Heat Officer). | Local addition |
 | **6.2** | Blue box: emerging and re-emerging diseases in 2025–2026 (Bundibugyo Ebola in DRC; H5N1 in U.S. dairy cattle; U.S. loss of measles elimination status). | Update |
 | **6.2** | Green box: mosquito-borne diseases at our doorstep (*Culex* vs. *Aedes aegypti*; 2026 West Nile cases in Sierra Vista; Sonora dengue; Arizona’s first local dengue, 2022). | Local addition |
@@ -222,6 +227,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **6.6** | New review questions 11–25 on the local and updated material, tagged by section, with an answer key (Fisher’s key for 1–10 repeated beside it). | Local addition |
 | **6.6** | “Apply it locally” box with five prompts (fish advisory map, your water report, mosquito patrol, radon test, heat plan). | Local addition |
 | **6.6** | Attributions: dead cnx.org, World Bank, and EPA links replaced; OSHA link marked as no longer online; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Figures** | Figures placed. Opener: the Valley fever fungus (CDC). Table 1 retyped as a text table. New or replaced: deaths by risk factor and child stunting (Our World in Data); MRSA (CDC); MEGA-plate frames; Peña Blanca Lake; nail polish; the Love Canal danger sign (EPA). | Replace |
 
 ## Chapter 7: Water Availability and Use
 
@@ -243,7 +249,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **7.3** | Corrections to Fisher’s text: “phosphorous” → “phosphorus”; “which is supports” → “which supports.” | Correction |
 | **7.3** | Fisher’s water-access, death, and Gallup figures updated in the text (2024–2026). An “Updated figures” box on child deaths from unsafe water, sanitation, and hygiene (WHO 2023). | Update |
 | **7.3 (new)** | Two-part local case: Bisbee’s mining legacy — (1) the sulfate plume near Naco and pollution residence time; (2) acid mine drainage chemistry and the Mule Gulch cleanup. A separate local box covers naturally occurring arsenic in Arizona groundwater and private wells. | New |
-| **7.3** | Figure 1 (WHO map of 2004 data) flagged as a candidate for a current replacement visual. Not changed here. | Flag |
+| **7.3** | Figure 1 (WHO map of 2004 data) flagged as a candidate for a current replacement visual. Not changed here. **Resolved (Nov 2026):** replaced with an Our World in Data map of deaths from unsafe water, 2023. | Resolved |
 | **7.4** | Section 7.4 added. Fisher’s text is reproduced as published, with figure placeholders; the reproduced text is not marked as a change. The heading “CLEAN WATER ACT” is set in title case. | Shown |
 | **7.4** | Corrections to Fisher’s text: “floatation” → “flotation” (text and Figure 1 caption); “estimates an estimated cost savings” → “estimates a cost savings”; “Leonard G.via” → “Leonard G. via.” | Correction |
 | **7.4** | Waterborne-disease deaths updated in the text (WHO 2023). Two “Updated figures” boxes: nanoplastics in bottled water (PNAS 2024); the Clean Water Act after Sackett v. EPA (2023), pending WOTUS rules (2025–2026), and Arizona’s Surface Water Protection Program. | Update |
@@ -255,6 +261,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **7.7** | Corrections to Fisher’s text: “2030 north and south latitude” → “30° north and south latitude” (a lost degree sign; Section 7.1 gives 30 degrees); “must by entering” → “must be entering”; “residence times of each pollutant is” → “residence times of the pollutants are”; missing space in the page attribution. | Correction |
 | **7.7** | Waterborne-disease death figure in the summary updated in the text (WHO 2023). | Update |
 | **7.7 (new)** | Arizona Edition summary box; 15 new multiple-choice review questions (11–25) on the local material in Sections 7.1–7.6, with an answer key; four “Apply it locally” short-answer prompts; Arizona Edition attribution line. | New |
+| **Figures** | Figures placed. Every CK-12 thumbnail replaced with a full-size open image. Opener: the San Pedro River (BLM). Local swaps: a flash flood near Tucson, Horseshoe Bend (Steve Merkley), Lake Mead’s bathtub ring in 2026, the CAP canal, and the San Pedro River (Steve Merkley, Section 7.6). New: the “From drain to aquifer” diagram (7.4) and a 1973 EPA photo of the Cuyahoga River (7.4). The Arizona Edition charts now read CC BY-NC 4.0. | Replace |
 
 ## Chapter 8: Food & Hunger
 
@@ -281,6 +288,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **8.3** | New review questions 6–20 on the local and updated material, tagged by section, with an answer key (Fisher’s key for 1–5 repeated beside it). | Local addition |
 | **8.3** | “Apply it locally” box with five prompts (Map the Meal Gap, reading bioengineered labels, a Palmer amaranth hunt, native milkweed and the Southwest Monarch Study, talking to a farmer). | Local addition |
 | **8.3** | Attributions: dead CK12 link marked as no longer online; recent-science.com and World Bank links updated; CC BY-NC sources (CK12, Maghari & Ardekani) are compatible with this noncommercial edition; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Figures** | Figures placed. Opener: a Sulphur Springs Valley farm (Steve Merkley). Section 8.1 Figure 1 is a new chart of obesity and undernourishment by world region, 2024. Section 8.2: teosinte and maize (John Doebley; replaces a dead link), wild cabbage (license corrected to CC BY-SA 3.0), the FDA breeding graphic, and Golden Rice (IRRI). | Replace |
 
 ## Chapter 9: Conventional & Sustainable Agriculture
 
@@ -302,7 +310,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **9.3** | Green box: dust on I-10 (2016 crashes between Bowie and San Simon after land was cleared for orchards; ADOT dust warning system; Willcox Playa). | Local addition |
 | **9.3** | Blue box: how food affects the climate (food systems about 34% of emissions; agriculture’s share of methane and nitrous oxide; land clearing). | Update |
 | **9.4** | Corrections and updates in the text: the old claim that 99% of pesticide poisonings occur in developing countries is replaced (most serious poisonings occur in low- and middle-income countries); Parkinson’s disease added to the list of health effects linked to pesticides; the Stockholm Convention (2001) named as the treaty that bans most POPs; grammar fix (“who are then eaten” → “these animals are then eaten”); missing space after “grasshopper effect.” | Correction / Update |
-| **9.4** | Image flag: Figure 1 (boll weevil) is licensed CC BY-NC-ND 4.0; replace it before publishing. | Flag |
+| **9.4** | Image flag: Figure 1 (boll weevil) is licensed CC BY-NC-ND 4.0; replace it before publishing. **Resolved (Nov 2026):** replaced with a public-domain USDA Agricultural Research Service photo. | Resolved |
 | **9.4** | Green box: who decides what is a pest? The prairie dog (poisoned out of Arizona by about 1960; reintroduced at Las Cienegas NCA in 2008; a keystone species). | Local addition |
 | **9.4** | Green box: the boll weevil, a pest Arizona eliminated (stub cotton and the 1978–82 outbreak; ACRPC; host-free period; eradication declared in 1991; the native Thurberia weevil on Arizona wild cotton). | Local addition |
 | **9.4** | Blue box: pesticide decisions in the United States (chlorpyrifos limited to 11 crops; dicamba vacated in 2020 and 2024 and reapproved in 2026; paraquat banned in about 74 countries and by Vermont in 2026). | Update |
@@ -318,6 +326,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **9.6** | New review questions 11–25 on the local and updated material, tagged by section (three per section), with an answer key (Fisher’s key for 1–10 repeated beside it). | Local addition |
 | **9.6** | “Apply it locally” box with five prompts (soil detective, leaf check for iron chlorosis, Murray Springs, reading a pesticide label, talking to a grower). | Local addition |
 | **9.6** | References: dead cnx.org, AFSIC, and World Bank links updated; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
+| **Figures** | Figures placed. Opener: center-pivot irrigation in Arizona (USGS). New or replaced: an Arizona duripan; the Murray Springs “black mat”; a soil-horizons diagram; a nutrient-cycle diagram; the boll weevil (USDA); a biomagnification diagram; the “grasshopper effect” diagram (Arizona Edition); the tamarisk beetle; a pollinator strip; no-till corn (USDA NRCS). | Replace |
 
 ## Chapter 10: Air Pollution, Climate Change, & Ozone Depletion
 
@@ -331,7 +340,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **10.1** | Blue box: how clean is clean enough? (WHO 2021 guideline; EPA’s 2024 PM₂.₅ standard of 9 µg/m³, the 2025 attempt to vacate it, and the June 2026 D.C. Circuit ruling). | Update |
 | **10.2** | Corrections: “breaks lose” → “breaks loose”; “CCO” → “CC0” in the Figure 5 credit; the CFC calculations were published in 1974 by Molina and Rowland (not 1973); the Montreal Protocol was signed in 1987 and became the first universally ratified UN treaty in 2009 (Fisher says it “was ratified by nations all over the world” two years after 1985); “96 chemicals” → nearly 100; the stratosphere begins about 10–15 km up, with most ozone at 15–35 km. | Correction |
 | **10.2** | Update in the text: the illegal CFC-11 emissions found in 2018 were traced to foam production in eastern China and fell back by 2019 after a crackdown. | Update |
-| **10.2** | Image flag: Figure 3 is labeled “CC BY-SA-NC” (nonstandard; probably CC BY-NC-SA); check and replace before any commercial use. | Flag |
+| **10.2** | Image flag: Figure 3 is labeled “CC BY-SA-NC” (nonstandard; probably CC BY-NC-SA); check and replace before any commercial use. **Resolved (Nov 2026):** replaced with an original Arizona Edition diagram of how chlorine destroys ozone. | Resolved |
 | **10.2** | Blue box: saving the ozone layer also protects the climate (1995 Nobel Prize; Montreal Protocol avoided about 2.5 °C of warming; Kigali Amendment and the U.S. AIM Act). | Update |
 | **10.2** | Blue box: the ozone layer today (2025 hole fifth-smallest since 1992; ODS down about a third; recovery projected for about 2040–2066; volcanoes and wildfire smoke). | Update |
 | **10.2** | Green box: sun, altitude, and skin cancer in Arizona (UV Index; about 10% more UV per 1,000 m; Arizona melanoma rate 28.9 vs. 22.5 per 100,000; the UA skin cancer registry). | Local addition |
@@ -357,6 +366,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **10.4** | Blue box: the scientific consensus, 2021–2026 (IPCC AR6; National Academies 2025 “beyond scientific dispute”; the January 2026 U.S. withdrawal from the IPCC; open scientific questions). | Update |
 | **10.4** | Corrections in the second half of 10.4: Figure 3 caption “over the course 420,000 years” → “over the course of”; “a disease the affects” → “that infects”; “the last ice age which ended several thousand years ago” → about 11,700 years ago; “Carbon dioxide can stay in the atmosphere for nearly a century” → much of it for centuries, 15–40% still present after 2,000 years. | Correction |
 | **10.4** | Updates in the text: temperature projections (2–11.5 °F by 2100 → IPCC AR6 1.4–4.4 °C by 2081–2100; 1.5 °C reached in the early 2030s in all scenarios); Arctic and Antarctic sea ice records; sea level (8–9 in. since 1880, rate doubled since 1993, IPCC 1–3 ft by 2100, NOAA 10–12 in. on U.S. coasts by 2050); ocean acidification (\~30%; planetary boundary crossed in 2025; fourth global bleaching event, cross-referenced to 3.4 and 5.4); dengue record of 14 million cases in 2024; the AR5 reading replaced with the AR6 Synthesis Report; NASA link flagged. | Update |
+| **Figures** | Figures placed. Opener: a 2011 haboob over Phoenix. New or replaced: the ozone molecule and ozone-by-altitude graph (public domain); the CFC–ozone diagram (Arizona Edition); the 2024 Antarctic ozone hole (NASA); NASA’s energy-budget diagram; 800,000 years of CO₂ (Our World in Data); the Vostok ice-core figure (OpenStax *Biology 2e*); a Mount Graham red squirrel in the Sky Islands box. | Replace |
 
 ## Chapter 11: Conventional & Sustainable Energy
 
@@ -365,20 +375,20 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **Front** | Change log added. | New |
 | **11.1** | Corrections: “have and some environmental and health cost … distribution of energy is not equally distributed” fixed; “Fossils fuels” → “Fossil fuels”; “Unites States” → “United States”; “has lead … to developing” → “has led … to develop”. | Correction |
 | **11.1** | Updates in the text: U.S. oil dependence (2009 imports) updated for the shale boom (largest producer since 2018, records 2023–2025, net petroleum exporter since 2020, crude imports mostly from Canada); OPEC membership (Qatar, Ecuador, Angola, and the UAE gone; 11 members) and OPEC+; Iraq quota sentence removed; 2022 and 2026 price shocks added. | Update |
-| **11.1** | Image flags: Figures 2–4 use 2009–2010 data; no Figure 1 in this section; Figure 3 BP data now published by the Energy Institute. | Flag |
+| **11.1** | Image flags: Figures 2–4 use 2009–2010 data; no Figure 1 in this section; Figure 3 BP data now published by the Energy Institute. **Resolved (Nov 2026):** Figure 2 (2009 imports) dropped; the section’s figures are renumbered 1–2 and replaced with current Our World in Data charts of oil production by region and U.S. CO₂ by fuel. | Resolved |
 | **11.1** | Green box: the energy transition runs on copper (Arizona \~70% of U.S. mined copper; EVs up to 4× the copper; Bisbee’s Lavender Pit; Resolution Copper and Oak Flat). | Local addition |
 | **11.1** | Green box: where Cochise County’s energy comes from (no refineries in Arizona; the SFPP East and West Lines and the 2003 rupture; the Apache Generating Station, AEPCO and SSVEC; the October 2026 DOE award to keep its last coal unit running). | Local addition |
 | **11.1** | Blue box: U.S. energy by the numbers (2025 crude production record of 13.6 million b/d; consumption 96 quads, 82% fossil; 2025 electricity mix). | Update |
 | **11.1** | Blue box: oil and geopolitics in 2026 (the war with Iran and the Strait of Hormuz; Brent up about 65% in March and briefly \$126; global oil prices; the UAE leaves OPEC). | Update |
 | **11.2** | Corrections in the first half of 11.2: “Fossil fuels comes” → “come”; “Nitrous oxides” → “Nitrogen oxides”; “Volatile Organic Carbons” → “volatile organic compounds”; tar sands and oil shale described as unconventional (not “conventional”) resources; black lung “If exposure is stopped the outcome is good” corrected (it cannot be cured). | Correction |
 | **11.2** | Updates in the text: oil’s share of world (37% → \~30%) and U.S. (43% → 38%) energy; peak oil production → the peak-demand debate; reserves 1.3 → \~1.57 trillion barrels; leaded avgas (cross-referenced to 10.1); Alberta oil sands and in-situ extraction; oil shale vs. shale (tight) oil; Deepwater Horizon (134 million gallons, the 2011 commission, the \$20.8 billion settlement, long-term harm); the \$350 billion import bill put in context; coal (17% of electricity in 2025, peak production in 2008, 533 million tons in 2025, largest reserves); coal’s CO₂ share; Kingston coal ash spill; valley fills. | Update |
-| **11.2** | Image flags: Figure 3 (2010 projections), Figure 4 (ProPublica, CC BY-NC-ND), Figure 7 (2009 data); no Figure 6 in this section. | Flag |
+| **11.2** | Image flags: Figure 3 (2010 projections), Figure 4 (ProPublica, CC BY-NC-ND), Figure 7 (2009 data); no Figure 6 in this section. **Resolved (Nov 2026):** Figure 3 replaced with U.S. electricity by source (1985–2025); Figure 4 with a public-domain EPA diagram of well types; Figure 7 with U.S. energy use by source and renumbered Figure 6. | Resolved |
 | **11.2** | Blue box: a nuclear revival? (Vogtle 3 and 4; Palisades, Crane, and Duane Arnold restarts; the May 2025 executive orders; small modular reactors; construction worldwide). | Update |
 | **11.2** | Green box: Palo Verde, a nuclear plant in the desert (largest U.S. power plant by generation; about a third of Arizona’s electricity; cooled with 20+ billion gallons of treated wastewater, cross-referenced to Ch 7; licenses to 2045–2047). | Local addition |
 | **11.2** | Green box: the uranium legacy of the Colorado Plateau (500+ abandoned mines on the Navajo Nation; Church Rock 1979; the 2005 Navajo ban; Baaj Nwaavjo I’tah Kukveni and the Pinyon Plain Mine). | Local addition |
 | **11.3** | Corrections in the first half of 11.3: “needed be cut down” → “need to be cut down”; “Colgate College” → “Colgate University”; missing punctuation after “artificial reefs”; “undeveloped countries” → “developing countries”; landfill gas “The only environmental impacts are from the construction of the plant itself” corrected (landfills leak methane; burning releases CO₂ and pollutants). | Correction |
 | **11.3** | Updates in the text: hydropower “35% of U.S. renewable energy” → 5.6% of U.S. electricity and about a quarter of renewable electricity in 2025 (passed by wind in 2019 and since by solar); reservoir methane; biomass carbon neutrality qualified; 2.1 billion people still cook with polluting fuels (cross-referenced to 10.1); U.S. ethanol (largest producer; 35–40% of the corn crop; E10 and the Renewable Fuel Standard); the debate over corn ethanol’s climate benefit (Lark et al. 2022). | Update |
-| **11.3** | Image flag: Figure 4 rooftop solar photo (UIC, no license). | Flag |
+| **11.3** | Image flag: Figure 4 rooftop solar photo (UIC, no license). **Resolved (Nov 2026):** replaced with rooftop solar on the Mazatzal Hotel, Tonto Apache Reservation, Payson (U.S. DOE, public domain). | Resolved |
 | **11.3** | Green box: Arizona’s solar boom (\~18% of Arizona electricity; 4th in solar capacity; battery storage; Solana and Agua Caliente; agrivoltaics research at Biosphere 2; desert habitat and rooftop-solar debates; PVWatts exercise). | Local addition |
 | **11.3** | Green box: wind from New Mexico, through the San Pedro Valley (SunZia, fully operational June 2026; the 550-mile HVDC line; tribal and conservation objections in the San Pedro River Valley; the 2023 construction pause). | Local addition |
 | **11.3** | Blue box: solar, wind, and batteries today (renewables overtook coal worldwide in 2025; U.S. 2025 additions; the July 2025 tax credit deadlines; the December 2025 offshore wind stop-work orders). | Update |
@@ -388,14 +398,15 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **11.4** | New review questions 11–25 (three for 11.1, six each for 11.2 and 11.3), balanced so each letter A–E is correct three times, with an answer key. | Local addition |
 | **11.4** | Apply it locally: utility power mix, gasoline vs. Brent prices, EIA Energy Atlas, rooftop solar and PVWatts, Lake Powell elevation. | Local addition |
 | **11.4** | Attributions: broken EEA link and dead cnx.org link replaced; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
-| **11.3** | Image flag: Figure 3 woodchips photo (“Ulrichulrich”, no license). | Flag |
+| **11.3** | Image flag: Figure 3 woodchips photo (“Ulrichulrich”, no license). **Resolved (Nov 2026):** replaced with a woodchip photo by Russel Wills (CC BY-SA 2.0). | Resolved |
 | **11.3** | Blue box: taking dams down (2,000+ U.S. removals, mostly in the past 30 years; the Elwha; the 2024 Klamath removal and the Chinook salmon return in 2024–2025). | Update |
 | **11.3** | Green box: turning forest thinning into power (Novo BioPower in Snowflake, Arizona’s only biomass plant; APS and SRP contracts through 2033; slash burning; wood stoves in Cochise County). | Local addition |
 | **11.3** | Corrections in the second half of 11.3: “Five percent of U.S. renewable energy comes from geothermal” corrected (Fisher’s description is of geothermal heat pumps; geothermal power is \~0.4% of U.S. electricity); “20 feet (5 meters)” → 6 meters. | Correction |
 | **11.3** | Updates in the text: enhanced geothermal and Fervo’s Cape Station; solar (1% of renewables in 2009 → \~9% of all U.S. electricity in 2025); wind (40,181 MW in 2010 → \~170,000 MW; 11% of U.S. electricity; Iowa and South Dakota over half); bat curtailment; renewables overtaking coal worldwide in 2025; the solar-area calculation updated (19 TW of human energy use; \~3.6 TW of electricity; an area about the size of Pennsylvania; modern panels about twice as efficient). | Update |
-| **11.2** | Image flags: Figure 1 coal production data end in 2010; Figure 2 (“Source: Flashdark”) has no license. | Flag |
+| **11.2** | Image flags: Figure 1 coal production data end in 2010; Figure 2 (“Source: Flashdark”) has no license. **Resolved (Nov 2026):** Figure 1 replaced with U.S. fossil fuel production, 1965–2025; Figure 2 with an aerial photo of mountaintop removal in Kentucky by Doc Searls (CC BY 2.0). | Resolved |
 | **11.2** | Blue box: peak oil demand? (103 million b/d in 2025; IEA 2025 scenarios; electric cars one in four new cars worldwide; the U.S. tax credit expiration and the 2026 rebound). | Update |
 | **11.2** | Blue box: coal’s long decline, and an effort to slow it (2008 peak; the 2025 rebound; executive orders, DOE emergency orders, and funding, cross-referenced to the Apache Generating Station in 11.1; coal worldwide). | Update |
 | **11.2** | Green box: Arizona’s coal plants and the communities that depended on them (Black Mesa, the Kayenta Mine, and the Navajo Generating Station; the slurry pipeline and the N-aquifer; 2019 closures and Navajo and Hopi revenue losses; Cholla closed in 2025; three coal plants left). | Local addition |
 | **11.2** | Corrections in the second half of 11.2: nuclear power comes from fission, not “radioactive decay”; “19.1 trillion kWh” (world total electricity, not nuclear) and “9% of U.S. electricity” (nuclear supplies about 18% of U.S. electricity, 9% of total energy) fixed; “are omitted” → “are emitted”; “does not produce ash or toxic emissions” qualified. | Correction |
 | **11.2** | Updates in the text: natural gas shares (\~25% world, 36% U.S.); methane leaks (oil and gas the largest industrial source; 2.3% leak rate); shale gas growth (record \~43 Tcf in 2025; \~90 years of resources); methane’s 20-year warming effect; fracking wastewater earthquakes in Oklahoma; electricity mix 2010 vs. 2025; net gas exporter since 2017 and largest LNG exporter since 2023; spent fuel storage and Yucca Mountain; Fukushima evacuations, restarts, and the 2023 water release; reactors under construction worldwide. | Update |
+| **Figures** | Figures placed. Opener: the Solana solar plant near Gila Bend (DOE). Figures renumbered (11.1: 1–2; 11.2: 1–6). Current Our World in Data charts replace the 2009–2010 EIA charts; new photos of Hoover Dam’s power plant (2026), rooftop solar in Payson, and a wind turbine near Snowflake. | Replace |
