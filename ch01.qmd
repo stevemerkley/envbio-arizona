@@ -214,7 +214,7 @@ As you review scientific information, whether in an academic setting or as part 
 
 #### Suggested Supplementary Reading:
 
-Sundermier, A. 2016. "These 5 mind-melting thought experiments helped Albert Einstein come up with his most revolutionary scientific ideas." *Business Insider*. \<https://www.businessinsider.com/5-of-albert-einsteins-thought-experiments-that-revolutionized-science-2016-7\>
+Sundermier, A. 2016. "These 5 mind-melting thought experiments helped Albert Einstein come up with his most revolutionary scientific ideas." *Business Insider*. <https://www.businessinsider.com/5-of-albert-einsteins-thought-experiments-that-revolutionized-science-2016-7>
 
 #### Attribution
 
@@ -515,7 +515,7 @@ The "Tragedy of the Commons" is applicable to what is arguably the most conseque
 
 #### Suggested Supplementary Reading
 
-Blankenbuehler, P. 2016*.* Why Hetch Hetchy is staying under water. *High Country News*. \<https://www.hcn.org/issues/48.9/why-hetch-hetchy-is-staying-under-water\>
+Blankenbuehler, P. 2016*.* Why Hetch Hetchy is staying under water. *High Country News*. <https://www.hcn.org/issues/48.9/why-hetch-hetchy-is-staying-under-water>
 
 #### Attribution
 
@@ -612,7 +612,7 @@ Today Arizona has 22 federally recognized tribes. Conflicts over sacred sites an
 
 #### Suggested Supplementary Reading
 
-Miller, E. "Flint Water Crisis: A Turning Point For Environmental Justice." *WOSU Public Media*.\<http://radio.wosu.org/post/flint-water-crisis-turning-point-environmental-justice\#stream/0\>
+Miller, E. "Flint Water Crisis: A Turning Point For Environmental Justice." *WOSU Public Media*.<http://radio.wosu.org/post/flint-water-crisis-turning-point-environmental-justice#stream/0>
 
 #### Attribution
 

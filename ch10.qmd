@@ -527,9 +527,9 @@ You can take steps at home, on the road, and in your office to reduce greenhouse
 
 #### Suggested Supplementary Reading:
 
-Intergovernmental Panel on Climate Change. 2023. AR6 Synthesis Report: Climate Change 2023, Summary for Policymakers. \<https://www.ipcc.ch/report/ar6/syr/\>
+Intergovernmental Panel on Climate Change. 2023. AR6 Synthesis Report: Climate Change 2023, Summary for Policymakers. <https://www.ipcc.ch/report/ar6/syr/>
 
-NASA. Climate Change. Website. \<https://science.nasa.gov/climate-change/\>
+NASA. Climate Change. Website. <https://science.nasa.gov/climate-change/>
 
 *This website by NASA provides a multi-media smorgasbord of engaging content.  Learn about climate change using data collected by NASA satellites and more.*
 

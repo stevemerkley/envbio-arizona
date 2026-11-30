@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Archivo:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout: review queue. Sticky header with progress + filters; one column of change cards. */
+  --paper:#f4f6f5; --surface:#ffffff; --ink:#1f2a33; --muted:#5d6b75; --rule:#dbe1e4;
+  --sky:#2f6ea5; --sky-wash:#e8f1f9; --mesquite:#4f7a3a; --mesquite-wash:#ecf4e6;
+  --del:#b3261e; --del-wash:#fbe9e7; --ins:#1d6b3a; --ins-wash:#e3f4e8; --dusk:#b4532a;
+  --display:"Archivo","Helvetica Neue",Arial,sans-serif; --body:"Literata",Georgia,serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --paper:#12181d; --surface:#1a2228; --ink:#e4e9ec; --muted:#9fb0bb; --rule:#2c3740;
+  --sky:#7fb4e3; --sky-wash:#172838; --mesquite:#9dcb7f; --mesquite-wash:#1a2a1b;
+  --del:#ff9a8f; --del-wash:#3a1c1a; --ins:#8fe0a9; --ins-wash:#173322; --dusk:#f0a27a; color-scheme:dark; } }
+:root[data-theme="dark"]{
+  --paper:#12181d; --surface:#1a2228; --ink:#e4e9ec; --muted:#9fb0bb; --rule:#2c3740;
+  --sky:#7fb4e3; --sky-wash:#172838; --mesquite:#9dcb7f; --mesquite-wash:#1a2a1b;
+  --del:#ff9a8f; --del-wash:#3a1c1a; --ins:#8fe0a9; --ins-wash:#173322; --dusk:#f0a27a; color-scheme:dark; }
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper); color:var(--ink); font-family:var(--display); font-size:15px}
+header{position:sticky; top:0; z-index:5; background:var(--surface); border-bottom:1px solid var(--rule); padding:14px 20px 12px}
+.hrow{display:flex; flex-wrap:wrap; align-items:center; gap:10px 18px; max-width:980px; margin:0 auto}
+h1{font-size:19px; font-weight:800; margin:0}
+h1 span{color:var(--mesquite)}
+select,button,textarea{font:inherit; color:inherit}
+select{padding:6px 10px; border:1px solid var(--rule); border-radius:8px; background:var(--surface)}
+.prog{flex:1; min-width:200px; display:flex; align-items:center; gap:10px}
+.bar{flex:1; height:8px; background:var(--rule); border-radius:5px; overflow:hidden; display:flex}
+.bar i{display:block; height:100%}
+.bar .a{background:var(--ins)} .bar .r{background:var(--del)}
+.count{font-variant-numeric:tabular-nums; color:var(--muted); white-space:nowrap}
+.filters{display:flex; flex-wrap:wrap; gap:6px; max-width:980px; margin:10px auto 0}
+.chip{border:1px solid var(--rule); background:var(--surface); border-radius:999px; padding:4px 11px; cursor:pointer; font-size:13.5px; font-weight:600; color:var(--muted)}
+.chip[aria-pressed="true"]{background:var(--ink); color:var(--surface); border-color:var(--ink)}
+.chip:focus-visible,button:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--dusk); outline-offset:2px}
+.bulk{margin-left:auto; display:flex; gap:6px; flex-wrap:wrap}
+.btn{border:1px solid var(--rule); background:var(--surface); border-radius:8px; padding:6px 12px; cursor:pointer; font-weight:600}
+.btn:hover{border-color:var(--ink)}
+.status{max-width:980px; margin:8px auto 0; font-size:12.5px; color:var(--muted); min-height:1em}
+main{max-width:980px; margin:0 auto; padding:18px 20px 80px; display:grid; gap:14px}
+.howto{background:var(--surface); border:1px solid var(--rule); border-radius:12px; padding:14px 18px; color:var(--muted); line-height:1.5}
+.howto b{color:var(--ink)}
+.card{background:var(--surface); border:1px solid var(--rule); border-left:6px solid var(--rule); border-radius:12px; padding:14px 18px 12px; display:grid; gap:10px}
+.card.accept{border-left-color:var(--ins)} .card.reject{border-left-color:var(--del)}
+.meta{display:flex; flex-wrap:wrap; gap:6px 12px; align-items:center; font-size:12.5px; color:var(--muted)}
+.meta .sec{font-weight:700; color:var(--ink)}
+.tag{font-size:11px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; border-radius:5px; padding:2px 7px}
+.t-typo{background:var(--rule); color:var(--muted)} .t-number{background:var(--sky-wash); color:var(--sky)}
+.t-wording{background:#fbeee4; color:var(--dusk)} .t-new{background:var(--mesquite-wash); color:var(--mesquite)}
+.t-update{background:var(--sky-wash); color:var(--sky)} .t-event{background:#fbeee4; color:var(--dusk)} .t-correction{background:var(--rule); color:var(--ink)}
+.t-suggestion{background:var(--mesquite-wash); color:var(--mesquite)} .t-link{background:var(--rule); color:var(--muted)} .t-retire{background:var(--rule); color:var(--muted)}
+.why{font-size:14px; line-height:1.5; color:var(--ink)} .src{font-size:13px; color:var(--muted); line-height:1.5} .src a{color:var(--sky)}
+.conf{font-size:11px; font-weight:700; border-radius:5px; padding:2px 7px; border:1px solid var(--rule)} .conf.low{color:var(--del); border-color:var(--del)}
+.t-blue{background:var(--sky-wash); color:var(--sky)} .t-green{background:var(--mesquite-wash); color:var(--mesquite)}
+.diff{font-family:var(--body); font-size:16px; line-height:1.6}
+.diff .ctx{color:var(--muted)}
+del{background:var(--del-wash); color:var(--del); text-decoration:line-through; padding:0 2px; border-radius:3px}
+ins{background:var(--ins-wash); color:var(--ins); text-decoration:none; padding:0 2px; border-radius:3px}
+.boxtitle{font-weight:700; font-size:16px}
+.boxbody{font-family:var(--body); font-size:15px; line-height:1.55; border-radius:8px; padding:10px 14px; max-height:9.5em; overflow:hidden; position:relative}
+.boxbody.blue{background:var(--sky-wash)} .boxbody.green{background:var(--mesquite-wash)} .boxbody.gray{background:var(--paper)}
+.boxbody.open{max-height:none}
+.boxbody p{margin:0 0 .55em}
+.more{justify-self:start; background:none; border:none; color:var(--sky); cursor:pointer; padding:0; font-weight:600}
+.hint{font-size:13px; color:var(--dusk)}
+.act{display:flex; flex-wrap:wrap; gap:8px; align-items:center}
+.dec{border:1.5px solid var(--rule); background:var(--surface); border-radius:8px; padding:6px 14px; cursor:pointer; font-weight:700}
+.dec.acc[aria-pressed="true"]{background:var(--ins); border-color:var(--ins); color:var(--surface)}
+.dec.rej[aria-pressed="true"]{background:var(--del); border-color:var(--del); color:var(--surface)}
+.notebox{flex:1; min-width:220px}
+textarea{width:100%; min-height:36px; border:1px solid var(--rule); border-radius:8px; padding:6px 9px; background:var(--paper); resize:vertical; font-size:14px}
+.empty{color:var(--muted); text-align:center; padding:40px}
+@media (max-width:560px){ .bulk{margin-left:0} }
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow">
+    <h1>__H1__ · <span>Arizona Edition</span></h1>
+    <label for="chap" class="sr">Chapter</label>
+    <select id="chap"></select>
+    <div class="prog"><div class="bar" aria-hidden="true"><i class="a" id="pa"></i><i class="r" id="pr"></i></div><span class="count" id="count"></span></div>
+  </div>
+  <div class="filters" role="group" aria-label="Filter changes">
+    <button class="chip" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" data-f="open" aria-pressed="false">Undecided</button>
+    <button class="chip" data-f="update" aria-pressed="false">Updated facts</button>
+    <button class="chip" data-f="event" aria-pressed="false">Court cases &amp; events</button>
+    <button class="chip" data-f="correction" aria-pressed="false">Corrections</button>
+    <button class="chip" data-f="suggestion" aria-pressed="false">Reader suggestions</button>
+    <button class="chip" data-f="new" aria-pressed="false">New content</button>
+    <button class="chip" data-f="link" aria-pressed="false">Links</button>
+    <div class="bulk">
+      <button class="btn" id="accTypos">Accept all link fixes</button>
+      <button class="btn" id="accRest">Accept everything undecided</button>
+    </div>
+  </div>
+  <div class="status" id="status" role="status"></div>
+</header>
+<main id="list">
+  <div class="howto"><b>How this works.</b> Each card is one suggested change for the next edition, found by the yearly fact check or sent in by a reader. <b>Accept</b> makes the change; <b>Reject</b> leaves the book as it is. Write a note if you want different wording, and Claude will use it. Your choices save as you go. When you are done, tell Claude “apply the accepted changes”.</div>
+</main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const DATA = JSON.parse(document.getElementById('data').textContent);
+const LABEL = {update:'Updated fact', event:'Court case / event', correction:'Correction', suggestion:'Reader suggestion', new:'New content', link:'Link fix', retire:'Remove or past tense'};
+const HINT = {};
+const chapSel = document.getElementById('chap'), list = document.getElementById('list'), statusEl = document.getElementById('status');
+let chap = Object.keys(DATA)[0], filter = 'all', decisions = {}, db = null, loaded = false;
+for (const k of Object.keys(DATA)) { const o = document.createElement('option'); o.value = k; o.textContent = (k==='book' ? 'Whole book' : 'Chapter ' + String(+k.replace('ch',''))) + ' (' + DATA[k].length + ')'; chapSel.appendChild(o); }
+try { const h = location.hash.slice(1); if (DATA[h]) chap = h; } catch(e){}
+chapSel.value = chap;
+
+function esc(s){ return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function setStatus(t){ statusEl.textContent = t; }
+
+function cardHTML(d){
+  const dec = decisions[d.id]?.decision || '';
+  const note = decisions[d.id]?.note || '';
+  let tag = `<span class="tag t-${d.cat}">${LABEL[d.cat]||d.cat}</span>`;
+  if (d.confidence) tag += ` <span class="conf ${d.confidence==='low'?'low':''}">${esc(d.confidence)} confidence</span>`;
+  if (d.origin) tag += ` <span>${esc(d.origin)}</span>`;
+  if (d.kind === 'box') tag += ` <span class="tag t-${d.flavor||'gray'}">${d.flavor==='blue'?'Blue box':d.flavor==='green'?'Green box':'Box'}</span>`;
+  let body = '';
+  if (['edit','deletion','insertion'].includes(d.kind)) {
+    body = `<div class="diff"><span class="ctx">…${esc(d.before)}</span>${d.old?`<del>${esc(d.old)}</del>`:''}${d.new?`<ins>${esc(d.new)}</ins>`:''}<span class="ctx">${esc(d.after)}…</span></div>`;
+  } else if (d.kind === 'table-edit') {
+    body = `<div class="diff"><div><b>Before:</b> <span class="ctx">${esc(d.old)}</span></div><div><b>After:</b> ${esc(d.new)}</div></div>`;
+  } else {
+    const paras = (d.new||[]).map(p => `<p>${esc(p)}</p>`).join('');
+    const title = d.title ? `<div class="boxtitle">${esc(d.title.replace(/^(UPDATED|ARIZONA EDITION)[^:]*:\s*/,''))}</div>` : '';
+    body = `${title}<div class="boxbody ${d.flavor||'gray'}" id="b-${d.id}">${paras}</div>${(d.new||[]).join(' ').length>420?`<button class="more" data-more="${d.id}">Show all</button>`:''}`;
+  }
+  const hint = HINT[d.cat] ? `<div class="hint">${HINT[d.cat]}</div>` : '';
+  const why = d.why ? `<div class="why">${esc(d.why)}</div>` : '';
+  const srcs = (d.sources||[]).length ? `<div class="src">Sources: ${(d.sources||[]).map(s => /^https:\/\//.test(s.url||'') ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>` : esc(s.title||'')).join(' · ')}</div>` : '';
+  return `<article class="card ${dec}" id="${d.id}">
+    <div class="meta"><span class="sec">${esc(d.section)}</span>${tag}<span>${d.id}</span></div>
+    ${body}${why}${srcs}${hint}
+    <div class="act">
+      <button class="dec acc" data-id="${d.id}" data-d="accept" aria-pressed="${dec==='accept'}">Accept</button>
+      <button class="dec rej" data-id="${d.id}" data-d="reject" aria-pressed="${dec==='reject'}">Reject</button>
+      <div class="notebox"><label class="sr" for="n-${d.id}">Note</label><textarea id="n-${d.id}" data-note="${d.id}" placeholder="Note or requested wording (optional)">${esc(note)}</textarea></div>
+    </div></article>`;
+}
+function visible(d){
+  if (filter === 'all') return true;
+  if (filter === 'open') return !decisions[d.id]?.decision;
+  return d.cat === filter;
+}
+function render(){
+  const items = DATA[chap];
+  const how = list.querySelector('.howto').outerHTML;
+  const shown = items.filter(visible);
+  list.innerHTML = how + (shown.length ? shown.map(cardHTML).join('') : '<div class="empty">Nothing here. Try another filter.</div>');
+  progress();
+}
+function patch(){
+  for (const d of DATA[chap]) {
+    const card = document.getElementById(d.id); if (!card) continue;
+    const dec = decisions[d.id]?.decision || '';
+    card.classList.remove('accept','reject'); if (dec) card.classList.add(dec);
+    card.querySelectorAll('.dec').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.d === dec)));
+    const t = card.querySelector('textarea'); if (t && document.activeElement !== t) t.value = decisions[d.id]?.note || '';
+  }
+  progress();
+}
+function progress(){
+  const items = DATA[chap]; const n = items.length;
+  const a = items.filter(d => decisions[d.id]?.decision === 'accept').length;
+  const r = items.filter(d => decisions[d.id]?.decision === 'reject').length;
+  document.getElementById('pa').style.width = (100*a/n)+'%';
+  document.getElementById('pr').style.width = (100*r/n)+'%';
+  document.getElementById('count').textContent = `${a+r} of ${n} decided · ${a} accepted · ${r} rejected`;
+}
+async function save(id, patch){
+  decisions[id] = Object.assign({}, decisions[id], patch);
+  if (!db) { setStatus('Not saving: sign in to claude.ai to save your choices.'); return; }
+  try {
+    await db.doc('decisions/' + id).set(Object.assign({chapter: chap, id}, decisions[id], {updatedAt: new Date().toISOString()}));
+    setStatus('Saved.');
+  } catch(e) { setStatus('Could not save that change. Check your connection and try again.'); }
+}
+async function decide(id, d){
+  const cur = decisions[id]?.decision;
+  const next = cur === d ? '' : d;
+  await save(id, {decision: next});
+  const card = document.getElementById(id);
+  if (card) {
+    card.classList.remove('accept','reject'); if (next) card.classList.add(next);
+    card.querySelectorAll('.dec').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.d === next)));
+  }
+  progress();
+  if (filter === 'open' && next && card) card.remove();
+}
+list.addEventListener('click', e => {
+  const b = e.target.closest('.dec'); if (b) { decide(b.dataset.id, b.dataset.d); return; }
+  const m = e.target.closest('.more'); if (m) { const el = document.getElementById('b-'+m.dataset.more); el.classList.toggle('open'); m.textContent = el.classList.contains('open') ? 'Show less' : 'Show all'; }
+});
+list.addEventListener('change', e => { const t = e.target.closest('textarea'); if (t) save(t.dataset.note, {note: t.value}); });
+document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {
+  filter = c.dataset.f; document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', String(x === c))); render();
+}));
+chapSel.addEventListener('change', () => { chap = chapSel.value; try { history.replaceState(null,'','#'+chap); } catch(e){} render(); });
+async function bulk(pred, label){
+  const ids = DATA[chap].filter(d => !decisions[d.id]?.decision && pred(d)).map(d => d.id);
+  if (!ids.length) { setStatus('Nothing left to ' + label + '.'); return; }
+  setStatus('Saving ' + ids.length + ' decisions…');
+  for (const id of ids) await save(id, {decision:'accept'});
+  setStatus(`Accepted ${ids.length} changes.`); render();
+}
+document.getElementById('accTypos').addEventListener('click', () => bulk(d => d.cat === 'link', 'accept'));
+document.getElementById('accRest').addEventListener('click', () => bulk(() => true, 'accept'));
+
+render();
+setStatus('Connecting…');
+(async () => {
+  const timer = setTimeout(() => setStatus('Could not reach saved choices. You can still look through the changes.'), 10000);
+  try {
+    db = await claude.use('db');
+    if (!db) { clearTimeout(timer); setStatus('Not saving: sign in to claude.ai to save your choices.'); return; }
+    db.collection('decisions').onSnapshot(snap => {
+      clearTimeout(timer);
+      const docs = snap.docs || snap;
+      for (const d of docs) { const v = d.data ? d.data() : d; if (v && v.id) decisions[v.id] = {decision: v.decision || '', note: v.note || ''}; }
+      if (!loaded) { loaded = true; render(); } else { patch(); }
+      if (!snap.metadata || !snap.metadata.fromCache) setStatus('Your choices save automatically.');
+    }, () => { clearTimeout(timer); setStatus('Could not load saved choices.'); });
+  } catch(e) { clearTimeout(timer); setStatus('Saving is unavailable here.'); }
+})();
+</script>
+<style>.sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)}</style>
+</body>
+</html>

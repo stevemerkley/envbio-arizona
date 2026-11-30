@@ -10,6 +10,12 @@ edited by Steve Merkley for Bio 105 at Cochise College. Licensed CC BY-NC 4.0 (s
 Every page has a **"Suggest a correction or update"** link. It opens a GitHub issue where you can describe
 what should change and give a source. The editor reviews suggestions before each yearly edition.
 
+## Yearly updates
+
+The book is checked and updated once a year (starting in mid-January). The whole process is in
+[UPDATING.md](UPDATING.md); editorial rules are in [STYLE.md](STYLE.md); the scripts and the watchlist of
+fast-changing facts are in `_updates/`.
+
 ## How the book is published
 
 The website and the PDF are rebuilt automatically every time changes are pushed to the `main` branch

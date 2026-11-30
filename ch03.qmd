@@ -296,7 +296,7 @@ Southeastern Arizona had its own sulfur problem: the copper smelter at Douglas r
 
 #### Suggested Supplementary Reading
 
-Bruckner, M. 2018. The Gulf of Mexico Dead Zone. \[Website\] \<https://serc.carleton.edu/microbelife/topics/deadzone/index.html\>
+Bruckner, M. 2018. The Gulf of Mexico Dead Zone. \[Website\] <https://serc.carleton.edu/microbelife/topics/deadzone/index.html>
 
 #### Attribution
 
@@ -448,7 +448,7 @@ The Arctic has warmed nearly four times faster than the planet as a whole since 
 
 #### Suggested Supplementary Reading
 
-HHMI. 2018. *Biome Viewer*. \[Interactive Website\]. Howard Hughes Medical Institute. \<https://www.hhmi.org/biointeractive/biomeviewer\>
+HHMI. 2018. *Biome Viewer*. \[Interactive Website\]. Howard Hughes Medical Institute. <https://www.hhmi.org/biointeractive/biomeviewer>
 
 #### Attribution
 
