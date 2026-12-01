@@ -1,0 +1,111 @@
+### ch10-g01
+pnw | Wildfire smoke and air quality | Smoke from wildfires now causes the worst air days in the Northwest. | EPA AirNow; Washington Dept. of Ecology
+cal | Ozone in the San Joaquin Valley and LA | California has some of the worst ozone in the U.S. | American Lung Association State of the Air
+rock | Winter inversions | Cold valleys like Missoula trap smoke and pollution. | Montana DEQ air quality
+plains | Burning season and ozone | Spring prairie burning can raise ozone downwind. | Kansas Flint Hills Smoke Management Plan
+tx | Houston and ozone | Houston has struggled to meet ozone standards. | TCEQ Houston ozone
+lakes | Ozone along Lake Michigan | Lake breezes trap ozone along the lakeshore. | Lake Michigan Ozone Study
+miss | Industrial air in Louisiana | Air toxics near petrochemical plants. | Louisiana DEQ
+se | Ozone in the Smokies | Ozone and haze in Great Smoky Mountains NP. | NPS air quality
+fl | Saharan dust | Dust from Africa reaches Florida each summer. | NOAA Saharan dust
+ne | Ozone along I-95 | Ozone forms downwind of cities. | Ozone Transport Commission
+ak | Winter smoke in Fairbanks | Wood smoke in winter makes Fairbanks a nonattainment area. | Alaska DEC Fairbanks PM2.5
+hi | Vog | Volcanic smog from Kīlauea affects air quality. | USGS HVO vog
+
+### ch10-g02
+pnw | UV and outdoor recreation | Even in cloudy climates, high mountains raise UV exposure. | EPA UV Index
+cal | UV at the beach and in the mountains | UV is strong at high elevation and near water. | EPA UV Index
+rock | UV at high elevation | Mountains raise UV exposure. | EPA UV Index
+plains | UV and farm work | Outdoor workers face high UV exposure. | EPA UV Index
+tx | UV in Texas | High UV in South Texas. | EPA UV Index
+lakes | UV and skin cancer | Skin cancer rates in the Midwest. | NCI state cancer profiles
+miss | UV and skin cancer | Skin cancer rates in the South. | NCI state cancer profiles
+se | UV at high elevation | Appalachian peaks raise UV. | EPA UV Index
+fl | UV in Florida | Florida has high UV and high skin cancer rates. | NCI state cancer profiles
+ne | UV and snow | Snow reflects UV. | EPA UV Index
+ak | UV and snow | Snow and long spring days raise UV. | EPA UV Index
+hi | Extreme UV in Hawaiʻi | Hawaiʻi has some of the highest UV levels in the U.S. | EPA UV Index
+
+### ch10-g03
+pnw | Acid rain in the Northwest | Acid rain is rare, but smelters affected some areas. | Washington Dept. of Ecology
+cal | Nitrogen deposition | Air pollution adds nitrogen to forests and deserts. | UC Riverside research
+rock | Acid rain from smelters | The Anaconda smelter affected surrounding lands. | EPA Anaconda
+plains | Nitrogen from farms | Ammonia from farms adds nitrogen to ecosystems. | NADP
+tx | Power plant emissions | Coal plants and acid rain. | TCEQ
+lakes | Acid rain from Midwest power plants | Midwest coal plants caused acid rain in the Northeast. | EPA Acid Rain Program
+miss | Industrial emissions | Emissions from Gulf Coast industry. | Louisiana DEQ
+se | Acid rain in the Smokies | Acid rain harmed streams and forests. | NPS air quality
+fl | Nitrogen deposition | Air pollution adds nitrogen to Florida waters. | Local research
+ne | Acid rain in the Adirondacks | Acid rain made lakes fishless. | Adirondack Lakes Survey
+ak | Arctic haze | Pollution from Asia and Europe reaches Alaska. | NOAA Barrow Observatory
+hi | Vog and acid rain | Volcanic emissions cause acid rain. | USGS HVO
+
+### ch10-g04
+pnw | Air monitoring in Mount Rainier NP | National parks monitor air pollution and haze. | NPS air quality monitoring
+cal | Air monitoring in Sequoia NP | Sequoia has some of the worst ozone of any park. | NPS air quality
+rock | Air monitoring in Glacier and Yellowstone | Parks monitor haze and nitrogen. | NPS air quality
+plains | Air monitoring in Badlands NP | Parks monitor haze and nitrogen. | NPS air quality
+tx | Air monitoring at Big Bend | Big Bend monitors haze from distant sources. | NPS air quality
+lakes | Air monitoring at Isle Royale | Parks monitor mercury and haze. | NPS air quality
+miss | Air monitoring in national wildlife refuges | Refuges monitor air quality. | NADP
+se | Air monitoring in the Smokies | The Smokies monitor ozone, haze and acid rain. | NPS air quality
+fl | Air monitoring in Everglades NP | Parks monitor mercury and haze. | NPS air quality
+ne | Air monitoring in Acadia NP | Acadia monitors ozone and haze. | NPS air quality
+ak | Air monitoring in Denali | Denali monitors haze and pollution. | NPS air quality
+hi | Air monitoring at Mauna Loa | Mauna Loa monitors CO2 and other gases. | NOAA Mauna Loa Observatory
+
+### ch10-g05
+pnw | Reading past climate in old trees | Tree rings and lake sediments record megadroughts and the 1700 Cascadia earthquake. | Cascadia ghost forests (Atwater)
+cal | Tree rings and drought | Tree rings show megadroughts in California's past. | Stahle drought research
+rock | Tree rings and fire scars | Fire scars record past fires. | USFS fire history
+plains | Tree rings and drought | Tree rings show past droughts on the Plains. | University of Nebraska
+tx | Tree rings and drought | Tree rings show Texas droughts. | Texas tree-ring research
+lakes | Lake sediments and climate | Lake sediments record past climate. | University of Minnesota LacCore
+miss | Bald cypress tree rings | Ancient cypress record past droughts. | Stahle research
+se | Tree rings and drought | Old trees record Southern droughts. | Local research
+fl | Corals and climate | Coral cores record past climate. | USGS coral research
+ne | Tree rings and climate | Tree rings record Northeast climate. | Local research
+ak | Ice cores and tree rings | Ice cores and tree rings record Alaska's climate. | UAF research
+hi | Coral cores | Coral cores record Pacific climate. | University of Hawaiʻi
+
+### ch10-g06
+pnw | Urban heat in Portland | Heat mapping shows hot neighborhoods with little shade. | NOAA urban heat island mapping
+cal | Cool roofs in Los Angeles | LA requires cool roofs and tests cool pavement. | LA Bureau of Street Services
+rock | Urban heat in mountain towns | Growing towns create heat islands. | NOAA urban heat mapping
+plains | Urban heat in Plains cities | Heat islands in Oklahoma City and Wichita. | NOAA urban heat mapping
+tx | Urban heat in Texas cities | Houston and Dallas heat islands. | NOAA urban heat mapping
+lakes | Urban heat in Chicago | Green roofs on Chicago City Hall. | City of Chicago green roofs
+miss | Urban heat in New Orleans | Heat islands in New Orleans. | NOAA urban heat mapping
+se | Urban heat in Atlanta | Atlanta's heat island. | NOAA urban heat mapping
+fl | Urban heat in Miami | Miami's heat island. | NOAA urban heat mapping
+ne | Urban heat in New York | Heat islands in New York City. | NYC cool roofs program
+ak | Albedo and sea ice | Loss of sea ice lowers albedo. | NSIDC
+hi | Urban heat in Honolulu | Honolulu's heat island. | NOAA urban heat mapping
+
+### ch10-g07
+pnw | The Northwest is warming | Warming and smaller snowpacks. | NOAA State Climate Summaries
+cal | California is warming | Warming, drought and fire. | NOAA State Climate Summaries
+rock | The Northern Rockies are warming | Warming and smaller snowpacks. | NOAA State Climate Summaries
+plains | The Plains are warming | Warming and drought. | NOAA State Climate Summaries
+tx | Texas is warming | Warming and extreme heat. | NOAA State Climate Summaries
+lakes | The Great Lakes are warming | Warming lakes and less ice. | NOAA State Climate Summaries
+miss | The Gulf Coast is warming | Warming and sea-level rise. | NOAA State Climate Summaries
+se | The Southeast is warming | Warming and heavy rain. | NOAA State Climate Summaries
+fl | Florida is warming | Warming and sea-level rise. | NOAA State Climate Summaries
+ne | The Northeast is warming | Warming and heavy rain. | NOAA State Climate Summaries
+ak | Alaska is warming fast | Alaska warms faster than most places. | NOAA State Climate Summaries
+hi | Hawaiʻi is warming | Warming and drought. | NOAA State Climate Summaries
+
+### ch10-g08
+pnw | Species moving upslope | Subalpine trees and meadows shift upslope. | MeadoWatch; NPS
+cal | Species moving upslope | Yosemite small mammals shifted upslope. | Grinnell Resurvey Project
+rock | Pikas and whitebark pine | Mountain species run out of room. | NPS Pikas in Peril
+plains | Species moving north | Species shift north on the Plains. | Audubon climate reports
+tx | Species moving north | Subtropical species move north. | Audubon climate reports
+lakes | Species moving north | Moose decline in Minnesota as it warms. | Minnesota DNR moose
+miss | Species and sea-level rise | Marshes and coastal species move inland. | USGS
+se | Salamanders and spruce-fir | Mountain species run out of room. | Great Smoky Mountains NP
+fl | Species and sea-level rise | Key deer and coastal species lose habitat. | National Key Deer Refuge
+ne | Alpine species on Mount Washington | Alpine species run out of room. | Mount Washington Observatory
+ak | Shrubs and beavers move north | Beavers are spreading into the Arctic tundra. | Tape et al., beavers in the Arctic
+hi | Birds retreating upslope | Native birds lose habitat to mosquitoes. | USGS Hawaiian forest birds

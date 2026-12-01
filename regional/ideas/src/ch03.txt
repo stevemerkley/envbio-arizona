@@ -1,0 +1,125 @@
+### ch03-g01
+pnw | A salmon-forest food web | Salmon carry ocean nutrients inland; bears, eagles and even trees benefit. | Salmon–forest nutrient research (Reimchen; Helfield & Naiman)
+cal | A kelp forest food web | Sea otters eat urchins, which eat kelp; without otters, urchin barrens spread. | Monterey Bay Aquarium sea otter research
+rock | A Yellowstone food web | Wolves, elk, willows, beavers and scavengers form a well-studied food web. | Yellowstone Wolf Project
+plains | A prairie food web | Grasses, prairie dogs, ferrets, hawks and bison link the shortgrass food web. | U.S. Fish and Wildlife, black-footed ferret
+tx | A Gulf Coast marsh food web | Blue crabs and wolfberries feed endangered whooping cranes at Aransas. | Aransas National Wildlife Refuge
+lakes | A Great Lakes food web | Invasive mussels reshaped the food web from plankton to salmon. | NOAA GLERL food web research
+miss | A Louisiana marsh food web | Marsh grasses, shrimp, crabs and redfish support Louisiana's fisheries. | LSU AgCenter Sea Grant
+se | An Appalachian stream food web | Leaf litter feeds insects, which feed trout and salamanders. | Coweeta stream research
+fl | An Everglades food web | Periphyton, small fish, wading birds and alligators link the Everglades food web. | Everglades National Park
+ne | A Chesapeake Bay food web | Menhaden, striped bass and osprey depend on plankton in the bay. | Chesapeake Bay Program
+ak | A Bering Sea food web | Plankton, pollock, seabirds, seals and whales depend on sea ice timing. | NOAA Alaska Fisheries Science Center
+hi | A coral reef food web | Algae, herbivorous fish, corals and sharks form the reef food web. | Hawaiʻi DAR reef fish surveys
+
+### ch03-g02
+pnw | Contaminants in orcas | Southern Resident orcas carry high levels of PCBs from their salmon prey. | NOAA Southern Resident killer whale research
+cal | Mercury from the Gold Rush | Mercury used in gold mining still biomagnifies in San Francisco Bay fish. | USGS mercury in California; OEHHA fish advisories
+rock | Selenium and mercury in reservoirs | Fish advisories in mountain reservoirs warn about mercury. | Montana fish consumption advisories
+plains | Mercury in prairie lakes and rivers | State advisories list mercury in fish from reservoirs and rivers. | Kansas/Nebraska fish consumption advisories
+tx | Mercury in Caddo Lake fish | East Texas lakes have mercury advisories for bass. | Texas DSHS fish advisories
+lakes | PCBs in Great Lakes fish | Lake trout and salmon carry PCBs; state guides limit how much to eat. | Michigan "Eat Safe Fish" guides
+miss | Mercury in Gulf and river fish | Louisiana and Mississippi advise limits on some fish because of mercury. | Louisiana DEQ fish advisories
+se | Mercury in mountain streams and lakes | Fish advisories cover several Southern reservoirs. | Tennessee and North Carolina fish advisories
+fl | Mercury in Everglades fish and panthers | Mercury biomagnifies from Everglades water to bass to panthers. | Florida DOH fish advisories; Everglades mercury studies
+ne | PCBs in the Hudson River | GE's PCBs biomagnify in Hudson River fish, a long Superfund cleanup. | EPA Hudson River PCBs Superfund
+ak | Contaminants in Arctic food webs | Mercury and PCBs carried north concentrate in seals and whales eaten by Alaska Natives. | Arctic Monitoring and Assessment Programme
+hi | Mercury in ocean fish | Large tuna and swordfish carry more mercury than reef fish. | Hawaiʻi DOH fish advisories
+
+### ch03-g03
+pnw | Carbon in old-growth forests | Old-growth forests store some of the most carbon per acre on Earth. | Andrews Forest carbon research
+cal | Carbon in redwoods and chaparral | Redwood forests store huge amounts of carbon; wildfire releases it. | Save the Redwoods carbon research
+rock | Carbon in forests and wildfire | Fires release forest carbon; regrowth slowly stores it again. | USFS carbon research
+plains | Carbon in prairie soils | Deep prairie roots built carbon-rich soils, much of it lost to plowing. | USDA soil carbon research
+tx | Carbon in coastal wetlands | Coastal marshes and seagrass store "blue carbon." | Texas coastal blue carbon studies
+lakes | Carbon in peatlands | Northern peatlands hold large amounts of carbon. | Minnesota peatland research (SPRUCE experiment)
+miss | Carbon in disappearing marshes | Louisiana's marshes store carbon that is released as they erode. | Louisiana CPRA blue carbon
+se | Carbon in Southern forests | Southern pine forests are among the fastest-growing carbon stores in the U.S. | USFS Southern Research Station
+fl | Blue carbon in mangroves | Mangroves store large amounts of carbon in their soils. | Florida mangrove carbon research
+ne | Carbon in regrowing forests | Forests regrowing on old farms are absorbing carbon. | Harvard Forest carbon flux tower
+ak | Carbon locked in permafrost | Permafrost holds about twice the carbon that is in the atmosphere. | NSIDC permafrost; UAF research
+hi | Carbon in young volcanic soils | Hawaiian soils of different ages store carbon differently. | Vitousek chronosequence research
+
+### ch03-g04
+pnw | Red alder, a nitrogen-fixing tree | Alder fixes nitrogen and enriches soils after logging or landslides. | USFS red alder silvics
+cal | Lupines and ceanothus | Nitrogen-fixing shrubs help chaparral recover after fire. | California native plant societies
+rock | Lupines on Mount St. Helens–style disturbances | Nitrogen-fixing plants pioneer burned or bare ground. | USFS fire recovery research
+plains | Legumes in the prairie | Wild legumes like purple prairie clover add nitrogen to prairie soils. | Konza Prairie plant lists
+tx | Mesquite on the Texas range | Honey mesquite fixes nitrogen and spreads into grasslands. | Texas A&M AgriLife brush research
+lakes | Soybeans and nitrogen | Midwest soybeans fix nitrogen, reducing fertilizer needs for corn. | University extension soybean guides
+miss | Soybeans in the Delta | Soybeans are the Delta's largest crop and fix their own nitrogen. | Mississippi State Extension
+se | Kudzu, an invasive legume | Kudzu fixes nitrogen and spread across the South. | USFS invasive species: kudzu
+fl | Nitrogen and algal blooms | Excess nitrogen from farms and septic tanks fuels algae in springs and lagoons. | Florida Springs Institute
+ne | Nitrogen in the Chesapeake | Nitrogen runoff causes the bay's dead zones. | Chesapeake Bay Program
+ak | Alder and salmon nitrogen | Alder and salmon carcasses both add nitrogen to streamside forests. | Alaska salmon–forest research
+hi | Invasive nitrogen fixers | The invasive firetree adds nitrogen to young volcanic soils, changing native forests. | Vitousek, firetree (Morella faya) research
+
+### ch03-g05
+pnw | Temperate rainforest | The Olympic rainforest is a textbook temperate rainforest. | Olympic National Park
+cal | Chaparral, a Mediterranean biome | California is the classic example of the chaparral biome. | California Chaparral Institute
+rock | Temperate coniferous forest and grassland | The Northern Rockies mix conifer forests with high plains grassland. | EPA ecoregions
+plains | Temperate grassland | The Plains are North America's temperate grassland biome. | Tallgrass Prairie National Preserve
+tx | Where biomes meet | Texas spans desert, grassland, forest and subtropical scrub. | TPWD ecoregions
+lakes | Temperate forest and boreal edge | The Upper Midwest is where temperate forest meets boreal forest. | Boundary Waters ecology
+miss | Bottomland hardwood forest | Floodplain forests are a temperate forest type shaped by flooding. | Delta National Forest
+se | Temperate deciduous forest | The Southern Appalachians hold some of the richest temperate forests in the world. | Great Smoky Mountains NP
+fl | Subtropical wetlands | South Florida is the only subtropical region in the continental U.S. | Everglades National Park
+ne | Temperate deciduous forest | New England forests show the deciduous biome and fall colors. | Harvard Forest
+ak | Boreal forest and tundra | Interior Alaska is boreal forest; the North Slope is tundra. | Denali National Park
+hi | Tropical rainforest and dry forest | Windward slopes hold rainforest; leeward slopes hold rare dry forest. | Hawaiʻi Volcanoes NP
+
+### ch03-g06
+pnw | Fire in dry pine forests | East-side ponderosa forests once burned often; suppression changed them. | USFS fire ecology, eastern Oregon
+cal | Fire in chaparral | Chaparral burns in intense fires; too-frequent fire converts it to weeds. | California Chaparral Institute
+rock | Fire and lodgepole pine | Yellowstone's 1988 fires showed lodgepole pine regenerates after fire. | NPS Yellowstone 1988 fires
+plains | Fire in the Flint Hills | Ranchers burn tallgrass prairie each spring to keep out trees. | Kansas State Flint Hills burning
+tx | Fire and juniper | Fire keeps juniper from taking over Hill Country grasslands. | Texas A&M prescribed fire
+lakes | Fire and oak savanna | Oak savannas need fire; prescribed burns restore them. | Midwest oak savanna restoration
+miss | Fire in longleaf pine | Longleaf pine forests depend on frequent low fires. | Longleaf Alliance
+se | Fire in longleaf and mountain forests | Prescribed burns restore longleaf pine and table mountain pine. | Longleaf Alliance; USFS Southern Research
+fl | Fire in pine flatwoods | Florida's pinelands burn often, set by lightning. | Florida Forest Service prescribed fire
+ne | Fire in pine barrens | The Pine Barrens of New Jersey and Long Island depend on fire. | New Jersey Pine Barrens
+ak | Fire in the boreal forest | Large fires shape Alaska's boreal forest. | Alaska Fire Service
+hi | Fire and invasive grasses | Invasive grasses brought new fires to Hawaiʻi, including the 2023 Lahaina fire. | Hawaiʻi Wildfire Management Organization
+
+### ch03-g07
+pnw | Biomes stacked on Mount Rainier | Forest gives way to subalpine meadows, then alpine rock and ice. | Mount Rainier National Park
+cal | Biomes up the Sierra Nevada | Oak woodland, mixed conifer, red fir and alpine zones. | Sequoia & Kings Canyon NP
+rock | Climbing Beartooth Pass | From sagebrush to forest to alpine tundra. | Beartooth Highway
+plains | Grassland to forest in the Black Hills | The Black Hills rise as a forested island above the plains. | Black Hills National Forest
+tx | Desert to forest in the Davis Mountains | West Texas mountains hold forests above the desert. | Davis Mountains Preserve
+lakes | Gradients in latitude | Driving north from Illinois to Minnesota crosses prairie, hardwood and boreal forest. | EPA ecoregions
+miss | Small rises, big differences | A few feet of elevation separates swamp from bottomland forest. | USGS bottomland hardwood research
+se | Spruce-fir forests on Smokies peaks | High peaks hold boreal-like spruce-fir forests. | Great Smoky Mountains NP
+fl | Inches matter in the Everglades | Hardwood hammocks sit only inches above the sawgrass. | Everglades National Park
+ne | Alpine tundra on Mount Washington | Mount Washington has alpine tundra above treeline. | Mount Washington Observatory
+ak | Taiga to tundra in Denali | Spruce forests give way to tundra on Denali's slopes. | Denali National Park
+hi | Reef to alpine on Maunakea | Hawaiʻi Island goes from coral reef to alpine desert. | Hawaiʻi Volcanoes NP; Maunakea
+
+### ch03-g08
+pnw | Glacier-fed and rain-fed rivers | Rivers fed by glaciers flow all summer; rain-fed rivers drop. | USGS streamflow data
+cal | Rivers that dry in summer | Many California rivers flow mainly in winter and spring. | USGS WaterWatch
+rock | Snowmelt rivers | Rivers peak with spring snowmelt and drop by late summer. | USGS streamflow data
+plains | Braided rivers like the Platte | Wide, shallow rivers carry sand; some reaches dry up. | Platte River Recovery Program
+tx | Hill Country flash floods | Rivers rise quickly after heavy rain, as in the 2025 Guadalupe River flood. | USGS Texas Water Science Center
+lakes | Rivers to the lakes | Rivers carry nutrients into Lake Erie, feeding algal blooms. | Heidelberg University tributary monitoring
+miss | A river held by levees | Levees keep the Mississippi from spreading sediment across its delta. | Army Corps Mississippi River
+se | Mountain streams | Cold, steep streams flow year-round in the Appalachians. | USGS streamflow data
+fl | Spring-fed rivers | Rivers like the Ichetucknee flow from springs. | Florida Springs Institute
+ne | Rivers and dams | Many Northeast rivers were dammed for mills. | American Rivers dam removal
+ak | Glacial rivers | Silty rivers flow from glaciers. | USGS Alaska Science Center
+hi | Streams that rise in minutes | Short, steep streams flood fast after rain. | USGS Pacific Islands Water Science Center
+
+### ch03-g09
+pnw | Puget Sound estuaries | Estuaries like the Nisqually Delta are being restored. | Nisqually NWR estuary restoration
+cal | Vernal pools | Seasonal pools hold rare plants and fairy shrimp. | California vernal pools
+rock | Prairie potholes and mountain wetlands | Small wetlands hold ducks and amphibians. | USFWS wetlands
+plains | Prairie potholes | Glacial potholes are North America's duck factory. | Prairie Pothole Joint Venture
+tx | Coastal marshes | Coastal wetlands buffer storms and support fisheries. | Texas coastal wetlands
+lakes | Great Lakes coastal wetlands | Coastal marshes are nurseries for fish. | Great Lakes coastal wetland monitoring
+miss | Disappearing marshes | Louisiana loses about a football field of wetland every 100 minutes. | USGS Louisiana land loss
+se | Mountain bogs | Rare bogs hold the bog turtle. | NC Natural Heritage Program
+fl | The Everglades, a river of grass | A slow, shallow sheet of water. | Everglades National Park
+ne | Salt marshes | Salt marshes along the coast are threatened by sea-level rise. | Plum Island Ecosystems LTER
+ak | Wetlands of the Yukon Delta | One of the largest wetlands in the world. | Yukon Delta NWR
+hi | Loʻi kalo and fishponds | Traditional taro fields and fishponds are wetlands. | Hawaiian fishpond restoration

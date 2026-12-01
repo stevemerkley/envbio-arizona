@@ -1,0 +1,69 @@
+### ch08-g01
+pnw | Food insecurity close to home | Look up your county's food insecurity rate and local food banks. | Feeding America Map the Meal Gap
+cal | Food insecurity in farm country | The Central Valley grows much of the nation's food, yet many farmworkers are food insecure. | Feeding America; California Food Policy Advocates
+rock | Food deserts in rural areas | Long drives to grocery stores in rural counties. | USDA Food Access Research Atlas
+plains | Rural food access | Small towns losing grocery stores. | USDA Food Access Research Atlas
+tx | Food insecurity along the border | Colonias along the border face high food insecurity. | Feeding Texas
+lakes | Food deserts in cities | Detroit's food deserts and urban farms. | Detroit Black Community Food Security Network
+miss | Food insecurity in the Delta | The Mississippi Delta has some of the highest food insecurity rates in the U.S. | Feeding America Map the Meal Gap
+se | Food insecurity in Appalachia | Rural Appalachian counties face high food insecurity. | Feeding America Map the Meal Gap
+fl | Food insecurity in Florida | Look up your county's food insecurity rate. | Feeding Florida
+ne | Food insecurity in cities | Look up your county's food insecurity rate. | Feeding America Map the Meal Gap
+ak | Food security in rural Alaska | High food costs and subsistence foods. | Alaska Food Policy Council
+hi | Food security on islands | Hawaiʻi imports most of its food. | Hawaiʻi Office of Planning food security
+
+### ch08-g02
+pnw | Salmon and traditional foods | Tribes revive traditional foods such as salmon, camas and huckleberries. | Northwest Indian College Traditional Plants and Foods
+cal | Acorns and native foods | California tribes revive acorn and other traditional foods. | Cafe Ohlone; tribal food programs
+rock | Bison and traditional foods | Tribes restore bison as food and culture. | InterTribal Buffalo Council
+plains | Bison restoration | Tribes restore bison herds. | InterTribal Buffalo Council
+tx | Traditional foods of the borderlands | Mesquite, prickly pear and tepary beans. | Local food sovereignty groups
+lakes | Wild rice and food sovereignty | Ojibwe communities protect and harvest wild rice. | Great Lakes Indian Fish and Wildlife Commission
+miss | Traditional foods of the Gulf | Corn, beans and seafood. | Local tribal programs
+se | Cherokee heritage foods | Heirloom corn, beans and squash. | Eastern Band of Cherokee seed bank
+fl | Seminole traditional foods | Traditional Seminole foods and gardens. | Seminole Tribe of Florida
+ne | Wampanoag and Haudenosaunee foods | Three Sisters gardens. | Haudenosaunee food programs
+ak | Subsistence foods | Alaska Native communities depend on fish, game and berries. | Alaska Native Tribal Health Consortium
+hi | Kalo and food sovereignty | Native Hawaiians restore taro and traditional foods. | Hawaiʻi food sovereignty groups
+
+### ch08-g03
+pnw | Crops of the Northwest | Wheat, apples and hops, and their origins. | WSU crop history
+cal | California's crops and their origins | Almonds, grapes and tomatoes came from elsewhere. | UC Davis crop history
+rock | Crops of the high country | Wheat, barley and potatoes. | Montana State crop history
+plains | Wheat from Russia | Mennonite immigrants brought Turkey Red wheat to Kansas in the 1870s. | Kansas Wheat history
+tx | Chiles, pecans and cotton | Crops with native roots in Texas. | Texas A&M crop history
+lakes | Corn and soybeans | Corn from Mexico, soybeans from China. | University extension crop history
+miss | Rice, cotton and sugarcane | Crops brought to the South. | LSU AgCenter crop history
+se | Corn, beans and squash | The Three Sisters domesticated in the Americas. | Local food history
+fl | Citrus in Florida | Citrus came from Asia; now threatened by greening disease. | UF/IFAS citrus history
+ne | Cranberries and blueberries | Native fruits domesticated in the Northeast. | Rutgers blueberry history
+ak | Farming in the Arctic | Giant cabbages in the Matanuska Valley. | UAF Matanuska Experiment Farm
+hi | Polynesian canoe plants | Kalo, breadfruit and sweet potato came with Polynesian voyagers. | Bishop Museum canoe plants
+
+### ch08-g04
+pnw | Codling moth control | Apple growers use mating disruption instead of sprays. | WSU Tree Fruit Research Center
+cal | Sterile Medfly releases | Sterile flies are released over Los Angeles to prevent Mediterranean fruit fly outbreaks. | CDFA Medfly program
+rock | Grasshopper control | Biocontrol and targeted spraying. | USDA grasshopper program
+plains | Wheat stem sawfly | Resistant wheat varieties fight a pest. | Montana State University
+tx | Eradicating the boll weevil | Texas joined the boll weevil eradication program. | Texas Boll Weevil Eradication Foundation
+lakes | Bt corn and corn rootworm | Rootworms evolved resistance to Bt corn. | University extension rootworm research
+miss | Boll weevil eradication | The boll weevil was eliminated from Mississippi's cotton. | Mississippi Boll Weevil Management Corporation
+se | Boll weevil eradication | The boll weevil was eliminated from Southern cotton. | National Cotton Council
+fl | Citrus greening | A bacterial disease spread by an insect devastates citrus. | UF/IFAS citrus greening
+ne | Pest management in orchards | Integrated pest management in apple orchards. | Cornell IPM
+ak | Few crop pests | Cold limits pests, but warming brings new ones. | UAF Cooperative Extension
+hi | Papaya ringspot | Genetically engineered papaya saved Hawaiʻi's industry. | University of Hawaiʻi papaya research
+
+### ch08-g05
+pnw | Herbicide-resistant weeds in wheat | Weeds resist herbicides in Palouse wheat fields. | WSU weed science
+cal | Herbicide-resistant weeds | Resistant weeds in orchards and vineyards. | UC IPM
+rock | Kochia | Herbicide-resistant kochia in farm fields. | Montana State University
+plains | Palmer amaranth in the Plains | Palmer amaranth resists many herbicides. | Kansas State weed science
+tx | Palmer amaranth | Palmer amaranth is native to the Southwest and resistant to herbicides. | Texas A&M weed science
+lakes | Waterhemp | Waterhemp resists many herbicides. | University extension weed science
+miss | Palmer amaranth in the Delta | Palmer amaranth is a major cotton and soybean weed. | Mississippi State weed science
+se | Palmer amaranth | Glyphosate-resistant Palmer amaranth was first confirmed in Georgia in 2005. | University of Georgia weed science
+fl | Weeds in sugarcane | Herbicide-resistant weeds in sugarcane. | UF/IFAS
+ne | Herbicide-resistant weeds | Resistant weeds in Northeast farms. | Cornell weed science
+ak | Few herbicide-resistant weeds | Alaska's short season limits weeds. | UAF Cooperative Extension
+hi | Weeds in former plantations | Invasive weeds on former plantation land. | Hawaiʻi Invasive Species Council

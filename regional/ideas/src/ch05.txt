@@ -1,0 +1,181 @@
+### ch05-g01
+pnw | New species in old forests | Scientists still describe new fungi, lichens and invertebrates in Northwest forests. | Burke Museum; Oregon State Arthropod Collection
+cal | New species in California | Researchers keep finding new plants, insects and even salamanders in California. | California Academy of Sciences new species
+rock | Hidden diversity in mountain streams | DNA studies split some trout and stoneflies into separate species. | Montana State University research
+plains | Discovering prairie insects | Many prairie insects and soil animals are still undescribed. | University of Kansas Natural History Museum
+tx | New species in caves and springs | Blind salamanders and cave invertebrates are still being described. | Texas cave and spring species (USFWS)
+lakes | New species in the Great Lakes region | DNA reveals cryptic fish and insect species. | Illinois Natural History Survey
+miss | New crayfish in the South | The Southeast is a world center for crayfish, with new species still described. | Louisiana and Mississippi crayfish research
+se | New salamanders in the Appalachians | The patch-nosed salamander, a new genus, was described from Georgia in 2009. | Patch-nosed salamander (Urspelerpes brucei)
+fl | New species in Florida springs and reefs | New invertebrates are still found in springs and reefs. | Florida Museum of Natural History
+ne | New species in a well-studied region | Even in the Northeast, new insects and fungi are described. | Harvard Museum of Comparative Zoology
+ak | New species in Alaska's seas | Deep-sea surveys find new corals and invertebrates. | NOAA Alaska deep-sea surveys
+hi | New species on islands | New snails, insects and plants are still being described. | Bishop Museum
+
+### ch05-g02
+pnw | Fungi in the forest | The world's largest organism is a honey fungus in Oregon's Blue Mountains. | Armillaria in Malheur National Forest
+cal | Valley fever in California | Valley fever is common in the San Joaquin Valley. | California Dept. of Public Health, Valley fever
+rock | Fungi and whitebark pine | White pine blister rust, a fungus, kills whitebark pine. | Whitebark Pine Ecosystem Foundation
+plains | Wheat rust | Fungal rusts threaten Plains wheat crops. | USDA Cereal Disease Laboratory
+tx | Oak wilt | A fungus kills live oaks in central Texas. | Texas A&M Forest Service oak wilt
+lakes | Dutch elm disease | A fungus killed most American elms. | University extension elm disease
+miss | Fungi in the swamp | Fungi decompose wood in bottomland forests. | Local nature center
+se | Chestnut blight | A fungus killed billions of American chestnuts. | American Chestnut Foundation
+fl | Laurel wilt | A fungus spread by beetles kills redbay and avocado trees. | UF/IFAS laurel wilt
+ne | Beech leaf disease and blight | Diseases threaten Northeast forests. | USFS beech leaf disease
+ak | Fungi in the boreal forest | Fungi help spruce trees take up nutrients. | Bonanza Creek LTER
+hi | Rapid ʻōhiʻa death | A fungus is killing Hawaiʻi's most important native tree. | Rapid ʻŌhiʻa Death (University of Hawaiʻi)
+
+### ch05-g03
+pnw | Islands in the San Juans | Islands and isolated mountains show island biogeography. | San Juan Islands
+cal | The Channel Islands, California's Galápagos | Island foxes and scrub-jays evolved on the Channel Islands. | Channel Islands National Park
+rock | Sky islands of the Great Basin | Isolated mountain ranges hold isolated populations of pikas and plants. | Great Basin National Park
+plains | Islands of habitat | Remnant prairies are islands in a sea of farmland. | Prairie remnant research
+tx | Islands of springs | Isolated springs hold endemic fish and salamanders. | Edwards Aquifer species
+lakes | Isle Royale | An island national park shows island biology. | Isle Royale National Park
+miss | Barrier islands | Barrier islands hold distinct species. | Gulf Islands National Seashore
+se | Mountain islands | High peaks hold isolated salamanders and spruce-fir forests. | Great Smoky Mountains NP
+fl | The Keys | Key deer are a small subspecies found only in the Florida Keys. | National Key Deer Refuge
+ne | Islands off the coast | Island populations of mice and birds. | Maine island research
+ak | Islands of the Aleutians | Island species and invasive rats. | Alaska Maritime NWR
+hi | The Hawaiian honeycreepers | Honeycreepers evolved many beak shapes from one ancestor. | Smithsonian Hawaiian honeycreepers
+
+### ch05-g04
+pnw | Salmon and natural selection | Dams and hatcheries change salmon traits. | NOAA salmon research
+cal | Sticklebacks and selection | Sticklebacks evolve quickly in new lakes. | Stickleback research
+rock | Trout and natural selection | Climate selects for heat-tolerant trout. | Montana State University
+plains | Cliff swallows and roads | Cliff swallows near roads evolved shorter wings (Nebraska study). | Brown and Brown 2013, Current Biology
+tx | Selection in the city | Urban lizards and birds evolve quickly. | Local university research
+lakes | Selection by fishing | Fishing selects for smaller, earlier-maturing fish. | Great Lakes fisheries research
+miss | Herbicide resistance | Palmer amaranth evolved resistance to glyphosate. | Mississippi State Extension
+se | Selection in salamanders | Salamanders vary by elevation. | Highlands Biological Station
+fl | Pale beach mice on white sand | Beach mice on Florida's white sand dunes evolved pale coats that hide them from owls. | Hoekstra et al. 2006, Science (beach mice)
+ne | Peppered moths and urban birds | Natural selection in Northeast populations. | Local research
+ak | Selection in sticklebacks | Alaskan sticklebacks evolved in new lakes. | Stickleback research
+hi | Crickets and parasites | Hawaiian crickets evolved silent wings to avoid a parasitic fly. | Zuk et al., Kauaʻi crickets
+
+### ch05-g05
+pnw | Pacific yew and taxol | A cancer drug came from the bark of the Pacific yew. | National Cancer Institute, taxol
+cal | Cone snails and coastal medicines | Ocean species provide new drugs. | Scripps marine drug research
+rock | Yellowstone microbes and PCR | An enzyme from a Yellowstone hot spring bacterium made PCR possible. | Thermus aquaticus and PCR
+plains | Native plants in medicine | Purple coneflower (Echinacea) is a prairie plant used in herbal medicine. | USDA plants database
+tx | Medicine from nature | Horseshoe crab blood tests medicines for contamination. | Horseshoe crab LAL test
+lakes | Willow and aspirin | Willow bark led to aspirin. | Local nature center
+miss | Medicine from the swamp | Plants and animals of the swamp used in traditional medicine. | Local nature center
+se | Mayapple and cancer drugs | Mayapple led to the cancer drug etoposide. | National Cancer Institute
+fl | Sponges and medicine | Florida sponges yielded anticancer compounds. | Harbor Branch Oceanographic Institute
+ne | Horseshoe crabs and medicine | Horseshoe crab blood is used to test vaccines. | Delaware Bay horseshoe crabs
+ak | Sea cucumbers and fish oils | Marine products with medical uses. | Alaska Sea Grant
+hi | Ocean medicines | Hawaiian marine organisms are studied for new drugs. | University of Hawaiʻi marine natural products
+
+### ch05-g06
+pnw | Wild relatives of crops | Wild berries and grasses are relatives of crops. | USDA Western Regional Plant Introduction Station
+cal | Wild relatives of grapes and walnuts | California's wild grapes and walnuts are used in breeding. | USDA National Clonal Germplasm Repository (Davis)
+rock | Wild relatives of grains | Wild wheatgrasses help breed perennial grains. | The Land Institute
+plains | Wild sunflowers | Wild sunflowers are used to breed disease-resistant crops. | USDA sunflower germplasm
+tx | Wild relatives of pecans and peppers | Wild pecans and chiles grow in Texas. | Texas A&M pecan breeding
+lakes | Wild rice | Wild rice is a native grain; cultivated wild rice is bred from it. | University of Minnesota wild rice
+miss | Wild rice relatives | Wild relatives of rice and soybeans. | USDA germplasm
+se | Wild relatives of blueberries | Wild blueberries are used to breed new varieties. | NC State blueberry breeding
+fl | Wild relatives of citrus | Breeders search for citrus greening resistance. | UF/IFAS citrus breeding
+ne | Wild relatives of cranberries and apples | Wild cranberries and apples are used in breeding. | USDA Plant Genetic Resources Unit (Geneva, NY)
+ak | Wild berries | Wild berries are important subsistence foods. | UAF berry research
+hi | Native relatives of crops | Native Hawaiian plants related to crops. | Hawaiʻi seed banks
+
+### ch05-g07
+pnw | Native bees in Northwest farms | Native bees pollinate crops like blueberries. | Oregon Bee Atlas
+cal | Almond pollination | California's almond crop needs most of the country's honeybee hives. | Almond Board of California
+rock | Bumblebees in the mountains | Mountain bumblebees are declining. | Xerces Society
+plains | Native bees on the prairie | Prairie remnants support many native bees. | Kansas native bee research
+tx | Native bees in Texas | Texas has hundreds of native bee species. | Texas A&M bee research
+lakes | Rusty patched bumblebee | An endangered bumblebee survives in the Upper Midwest. | USFWS rusty patched bumble bee
+miss | Pollinators in the Delta | Native bees in farmland. | Mississippi State Extension
+se | Native bees in the mountains | Native bees in Appalachian meadows. | Local university research
+fl | Florida's native bees | Florida has more than 300 native bee species. | Florida Museum bee research
+ne | Native bees in New England | Native bees pollinate apples and blueberries. | University of Maine blueberry pollination
+ak | Pollinators in the Arctic | Flies and bumblebees pollinate tundra flowers. | UAF research
+hi | Hawaiʻi's native yellow-faced bees | Native Hylaeus bees are endangered. | USFWS yellow-faced bees
+
+### ch05-g08
+pnw | Wildlife crossings on I-90 | Overpasses at Snoqualmie Pass reconnect habitat. | WSDOT I-90 wildlife crossings
+cal | The Wallis Annenberg Wildlife Crossing | A bridge over Highway 101 will help mountain lions. | Wallis Annenberg Wildlife Crossing
+rock | Pronghorn migration corridors | Pronghorn migrate along the "Path of the Pronghorn." | Wyoming Migration Initiative
+plains | Fragmented prairie | Roads and farms fragment lesser prairie-chicken habitat. | Lesser prairie-chicken research
+tx | Ocelots and roads | Roads fragment ocelot habitat in South Texas. | USFWS ocelot recovery
+lakes | Corridors for wolves | Wolves move between the U.S. and Canada. | Minnesota DNR wolves
+miss | Bear corridors | Louisiana black bears need corridors between forests. | Louisiana black bear recovery
+se | Bear corridors | Bears move along mountain corridors. | Great Smoky Mountains research
+fl | Florida Wildlife Corridor | A statewide corridor connects panther habitat. | Florida Wildlife Corridor
+ne | Corridors in the Northeast | Staying Connected corridors for wildlife. | Staying Connected Initiative
+ak | Caribou migration | Caribou migrate long distances. | ADF&G caribou
+hi | Fences and native forests | Fences protect native forests from pigs. | Hawaiʻi watershed partnerships
+
+### ch05-g09
+pnw | Scotch broom and English ivy | Invasive plants crowd out natives. | Washington State Noxious Weed Control Board
+cal | Invasive grasses and fire | Non-native grasses fuel fires. | California Invasive Plant Council
+rock | Cheatgrass | Cheatgrass fuels fires in sagebrush. | USGS cheatgrass research
+plains | Old World bluestems | Invasive grasses spread in Plains pastures. | Oklahoma State University
+tx | Buffelgrass and King Ranch bluestem | Invasive grasses spread in Texas. | Texas Invasive Species Institute
+lakes | Garlic mustard | An invasive plant spreads in Midwest forests. | Midwest Invasive Species Network
+miss | Cogongrass | An invasive grass spreads in the South. | Mississippi State Extension
+se | Cogongrass and kudzu | Invasive plants in the South. | USFS invasive plants
+fl | Melaleuca and Brazilian pepper | Invasive trees crowd out Everglades plants. | UF/IFAS invasive plants
+ne | Japanese knotweed | An invasive plant spreads along rivers. | Local extension
+ak | Invasive plants along roads | Invasive plants spread along Alaska's roads. | UAF Cooperative Extension
+hi | Strawberry guava and fountain grass | Invasive plants crowd out natives. | Hawaiʻi Invasive Species Council
+
+### ch05-g10
+pnw | Sea star wasting disease | A disease killed millions of sea stars starting in 2013. | Multi-Agency Rocky Intertidal Network (MARINe)
+cal | Chytrid and mountain yellow-legged frogs | Chytrid fungus wiped out many Sierra frog populations. | Sierra Nevada frog research
+rock | Chronic wasting disease | A prion disease spreads in deer and elk. | USGS CWD research
+plains | Plague in prairie dogs | Sylvatic plague kills prairie dogs and threatens ferrets. | USGS plague research
+tx | White-nose syndrome in Texas | White-nose fungus reached Texas bats. | TPWD white-nose syndrome
+lakes | White-nose syndrome | White-nose syndrome kills cave bats. | USFWS white-nose syndrome
+miss | Diseases of amphibians | Chytrid and ranavirus in the South. | USGS amphibian research
+se | Bat and salamander diseases | White-nose syndrome and Bsal threats. | USGS Bsal research
+fl | Stony coral tissue loss disease | A disease spread along Florida's reefs since 2014. | Florida Coral Disease Response
+ne | White-nose syndrome began here | White-nose syndrome was first found near Albany, New York, in 2006. | USFWS white-nose syndrome
+ak | Diseases in seabirds and fish | Avian flu and marine diseases in Alaska. | USGS Alaska Science Center
+hi | Avian malaria | Mosquito-borne malaria kills native birds. | USGS Hawaiian forest birds
+
+### ch05-g11
+pnw | A temperate rainforest | The Pacific Northwest's coastal rainforests are among the most productive on Earth. | Olympic National Park
+cal | The California Floristic Province hotspot | One of 36 global biodiversity hotspots. | Conservation International hotspots
+rock | The Crown of the Continent | A region with all its original large mammals. | Crown of the Continent Initiative
+plains | Remnant tallgrass prairie | Less than 5 percent of tallgrass prairie remains. | Tallgrass Prairie National Preserve
+tx | South Texas biodiversity | The Lower Rio Grande Valley has many species at their northern limits. | Lower Rio Grande Valley NWR
+lakes | Great Lakes dunes and wetlands | Rare dune and wetland habitats. | Indiana Dunes NP
+miss | Freshwater diversity | The Southeast leads North America in freshwater fish and mussels. | Southeastern Aquatic Resources Partnership
+se | The Southern Appalachians | A global center of salamander diversity. | Great Smoky Mountains NP
+fl | Florida's endemic species | Florida has many plants and animals found nowhere else. | Florida Natural Areas Inventory
+ne | Northeast diversity | Forests, coasts and wetlands. | Local land trust
+ak | Arctic and marine diversity | Alaska's seas are among the most productive. | NOAA Alaska
+hi | Polynesia–Micronesia hotspot | Hawaiʻi is part of a global biodiversity hotspot. | Conservation International hotspots
+
+### ch05-g12
+pnw | Preserves and working forests | Protected areas and certified forests. | Washington DNR; land trusts
+cal | Ranches and conservation easements | Easements protect working ranches. | California Rangeland Trust
+rock | Ranchers and wolves | Ranchers and conservation groups work together. | Blackfoot Challenge
+plains | American Prairie | A large prairie reserve in Montana. | American Prairie
+tx | Private lands conservation | Most Texas land is private, so conservation happens on ranches. | Texas Agricultural Land Trust
+lakes | Preserves and farms | Wetlands and conservation easements. | Ducks Unlimited
+miss | Wetland easements | Farmers restore wetlands on easements. | NRCS Wetlands Reserve
+se | National forests and private lands | Public and private conservation. | Local land trust
+fl | Florida Forever | Florida's land conservation program. | Florida Forever
+ne | Land trusts | Land trusts protect forests and farms. | Local land trust
+ak | Refuges and Native lands | National wildlife refuges and Alaska Native lands. | USFWS Alaska refuges
+hi | Watershed partnerships | Landowners protect forests that supply water. | Hawaiʻi watershed partnerships
+
+### ch05-g13
+pnw | Captive breeding of pygmy rabbits | Captive breeding saved Columbia Basin pygmy rabbits. | WDFW pygmy rabbit recovery
+cal | The California condor | Captive breeding brought condors back after only 27 remained in 1987. | USFWS California condor recovery
+rock | Black-footed ferrets | Captive breeding saved ferrets after only 18 remained. | USFWS black-footed ferret
+plains | Black-footed ferrets on the Plains | Ferrets were reintroduced to prairie dog colonies. | USFWS black-footed ferret
+tx | Whooping cranes | Captive breeding helps whooping crane recovery. | International Crane Foundation
+lakes | Kirtland's warbler | Habitat management helped this warbler recover. | USFWS Kirtland's warbler
+miss | Louisiana black bear | Relocation and habitat work recovered the bear. | Louisiana black bear recovery
+se | Red wolves | Captive breeding keeps red wolves alive. | USFWS red wolf recovery
+fl | Florida panthers | Panthers from Texas restored genetic diversity. | FWC panther program
+ne | Bald eagles and peregrines | Captive breeding and DDT bans brought them back. | Local nature center
+ak | Aleutian Canada goose | Removing foxes from islands brought this goose back. | USFWS Alaska
+hi | ʻAlalā, the Hawaiian crow | Captive breeding keeps the Hawaiian crow alive. | San Diego Zoo ʻAlalā program

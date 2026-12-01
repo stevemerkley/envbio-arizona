@@ -24,6 +24,17 @@ A blank slot is left out of that edition. Removing Section 7.6 renumbers 7.7 as 
 What is **not** replaced: the shared core text, chapter opener photos and figures. The build report lists
 places outside the slots that still mention Arizona, so the instructor can see them.
 
+## Starter ideas
+
+`ideas/` holds one local example for each of the 109 green boxes for 12 U.S. regions (1,308 ideas): Pacific
+Northwest, California, Northern Rockies, Great Plains, Texas and the Gulf Coast, Great Lakes and Upper Midwest,
+Lower Mississippi and Louisiana, Southern Appalachians and Southeast, Florida, Northeast and Chesapeake, Alaska
+and Hawaiʻi. On the builder page, an instructor picks the closest region and each box shows its idea (title,
+summary, where to look) with a "Use this title" button; `builder/ideas.html` lists all ideas for one region.
+The ideas were drafted by Claude from general knowledge (Nov 2026) and are starting points, not checked facts.
+Edit the text files in `ideas/src/` (one block per box: `### chNN-gKK`, then `region | title | idea | where to look`),
+then run `python3 regional/ideas/build_ideas.py`. When a new Arizona box is added, add a block for it.
+
 ## Files
 
 - `builder/index.html`: the builder page (copied into the website by `_scripts/make_slots.py`, which also

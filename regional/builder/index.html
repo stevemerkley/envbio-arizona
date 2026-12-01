@@ -58,6 +58,12 @@ details.model summary{cursor:pointer; font-weight:700; font-size:13.5px}
 .opt input[type=radio]{width:18px; height:18px}
 .opt .let{font-weight:800; width:1.2em}
 .note{font-size:13px; color:var(--dusk)}
+.idea{background:var(--sky-wash); border-radius:8px; padding:8px 12px; font-size:14px}
+.idea b.t{display:block; font-size:15px; margin:2px 0}
+.idea .look{color:var(--muted); font-size:13px; margin-top:4px}
+.idea .k{font-size:11px; font-weight:800; letter-spacing:.07em; text-transform:uppercase; color:var(--sky)}
+.idea button{margin-top:6px; font-size:13px; padding:4px 10px}
+.idea-pick{background:var(--sky-wash); border-radius:10px; padding:10px 14px; margin-top:12px}
 .tips li{margin:.25em 0}
 .check{display:flex; gap:10px; align-items:flex-start; font-weight:400; font-size:14px}
 .check input{margin-top:3px}
@@ -86,6 +92,7 @@ details.model summary{cursor:pointer; font-weight:700; font-size:13.5px}
       <ul class="tips">
         <li><b>Start anywhere, finish any time.</b> Your work saves in this browser as you type. To move to another computer, or to keep a backup, use <b>Download my edition file</b> and later <b>Open a saved file</b>.</li>
         <li><b>Blank means left out.</b> Any box, question or activity you leave empty is simply left out of your edition, so you can start with a few chapters.</li>
+        <li><b>Starter ideas for 12 U.S. regions.</b> Pick your region under “Your edition” and each green box shows a matching local example to write about, with where to look for facts. Ideas are starting points: check the facts and current numbers before you write. <a href="ideas.html" target="_blank" rel="noopener">See all ideas for a region on one page</a>.</li>
         <li><b>The Arizona version is shown as a model</b> above each space. You don’t have to match its topic; pick the best local example of the same idea.</li>
         <li><b>Formatting:</b> leave a blank line between paragraphs; <code>**bold**</code> for key terms; <code>*italics*</code> for scientific names; start lines with <code>- </code> for a list.</li>
       </ul>
@@ -113,6 +120,8 @@ details.model summary{cursor:pointer; font-weight:700; font-size:13.5px}
       <textarea id="d-about" class="short" placeholder="e.g., This edition is used in BIO 105 at … and draws its examples from …"></textarea>
       <label for="d-key">What the green boxes cover <span class="hintl">(one sentence for the preface key)</span></label>
       <input type="text" id="d-key" placeholder="e.g., Green boxes add local examples from the Willamette Valley and the Oregon Coast.">
+      <div class="idea-pick"><label for="d-ideas" style="margin-top:0">Show starter ideas for <span class="hintl">(optional; pick the region closest to yours)</span></label>
+        <select id="d-ideas"><option value="">No starter ideas</option></select></div>
       <label class="check"><input type="checkbox" id="d-license"> <span>I wrote this material (or have the right to share it), and I agree that my contributions are licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>, like the rest of the book.</span></label>
     </section>
     <div id="chapters"></div>
@@ -133,7 +142,7 @@ details.model summary{cursor:pointer; font-weight:700; font-size:13.5px}
 const EDITOR_EMAIL = '';
 const KEY = 'envbio-region-draft-v1';
 const $ = id => document.getElementById(id);
-let DATA = null, draft = {format: 1, details: {}, slots: {}}, saveTimer = null;
+let DATA = null, IDEAS = null, draft = {format: 1, details: {}, slots: {}}, saveTimer = null;
 
 function esc(s){ return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 function inline(s){
@@ -177,6 +186,13 @@ function progress(){
 function regionName(){ return (draft.details.region || '').trim(); }
 function boxLabel(){ return (draft.details.label || '').trim() || (regionName() ? regionName() + ' connection' : 'Local connection'); }
 
+function ideaHTML(s){
+  const r = draft.details.ideas; if (!r || !IDEAS || s.kind !== 'box') return '';
+  const i = (IDEAS.ideas[s.id] || {})[r]; if (!i) return '';
+  const name = (IDEAS.regions.find(x => x.id === r) || {}).name || '';
+  return `<div class="idea"><span class="k">Starter idea · ${esc(name)}</span><b class="t">${esc(i.title)}</b>${esc(i.idea)}
+    <div class="look">Where to look: ${esc(i.look)}</div><button type="button" class="btn" data-usetitle="${esc(s.id)}">Use this title</button></div>`;
+}
 function slotHTML(c, s){
   const v = draft.slots[s.id] || {};
   const m = s.model || {};
@@ -206,6 +222,7 @@ function slotHTML(c, s){
     <div class="meta"><span class="${tagCls}">${kindTag}</span><span>Section ${esc(s.section)}</span><span>${esc(s.id)}</span></div>
     ${note}
     <details class="model"><summary>Arizona version (model)</summary><div class="mbody">${model}</div></details>
+    ${ideaHTML(s)}
     ${fields}</article>`;
 }
 function render(){
@@ -225,6 +242,10 @@ function render(){
 function fillDetails(){
   for (const k of ['region','label','instructor','college','course','contact','about','key']) $('d-' + k).value = draft.details[k] || '';
   $('d-license').checked = !!draft.details.license;
+  const sel = $('d-ideas');
+  if (IDEAS && sel.options.length === 1)
+    for (const r of IDEAS.regions){ const o = document.createElement('option'); o.value = r.id; o.textContent = r.covers && r.covers !== r.name ? `${r.name} (${r.covers})` : r.name; sel.appendChild(o); }
+  sel.value = draft.details.ideas || '';
   $('d-label').placeholder = regionName() ? regionName() + ' connection' : 'e.g., Pacific Northwest connection';
 }
 function findSlot(id){ for (const c of DATA.chapters) for (const s of c.slots) if (s.id === id) return s; }
@@ -234,6 +255,7 @@ document.addEventListener('input', e => {
   if (el.id && el.id.startsWith('d-')){
     const k = el.id.slice(2); draft.details[k] = el.type === 'checkbox' ? el.checked : el.value;
     if (k === 'region') { $('d-label').placeholder = regionName() ? regionName() + ' connection' : ''; }
+    if (k === 'ideas') { const y = window.scrollY; render(); window.scrollTo(0, y); }
     persist(); return;
   }
   const card = el.closest('[data-slot]'); if (!card) return;
@@ -267,6 +289,12 @@ $('saveBtn').addEventListener('click', () => {
   document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   setStatus(`Downloaded (${Object.keys(slots).length} parts written)`);
 });
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-usetitle]'); if (!b) return;
+  const id = b.dataset.usetitle, i = (IDEAS.ideas[id] || {})[draft.details.ideas]; if (!i) return;
+  const inp = document.querySelector(`#slot-${CSS.escape(id)} input[data-k=title]`);
+  if (inp){ inp.value = i.title; inp.dispatchEvent(new Event('input', {bubbles: true})); inp.focus(); }
+});
 $('openBtn').addEventListener('click', () => $('fileIn').click());
 $('fileIn').addEventListener('change', async e => {
   const f = e.target.files[0]; if (!f) return;
@@ -274,7 +302,7 @@ $('fileIn').addEventListener('change', async e => {
     const x = JSON.parse(await f.text());
     if (!x || x.format !== 1 || typeof x.slots !== 'object') throw new Error('format');
     draft = {format: 1, details: {region: x.region||'', label: x.label||'', instructor: x.instructor||'', college: x.college||'', course: x.course||'',
-      contact: x.contact||'', about: x.about||'', key: x.key_text||'', license: !!x.license_agreed}, slots: x.slots};
+      contact: x.contact||'', about: x.about||'', key: x.key_text||'', license: !!x.license_agreed, ideas: draft.details.ideas || ''}, slots: x.slots};
     fillDetails(); render(); persist(); setStatus('Opened ' + f.name);
   } catch(err){ setStatus('That file could not be opened'); }
   e.target.value = '';
@@ -293,6 +321,7 @@ window.addEventListener('scroll', () => requestAnimationFrame(onScroll), {passiv
   if (EDITOR_EMAIL){ $('mailItem').hidden = false; $('mailLink').href = 'mailto:' + EDITOR_EMAIL + '?subject=' + encodeURIComponent('Regional edition submission'); $('mailLink').textContent = EDITOR_EMAIL; }
   try {
     const r = await fetch('slots.json', {cache: 'no-store'}); DATA = await r.json();
+    try { IDEAS = await (await fetch('ideas.json', {cache: 'no-store'})).json(); } catch(e){ IDEAS = null; }
   } catch(e){ $('count').textContent = 'Could not load the book’s parts. Reload the page.'; return; }
   fillDetails(); render();
   onScroll();

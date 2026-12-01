@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starter ideas by region · Environmental Biology</title>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Archivo:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f8f6;--surface:#fff;--ink:#1f2a33;--muted:#5d6b75;--rule:#dbe1e4;--sky:#2f6ea5;--sky-wash:#e8f1f9;--mes:#4f7a3a}
+@media (prefers-color-scheme:dark){:root{--paper:#141a1f;--surface:#1b2329;--ink:#e4e9ec;--muted:#9fb0bb;--rule:#2c3740;--sky:#7fb4e3;--sky-wash:#172838;--mes:#9dcb7f}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Archivo,Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:28px 20px 60px} h1{font-size:26px;margin:0 0 6px} a{color:var(--sky)}
+.lead{color:var(--muted);line-height:1.5} select{font:inherit;padding:7px 10px;border-radius:8px;border:1px solid var(--rule);background:var(--surface);color:inherit}
+h2{font-size:19px;margin:28px 0 8px} table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+td,th{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--rule);font-size:14px;line-height:1.45}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)} td.az{width:30%;color:var(--muted)} td b{font-family:Literata,Georgia,serif;font-size:15px}
+.look{color:var(--muted);font-size:13px} @media print{select,.noprint{display:none}}
+</style></head><body><main>
+<h1>Starter ideas by region</h1>
+<p class="lead">One local example for each of the book’s 109 green boxes, for 12 U.S. regions. They are starting points for writing your own boxes on the <a href="./">Build a regional edition</a> page; check facts and current numbers before you write.</p>
+<p class="noprint"><label for="r">Region: </label><select id="r"></select> <button onclick="print()" style="font:inherit;padding:7px 12px;border-radius:8px;border:1px solid var(--rule);background:var(--surface);color:inherit;cursor:pointer">Print or save as PDF</button></p>
+<div id="out">Loading…</div>
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let S, I;
+function show(){
+  const r = document.getElementById('r').value; history.replaceState(null, '', '#' + r);
+  document.getElementById('out').innerHTML = S.chapters.map(c => {
+    const rows = c.slots.filter(s => s.kind === 'box').map(s => { const i = (I.ideas[s.id] || {})[r] || {};
+      return `<tr><td class="az">${esc(s.section)} · ${esc(s.model.title)}</td><td><b>${esc(i.title)}</b><br>${esc(i.idea)}<div class="look">Where to look: ${esc(i.look)}</div></td></tr>`; }).join('');
+    return `<h2>Chapter ${c.number}: ${esc(c.title)}</h2><table><tr><th>Arizona box</th><th>Idea for this region</th></tr>${rows}</table>`;
+  }).join('');
+}
+(async () => {
+  [S, I] = await Promise.all([fetch('slots.json').then(r => r.json()), fetch('ideas.json').then(r => r.json())]);
+  const sel = document.getElementById('r');
+  for (const r of I.regions){ const o = document.createElement('option'); o.value = r.id; o.textContent = r.covers && r.covers !== r.name ? `${r.name} (${r.covers})` : r.name; sel.appendChild(o); }
+  const h = location.hash.slice(1); if (I.regions.some(r => r.id === h)) sel.value = h;
+  sel.addEventListener('change', show); show();
+})();
+</script></main></body></html>

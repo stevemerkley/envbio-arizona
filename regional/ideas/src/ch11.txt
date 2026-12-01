@@ -1,0 +1,111 @@
+### ch11-g01
+pnw | Minerals for the energy transition | Proposed mines for critical minerals in the region. | USGS critical minerals
+cal | Lithium from the Salton Sea | Lithium from geothermal brines in Imperial Valley. | California Energy Commission Lithium Valley
+rock | Mining in Montana and Idaho | Copper, cobalt and antimony mines in the region. | USGS critical minerals
+plains | Minerals and energy | Helium and other minerals. | Kansas Geological Survey
+tx | Lithium and rare earths in Texas | Proposed lithium and rare-earth projects. | Texas Bureau of Economic Geology
+lakes | Copper-nickel mining in Minnesota | Proposed mines near the Boundary Waters. | Minnesota DNR
+miss | Lithium in Arkansas brines | Lithium from Smackover Formation brines. | Arkansas Oil and Gas Commission
+se | Lithium in North Carolina | Historic lithium mining in Kings Mountain. | NC Geological Survey
+fl | Phosphate mining | Phosphate for fertilizer. | Florida Industrial and Phosphate Research Institute
+ne | Minerals in the Northeast | Few critical minerals; recycling. | USGS
+ak | Mining in Alaska | Proposed mines like Pebble and the Ambler Road. | Alaska DNR
+hi | Deep-sea mining | Proposed deep-sea mining in the Pacific. | NOAA deep-sea mining
+
+### ch11-g02
+pnw | Where your energy comes from | Hydropower supplies most electricity. | EIA state energy profiles
+cal | Where your energy comes from | Solar, natural gas and imports. | EIA state energy profiles
+rock | Where your energy comes from | Coal, hydro and wind. | EIA state energy profiles
+plains | Where your energy comes from | Wind supplies a large share of electricity in Kansas and Oklahoma. | EIA state energy profiles
+tx | Where your energy comes from | Natural gas, wind and solar on the ERCOT grid. | EIA state energy profiles; ERCOT
+lakes | Where your energy comes from | Coal, natural gas and nuclear. | EIA state energy profiles
+miss | Where your energy comes from | Natural gas and petrochemicals. | EIA state energy profiles
+se | Where your energy comes from | Nuclear, natural gas and TVA hydro. | EIA state energy profiles
+fl | Where your energy comes from | Natural gas, nuclear and solar. | EIA state energy profiles
+ne | Where your energy comes from | Natural gas, nuclear and imported hydro. | EIA state energy profiles
+ak | Where your energy comes from | Diesel, hydro and natural gas. | EIA state energy profiles
+hi | Where your energy comes from | Oil and renewables. | EIA state energy profiles
+
+### ch11-g03
+pnw | The Centralia coal plant | Washington's last coal plant was scheduled to close at the end of 2025 under a state transition agreement; check its current status. | TransAlta Centralia; Washington Dept. of Commerce
+cal | Coal imports and exports | California's coal ban and Oakland coal terminal. | California Energy Commission
+rock | Colstrip and the Powder River Basin | Coal mining and power plants in Montana and Wyoming. | Montana DEQ; Wyoming coal
+plains | Coal and wind in the Dakotas | Lignite coal in North Dakota. | North Dakota Lignite Council
+tx | Coal plants closing | Texas coal plants and communities. | ERCOT
+lakes | Coal plants and communities | Coal plant closures in the Midwest. | Local news
+miss | Coal in the South | Kemper County's failed clean coal plant. | Mississippi Power Kemper
+se | Coal in Appalachia | Coal mining communities in Kentucky and West Virginia. | Appalachian Regional Commission
+fl | Coal plants closing | Florida's coal plants and communities. | Local news
+ne | Coal in Pennsylvania | Coal mining communities. | Pennsylvania DEP
+ak | Coal in Alaska | Healy and Usibelli mine. | Alaska Energy Authority
+hi | Hawaiʻi's last coal plant | Hawaiʻi closed its last coal plant in 2022. | Hawaiian Electric
+
+### ch11-g04
+pnw | Columbia Generating Station | The Northwest's only nuclear plant. | Energy Northwest
+cal | Diablo Canyon | California's last nuclear plant. | PG&E Diablo Canyon
+rock | Idaho National Laboratory | The birthplace of nuclear power research. | Idaho National Laboratory
+plains | Wolf Creek and Fort Calhoun | Nuclear plants on the Plains. | NRC
+tx | Comanche Peak and South Texas Project | Texas nuclear plants. | NRC
+lakes | Bringing Palisades back | Michigan's closed Palisades plant is being prepared to restart, a first in the U.S. | NRC Palisades
+miss | Grand Gulf and River Bend | Nuclear plants in the South. | NRC
+se | Plant Vogtle | The first new U.S. reactors in decades. | Georgia Power
+fl | Turkey Point | A nuclear plant near Biscayne Bay. | NRC
+ne | Three Mile Island and Indian Point | Nuclear history in the Northeast. | NRC
+ak | Small reactors in Alaska | Proposed microreactors. | Alaska Energy Authority
+hi | No nuclear power | Hawaiʻi's constitution requires legislative approval for nuclear plants. | Hawaiʻi State Energy Office
+
+### ch11-g05
+pnw | Hanford | The Hanford site made plutonium and holds radioactive waste. | DOE Hanford
+cal | Santa Susana Field Laboratory | A nuclear accident site near Los Angeles. | DTSC Santa Susana
+rock | Uranium mills | Old uranium mills in Wyoming. | DOE Legacy Management
+plains | Uranium in the Black Hills | Uranium mining and the Lakota. | EPA Black Hills uranium
+tx | Uranium in South Texas | Uranium mining in South Texas. | TCEQ
+lakes | Nuclear waste at reactors | Spent fuel stored at reactors. | NRC
+miss | Nuclear waste | Spent fuel stored at reactors. | NRC
+se | Oak Ridge | Oak Ridge enriched uranium for the atomic bomb. | DOE Oak Ridge
+fl | Nuclear waste | Spent fuel stored at reactors. | NRC
+ne | Nuclear waste | Spent fuel stored at closed reactors. | NRC
+ak | Amchitka | Underground nuclear tests in the Aleutians. | DOE Legacy Management
+hi | Nuclear testing in the Pacific | Nuclear tests in the Pacific. | DOE
+
+### ch11-g06
+pnw | Biomass from forest waste | Wood waste powers mills. | Washington Dept. of Natural Resources
+cal | Biomass and forest thinning | Biomass plants use forest thinning. | California Energy Commission
+rock | Biomass from forests | Forest thinning for fire prevention. | USFS
+plains | Ethanol and biodiesel | Corn ethanol plants. | Renewable Fuels Association
+tx | Biomass and biogas | Biogas from dairies and landfills. | Texas A&M AgriLife
+lakes | Corn ethanol | The Midwest produces most U.S. ethanol. | Renewable Fuels Association
+miss | Wood pellets | Pellets shipped to Europe. | Local news
+se | Wood pellets | Southern forests supply pellets to Europe. | USFS
+fl | Sugarcane biomass | Sugar mills burn bagasse for power. | UF/IFAS
+ne | Wood heat | Wood stoves and biomass heat. | Local news
+ak | Wood heat in villages | Wood heat in rural villages. | Alaska Energy Authority
+hi | Biomass on Kauaʻi | A biomass plant on Kauaʻi burns wood chips from tree farms. | Green Energy Team biomass plant (Kauaʻi)
+
+### ch11-g07
+pnw | Solar in eastern Washington | Large solar farms in eastern Washington. | EIA
+cal | California's solar boom | California leads the nation in solar. | California Energy Commission
+rock | Solar in the Rockies | Solar farms in Idaho and Montana. | EIA
+plains | Solar on the Plains | Solar farms in Oklahoma and Kansas. | EIA
+tx | Texas solar boom | Texas leads in new solar. | ERCOT
+lakes | Solar in the Midwest | Solar farms in Illinois and Michigan. | EIA
+miss | Solar in the South | Solar farms in Louisiana and Mississippi. | EIA
+se | Solar in North Carolina | North Carolina is a top solar state. | EIA
+fl | Solar in Florida | Florida's solar farms. | EIA
+ne | Rooftop solar | Rooftop and community solar. | EIA
+ak | Solar in the Arctic | Solar in Alaska's long summer days. | Alaska Energy Authority
+hi | Rooftop solar in Hawaiʻi | Hawaiʻi has one of the highest rates of rooftop solar. | Hawaiian Electric
+
+### ch11-g08
+pnw | Wind in the Columbia Gorge | Wind farms along the Columbia River. | EIA
+cal | Wind at Altamont Pass | Early wind farms and bird deaths. | California Energy Commission
+rock | Wind in Wyoming | Wyoming has some of the best wind in the U.S. | EIA
+plains | Wind on the Plains | Kansas, Oklahoma and Iowa lead in wind. | EIA
+tx | Texas leads in wind | Texas generates the most wind power. | ERCOT
+lakes | Offshore wind on the Great Lakes | Proposed offshore wind projects. | Local news
+miss | Offshore wind in the Gulf | Proposed offshore wind. | BOEM
+se | Offshore wind off the Carolinas | Proposed offshore wind. | BOEM
+fl | Little wind in Florida | Florida has limited wind resources. | EIA
+ne | Offshore wind in New England | Vineyard Wind and other projects. | BOEM
+ak | Wind in rural Alaska | Wind-diesel systems in villages. | Alaska Energy Authority
+hi | Wind in Hawaiʻi | Wind farms on Maui and Oʻahu. | Hawaiian Electric

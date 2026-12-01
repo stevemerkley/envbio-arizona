@@ -1,0 +1,153 @@
+### ch07-g01
+pnw | Wet winters, dry summers, rain shadows | Western Washington gets most rain in winter; the Cascades cast a rain shadow east. | NOAA climate normals; Olympic rain shadow
+cal | A Mediterranean rainfall pattern and atmospheric rivers | Most rain falls in a few winter storms, often atmospheric rivers. | Center for Western Weather and Water Extremes (Scripps)
+rock | Snow as the water supply | Most of the region's water falls as mountain snow. | NRCS SNOTEL
+plains | The 100th meridian | Rainfall drops westward across the Plains, roughly at the 100th meridian. | NOAA climate normals
+tx | From swamp to desert | Rainfall drops from about 60 inches in East Texas to under 10 in El Paso. | Texas Water Development Board rainfall maps
+lakes | Lake-effect precipitation | The Great Lakes add moisture to winter storms downwind. | NOAA GLERL
+miss | One of the wettest regions | Gulf moisture brings heavy rain and hurricanes. | NOAA climate normals
+se | Rain in the mountains | The southern Blue Ridge is one of the rainiest places in the eastern U.S. | NOAA climate normals
+fl | Wet and dry seasons | Florida has a summer rainy season and a winter dry season. | South Florida Water Management District
+ne | Rain all year | The Northeast gets fairly even rain, with nor'easters. | NOAA climate normals
+ak | Rainforest and polar desert | Southeast Alaska is very wet; the North Slope is a polar desert. | Alaska Climate Research Center
+hi | Windward and leeward | Trade winds make windward slopes very wet and leeward sides dry. | Rainfall Atlas of Hawaiʻi
+
+### ch07-g02
+pnw | The Missoula Floods | Ice Age floods from Glacial Lake Missoula carved the Channeled Scablands. | Ice Age Floods National Geologic Trail
+cal | Lake Manly and Lake Cahuilla | Death Valley and the Salton Sink once held large lakes. | NPS Death Valley Lake Manly
+rock | Glacial Lake Missoula | A huge Ice Age lake drained repeatedly in catastrophic floods. | Glacial Lake Missoula (Montana Natural History Center)
+plains | Glacial lakes and the Sand Hills | Ice Age lakes and dunes shaped the Plains. | Nebraska Sand Hills geology
+tx | Ancient playas | Thousands of playa lakes dot the Southern High Plains. | Playa Lakes Joint Venture
+lakes | Glacial Lake Agassiz | A lake larger than all the Great Lakes covered parts of Minnesota and Canada. | Minnesota DNR Lake Agassiz
+miss | The ancient river | The Mississippi has shifted its course many times. | USGS Mississippi Delta history
+se | Ancient seas | Coastal plains were shaped by higher seas. | Local geology
+fl | Florida's ancient shorelines | Higher Ice Age seas and lower Ice Age seas reshaped Florida. | Florida Geological Survey
+ne | Glacial Lake Hitchcock | A long glacial lake filled the Connecticut River valley. | Glacial Lake Hitchcock
+ak | Glacial lakes and outburst floods | Glacial lakes still burst, like Juneau's Suicide Basin. | USGS Suicide Basin
+hi | Ancient sea levels | Old reefs above and below sea level record past sea levels. | University of Hawaiʻi
+
+### ch07-g03
+pnw | Aquifers in glacial deposits | Puget Sound communities pump from aquifers in glacial sand and gravel. | USGS Puget Sound aquifers
+cal | Central Valley groundwater and subsidence | Pumping has sunk parts of the valley by more than 28 feet. | USGS Central Valley land subsidence
+rock | Snake River Plain aquifer | A huge aquifer feeds springs in Idaho. | Idaho Dept. of Water Resources
+plains | The Ogallala Aquifer | The High Plains aquifer is declining in Kansas and Texas. | USGS High Plains Aquifer
+tx | The Edwards Aquifer | A karst aquifer supplies San Antonio and feeds springs. | Edwards Aquifer Authority
+lakes | Groundwater under farms | Glacial aquifers supply wells and farms. | USGS Glacial Aquifer System
+miss | The Mississippi River Valley alluvial aquifer | A heavily pumped aquifer under the Delta. | USGS MRVA
+se | Fractured rock aquifers | Wells in Piedmont rock. | USGS
+fl | The Floridan Aquifer | One of the most productive aquifers in the world. | USGS Floridan Aquifer
+ne | Long Island's sole-source aquifer | Long Island depends entirely on groundwater. | USGS Long Island aquifers
+ak | Water in permafrost country | Permafrost limits groundwater. | USGS Alaska
+hi | Freshwater lenses | Fresh water floats on salt water inside the islands. | Honolulu Board of Water Supply
+
+### ch07-g04
+pnw | Where Washington's water goes | Irrigation from the Columbia River is the largest use. | USGS water use data
+cal | California's water budget | Agriculture, cities and the environment compete. | California DWR water plan
+rock | Montana's water budget | Irrigation is the largest use. | USGS water use data
+plains | Kansas water use | Irrigation from the Ogallala dominates. | Kansas Water Office
+tx | The Texas State Water Plan | Texas plans water supply 50 years ahead. | TWDB State Water Plan
+lakes | Great Lakes water use | Power plants and cities are the largest users. | Great Lakes Commission water use data
+miss | Delta water use | Irrigation for rice, soybeans and catfish. | USGS water use data
+se | Water use in the Southeast | Power plants, cities and farms. | USGS water use data
+fl | Florida's water budget | Springs, aquifers and growing cities. | Florida DEP
+ne | Water use in the Northeast | Reservoirs supply big cities. | USGS water use data
+ak | Alaska's water use | Fish processing and mining. | USGS water use data
+hi | Hawaiʻi's water use | Groundwater supplies most drinking water. | Hawaiʻi Commission on Water Resource Management
+
+### ch07-g05
+pnw | Local connection | Point to your own groundwater–river case study (see Section 7.6), such as Yakima Basin water disputes. | Yakima Basin Integrated Plan
+cal | Local connection | Point to your own case study, such as Mono Lake or the Salton Sea. | Mono Lake Committee; Salton Sea Authority
+rock | Local connection | Point to your own case study, such as Snake River springs. | Idaho water rights
+plains | Local connection | Point to your own case study, such as the Arkansas River in Kansas. | Kansas v. Colorado
+tx | Local connection | Point to your own case study, such as Comal Springs. | Edwards Aquifer Habitat Conservation Plan
+lakes | Local connection | Point to your own case study, such as Waukesha's diversion. | Great Lakes Compact
+miss | Local connection | Point to your own case study, such as the Delta aquifer. | YMD
+se | Local connection | Point to your own case study, such as the Apalachicola–Chattahoochee–Flint dispute. | ACF river basin
+fl | Local connection | Point to your own case study, such as springs and pumping. | Florida Springs Institute
+ne | Local connection | Point to your own case study, such as Long Island's aquifer. | Long Island Commission for Aquifer Protection
+ak | Local connection | Point to your own case study, such as salmon and mining. | Bristol Bay
+hi | Local connection | Point to your own case study, such as Red Hill. | Hawaiʻi DOH Red Hill
+
+### ch07-g06
+pnw | Columbia River Treaty | The U.S. and Canada manage the Columbia for flood control and power. | Columbia River Treaty
+cal | The Colorado River and the State Water Project | Southern California depends on imported water. | Metropolitan Water District
+rock | Headwaters of the Colorado and Missouri | The region's snowmelt supplies distant states. | Bureau of Reclamation
+plains | The Missouri River | Dams and navigation shape the Missouri. | Army Corps Missouri River
+tx | The Rio Grande and Mexico | A 1944 treaty shares Rio Grande water with Mexico. | International Boundary and Water Commission
+lakes | Diverting the Great Lakes | Chicago diverts lake water down the Illinois River. | Great Lakes Compact
+miss | The Mississippi River | Low water in recent droughts let salt water creep upriver. | Army Corps saltwater wedge
+se | The Apalachicola–Chattahoochee–Flint dispute | Georgia, Alabama and Florida fought over water for decades. | ACF river basin
+fl | Lake Okeechobee releases | Releases from the lake affect estuaries and the Everglades. | Army Corps Lake Okeechobee
+ne | New York City's water from the Catskills | NYC's water travels from distant reservoirs. | NYC DEP watershed
+ak | Water and salmon | Rivers support salmon and fisheries. | ADF&G
+hi | Water and ditches | Old plantation ditches move water across islands. | Hawaiʻi Commission on Water Resource Management
+
+### ch07-g07
+pnw | Hanford groundwater | Radioactive waste contaminated groundwater near the Columbia River. | Hanford Site cleanup (DOE)
+cal | Hinkley and chromium-6 | PG&E's chromium contamination inspired "Erin Brockovich." | California Water Board, Hinkley
+rock | Mine waste in Silver Valley | Lead and zinc from mines in Idaho's Silver Valley. | EPA Bunker Hill
+plains | Tar Creek | Acid water from mines flows into Tar Creek. | EPA Tar Creek
+tx | Groundwater contamination | Industrial contamination near Houston. | TCEQ
+lakes | Contaminated groundwater | Industrial pollution near Lake Michigan. | EPA Great Lakes Areas of Concern
+miss | Contaminated groundwater | Industrial pollution in Louisiana. | Louisiana DEQ
+se | Coal ash and groundwater | Coal ash ponds leak into groundwater. | Southern Environmental Law Center
+fl | Phosphate and groundwater | Phosphate mining affects groundwater. | Florida DEP
+ne | Love Canal and Woburn | Contaminated groundwater in Woburn, Massachusetts. | EPA Woburn
+ak | Military contamination | Old military sites contaminated groundwater. | Alaska DEC
+hi | Red Hill | Fuel leaked into groundwater. | Hawaiʻi DOH
+
+### ch07-g08
+pnw | Acid drainage from old mines | Old mines in the Cascades leach metals. | Holden Mine
+cal | Iron Mountain Mine | Some of the most acidic water ever measured. | EPA Iron Mountain
+rock | The Berkeley Pit | A flooded pit holds acidic, metal-rich water. | Montana Bureau of Mines, Berkeley Pit
+plains | Tar Creek | Acid water from mines. | EPA Tar Creek
+tx | Acid drainage in Texas | Old coal mines. | Railroad Commission of Texas
+lakes | Acid drainage in Minnesota | Concerns about copper-nickel mining near the Boundary Waters. | Minnesota DNR
+miss | Mining in Arkansas | Old bauxite and mercury mines. | Arkansas DEQ
+se | Acid drainage in Appalachia | Coal mines leach acid into streams. | Office of Surface Mining
+fl | Phosphate mining | Phosphate mining waste. | Florida DEP
+ne | Acid drainage in Pennsylvania | Abandoned coal mines turn streams orange. | Pennsylvania DEP abandoned mine drainage
+ak | Mining and salmon | Proposed mines near salmon rivers. | Bristol Bay
+hi | Not mining, but runoff | Runoff from land affects reefs. | Hawaiʻi DOH
+
+### ch07-g09
+pnw | Natural arsenic in Puget Sound wells | Some wells have natural arsenic. | Washington DOH
+cal | Uranium and arsenic in Central Valley wells | Natural contaminants in rural wells. | California State Water Board
+rock | Natural arsenic from geothermal water | Yellowstone waters carry arsenic. | USGS
+plains | Uranium in Nebraska wells | Natural uranium in groundwater. | Nebraska DEE
+tx | Arsenic in the Ogallala | Natural arsenic and fluoride in West Texas wells. | TWDB
+lakes | Arsenic in glacial aquifers | Natural arsenic in Minnesota and Michigan. | Minnesota DOH
+miss | Arsenic in the Delta | Natural arsenic in some wells. | USGS
+se | Radon in groundwater | Natural radon in granite areas. | EPA radon
+fl | Radium in groundwater | Natural radium in some wells. | Florida DOH
+ne | Arsenic in New England wells | Natural arsenic in Maine and New Hampshire. | USGS
+ak | Arsenic in Alaska wells | Natural arsenic in some wells. | Alaska DEC
+hi | Salt water in wells | Over-pumping can draw salt water into wells. | Honolulu Board of Water Supply
+
+### ch07-g10
+pnw | Follow your water | Visit your local treatment plant, like King County's West Point or Brightwater. | King County Wastewater Treatment
+cal | Recycled water in Orange County | Orange County purifies wastewater to drinking water standards. | Orange County Water District GWRS
+rock | Follow your water | Visit your local treatment plant. | City wastewater department
+plains | Follow your water | Visit your local treatment plant. | City wastewater department
+tx | Direct potable reuse in Big Spring | Big Spring, Texas, treats wastewater for drinking. | Colorado River Municipal Water District
+lakes | Follow your water | Milwaukee turns sewage sludge into Milorganite fertilizer. | Milwaukee Metropolitan Sewerage District
+miss | Follow your water | Visit your local treatment plant. | City wastewater department
+se | Follow your water | Visit your local treatment plant. | City wastewater department
+fl | Septic tanks and springs | Florida's many septic tanks leak nutrients into springs. | Florida Springs Institute
+ne | Boston Harbor cleanup | Deer Island treatment plant cleaned up Boston Harbor. | Massachusetts Water Resources Authority
+ak | Water in rural villages | Many rural villages lack running water. | Alaska DEC village safe water
+hi | Cesspools | Hawaiʻi has many cesspools that pollute groundwater. | Hawaiʻi DOH cesspool program
+
+### ch07-g11
+pnw | PFAS in drinking water | PFAS found in water near military bases. | Washington Dept. of Ecology
+cal | PFAS in drinking water | Testing found PFAS in many water systems. | California State Water Board
+rock | PFAS in drinking water | PFAS near air bases. | State environmental agencies
+plains | PFAS in drinking water | PFAS testing in Plains states. | State environmental agencies
+tx | PFAS in drinking water | PFAS testing in Texas. | TCEQ
+lakes | PFAS in Michigan | Michigan found PFAS in many systems. | MPART
+miss | PFAS in drinking water | PFAS testing in Louisiana. | State environmental agencies
+se | GenX in the Cape Fear | PFAS in North Carolina drinking water. | North Carolina DEQ
+fl | PFAS in drinking water | PFAS testing in Florida. | Florida DEP
+ne | PFAS in drinking water | PFAS in New Hampshire and New York. | State environmental agencies
+ak | PFAS in drinking water | PFAS near airports. | Alaska DEC
+hi | PFAS in drinking water | PFAS testing in Hawaiʻi. | Hawaiʻi DOH

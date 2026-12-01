@@ -1,0 +1,153 @@
+### ch01-g01
+pnw | The Northwest as a laboratory | From temperate rainforest on the Olympic Peninsula to sagebrush steppe east of the Cascades, rain shadows create sharp ecological contrasts within a day's drive. | EPA Level III ecoregions for Washington and Oregon
+cal | California as a laboratory | A Mediterranean climate and steep terrain pack coast, chaparral, Sierra forest and desert into one state; the California Floristic Province is a global biodiversity hotspot. | California Floristic Province; EPA ecoregions of California
+rock | Mountains and basins as a laboratory | Steep elevation gradients and the Greater Yellowstone Ecosystem make the Northern Rockies one of the best places to study intact ecosystems and wildlife migration. | Greater Yellowstone Coordinating Committee; EPA ecoregions
+plains | The grassland laboratory | Rainfall drops from east to west across the Plains, shifting tallgrass prairie to shortgrass; researchers at Konza Prairie use this to study fire, grazing and climate. | Konza Prairie Biological Station (Kansas State)
+tx | Where ecoregions meet in Texas | Coastal prairie, Hill Country, piney woods, desert and the subtropical Rio Grande Valley meet in Texas, which also sits on a major bird migration route. | Texas Parks and Wildlife, ecoregions of Texas
+lakes | Living beside the Great Lakes | The Great Lakes hold about a fifth of the world's surface fresh water, and glaciers shaped the region's lakes, soils and wetlands. | EPA Great Lakes facts and figures
+miss | The river and the delta as a laboratory | The Mississippi's floodplain forests, levees and fast-disappearing coastal marshes make the region a natural laboratory for rivers and coasts. | USGS Louisiana coastal land loss
+se | Appalachian diversity at your doorstep | The Southern Appalachians are a world center for salamanders and freshwater mussels and fish; Great Smoky Mountains NP runs an inventory of every species in the park. | Great Smoky Mountains All Taxa Biodiversity Inventory
+fl | Florida as a subtropical laboratory | Everglades, freshwater springs, mangroves and coral reefs, all close to sea level, make Florida a front-row seat for water management and sea-level rise. | Florida Coastal Everglades LTER
+ne | Forests, coasts and the Chesapeake | Forests that regrew on abandoned farms and the Chesapeake Bay estuary give the Northeast classic examples of succession and watershed management. | Harvard Forest LTER; Chesapeake Bay Program
+ak | Alaska, a laboratory of change | Alaska spans temperate rainforest, boreal forest and Arctic tundra, and is warming faster than most of the planet. | Bonanza Creek LTER; Arctic LTER at Toolik Field Station
+hi | Islands as natural laboratories | Isolated volcanic islands produced extraordinary numbers of endemic species and gradients from lava to rainforest to reef. | Hawaiʻi Volcanoes NP; USGS Pacific Island Ecosystems Research Center
+
+### ch01-g02
+pnw | Testing predictions on Mount Rainier | The MeadoWatch project tests whether wildflowers bloom earlier when snow melts earlier, using volunteer observations along park trails. | MeadoWatch (University of Washington)
+cal | The Grinnell resurvey in Yosemite | A century after Joseph Grinnell's surveys, biologists repeated them and found that many small mammals had shifted upslope, as climate models predicted. | Grinnell Resurvey Project, UC Berkeley Museum of Vertebrate Zoology
+rock | Pikas and a warming prediction | Prediction: pikas, which overheat easily, should disappear first from low, hot sites; repeat surveys test it. | NPS "Pikas in Peril" project
+plains | Testing fire predictions at Konza | Watersheds burned at different intervals test the prediction that less fire lets shrubs and trees invade prairie. | Konza Prairie LTER fire treatments
+tx | Are tropical birds moving north? | Use Christmas Bird Count records to test whether Rio Grande Valley species are expanding their ranges north. | Audubon Christmas Bird Count data
+lakes | Lake ice as a test of warming | Ice records on Wisconsin lakes going back to the 1850s test the prediction that warming shortens ice cover. | North Temperate Lakes LTER ice-duration data
+miss | Predicting which marshes survive | Scientists predict that marshes receiving river sediment keep up with sea-level rise; the growing Wax Lake Delta tests it. | Wax Lake Delta research; Louisiana Coastal Master Plan
+se | Salamanders and elevation in the Smokies | Prediction: warming shrinks cool, high-elevation habitat for mountain salamanders; long-term surveys test it. | Great Smoky Mountains salamander monitoring
+fl | Mangroves marching north | With fewer hard freezes, ecologists predicted mangroves would spread north into salt marsh; satellite records on Florida's Atlantic coast confirmed it. | Cavanaugh et al. 2014, PNAS (mangrove expansion)
+ne | Thoreau's flowering records | Comparing Thoreau's 1850s Concord notes with modern observations tests whether plants now flower earlier. | Primack, "Walden Warming"
+ak | Shrubs taking over the tundra | Repeat photographs of the same Arctic slopes test the prediction that warming lets shrubs expand. | Sturm et al. 2001, Nature (shrub expansion)
+hi | Birds retreating from malaria | Prediction: warming lets mosquitoes carrying avian malaria reach higher, shrinking native honeycreepers' safe zones; Kauaʻi surveys test it. | USGS Hawaiian forest bird research
+
+### ch01-g03
+pnw | H.J. Andrews Experimental Forest | Decades of experiments in Oregon's old-growth and logged forests on streams, carbon and spotted owls. | Andrews Forest LTER
+cal | Jasper Ridge Global Change Experiment | For about two decades, Stanford grassland plots received extra CO2, heat, nitrogen and water to see how ecosystems respond. | Jasper Ridge Biological Preserve
+rock | Yellowstone's wolves, a 30-year natural experiment | Wolves returned in 1995; scientists track the ripple effects on elk, willows, beavers and scavengers. | Yellowstone Wolf Project
+plains | Konza Prairie's fire and bison experiment | Since the 1970s, watersheds have been burned on set schedules and grazed by bison or cattle to test how grasslands work. | Konza Prairie LTER
+tx | Long-term grazing trials on Texas rangeland | Research stations have compared grazing systems for decades to see what keeps rangeland productive. | Texas A&M AgriLife Sonora Research Station
+lakes | Cedar Creek's biodiversity experiment | Since 1994, Minnesota plots planted with 1 to 16 species show that more diverse plots are more productive and more stable. | Cedar Creek Ecosystem Science Reserve (Univ. of Minnesota)
+miss | River diversions as a large-scale experiment | Freshwater diversions like Caernarvon test whether reconnecting the river to marshes rebuilds them. | Louisiana CPRA diversion monitoring
+se | Coweeta's watershed experiments | Since 1934, scientists in North Carolina have cut, replanted or left whole watersheds alone to measure effects on streams. | Coweeta Hydrologic Laboratory (USDA Forest Service)
+fl | Building model Everglades | The LILA project built miniature Everglades landscapes to test how water depth affects plants and wading birds. | Loxahatchee Impoundment Landscape Assessment (LILA)
+ne | Hubbard Brook's whole-watershed experiments | Since 1963, New Hampshire experiments have measured what happens when a forested watershed is cut; the site helped discover acid rain. | Hubbard Brook Ecosystem Study
+ak | Warming the tundra at Toolik Lake | Greenhouses and fertilizer plots on Arctic tundra since the 1980s show how plants respond to warming. | Arctic LTER, Toolik Field Station
+hi | Islands of different ages as an experiment | Hawaiian islands range from new lava to millions of years old, letting scientists study how soils and forests change with age. | Vitousek, Hawaiian soil chronosequence
+
+### ch01-g04
+pnw | From salmon science to dam removal | Research on salmon and river sediment guided the Elwha River dam removals (2011–2014), the largest in history at the time. | USGS Elwha River restoration
+cal | From snow science to water forecasts | Snow surveys begun in the early 1900s became California's water-supply forecasts, now aided by airborne snow measurements. | California DWR snow surveys
+rock | Fire science in Missoula | Basic research on how fire spreads at the Missoula Fire Sciences Lab became tools firefighters use to predict fire behavior. | USFS Missoula Fire Sciences Laboratory
+plains | Soil science after the Dust Bowl | Research on erosion led to the Soil Conservation Service, terraces, shelterbelts and no-till farming. | USDA NRCS history
+tx | The screwworm and the sterile insect | Basic research on insect reproduction led to releasing sterile flies, which wiped out the screwworm in the United States; the pest's 2024–25 return in Mexico renewed the work. | USDA APHIS New World screwworm
+lakes | From lake chemistry to cleaner water | Whole-lake experiments in Ontario proved phosphorus causes algal blooms, leading to limits on phosphate detergents around the Great Lakes. | IISD Experimental Lakes Area
+miss | Dead zone research and farm policy | Basic measurements of low oxygen in the Gulf led to nutrient-reduction goals for farms upriver. | LUMCON hypoxia research; Gulf Hypoxia Task Force
+se | Saving the American chestnut | Genetics research on chestnut blight resistance became breeding programs to restore the tree. | The American Chestnut Foundation
+fl | Red tide science to beach forecasts | Research on the algae Karenia brevis became weekly red tide status reports and forecasts. | Florida FWC red tide status
+ne | Lyme disease ecology to prevention | Studies linking acorns, mice and ticks now help forecast Lyme disease risk. | Cary Institute of Ecosystem Studies
+ak | Permafrost research to pipeline design | Basic permafrost science led to heat pipes that keep the ground frozen under the Trans-Alaska Pipeline. | Alyeska Pipeline; UAF permafrost research
+hi | From Mauna Loa to global policy | Charles Keeling's basic CO2 measurements at Mauna Loa since 1958 became the key evidence for climate policy. | NOAA Mauna Loa Observatory
+
+### ch01-g05
+pnw | Mastodon hunters at Manis | Near Sequim, Washington, a mastodon rib holds a bone point about 13,800 years old. | Manis Mastodon site (Waters et al. 2011)
+cal | Early people and pygmy mammoths | The Channel Islands hold some of North America's oldest human remains and the bones of dwarf mammoths that went extinct. | Channel Islands NP, pygmy mammoth
+rock | The Anzick Clovis burial | A child buried in Montana about 12,600 years ago, with Clovis tools, gave the oldest ancient genome from the Americas. | Anzick-1 genome (Rasmussen et al. 2014)
+plains | Bison hunters of the Plains | Sites such as Hudson-Meng in Nebraska record thousands of years of bison hunting. | Hudson-Meng Education and Research Center
+tx | The Gault site | Central Texas holds hundreds of thousands of Clovis artifacts and even older tools. | Gault School of Archaeological Research
+lakes | Mammoth butchery in Wisconsin | Mammoth bones near Kenosha show cut marks from people more than 14,000 years ago. | Schaefer and Hebior mammoth sites
+miss | Poverty Point | Huge earthworks built about 3,400 years ago show how early people shaped the land along the river. | Poverty Point World Heritage Site
+se | Russell Cave | People used this Alabama cave for about 10,000 years, leaving a record of changing climate and diet. | Russell Cave National Monument
+fl | A butchered mastodon in the Aucilla River | Stone tools with mastodon bones at Page-Ladson date to about 14,550 years ago. | Halligan et al. 2016, Science Advances
+ne | Mastodons in Northeastern bogs | Mastodon skeletons found in New York and Pennsylvania wetlands record the Ice Age world that the first people saw. | New York State Museum, Cohoes Mastodon
+ak | Beringia and the first Americans | People crossed the Bering land bridge; Alaskan sites such as Swan Point date to about 14,000 years ago. | Bering Land Bridge National Preserve
+hi | Polynesian arrival and lost birds | After people arrived about 1,000 years ago, dozens of native birds, including flightless ducks, went extinct. | Smithsonian research on extinct Hawaiian birds
+
+### ch01-g06
+pnw | Seattle grew while water use fell | Seattle-area water use is about the same as decades ago despite many more people, thanks to efficiency. | Seattle Public Utilities water conservation
+cal | Los Angeles uses less water than in 1970 | LA's total water use is lower than decades ago even with more than a million more residents. | LADWP Urban Water Management Plan
+rock | Growth versus water in booming mountain towns | Fast-growing towns like Bozeman must balance new residents against limited water. | City of Bozeman Integrated Water Resources Plan
+plains | More efficient irrigation, more pumping | In Kansas, more efficient center pivots led farmers to irrigate more land, so total pumping did not fall. | Pfeiffer and Lin 2014, Kansas irrigation efficiency
+tx | San Antonio's water conservation | San Antonio cut water use per person sharply while its population grew. | San Antonio Water System conservation
+lakes | Sharing the lakes: the Great Lakes Compact | The Compact limits diversions of lake water; the Waukesha, Wisconsin, decision shows the tradeoffs. | Great Lakes–St. Lawrence River Basin Water Resources Compact
+miss | The Delta's shrinking aquifer | Farmers in the Mississippi Delta adopt efficient irrigation, but the alluvial aquifer keeps dropping. | YMD Joint Water Management District
+se | Atlanta's water use per person dropped | Metro Atlanta grew while per-person water use fell, under pressure from interstate water disputes. | Metropolitan North Georgia Water Planning District
+fl | Tampa Bay cuts groundwater pumping | Tampa Bay Water reduced wellfield pumping with conservation, surface water and desalination. | Tampa Bay Water
+ne | New York City's falling water use | NYC uses much less water than in 1990 despite population growth. | NYC DEP water consumption data
+ak | Diesel villages and efficiency | Rural Alaska communities pay high costs for diesel power; efficiency helps, but demand grows. | Alaska Energy Authority
+hi | Island limits on energy and water | Hawaiʻi has a goal of 100% renewable electricity by 2045, testing whether efficiency and renewables can keep up with demand. | Hawaiʻi State Energy Office
+
+### ch01-g07
+pnw | Local indicators: snowpack, salmon, smoke | Track snowpack, salmon returns and wildfire smoke days as indicators of environmental change. | NRCS SNOTEL; WDFW salmon counts
+cal | Local indicators: drought, fire, snowpack | Drought maps, acres burned and Sierra snowpack all show California's changing environment. | U.S. Drought Monitor; CAL FIRE statistics
+rock | Local indicators: snow, bark beetles, fire | Snowpack, beetle-killed forest and fire seasons are key indicators in the Northern Rockies. | SNOTEL; USFS forest health aerial surveys
+plains | Local indicators: aquifer, cedar, dust | Falling Ogallala water levels and eastern redcedar spreading into prairie are indicators to watch. | Kansas Geological Survey water levels
+tx | Local indicators: drought, heat, hurricanes | Reservoir levels, extreme heat days and hurricane landfalls track change in Texas. | Water Data for Texas (TWDB)
+lakes | Local indicators: algal blooms, ice, mussels | Harmful algal blooms, winter ice cover and invasive mussels are Great Lakes indicators. | NOAA GLERL ice and bloom data
+miss | Local indicators: land loss, dead zone, floods | Wetland loss, Gulf dead zone size and river floods are the region's key indicators. | USGS coastal land loss; NOAA dead zone forecasts
+se | Local indicators: hemlocks, floods, air quality | Hemlock die-off from an invasive insect, flash floods and ozone days track change. | USFS hemlock woolly adelgid information
+fl | Local indicators: sea level, red tide, coral | Tide gauges, red tide events and coral bleaching track change in Florida. | NOAA tide gauges; NOAA Coral Reef Watch
+ne | Local indicators: ticks, warm water, pests | Lyme disease cases, Gulf of Maine warming and forest pests show change in the Northeast. | Gulf of Maine Research Institute
+ak | Local indicators: sea ice, permafrost, salmon | Sea ice, thawing permafrost and salmon returns are Alaska's key indicators. | NSIDC; Alaska Dept. of Fish and Game
+hi | Local indicators: coral, birds, invasives | Coral bleaching, native forest bird counts and new invasive species track change in Hawaiʻi. | NOAA Coral Reef Watch; USGS forest bird surveys
+
+### ch01-g08
+pnw | Treaty rights and the Boldt decision | The 1974 Boldt decision affirmed tribes' rights to half the harvestable salmon, a landmark for Indigenous environmental stewardship. | Boldt decision (United States v. Washington)
+cal | John Muir and the Sierra | Muir founded the Sierra Club in 1892 and fought to protect Yosemite and Hetch Hetchy. | Sierra Club history; John Muir National Historic Site
+rock | Yellowstone and the national park idea | Yellowstone became the world's first national park in 1872. | NPS Yellowstone history
+plains | Wes Jackson and The Land Institute | A Kansas research center works on perennial grain crops modeled on the prairie. | The Land Institute (Salina, Kansas)
+tx | Lady Bird Johnson and native plants | Lady Bird Johnson championed highway wildflowers and native plants. | Lady Bird Johnson Wildflower Center
+lakes | Aldo Leopold's Sand County | Leopold wrote "A Sand County Almanac" at his Wisconsin shack. | Aldo Leopold Foundation
+miss | Audubon's birds of Louisiana | John James Audubon painted many of his birds in Louisiana. | Audubon State Historic Site (Oakley House)
+se | Benton MacKaye and the Appalachian Trail | MacKaye's 1921 proposal led to the Appalachian Trail. | Appalachian Trail Conservancy
+fl | Marjory Stoneman Douglas | "The Everglades: River of Grass" (1947) changed how people saw the swamp. | Friends of the Everglades
+ne | Thoreau at Walden | Thoreau's Walden and journals shaped American nature writing and ethics. | Walden Pond State Reservation
+ak | The Muries and the Arctic Refuge | Mardy and Olaus Murie helped create the Arctic National Wildlife Refuge. | Murie Center; ANWR history
+hi | Aloha ʻāina and Kahoʻolawe | Native Hawaiian activists ended the bombing of Kahoʻolawe, guided by aloha ʻāina, love of the land. | Protect Kahoʻolawe ʻOhana
+
+### ch01-g09
+pnw | Columbia River salmon overfishing | Canneries in the late 1800s overharvested shared salmon runs. | NOAA Fisheries, Columbia River salmon history
+cal | The sardine collapse at Cannery Row | Monterey's sardine fishery collapsed in the 1940s–50s. | Monterey Bay Aquarium; NOAA sardine history
+rock | The near-extinction of bison | Unregulated hunting nearly wiped out bison by the 1880s. | Yellowstone bison history (NPS)
+plains | The Ogallala as a shared resource | Each farmer's pumping lowers the shared aquifer; Kansas's local management areas try to slow it. | Kansas Local Enhanced Management Areas
+tx | Groundwater and the rule of capture | Texas landowners may pump groundwater under them, a classic commons problem managed by local districts. | Texas Water Development Board, groundwater districts
+lakes | Lake trout collapse | Overfishing and sea lamprey wiped out lake trout in most of the Great Lakes by the 1950s. | Great Lakes Fishery Commission
+miss | Managing Gulf red snapper | Overfished red snapper recovered under catch shares and quotas. | NOAA Fisheries red snapper
+se | Clear-cutting the Southern Appalachians | Logging around 1900 led to the Weeks Act and national forests in the East. | Weeks Act (1911)
+fl | Plume hunting in the Everglades | Wading birds were killed for hat feathers until laws and wardens like Guy Bradley stopped it. | Audubon, Guy Bradley
+ne | The collapse of New England cod | Cod stocks on Georges Bank and in the Gulf of Maine collapsed from overfishing. | NOAA Fisheries Atlantic cod
+ak | Fur seals and the 1911 treaty | Overhunting of Pribilof fur seals led to one of the first international wildlife treaties. | North Pacific Fur Seal Convention (1911)
+hi | Community fishing areas | Hāʻena on Kauaʻi created a community-managed fishing area to restore reef fish. | Hawaiʻi DLNR Community-Based Subsistence Fishing Areas
+
+### ch01-g10
+pnw | The Tacoma smelter plume | The Asarco smelter in Ruston spread arsenic and lead over about 1,000 square miles. | Washington Dept. of Ecology, Tacoma Smelter Plume
+cal | Lead from the Exide plant | A battery recycler in Vernon contaminated thousands of yards in East Los Angeles. | California DTSC, Exide cleanup
+rock | Anaconda and Butte | Copper smelting left a huge Superfund area and the toxic Berkeley Pit. | EPA Anaconda Smelter and Butte Superfund sites
+plains | Tar Creek, Oklahoma | Lead and zinc mining poisoned Picher, which was eventually abandoned. | EPA Tar Creek Superfund site
+tx | Neighborhoods along the Houston Ship Channel | Refineries and chemical plants sit next to homes in Manchester and other communities. | EPA EJScreen; Texas Commission on Environmental Quality
+lakes | Detroit's 48217 | Southwest Detroit's ZIP code next to a refinery is one of Michigan's most polluted. | Michigan EGLE air monitoring
+miss | Cancer Alley | Petrochemical plants line the river between Baton Rouge and New Orleans next to mostly Black communities. | EPA; Louisiana DEQ
+se | The Copper Basin | Smelting at Ducktown, Tennessee, killed vegetation over a wide area with acid fumes. | Ducktown Basin Museum
+fl | Piney Point phosphogypsum | A 2021 release from a phosphate waste stack sent nutrient-rich water into Tampa Bay. | Florida DEP Piney Point
+ne | Chester, Pennsylvania | A small city hosts several large waste facilities, an environmental justice case. | EPA environmental justice, Chester PA
+ak | Dust along the Red Dog road | Lead and zinc dust from ore trucks raised concerns for subsistence foods near Kivalina. | Alaska DEC, Red Dog Mine
+hi | The Red Hill fuel leak | In 2021 jet fuel from a Navy storage facility contaminated Oʻahu drinking water. | Hawaiʻi Dept. of Health, Red Hill
+
+### ch01-g11
+pnw | Coast Salish and Plateau homelands | Name the tribes whose homelands include your campus, and their treaty fishing and hunting rights. | Native Land Digital map; tribal websites
+cal | California Native nations and land return | Some lands have been returned, such as to the Esselen in 2020. | Native Land Digital; tribal websites
+rock | Blackfeet, Crow and Shoshone lands | Yellowstone and much of the region are homelands of many nations. | Native Land Digital; NPS Yellowstone tribes
+plains | Kaw, Osage and Pawnee homelands | Kansas is named for the Kaw people. | Kaw Nation; Native Land Digital
+tx | Comanche, Caddo and Karankawa homelands | Texas has many Indigenous homelands and few reservations today. | Texas Beyond History
+lakes | Anishinaabe treaty rights and wild rice | Ojibwe treaty rights protect wild rice (manoomin) harvesting. | Great Lakes Indian Fish and Wildlife Commission
+miss | Houma, Chitimacha and Isle de Jean Charles | Coastal tribes face land loss; Isle de Jean Charles residents were relocated. | Louisiana tribal websites
+se | Cherokee homelands | The Eastern Band of Cherokee Indians remains in the mountains after removal. | Eastern Band of Cherokee Indians
+fl | Seminole and Miccosukee in the Everglades | Tribes are partners in Everglades restoration. | Seminole Tribe of Florida; Miccosukee Tribe
+ne | Wampanoag, Lenape and Haudenosaunee | Name the nations whose homelands include your campus. | Native Land Digital
+ak | Alaska Native corporations | The 1971 Alaska Native Claims Settlement Act created corporations instead of reservations. | ANCSA history
+hi | Kānaka Maoli and ceded lands | The 1893 overthrow and ceded lands shape land use today. | Office of Hawaiian Affairs

@@ -1,0 +1,153 @@
+### ch06-g01
+pnw | Fish advisories for local lakes and rivers | Check your state's advisories for mercury and PCBs in fish from nearby waters. | Washington DOH / Oregon OHA fish advisories
+cal | Mercury in Gold Country reservoirs | Reservoirs downstream of old gold mines have mercury advisories. | California OEHHA fish advisories
+rock | Mercury in mountain reservoirs | Montana and Idaho list mercury advisories for some reservoirs. | Montana fish consumption guidelines
+plains | Advisories in prairie reservoirs | Kansas and Nebraska issue mercury advisories for some lakes. | Kansas KDHE fish advisories
+tx | Advisories in Texas lakes and bays | Texas lists mercury and PCB advisories for several lakes and the Houston Ship Channel. | Texas DSHS fish advisories
+lakes | Eat Safe Fish guides | Great Lakes states publish guides on how much local fish to eat. | Michigan Eat Safe Fish
+miss | Advisories in Louisiana waters | Mercury advisories cover many Louisiana water bodies. | Louisiana DEQ fish advisories
+se | Advisories in Southern reservoirs | Mercury and PCB advisories cover some TVA lakes. | Tennessee fish advisories
+fl | Mercury in Florida fish | Florida advises limits on bass and other fish from many lakes. | Florida DOH fish advisories
+ne | Mercury in Northeast lakes | Acid rain makes mercury more available in some lakes. | New York DOH fish advisories
+ak | Mercury and subsistence fish | Alaska balances the benefits of fish with mercury risks. | Alaska Fish Monitoring Program
+hi | Mercury in large ocean fish | Advice on tuna and swordfish for pregnant women. | Hawaiʻi DOH fish advice
+
+### ch06-g02
+pnw | DDT and ospreys | Ospreys and eagles recovered after the DDT ban. | Local Audubon chapter
+cal | DDT on the Palos Verdes Shelf | DDT dumped off Los Angeles still contaminates the seafloor. | EPA Palos Verdes Shelf Superfund
+rock | DDT and peregrines | Peregrine falcons recovered after DDT was banned. | The Peregrine Fund
+plains | DDT and pesticides on farms | DDT was widely used on crops; eagles returned after the ban. | Local nature center
+tx | DDT and brown pelicans | Brown pelicans nearly disappeared from Texas before the DDT ban. | TPWD brown pelican
+lakes | DDT and Great Lakes eagles | Bald eagles along the Great Lakes recovered after DDT. | Great Lakes bald eagle recovery
+miss | Brown pelicans return to Louisiana | Louisiana's state bird disappeared from the state and was reintroduced. | LDWF brown pelican
+se | DDT at Triana, Alabama | DDT from a plant contaminated fish eaten by a nearby community. | Triana DDT case (EPA)
+fl | DDT and Lake Apopka | Pesticides in Lake Apopka harmed alligators. | Lake Apopka restoration
+ne | DDT and Long Island | The Environmental Defense Fund began with a 1967 lawsuit to stop DDT spraying on Long Island. | Environmental Defense Fund history
+ak | Pesticides carried north | DDT and other pesticides reach the Arctic in air and water. | Arctic Monitoring and Assessment Programme
+hi | Pesticides on former plantations | Former sugar and pineapple land carries pesticide residues. | Hawaiʻi DOH
+
+### ch06-g03
+pnw | The 2021 heat dome | Record heat killed hundreds in the Northwest, where many homes lack air conditioning. | Washington DOH heat dome report
+cal | Heat in the Central Valley | Farmworkers face dangerous heat in the Central Valley. | Cal/OSHA heat illness prevention
+rock | Heat and wildfire smoke | Hotter summers bring more smoke days. | Montana DPHHS
+plains | Heat and humidity | Heat waves stress people and livestock. | Kansas heat illness data
+tx | The 2023 Texas heat wave | Record heat strained the grid and caused deaths. | Texas DSHS heat deaths
+lakes | The 1995 Chicago heat wave | More than 700 people died, mostly elderly and isolated. | Klinenberg, "Heat Wave"
+miss | Heat and humidity | Extreme heat index in the Delta. | Louisiana DOH
+se | Heat in Southern cities | Urban heat islands in Atlanta and Charlotte. | NOAA urban heat mapping
+fl | Heat and humidity in Florida | Heat index and outdoor workers. | Florida DOH
+ne | Heat in older cities | Heat waves in cities with older buildings. | NOAA urban heat mapping
+ak | Heat in a cold place | Record heat events and wildfire. | Alaska Climate Research Center
+hi | Rising temperatures | Hotter nights and drought. | Hawaiʻi State Climate Office
+
+### ch06-g04
+pnw | West Nile virus in the Northwest | West Nile appears in eastern Washington and Oregon. | Washington DOH mosquito-borne diseases
+cal | Aedes aegypti in California | Invasive mosquitoes spread in California since 2013. | California DPH Aedes
+rock | West Nile in the Rockies | West Nile virus in Montana and Idaho. | State health department data
+plains | West Nile on the Plains | The Plains have some of the highest West Nile rates. | CDC West Nile data
+tx | Dengue and Zika in South Texas | Local dengue cases occur in the Rio Grande Valley. | Texas DSHS arboviral data
+lakes | West Nile in the Midwest | Chicago has seen large outbreaks. | Illinois DPH
+miss | Mosquitoes in the South | West Nile and other viruses in Louisiana. | Louisiana DOH arboviral data
+se | La Crosse virus | La Crosse encephalitis affects children in Appalachia. | CDC La Crosse virus
+fl | Dengue in Florida | Local dengue cases occur in South Florida. | Florida DOH arbovirus surveillance
+ne | Eastern equine encephalitis | EEE outbreaks in Massachusetts. | Massachusetts DPH
+ak | Mosquitoes and Arctic wildlife | Warming brings more mosquitoes to caribou range. | UAF research
+hi | Dengue on Hawaiʻi Island | A 2015–16 dengue outbreak on Hawaiʻi Island. | Hawaiʻi DOH
+
+### ch06-g05
+pnw | Ticks in the Northwest | Lyme disease is rare but present. | Washington DOH ticks
+cal | Lyme in Northern California | Western black-legged ticks carry Lyme. | California DPH ticks
+rock | Rocky Mountain spotted fever | The disease was first described in Montana's Bitterroot Valley. | Rocky Mountain Laboratories history
+plains | Lone star ticks and alpha-gal | Tick bites cause red meat allergy. | CDC alpha-gal syndrome
+tx | Ticks and cattle fever | Cattle fever ticks along the border. | USDA cattle fever tick program
+lakes | Lyme disease spreads west | Lyme spread through Wisconsin and Minnesota. | Minnesota DOH
+miss | Ticks in the South | Ehrlichiosis and spotted fever. | Mississippi DOH
+se | Alpha-gal syndrome | Lone star tick bites cause meat allergy. | CDC alpha-gal syndrome
+fl | Ticks in Florida | Tick-borne diseases in Florida. | Florida DOH
+ne | Lyme disease began here | Lyme disease was named for Lyme, Connecticut. | Connecticut DPH
+ak | Ticks arriving in Alaska | New tick species are arriving. | Alaska Submit-a-Tick program
+hi | Few ticks | Hawaiʻi has few tick-borne diseases. | Hawaiʻi DOH
+
+### ch06-g06
+pnw | Arsenic in Puget Sound groundwater | Some wells have natural arsenic. | Washington DOH arsenic
+cal | Arsenic in Central Valley wells | Arsenic and nitrate in rural wells. | California State Water Board
+rock | Arsenic from geothermal water | Yellowstone's waters carry natural arsenic. | USGS arsenic research
+plains | Nitrate and uranium in wells | Nitrate from farms and natural uranium in wells. | Nebraska DEE
+tx | Arsenic and radium in wells | Natural contaminants in Texas groundwater. | TWDB groundwater quality
+lakes | Arsenic in Michigan and Minnesota wells | Natural arsenic in glacial deposits. | Minnesota DOH
+miss | Arsenic in Delta groundwater | Natural arsenic in some wells. | USGS
+se | Radon and uranium | Natural radon in homes and wells. | EPA radon
+fl | Naturally occurring contaminants | Radium and arsenic in some wells. | Florida DOH
+ne | Arsenic in New England wells | Many private wells in Maine and New Hampshire have arsenic. | USGS New England arsenic
+ak | Arsenic in Alaska wells | Natural arsenic in some interior wells. | Alaska DEC
+hi | Pesticides in groundwater | Old plantation pesticides found in wells. | Hawaiʻi DOH
+
+### ch06-g07
+pnw | PFAS at military bases | PFAS from firefighting foam at Joint Base Lewis-McChord and Whidbey Island. | Washington Dept. of Ecology PFAS
+cal | PFAS in California water | Testing found PFAS in many water systems. | California State Water Board
+rock | PFAS at air bases | PFAS near Montana and Idaho bases. | State environmental agencies
+plains | PFAS near bases | PFAS near air force bases on the Plains. | State environmental agencies
+tx | PFAS near Texas bases | PFAS in water near military bases. | TCEQ PFAS
+lakes | PFAS in Michigan | Michigan found PFAS at many sites, including Wolverine shoe company. | Michigan PFAS Action Response Team
+miss | PFAS in the South | PFAS testing in Louisiana and Mississippi. | State environmental agencies
+se | GenX in the Cape Fear River | A chemical plant released PFAS into North Carolina's drinking water. | North Carolina DEQ GenX
+fl | PFAS in Florida | PFAS near bases and airports. | Florida DEP PFAS
+ne | PFAS in New Hampshire and Vermont | PFAS at Hoosick Falls, Bennington and Merrimack. | New York and New Hampshire PFAS programs
+ak | PFAS at Alaska airports | PFAS from firefighting foam at airports. | Alaska DEC PFAS
+hi | PFAS and Red Hill | PFAS concerns at military sites. | Hawaiʻi DOH
+
+### ch06-g08
+pnw | Lead and arsenic from the Tacoma smelter | Yards are tested and cleaned up. | Washington Dept. of Ecology, Tacoma Smelter Plume
+cal | Lead in East LA yards | The Exide cleanup in nearby yards. | California DTSC
+rock | The Bunker Hill Superfund site | Lead mining and smelting in Idaho's Silver Valley. | EPA Bunker Hill
+plains | Lead in Picher, Oklahoma | Lead mining waste at Tar Creek. | EPA Tar Creek
+tx | Lead smelters in El Paso | ASARCO smelter in El Paso. | EPA, El Paso ASARCO
+lakes | Lead in Flint's water | Corroded pipes leached lead into drinking water. | Michigan Flint water crisis
+miss | Lead in New Orleans soils | Lead from old paint and gasoline in soils. | Tulane lead research
+se | Lead in Southern communities | Lead from old smelters and paint. | Local health department
+fl | Lead at a Tampa smelter | Reporting revealed dangerous lead exposure among workers at a Tampa battery-recycling smelter. | Tampa Bay Times "Poisoned" series (2021)
+ne | Lead in older homes | Lead paint in older homes. | Local health department
+ak | Lead in rural Alaska | Lead from ammunition and mining. | Alaska DEC
+hi | Lead in older buildings | Lead paint and pipes. | Hawaiʻi DOH
+
+### ch06-g09
+pnw | Rain gardens and bioswales | Plants filter stormwater before it reaches Puget Sound. | Washington State University rain gardens
+cal | Treatment wetlands | Wetlands treat wastewater, like Arcata Marsh. | Arcata Marsh and Wildlife Sanctuary
+rock | Constructed wetlands at mines | Wetlands treat mine drainage. | EPA mine water treatment
+plains | Wetlands that filter farm runoff | Restored wetlands filter nitrogen. | Iowa CREP wetlands
+tx | Treatment wetlands | Wetlands treat wastewater in Texas. | Texas A&M AgriLife
+lakes | Wetlands and Lake Erie | Restored wetlands catch nutrients before they reach Lake Erie. | Ohio H2Ohio wetlands
+miss | Wetland treatment | Wetlands treat wastewater in Louisiana. | Louisiana wetland assimilation
+se | Constructed wetlands | Wetlands treat wastewater and runoff. | Local university research
+fl | Stormwater treatment areas | Constructed wetlands remove phosphorus before water reaches the Everglades. | South Florida Water Management District STAs
+ne | Microbes clean contaminated sites | Bioremediation of contaminated groundwater. | EPA bioremediation
+ak | Oil-eating microbes | Microbes helped clean up the Exxon Valdez spill. | NOAA Exxon Valdez
+hi | Microbes and reefs | Bioremediation research in Hawaiʻi. | University of Hawaiʻi
+
+### ch06-g10
+pnw | Cleaning up the Holden Mine | A remote copper mine near Lake Chelan is being cleaned up and revegetated. | USFS Holden Mine cleanup
+cal | Plants on mine waste | Plants stabilize tailings from gold mines. | California Dept. of Conservation
+rock | Revegetating mine waste in Butte | Plants restore land around Butte and Anaconda. | EPA Butte cleanup
+plains | Plants on mine waste | Plants stabilize waste at Tar Creek. | EPA Tar Creek
+tx | Plants on contaminated soils | Phytoremediation research in Texas. | Texas A&M AgriLife
+lakes | Plants on industrial land | Phytoremediation on brownfields. | Local university research
+miss | Plants and pollution | Plants absorb contaminants. | Local university research
+se | Plants on coal ash | Plants on coal ash sites. | TVA Kingston recovery
+fl | Plants on phosphate land | Reclaiming phosphate mines. | Florida Industrial and Phosphate Research Institute
+ne | Plants on brownfields | Phytoremediation in old industrial cities. | EPA brownfields
+ak | Plants on mine waste | Revegetating old gold mines. | Alaska DNR
+hi | Plants on degraded land | Restoring degraded land. | University of Hawaiʻi
+
+### ch06-g11
+pnw | The 1999 Bellingham pipeline explosion | A gasoline pipeline ruptured into Whatcom Creek, killing three young people and leading to new pipeline safety laws. | NTSB, Olympic Pipeline accident
+cal | The 2015 Refugio oil spill | A pipeline spill near Santa Barbara. | NOAA Refugio spill
+rock | The 2015 Gold King Mine spill | Mine wastewater turned the Animas River orange. | EPA Gold King Mine
+plains | Pipeline spills | Oil pipeline spills on the Plains. | PHMSA pipeline data
+tx | The 2019 ITC Deer Park fire | A petrochemical tank fire near Houston burned for days and polluted the Houston Ship Channel. | U.S. Chemical Safety Board, ITC Deer Park
+lakes | Line 5 and Kalamazoo River spill | A 2010 oil spill in the Kalamazoo River. | EPA Kalamazoo River spill
+miss | Deepwater Horizon | The 2010 oil spill. | NOAA Deepwater Horizon
+se | TVA Kingston coal ash spill | A 2008 coal ash spill in Tennessee. | TVA Kingston recovery
+fl | Piney Point | A 2021 phosphate waste release. | Florida DEP Piney Point
+ne | The 2023 East Palestine derailment | A train derailment released chemicals near the Ohio–Pennsylvania border. | EPA East Palestine
+ak | Exxon Valdez | The 1989 oil spill in Prince William Sound. | Exxon Valdez Oil Spill Trustee Council
+hi | Red Hill fuel leak | Jet fuel leaked into drinking water. | Hawaiʻi DOH Red Hill

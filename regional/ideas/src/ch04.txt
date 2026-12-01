@@ -1,0 +1,181 @@
+### ch04-g01
+pnw | Counting salmon and spotted owls | Long-term monitoring uses mark–recapture and banding to estimate owl and salmon numbers. | USFS Northern Spotted Owl demographic studies
+cal | Elephant seals at Año Nuevo | Tagged elephant seals have been followed for decades. | Año Nuevo State Park; UC Santa Cruz
+rock | Grizzly bear counts | Hair snares and DNA mark–recapture estimate grizzly populations. | Northern Divide Grizzly Bear Project (USGS)
+plains | Prairie-chicken counts | Biologists count lesser prairie-chickens at leks each spring. | Lesser prairie-chicken range-wide surveys
+tx | Whooping crane counts | Every winter, biologists count the only wild migratory flock at Aransas. | USFWS Aransas whooping crane survey
+lakes | Wolves and moose on Isle Royale | The world's longest predator–prey study, since 1958. | Isle Royale Wolf–Moose Project
+miss | Banding ducks in the Mississippi Flyway | Duck banding estimates populations and harvest. | USGS Bird Banding Laboratory
+se | Black bear studies in the Smokies | Tagged bears track population size and movement. | Great Smoky Mountains bear research
+fl | Counting manatees | Aerial surveys and photo-ID track manatee numbers. | Florida FWC manatee synoptic survey
+ne | Counting horseshoe crabs | Spawning surveys in Delaware Bay track crabs that feed migrating red knots. | Delaware Bay horseshoe crab survey
+ak | Counting salmon at weirs | Every salmon passing a weir is counted to manage harvests. | Alaska Dept. of Fish and Game escapement data
+hi | Monk seal counts | Every Hawaiian monk seal is identified and tracked. | NOAA Hawaiian monk seal program
+
+### ch04-g02
+pnw | Snow geese in the Skagit Valley | Tens of thousands of snow geese winter in clumped flocks on farm fields. | Skagit Valley snow geese (WDFW)
+cal | Monarchs clustering on the coast | Western monarchs cluster in a few coastal groves each winter. | Xerces Society Western Monarch Count
+rock | Elk herds on winter range | Elk gather in large herds on low-elevation winter range. | Wyoming Game and Fish elk feedgrounds
+plains | Sandhill cranes on the Platte | More than half a million cranes crowd the Platte River each spring. | Crane Trust; Rowe Sanctuary
+tx | Bats at Bracken Cave | Millions of Mexican free-tailed bats form one of the largest bat colonies on Earth. | Bat Conservation International, Bracken Cave
+lakes | Mayfly swarms | Huge mayfly hatches on Lake Erie show up on weather radar. | Ohio Sea Grant mayflies
+miss | Wintering waterfowl | Ducks and geese crowd Delta rice fields and refuges. | Mississippi Flyway Council
+se | Synchronous fireflies | Fireflies gather and flash together in the Smokies each June. | Great Smoky Mountains synchronous fireflies
+fl | Manatees at warm springs | Manatees crowd warm springs and power plant outflows in winter. | Blue Spring State Park
+ne | Seabird colonies | Puffins nest in dense colonies on Maine islands. | Audubon Project Puffin
+ak | Walrus haul-outs | Walruses crowd onto beaches when sea ice retreats. | USGS Pacific walrus research
+hi | Albatross colonies | Laysan albatrosses nest in colonies on Kauaʻi and Midway. | Kīlauea Point NWR
+
+### ch04-g03
+pnw | Evenly spaced seabird nests | Nesting seabirds space themselves just beyond pecking distance. | Seabird colonies on the Oregon coast
+cal | Spaced shrubs in the desert | Creosote bushes in the Mojave are evenly spaced as roots compete for water. | Joshua Tree NP
+rock | Sagebrush spacing | Big sagebrush competes for scarce water, spacing plants out. | USGS sagebrush ecology
+plains | Prairie dog burrows | Burrows are spread across a colony. | Black-tailed prairie dog ecology
+tx | Spaced mesquite and creosote | West Texas shrubs space themselves where water is scarce. | Chihuahuan Desert Research Institute
+lakes | Territorial birds | Songbird territories spread pairs evenly through a forest. | Breeding bird atlases
+miss | Alligator nests | Female alligators defend nesting areas. | LDWF alligator program
+se | Territorial salamanders | Some salamanders defend territories under logs. | Highlands Biological Station
+fl | Gopher tortoise burrows | Burrows are spread through sandhill habitat. | Florida FWC gopher tortoise
+ne | Spaced trees in a forest | Mature trees space out as they compete for light. | Harvard Forest
+ak | Territorial brown bears | Bears space out along salmon streams. | Katmai National Park
+hi | Spaced nests | Seabirds space their burrows on offshore islets. | Hawaiʻi DLNR seabird programs
+
+### ch04-g04
+pnw | European green crab | An invasive crab is spreading fast in Washington waters. | WDFW European green crab
+cal | Quagga mussels and yellow starthistle | Invasive species spread exponentially in a new habitat. | California Invasive Species Council
+rock | Cheatgrass | An invasive grass spread across the West, fueling fires. | USGS cheatgrass research
+plains | Eastern redcedar | Redcedar spreads exponentially into unburned prairie. | Oklahoma State University redcedar
+tx | Feral hogs | Feral hogs have spread to nearly every Texas county. | Texas A&M AgriLife feral hogs
+lakes | Zebra and quagga mussels | Mussels spread exponentially after arriving in ballast water in the 1980s. | NOAA GLERL invasive mussels
+miss | Nutria | South American rodents multiplied and ate Louisiana marshes. | Louisiana nutria control program
+se | Kudzu and fire ants | Invasive species spread exponentially across the South. | USDA fire ant information
+fl | Burmese pythons | Pythons spread through the Everglades, causing mammal declines. | USGS Burmese python research
+ne | Spotted lanternfly | An invasive insect has spread from Pennsylvania since 2014. | Penn State Extension spotted lanternfly
+ak | Elodea | An invasive aquatic plant is spreading in Alaskan lakes. | Alaska DNR invasive Elodea
+hi | Little fire ants and coqui frogs | Invasive species spread exponentially on islands. | Hawaiʻi Invasive Species Council
+
+### ch04-g05
+pnw | Modeling salmon runs | Population models predict salmon returns. | NOAA salmon forecasts
+cal | Modeling sea otters | Population models track the recovery of southern sea otters. | USGS sea otter census
+rock | Modeling elk and wolves | Models predict how wolves affect elk numbers. | Yellowstone research
+plains | Modeling bison | Models help manage bison herds. | Wind Cave NP bison
+tx | Modeling deer | Deer population models guide hunting seasons. | TPWD white-tailed deer
+lakes | Modeling the Isle Royale wolves | Models showed inbreeding nearly ended the wolf population. | Isle Royale Wolf–Moose Project
+miss | Modeling alligator recovery | Models guided Louisiana's alligator harvest. | LDWF alligator program
+se | Modeling red-cockaded woodpeckers | Models guide recovery of this endangered woodpecker. | USFWS red-cockaded woodpecker
+fl | Modeling Florida panthers | Models predict panther survival with roads and inbreeding. | FWC panther program
+ne | Modeling cod recovery | Models track whether cod can recover. | NOAA Northeast Fisheries Science Center
+ak | Modeling caribou herds | Models track caribou population cycles. | ADF&G caribou
+hi | Modeling honeycreepers | Models predict extinction risk from malaria. | USGS forest bird models
+
+### ch04-g06
+pnw | r and K in the forest | Short-lived weeds versus long-lived conifers. | Andrews Forest
+cal | Wet years, dry years | Annual wildflowers boom in wet years; long-lived shrubs persist through drought. | Anza-Borrego wildflower blooms
+rock | Big snow years | Snowpack shapes elk calf survival and plant growth. | Yellowstone research
+plains | Wet years and grasshoppers | Grasshopper outbreaks follow certain weather patterns. | USDA grasshopper surveys
+tx | Drought and deer | Fawn survival drops in drought years. | TPWD deer surveys
+lakes | Cold winters and deer | Hard winters reduce deer survival in the north woods. | Minnesota DNR winter severity index
+miss | Flood years | River floods shape fish spawning and forest regeneration. | USGS river flood ecology
+se | Mast years | Oaks produce big acorn crops in some years, boosting mice and bears. | USFS mast surveys
+fl | Hurricanes and recovery | Hurricanes reset forests and reefs. | FWC hurricane impacts
+ne | Mast years and ticks | Big acorn years lead to more mice, then more ticks. | Cary Institute
+ak | Snowshoe hare cycles | Hares and lynx rise and fall about every ten years. | Bonanza Creek LTER
+hi | Drought and native plants | Droughts affect native forests and seabirds. | USGS Pacific Island research
+
+### ch04-g07
+pnw | Your county's age structure | Compare a fast-growing Seattle suburb with a rural county. | Census Bureau QuickFacts
+cal | Your county's age structure | Compare an urban county with a retirement county. | Census Bureau QuickFacts
+rock | Your county's age structure | Mountain resort towns versus ranching counties. | Census Bureau QuickFacts
+plains | Shrinking rural counties | Many rural Plains counties are aging and losing population. | Census Bureau QuickFacts
+tx | Young and growing | Texas has a young, fast-growing population. | Census Bureau QuickFacts
+lakes | Aging Rust Belt cities | Compare an aging city with a growing suburb. | Census Bureau QuickFacts
+miss | Your county's age structure | Compare a Delta county with a growing suburb. | Census Bureau QuickFacts
+se | Mountains versus metros | Compare Atlanta's suburbs with mountain counties. | Census Bureau QuickFacts
+fl | Retirement destinations | The Villages has one of the oldest populations in the U.S. | Census Bureau QuickFacts
+ne | Aging New England | Maine and Vermont are among the oldest states. | Census Bureau QuickFacts
+ak | A young state | Alaska is young, with many military families and Alaska Native communities. | Census Bureau QuickFacts
+hi | Your island's age structure | Compare Honolulu with rural islands. | Census Bureau QuickFacts
+
+### ch04-g08
+pnw | Defenses in tide pools | Camouflage, spines and toxins in Northwest tide pools. | Local marine science center
+cal | Newts and garter snakes | Rough-skinned newts are toxic; some garter snakes evolved resistance. | Brodie lab research on newt toxins
+rock | Defenses on the range | Sagebrush chemicals deter grazers; pronghorn rely on speed. | Montana State University research
+plains | Defenses of prairie animals | Horned lizards, bison herds and prickly plants. | Local nature center
+tx | Horned lizards | Texas horned lizards squirt blood to deter predators. | TPWD Texas horned lizard
+lakes | Monarchs and viceroys | Monarchs are toxic; viceroys resemble them. | Monarch Watch
+miss | Snakes and mimics | Coral snakes and their mimics. | LDWF snakes of Louisiana
+se | Salamander warning colors | Red efts and mimics in the Smokies. | Highlands Biological Station
+fl | Coral snakes and scarlet kingsnakes | A classic mimicry pair. | Florida Museum snakes
+ne | Skunks and porcupines | Chemical and physical defenses. | Local nature center
+ak | Camouflage in the snow | Ptarmigan and snowshoe hares turn white in winter. | ADF&G wildlife
+hi | Defenses of island plants | Many native plants lost their thorns; introduced animals now eat them. | University of Hawaiʻi botany
+
+### ch04-g09
+pnw | Barred owls versus spotted owls | Invasive barred owls outcompete northern spotted owls for territory and prey. | USFWS barred owl management strategy
+cal | Competition among grasses | Non-native annual grasses outcompete natives. | Jasper Ridge research
+rock | Competition among large herbivores | Elk and bison compete for winter forage. | Yellowstone research
+plains | Competition in prairie plots | Experiments test competition among prairie plants. | Cedar Creek / Konza research
+tx | Competition between brush and grass | Brush control experiments on rangeland. | Texas A&M AgriLife
+lakes | Fish competition | Invasive fish compete with natives. | Great Lakes Fishery Commission
+miss | Competition with nutria | Nutria compete with native muskrats. | LDWF
+se | Salamander competition | Experiments with plethodontid salamanders. | Hairston's salamander experiments
+fl | Lizard competition | Brown anoles push green anoles higher into trees. | Stuart et al. 2014, Science
+ne | Crabs competing on rocky shores | Asian shore crabs have replaced green crabs on many New England shores. | Massachusetts CZM marine invasive species
+ak | Bears and salmon | Brown and black bears compete for salmon streams. | ADF&G
+hi | Competition with invasive plants | Strawberry guava outcompetes native forest plants. | Hawaiʻi Invasive Species Council
+
+### ch04-g10
+pnw | Mycorrhizal networks | Fungi link tree roots in Northwest forests. | Simard research on mycorrhizal networks
+cal | Yucca and yucca moths | Joshua trees depend on yucca moths for pollination. | Joshua Tree NP
+rock | Whitebark pine and Clark's nutcracker | The nutcracker plants pine seeds; a fungus threatens the pine. | Whitebark Pine Ecosystem Foundation
+plains | Bees and prairie flowers | Native bees pollinate prairie wildflowers. | Xerces Society
+tx | Fig wasps and cattle egrets | Mutualism and commensalism in Texas. | Local nature center
+lakes | Lichens | Lichens are partnerships between fungi and algae. | Local nature center
+miss | Parasites in the Delta | Mosquitoes and heartworm in dogs. | LSU Vet School
+se | Mutualism in the forest | Ants spread trillium seeds. | Highlands Biological Station
+fl | Cleaner shrimp on reefs | Cleaner shrimp remove parasites from fish. | Florida Keys National Marine Sanctuary
+ne | Ticks and Lyme disease | Parasites and hosts. | Cary Institute
+ak | Salmon parasites | Sea lice and salmon. | ADF&G fish pathology
+hi | Coral and algae | Corals depend on symbiotic algae. | Hawaiʻi Institute of Marine Biology
+
+### ch04-g11
+pnw | Sea otters and beavers | Sea otters and beavers are keystone species and ecosystem engineers. | Washington sea otter recovery; beaver restoration
+cal | Sea otters in Elkhorn Slough | Otters protect eelgrass by eating crabs. | Elkhorn Slough research
+rock | Wolves and beavers | Wolves and beavers reshape Yellowstone. | Yellowstone research
+plains | Prairie dogs and bison | Prairie dogs and bison shape grasslands. | Konza Prairie; USFWS
+tx | Prairie dogs and alligators | Ecosystem engineers in Texas. | TPWD
+lakes | Beavers | Beavers create wetlands. | Local nature center
+miss | Alligators | Alligator holes hold water in drought. | LDWF
+se | Beavers and gopher tortoises | Ecosystem engineers in the South. | Local nature center
+fl | Gopher tortoises | Hundreds of species use tortoise burrows. | FWC gopher tortoise
+ne | Beavers and oysters | Oyster reefs filter water and build habitat. | Chesapeake Bay oyster restoration
+ak | Salmon | Salmon carry nutrients from the sea. | Alaska salmon research
+hi | Parrotfish | Parrotfish make sand and keep reefs clear of algae. | Hawaiʻi DAR
+
+### ch04-g12
+pnw | Bullfrogs and native frogs | Invasive bullfrogs threaten Oregon spotted frogs. | USFWS Oregon spotted frog
+cal | Bullfrogs and red-legged frogs | Invasive bullfrogs threaten California red-legged frogs. | USFWS California red-legged frog
+rock | Lake trout in Yellowstone Lake | Invasive lake trout threaten native cutthroat trout. | NPS Yellowstone Lake trout
+plains | Asian carp | Invasive carp spread up the Missouri River. | USFWS invasive carp
+tx | Zebra mussels in Texas lakes | Zebra mussels spread to Texas reservoirs. | TPWD zebra mussels
+lakes | Sea lamprey | Sea lamprey devastated lake trout. | Great Lakes Fishery Commission
+miss | Invasive carp | Invasive carp in the Mississippi. | USFWS invasive carp
+se | Hemlock woolly adelgid | An invasive insect kills hemlocks. | USFS hemlock woolly adelgid
+fl | Lionfish | Invasive lionfish on Florida reefs. | FWC lionfish
+ne | Emerald ash borer | An invasive beetle kills ash trees. | USDA emerald ash borer
+ak | Northern pike | Invasive pike eat salmon in Southcentral Alaska. | ADF&G northern pike
+hi | Mongoose and rats | Invasive predators threaten native birds. | Hawaiʻi DLNR
+
+### ch04-g13
+pnw | Mount St. Helens | Primary succession after the 1980 eruption. | USFS Mount St. Helens research
+cal | Succession after wildfire | Chaparral and forest recovery after fires. | USGS fire research
+rock | Yellowstone after 1988 | Lodgepole pine regenerated after the 1988 fires. | NPS Yellowstone fire ecology
+plains | Old fields to prairie | Abandoned fields return to prairie. | Konza Prairie
+tx | Succession after drought | Hill Country recovery after the 2011 drought. | Texas A&M Forest Service
+lakes | Dunes at Indiana Dunes | Classic succession studies began on Lake Michigan's dunes. | Indiana Dunes NP (Cowles)
+miss | New land in the delta | Plants colonize new delta land. | Wax Lake Delta research
+se | Old fields to forest | Abandoned farms return to forest. | Duke Forest
+fl | Hurricane recovery | Mangroves and hardwood hammocks after hurricanes. | Everglades NP
+ne | Old fields to forest | New England farms returned to forest. | Harvard Forest dioramas
+ak | Glacier Bay | Primary succession after glacial retreat. | Glacier Bay National Park
+hi | New lava | Primary succession on new lava. | Hawaiʻi Volcanoes NP

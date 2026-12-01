@@ -1,0 +1,139 @@
+### ch09-g01
+pnw | Reading the past in volcanic soils | Ash layers from Mount Mazama and Mount St. Helens date soils. | USGS volcanic ash in soils
+cal | Reading the past in California soils | Buried soils record floods and fires. | Local geology
+rock | Reading the past in mountain soils | Glacial deposits and buried soils. | Montana State geology
+plains | Buried soils in loess | Wind-blown loess holds buried soils and fossils. | Nebraska loess hills
+tx | Buried soils and floods | River terraces hold buried soils and archaeological sites. | Texas Beyond History
+lakes | Soils on glacial deposits | Soils record the retreat of the glaciers. | University extension soils
+miss | Delta soils | River deposits build soils. | USGS Mississippi Delta
+se | Old soils of the Piedmont | Deeply weathered red clay soils. | NRCS soil surveys
+fl | Sandy soils | Florida's sandy soils. | UF/IFAS soils
+ne | Soils on glacial till | Stony soils left by glaciers. | NRCS soil surveys
+ak | Frozen soils | Permafrost soils. | UAF soil science
+hi | Soils of different ages | Volcanic soils from young to old. | University of Hawaiʻi soil science
+
+### ch09-g02
+pnw | Andisols | Volcanic ash soils (Andisols) are common in the Northwest. | NRCS soil orders
+cal | Soil orders of California | California has many soil orders. | NRCS soil surveys
+rock | Mollisols and Inceptisols | Grassland and mountain soils. | NRCS soil orders
+plains | Mollisols, prairie soils | The Plains have deep, dark Mollisols. | NRCS state soils
+tx | Vertisols | Clay soils that shrink and crack. | NRCS state soils (Houston Black)
+lakes | Alfisols and Spodosols | Forest soils in the Upper Midwest. | NRCS state soils
+miss | Alluvial soils | Rich soils deposited by the river. | NRCS soil surveys
+se | Ultisols | Red clay soils of the Southeast. | NRCS state soils (Cecil)
+fl | Spodosols and Histosols | Sandy soils and peat soils. | NRCS state soils (Myakka)
+ne | Spodosols | Acidic forest soils of New England. | NRCS state soils
+ak | Gelisols | Frozen permafrost soils. | NRCS soil orders
+hi | Oxisols and Andisols | Hawaiʻi has nearly every soil order. | University of Hawaiʻi soils
+
+### ch09-g03
+pnw | Acidic forest soils | Rainy climates leach soils and make them acidic. | WSU soil science
+cal | Salty soils in the Central Valley | Irrigation leaves salts in western San Joaquin Valley soils. | UC Davis salinity research
+rock | Alkaline soils | Dry soils are often alkaline. | Montana State soil science
+plains | Salty soils | Saline seeps in Plains farmland. | NDSU soil science
+tx | Alkaline and salty soils | West Texas soils. | Texas A&M soil science
+lakes | Soil pH and lime | Farmers add lime to acidic soils. | University extension soils
+miss | Soils of the Delta | Delta soils and pH. | Mississippi State soils
+se | Acidic soils | Southern soils are acidic. | NCSU soil science
+fl | Acidic sandy soils | Florida's sandy soils. | UF/IFAS soils
+ne | Acidic soils and acid rain | Acid rain made soils more acidic. | Hubbard Brook
+ak | Cold soils | Cold soils limit decomposition. | UAF soil science
+hi | Acidic tropical soils | Weathered tropical soils. | University of Hawaiʻi soils
+
+### ch09-g04
+pnw | Mycorrhizae in forest soils | Fungi help trees take up water and nutrients. | Local university research
+cal | Oak roots and water | Oaks reach deep water in summer. | UC oak woodland research
+rock | Sagebrush roots | Sagebrush roots move water up and down in the soil. | USGS sagebrush research
+plains | Deep prairie roots | Prairie plant roots reach many feet deep. | Konza Prairie
+tx | Mesquite roots | Mesquite roots move water in soil. | Texas A&M research
+lakes | Roots and soil water | Cover crop roots hold soil and water. | University extension cover crops
+miss | Roots in bottomland forests | Tree roots in flooded soils. | Local research
+se | Roots and soil in forests | Forest roots hold soil on steep slopes. | Coweeta
+fl | Roots in sandy soils | Roots in Florida's sandy soils. | UF/IFAS
+ne | Roots and soil in forests | Forest roots and soil water. | Hubbard Brook
+ak | Roots in frozen soils | Shallow roots above permafrost. | Bonanza Creek LTER
+hi | Roots in young soils | Roots on young lava soils. | University of Hawaiʻi
+
+### ch09-g05
+pnw | Farming in the Northwest | Wheat, apples and potatoes. | USDA Census of Agriculture
+cal | Farming in the Central Valley | The Central Valley grows a quarter of the nation's food. | USDA Census of Agriculture
+rock | Farming in the Northern Rockies | Cattle, wheat and barley. | USDA Census of Agriculture
+plains | Farming on the Plains | Wheat, corn and cattle. | USDA Census of Agriculture
+tx | Farming in Texas | Cattle, cotton and sorghum. | USDA Census of Agriculture
+lakes | Farming in the Corn Belt | Corn and soybeans. | USDA Census of Agriculture
+miss | Farming in the Delta | Rice, soybeans, cotton and catfish. | USDA Census of Agriculture
+se | Farming in the Southeast | Poultry, tobacco and peanuts. | USDA Census of Agriculture
+fl | Farming in Florida | Citrus, sugarcane and vegetables. | USDA Census of Agriculture
+ne | Farming in the Northeast | Dairy, apples and vegetables. | USDA Census of Agriculture
+ak | Farming in Alaska | Small farms and greenhouses. | USDA Census of Agriculture
+hi | Farming in Hawaiʻi | Coffee, macadamia and diversified farms. | USDA Census of Agriculture
+
+### ch09-g06
+pnw | Dust storms in eastern Washington | Dust storms on the Palouse cause highway crashes. | WSDOT
+cal | Dust from the Salton Sea and Owens Lake | Dry lakebeds cause dust storms. | Owens Lake dust control
+rock | Dust on snow | Dust on snow speeds melting. | Center for Snow and Avalanche Studies
+plains | The Dust Bowl | The 1930s Dust Bowl. | Living New Deal; NRCS
+tx | Dust storms in West Texas | Dust storms on the High Plains. | NOAA
+lakes | Soil erosion | Water erosion from farm fields. | University extension
+miss | Soil erosion | Erosion from Delta fields. | Local research
+se | Erosion in the South | Historic erosion from cotton farming. | NRCS history
+fl | Wind erosion | Erosion on sandy soils. | Local research
+ne | Erosion | Water erosion from farms. | Local research
+ak | Erosion from thawing permafrost | Thawing permafrost causes erosion. | UAF research
+hi | Erosion and reefs | Soil runoff smothers coral reefs. | Hawaiʻi DOH
+
+### ch09-g07
+pnw | Who decides what is a pest? | Sea lions eating salmon at Bonneville Dam. | NOAA sea lions
+cal | Who decides what is a pest? | Ground squirrels and coyotes. | UC IPM
+rock | Who decides what is a pest? | Wolves and ranchers. | Montana FWP
+plains | Prairie dogs | Prairie dogs are pests to some ranchers and keystone species to ecologists. | USFWS prairie dogs
+tx | Feral hogs | Feral hogs are pests to farmers and game to hunters. | Texas A&M AgriLife
+lakes | Cormorants | Cormorants are blamed for eating fish. | USFWS cormorants
+miss | Nutria | Nutria were introduced for fur and became pests. | LDWF
+se | Coyotes | Coyotes spread east. | Local research
+fl | Iguanas and pythons | Invasive species. | FWC
+ne | Deer | Deer overbrowse forests. | Local research
+ak | Wolves and moose | Predator control debates. | ADF&G
+hi | Feral pigs and goats | Pigs and goats damage native forests. | Hawaiʻi DLNR
+
+### ch09-g08
+pnw | Apple maggot | Quarantines protect Washington's apples. | WSDA
+cal | Mediterranean fruit fly | Quarantines and sterile flies. | CDFA
+rock | Mountain pine beetle | Beetles killed millions of acres of pines. | USFS
+plains | Wheat pests | Hessian fly and wheat stem sawfly. | Kansas State
+tx | Boll weevil | The boll weevil crossed from Mexico into Texas in the 1890s. | Texas Boll Weevil Eradication Foundation
+lakes | Emerald ash borer | An invasive beetle killed millions of ash trees. | USDA APHIS
+miss | Boll weevil | The boll weevil devastated Southern cotton. | Mississippi State
+se | Boll weevil | The boll weevil devastated Southern cotton. | National Cotton Council
+fl | Citrus greening | A devastating citrus disease. | UF/IFAS
+ne | Spongy moth | An invasive moth defoliates forests. | USFS
+ak | Spruce beetle | Beetles killed spruce forests on the Kenai. | USFS Alaska
+hi | Coffee berry borer | An invasive beetle threatens Kona coffee. | University of Hawaiʻi
+
+### ch09-g09
+pnw | Integrated pest management in orchards | Washington apple growers reduced sprays. | WSU IPM
+cal | IPM in California | California leads in integrated pest management. | UC IPM
+rock | IPM on the range | Biocontrol for weeds like leafy spurge. | Montana State
+plains | IPM in wheat | Resistant varieties and crop rotation. | Kansas State
+tx | IPM in cotton | Texas cotton IPM. | Texas A&M AgriLife
+lakes | IPM in corn and soybeans | Crop rotation and scouting. | University extension IPM
+miss | IPM in cotton | IPM in Delta cotton. | Mississippi State
+se | IPM in the Southeast | IPM in peanuts and cotton. | University of Georgia
+fl | IPM in citrus and vegetables | Biocontrol in Florida. | UF/IFAS
+ne | IPM in apples | Cornell IPM in apple orchards. | Cornell IPM
+ak | IPM in greenhouses | Biocontrol in greenhouses. | UAF Cooperative Extension
+hi | IPM in coffee | IPM for coffee berry borer. | University of Hawaiʻi
+
+### ch09-g10
+pnw | Biocontrol of purple loosestrife | Beetles control an invasive wetland plant. | WSU biocontrol
+cal | Biocontrol of yellow starthistle | Insects control an invasive weed. | California Dept. of Food and Agriculture
+rock | Biocontrol of leafy spurge | Flea beetles control leafy spurge. | USDA ARS
+plains | Biocontrol of musk thistle | Weevils control musk thistle but also attack native thistles. | Kansas State
+tx | Tamarisk beetle in Texas | Tamarisk beetles spread along Texas rivers. | Texas A&M AgriLife
+lakes | Purple loosestrife | Beetles control loosestrife. | Michigan State
+miss | Biocontrol of alligatorweed | A flea beetle controls alligatorweed. | USDA ARS
+se | Biocontrol of hemlock woolly adelgid | Predatory beetles released to save hemlocks. | USFS
+fl | Biocontrol of melaleuca | Insects control melaleuca. | USDA ARS
+ne | Biocontrol of purple loosestrife | Beetles control loosestrife. | Cornell
+ak | Biocontrol in Alaska | Few biocontrol programs. | UAF Cooperative Extension
+hi | Biocontrol gone wrong | The mongoose was brought to control rats but ate native birds. | Hawaiʻi DLNR

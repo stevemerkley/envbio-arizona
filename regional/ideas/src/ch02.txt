@@ -1,0 +1,139 @@
+### ch02-g01
+pnw | Pollen in lake mud | Lake sediment cores record how forests changed after the Ice Age and after volcanic eruptions such as Mazama (Crater Lake). | Crater Lake/Mount Mazama ash; regional pollen studies
+cal | Tar pits as time capsules | La Brea Tar Pits preserved Ice Age animals and plants, dated by radiocarbon. | La Brea Tar Pits and Museum
+rock | Ancient ice and lake cores | Lake sediments and ice patches in the Rockies preserve pollen, charcoal and even ancient artifacts. | Yellowstone lake-core studies; ice patch archaeology
+plains | Buried soils and bison bones | Radiocarbon dates on buried soils and bones record droughts and grassland change. | Nebraska Sand Hills dune history
+tx | Bat guano and cave records | Cave deposits and sinkhole sediments in central Texas preserve Ice Age bones and pollen. | Hall's Cave research
+lakes | Bogs as pollen archives | Peat bogs left by glaciers preserve pollen showing how forests moved north after the ice. | Neotoma Paleoecology Database
+miss | Cypress logs and river history | Ancient bald cypress buried in river sediments record past climate and river shifts. | Tree-ring and radiocarbon studies of buried cypress
+se | Mountain bog pollen | High-elevation bogs in the Appalachians record Ice Age spruce-fir forests. | Neotoma Paleoecology Database
+fl | Sinkholes as time capsules | Flooded sinkholes and springs preserve bones, tools and pollen thousands of years old. | Page-Ladson and Little Salt Spring research
+ne | Lake sediments of New England | Pond cores record forest change, early agriculture and the 1938 hurricane. | Harvard Forest paleoecology
+ak | Frozen time capsules | Permafrost preserves Ice Age mammals, plants and even ancient DNA. | Permafrost Tunnel (Fairbanks)
+hi | Lava flows and dating | Radiometric dating of lava flows shows island ages and the hotspot's track. | USGS Hawaiian Volcano Observatory
+
+### ch02-g02
+pnw | Hunting for water in space | Scientists at Northwest universities and labs study ice on the Moon and comets. | NASA research partners in the region
+cal | NASA's labs in California | JPL in Pasadena builds Mars rovers that search for signs of past water and life. | NASA Jet Propulsion Laboratory
+rock | Yellowstone microbes and life elsewhere | Microbes in Yellowstone hot springs are models for life on other planets. | Yellowstone extremophile research (NPS)
+plains | Meteorites of the Plains | Kansas and Nebraska have many meteorite finds; meteorites carry clues to early water and organics. | Brenham meteorite; Kansas meteorites
+tx | Mission control in Houston | NASA's Johnson Space Center studies samples brought back from space, including the Bennu asteroid sample. | NASA Johnson Space Center astromaterials
+lakes | Lake Superior's ancient microbes | Gunflint chert fossils show some of Earth's earliest life, a model for searching other worlds. | Gunflint microfossils
+miss | Testing rocket engines | NASA's Stennis Space Center in Mississippi tests the engines that launch science missions. | NASA Stennis Space Center
+se | Rockets from Huntsville | NASA's Marshall Space Flight Center designs rockets for deep-space science missions. | NASA Marshall Space Flight Center
+fl | Launching missions to find water | Missions that search for water and life's ingredients launch from Cape Canaveral. | NASA Kennedy Space Center
+ne | Comets and the origin of water | Scientists compare water in comets and asteroids with Earth's oceans. | NASA Goddard Space Flight Center (Maryland)
+ak | Ice on other worlds and Alaska's ice | Alaska's glaciers and permafrost help scientists interpret ice on Mars. | UAF Geophysical Institute
+hi | Telescopes on Maunakea | Observatories search for water and organic molecules in space; the mountain is also sacred to Native Hawaiians. | Maunakea observatories; Maunakea Stewardship and Oversight Authority
+
+### ch02-g03
+pnw | Why coastal winters are mild | The Pacific Ocean's heat capacity keeps Seattle and Portland mild compared with inland towns. | NOAA climate normals, coastal vs. inland
+cal | Fog and the coast's mild summers | The cool Pacific keeps San Francisco cool while inland valleys bake. | NOAA climate normals
+rock | Cold nights in mountain valleys | Dry, thin air lets heat escape at night, so mountain valleys have big daily temperature swings. | NOAA climate normals, Montana valleys
+plains | Hot summers, cold winters | Far from oceans, the Plains have extreme seasonal swings because land heats and cools quickly. | NOAA climate normals
+tx | Humid coast versus dry west | Humid Houston nights stay warm; dry El Paso nights cool off quickly. | NOAA climate normals
+lakes | Lake effect | The Great Lakes warm slowly and cool slowly, moderating shore climate and fueling lake-effect snow. | NOAA GLERL lake-effect snow
+miss | Muggy nights | Humid air holds heat at night, so Delta summer nights stay warm. | NOAA climate normals
+se | Mountains versus lowlands | Humidity and elevation shape day and night temperatures in the Appalachians. | NOAA climate normals
+fl | The ocean as a thermostat | Surrounded by warm water, Florida rarely freezes and has small daily temperature swings. | NOAA climate normals
+ne | Cape Cod and the ocean | The Atlantic keeps coastal towns milder than inland towns in winter. | NOAA climate normals
+ak | Coastal versus interior Alaska | Juneau's climate is mild and wet; Fairbanks swings from very cold to hot. | NOAA climate normals
+hi | Steady island temperatures | The surrounding ocean keeps Hawaiʻi's temperatures nearly the same all year. | NOAA climate normals
+
+### ch02-g04
+pnw | Lifting water to the top of a Douglas-fir | Cohesion lets tall Douglas-firs and redwoods pull water more than 200 feet up. | Studies of tree height limits (Koch et al. 2004)
+cal | The tallest trees on Earth | Coast redwoods lift water about 115 meters and drink fog through their leaves. | Koch et al. 2004, Nature (redwood height)
+rock | Cottonwoods along mountain rivers | Riverside cottonwoods depend on spring floods and shallow groundwater. | USGS riparian cottonwood research
+plains | Cottonwoods and the Platte River | Plains cottonwoods line rivers that depend on groundwater and snowmelt. | Platte River Recovery Program
+tx | Live oaks and drought | Live oaks draw water deep in limestone; drought shows the limits of cohesion. | Texas A&M Forest Service
+lakes | Maple sap flow | Sap rising in sugar maples each spring shows water movement in trees. | University extension maple syrup guides
+miss | Bald cypress in standing water | Cypress move water from flooded soils; their "knees" are still being studied. | USDA bald cypress silvics
+se | Tulip poplars and forest water use | Forest transpiration in the mountains returns much of the rain to the air. | Coweeta transpiration studies
+fl | Mangroves and salt water | Mangroves pull fresh water from salt water by filtering salt at their roots. | Florida mangrove ecology (FWC)
+ne | Forests that make their own rain | Northeastern forests transpire much of the summer's rain back into the air. | Hubbard Brook water budget
+ak | Spruce on permafrost | Black spruce grow slowly where frozen soil limits water uptake. | Bonanza Creek LTER
+hi | ʻŌhiʻa and cloud water | Native ʻōhiʻa forests capture cloud water that recharges aquifers. | Hawaiʻi watershed partnerships
+
+### ch02-g05
+pnw | Acidic bogs | Sphagnum peat bogs are naturally acidic and hold unusual plants like sundews. | Washington Natural Heritage Program bogs
+cal | Acid mine drainage at Iron Mountain | Water from Iron Mountain Mine was among the most acidic ever measured (below pH 0). | EPA Iron Mountain Mine Superfund site
+rock | Yellowstone's acidic hot springs | Hot springs range from strongly acidic to alkaline, each with different microbes. | Yellowstone hydrothermal chemistry (NPS)
+plains | Limestone, caves and gypsum | Gypsum caves and alkaline soils show acid–base chemistry on the Plains. | Alabaster Caverns State Park (Oklahoma)
+tx | Limestone caves and the Edwards Aquifer | Slightly acidic water dissolved limestone to form caves and the Edwards Aquifer. | Edwards Aquifer Authority; Natural Bridge Caverns
+lakes | Acid rain and buffering lakes | Lakes on granite bedrock were hurt by acid rain; lakes on limestone resisted. | Adirondack/upper Midwest acid lake studies
+miss | Salt domes and coastal chemistry | Salt domes and brackish marshes show salts and pH at work. | Avery Island salt dome
+se | Acid streams in the Smokies | Acid rain lowered stream pH in parts of the Smokies, hurting trout. | Great Smoky Mountains stream chemistry monitoring
+fl | Limestone springs | Florida's springs flow from limestone dissolved by slightly acidic rain. | Florida Springs Institute
+ne | Acid rain at Hubbard Brook | Rain in New Hampshire was found to be acidic, harming forest soils. | Hubbard Brook acid rain discovery
+ak | Ocean acidification and shellfish | Cold Alaskan waters absorb CO2 easily and are acidifying fast. | NOAA Alaska ocean acidification
+hi | Coral and ocean pH | The Mauna Loa CO2 record matches falling ocean pH measured off Hawaiʻi. | Hawaii Ocean Time-series (Station ALOHA)
+
+### ch02-g06
+pnw | Hydropower versus photosynthesis | The Northwest runs largely on hydropower; compare its efficiency with photosynthesis. | Bonneville Power Administration
+cal | Solar farms and crop fields | California leads in solar power; compare panel efficiency with crop photosynthesis in the Central Valley. | California Energy Commission
+rock | Sunlight to grass to cattle | Rangeland turns sunlight into forage; compare with solar panels on ranches. | USDA rangeland research
+plains | Sunlight to wheat and to wind | Wheat captures a small fraction of sunlight; wind turbines turn the same sun-driven wind into electricity. | USDA wheat yields; EIA wind generation
+tx | Solar and cotton | Texas is a top producer of both solar power and cotton. | ERCOT; Texas cotton statistics
+lakes | Corn and solar efficiency | Corn is one of the most efficient crops at capturing sunlight; compare it with solar panels. | USDA corn yields
+miss | Rice fields and sunshine | Compare rice photosynthesis with solar farms in Arkansas and Louisiana. | USDA rice statistics
+se | Forests as solar collectors | Southern pine plantations capture sunlight as wood; compare with solar farms in Georgia and North Carolina. | USFS forest growth data
+fl | The Sunshine State's solar power | Compare solar panel output with sugarcane and citrus photosynthesis. | Florida solar statistics (EIA)
+ne | Rooftop solar and forests | Compare rooftop solar with forest growth in the Northeast. | EIA state solar data
+ak | Midnight sun and short seasons | Long summer days drive fast plant growth; compare with solar power in Alaska. | UAF cold climate housing research
+hi | Sugar cane and solar | Former sugarcane land now hosts solar farms; compare their efficiency. | Hawaiian Electric renewable portfolio
+
+### ch02-g07
+pnw | Grand Coulee Dam | One of the largest hydro plants in the U.S. turns falling water into electricity. | U.S. Bureau of Reclamation, Grand Coulee
+cal | Oroville Dam | The 2017 spillway crisis showed the power of stored water. | California DWR Oroville
+rock | Hungry Horse and Fort Peck | Dams on the upper Missouri and Columbia store spring snowmelt as potential energy. | USBR and Army Corps dams
+plains | Missouri River dams | Large dams store water and generate power across the Dakotas. | U.S. Army Corps of Engineers Missouri River
+tx | Highland Lakes | Central Texas dams store floodwater and make power; drought lowers their energy. | Lower Colorado River Authority
+lakes | Niagara Falls | Niagara's falling water powers large hydro plants. | New York Power Authority Niagara
+miss | The Old River Control Structure | Engineers hold back the Mississippi from shifting to the Atchafalaya. | Army Corps Old River Control
+se | TVA dams | The Tennessee Valley Authority's dams store water for power and flood control. | Tennessee Valley Authority
+fl | Lake Okeechobee and the dike | The Herbert Hoover Dike holds back Lake Okeechobee's water. | Army Corps Lake Okeechobee
+ne | Pumped storage | Pumped-storage plants store energy by pumping water uphill. | Northfield Mountain (Massachusetts)
+ak | Bradley Lake hydro | Hydropower supplies much of Southcentral Alaska's renewable electricity. | Alaska Energy Authority, Bradley Lake
+hi | Water and energy on islands | Small hydro and pumped storage ideas on islands with limited water. | Hawaiian Electric
+
+### ch02-g08
+pnw | Levels of organization in a salmon stream | From one salmon cell to the watershed ecosystem. | Local salmon stream or nature center
+cal | Levels in a kelp forest | From a kelp cell to the Monterey Bay ecosystem. | Monterey Bay National Marine Sanctuary
+rock | Levels in Yellowstone | From a bison cell to the Greater Yellowstone ecosystem. | Yellowstone National Park
+plains | Levels in a tallgrass prairie | From a big bluestem cell to the Flint Hills ecosystem. | Tallgrass Prairie National Preserve
+tx | Levels on the Gulf Coast | From a whooping crane cell to the Aransas ecosystem. | Aransas National Wildlife Refuge
+lakes | Levels in a Great Lake | From a diatom to Lake Michigan's ecosystem. | Local lakeshore park
+miss | Levels in a bottomland forest | From a cypress cell to the Atchafalaya Basin. | Atchafalaya National Heritage Area
+se | Levels in a cove forest | From a salamander cell to the Smokies ecosystem. | Great Smoky Mountains NP
+fl | Levels in the Everglades | From a sawgrass cell to the Everglades ecosystem. | Everglades National Park
+ne | Levels in the Chesapeake | From an oyster cell to the Chesapeake Bay ecosystem. | Chesapeake Bay Program
+ak | Levels in a salmon river | From a salmon cell to the Bristol Bay ecosystem. | Alaska Dept. of Fish and Game
+hi | Levels on a coral reef | From a coral polyp to a reef ecosystem. | Hanauma Bay or local reef
+
+### ch02-g09
+pnw | Microbes in the soil and the sea | Soil microbes in forests and plankton in Puget Sound drive nutrient cycles. | Local university microbiology research
+cal | Biological soil crusts in the deserts | Crusts in Joshua Tree and the Mojave hold soil in place. | Joshua Tree NP soil crust information
+rock | Hot spring microbes | Yellowstone's colorful hot springs are made by bacteria and archaea. | NPS Yellowstone microbes
+plains | Soil microbes and fertility | Prairie soils are rich in microbes that built deep, fertile topsoil. | USDA soil biology
+tx | Microbes in the Gulf | Microbes broke down much of the Deepwater Horizon oil. | Gulf of Mexico Research Initiative
+lakes | Cyanobacteria blooms | Lake Erie's toxic blooms are made by cyanobacteria. | NOAA GLERL harmful algal blooms
+miss | Microbes in the dead zone | Bacteria decomposing algae use up oxygen in the Gulf dead zone. | LUMCON
+se | Microbes in forest soils | Fungi and bacteria break down leaf litter in Appalachian forests. | Coweeta soil research
+fl | Microbes in springs and reefs | Microbes on coral reefs and in springs drive nutrient cycles. | Florida Springs Institute
+ne | Soil microbes and ticks | Soil and forest microbes shape nutrient cycles and disease. | Harvard Forest soil warming experiment
+ak | Microbes in thawing permafrost | Microbes waking up in thawing soil release CO2 and methane. | UAF permafrost carbon research
+hi | Microbes on new lava | Microbes are among the first life on fresh lava flows. | Hawaiʻi Volcanoes NP
+
+### ch02-g10
+pnw | C3 forests and C4 crops | Most Northwest plants are C3; compare with C4 corn grown in eastern Washington. | WSU crop research
+cal | Succulents and CAM | Desert agaves, cacti and Dudleya use CAM photosynthesis. | Anza-Borrego and Joshua Tree flora
+rock | C3 and C4 grasses on the range | Cool-season (C3) and warm-season (C4) grasses grow at different times. | NRCS rangeland plant guides
+plains | Big bluestem, a C4 grass | Tallgrass prairie grasses are C4, efficient in hot summers. | Konza Prairie
+tx | C4 grasses and CAM prickly pear | Texas has both warm-season grasses and prickly pear cactus. | Texas A&M AgriLife plant guides
+lakes | Corn, the C4 crop | Corn's C4 photosynthesis makes it highly productive in Midwest summers. | USDA corn research
+miss | Sugarcane in Louisiana | Sugarcane is a C4 crop grown in south Louisiana. | LSU AgCenter sugarcane
+se | Warm-season grasses | Native C4 grasses are being restored in Southern grasslands. | Southeast native grassland restoration
+fl | Sugarcane and pineapple | Sugarcane (C4) and pineapple (CAM) are both grown in Florida. | UF/IFAS
+ne | C3 forests and C4 marsh grass | Salt marsh cordgrass is C4; most forest plants are C3. | Plum Island Ecosystems LTER
+ak | C3 plants in the cold | Almost all Alaskan plants are C3, suited to cool temperatures. | UAF plant ecology
+hi | Pineapple and sugarcane | Hawaiʻi's historic crops were CAM pineapple and C4 sugarcane. | University of Hawaiʻi CTAHR
