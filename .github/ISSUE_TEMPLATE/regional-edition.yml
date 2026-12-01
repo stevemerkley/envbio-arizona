@@ -1,0 +1,29 @@
+name: Submit a regional edition
+description: Send the file you made on the "Build a regional edition" page.
+title: "[Regional edition] "
+labels: ["regional edition"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for making a regional edition! Attach the file you downloaded from the builder page
+        (regional-edition-….json) in the box below. You can drag it in. The editor will build a preview and reply here.
+  - type: input
+    id: region
+    attributes:
+      label: Region
+      placeholder: e.g., Willamette Valley
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: Your edition file
+      description: Drag your regional-edition-….json file here (GitHub accepts .json attachments).
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes for the editor
+      description: Photos you would like to use (with photographer and license), questions, or anything else.

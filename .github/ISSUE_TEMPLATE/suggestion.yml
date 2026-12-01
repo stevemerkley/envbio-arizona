@@ -1,0 +1,55 @@
+name: Suggest a correction or update
+description: Point out an error, an outdated fact, a broken link, or a local example for the next edition.
+title: "[Suggestion] "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve the Arizona Edition. Suggestions are reviewed once a year, in January,
+        before the next edition is prepared.
+  - type: dropdown
+    id: chapter
+    attributes:
+      label: Chapter
+      options:
+        - Preface
+        - "1: Environmental Science"
+        - "2: Matter, Energy, & Life"
+        - "3: Ecosystems and the Biosphere"
+        - "4: Community & Population Ecology"
+        - "5: Conservation & Biodiversity"
+        - "6: Environmental Hazards & Human Health"
+        - "7: Water Availability and Use"
+        - "8: Food & Hunger"
+        - "9: Conventional & Sustainable Agriculture"
+        - "10: Air Pollution, Climate Change, & Ozone Depletion"
+        - "11: Conventional & Sustainable Energy"
+        - Changes appendix / whole book
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Section or figure
+      placeholder: "e.g., 7.6, or 10.4 Figure 2, or the green box on Valley fever"
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change?
+      description: Quote the sentence if you can, and say what it should say instead.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link or reference that supports the change (news article, agency page, paper).
+  - type: dropdown
+    id: who
+    attributes:
+      label: I am a…
+      options:
+        - Student
+        - Instructor
+        - Other reader
