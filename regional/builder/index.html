@@ -49,6 +49,8 @@ textarea.short{min-height:54px}
 .meta{display:flex; flex-wrap:wrap; gap:6px 12px; align-items:center; font-size:12.5px; color:var(--muted)}
 .tag{font-size:11px; font-weight:800; letter-spacing:.07em; text-transform:uppercase; border-radius:5px; padding:2px 7px; background:var(--mes-wash); color:var(--mes)}
 .tag.q{background:var(--sky-wash); color:var(--sky)} .tag.s{background:#fbeee4; color:var(--dusk)}
+.tag.n{background:#eef0f2; color:var(--muted)} .tag.p{background:#f3ecf7; color:#7a4a93}
+.thumb{max-width:100%; max-height:240px; border-radius:8px; display:block; margin:4px 0 6px}
 details.model{background:var(--mes-wash); border-radius:8px; padding:8px 12px}
 details.model summary{cursor:pointer; font-weight:700; font-size:13.5px}
 .mbody{font-family:var(--body); font-size:15px; line-height:1.55; margin-top:6px}
@@ -91,7 +93,7 @@ details.model summary{cursor:pointer; font-weight:700; font-size:13.5px}
       <p class="lead">The Arizona Edition of Matthew R. Fisher’s <i>Environmental Biology</i> has green boxes, review questions and activities about southeastern Arizona. On this page you write your own versions for your region. Your edition keeps the shared core text and its yearly updates, and gets its own website and PDF once the editor adds it.</p>
       <ul class="tips">
         <li><b>Start anywhere, finish any time.</b> Your work saves in this browser as you type. To move to another computer, or to keep a backup, use <b>Download my edition file</b> and later <b>Open a saved file</b>.</li>
-        <li><b>Blank means left out.</b> Any box, question or activity you leave empty is simply left out of your edition, so you can start with a few chapters.</li>
+        <li><b>Blank means left out.</b> Any box, question, activity or local sentence you leave empty is simply left out of your edition, so you can start with a few chapters. A photo you leave empty keeps the Arizona Edition’s photo.</li>
         <li><b>Starter ideas for 12 U.S. regions.</b> Pick your region under “Your edition” and each green box shows a matching local example to write about, with where to look for facts. Ideas are starting points: check the facts and current numbers before you write. <a href="ideas.html" target="_blank" rel="noopener">See all ideas for a region on one page</a>.</li>
         <li><b>The Arizona version is shown as a model</b> above each space. You don’t have to match its topic; pick the best local example of the same idea.</li>
         <li><b>Formatting:</b> leave a blank line between paragraphs; <code>**bold**</code> for key terms; <code>*italics*</code> for scientific names; start lines with <code>- </code> for a list.</li>
@@ -102,7 +104,7 @@ details.model summary{cursor:pointer; font-weight:700; font-size:13.5px}
           <li>Use current facts from reliable sources (agency data, peer-reviewed studies, local news for recent events), and list them in <b>Sources</b>.</li>
           <li>Aim for 120–300 words. Write for college students; keep the scientific vocabulary.</li>
           <li>End with a question or a “Try it” activity when it fits.</li>
-          <li>Photos: send them to the editor separately with the photographer, date and license (your own photos, or openly licensed ones such as CC BY or public domain).</li>
+          <li>Photos: for the chapter opener and the Arizona photos in the main text, paste a link to the image file itself (for Wikimedia Commons, the “Original file” link on upload.wikimedia.org), with a caption and the photographer and license. Use openly licensed photos (CC BY, CC BY-SA, CC0 or public domain) or your own. For photos inside your green boxes, or your own photos that are not online, send the files to the editor with the photographer, date and license.</li>
         </ul>
       </details>
     </section>
@@ -171,6 +173,7 @@ function persist(){
 function slotFilled(s, v){
   if (!v) return false;
   if (s.kind === 'question') return !!(v.stem && (v.options||[]).filter(o => o && o.trim()).length === 5 && v.answer);
+  if (s.kind === 'photo' || s.kind === 'opener') return ['image','alt','caption','credit'].every(k => v[k] && v[k].trim());
   return !!(v.body && v.body.trim());
 }
 function progress(){
@@ -196,8 +199,8 @@ function ideaHTML(s){
 function slotHTML(c, s){
   const v = draft.slots[s.id] || {};
   const m = s.model || {};
-  const kindTag = {box:'Green box', summary:'Chapter summary', apply:'Apply it locally', section:'Whole section', question:'Review question'}[s.kind];
-  const tagCls = s.kind === 'question' ? 'tag q' : s.kind === 'section' ? 'tag s' : 'tag';
+  const kindTag = {box:'Green box', summary:'Chapter summary', apply:'Apply it locally', section:'Whole section', question:'Review question', note:'Local sentence', photo:'Photo', opener:'Chapter opener photo'}[s.kind];
+  const tagCls = s.kind === 'question' ? 'tag q' : s.kind === 'section' ? 'tag s' : s.kind === 'note' ? 'tag n' : (s.kind === 'photo' || s.kind === 'opener') ? 'tag p' : 'tag';
   let model = '', fields = '';
   if (s.kind === 'question'){
     model = `<p><b>${inline(m.stem)}</b></p><ul>${(m.options||[]).map((o,i) => `<li>${'ABCDE'[i]}. ${inline(o)}${'ABCDE'[i]===m.answer?' <b>(correct)</b>':''}</li>`).join('')}</ul>`;
@@ -208,6 +211,26 @@ function slotHTML(c, s){
       <label for="ans-${s.id}">Correct answer</label>
       <select id="ans-${s.id}" data-k="answer"><option value="">Choose…</option>${'ABCDE'.split('').map(L => `<option ${v.answer===L?'selected':''}>${L}</option>`).join('')}</select>
       <div class="err" data-err></div>`;
+  } else if (s.kind === 'note'){
+    model = md(m.body);
+    fields = `<label>Your version <span class="hintl">(this sits inside the shared text; leave it blank to drop it)</span></label>
+      <textarea class="short" data-k="body">${esc(v.body||'')}</textarea>
+      <div class="note">Write it to fit the surrounding sentence or list. If the Arizona text starts with a comma or a parenthesis, start yours the same way.</div>`;
+  } else if (s.kind === 'photo' || s.kind === 'opener'){
+    model = `<img class="thumb" src="../${esc(m.image)}" alt="${esc(m.alt)}" loading="lazy">`
+      + `<p>${m.label ? '<b>' + esc(m.label) + '</b> ' : ''}${inline(m.caption)}</p>` + (m.credit ? `<p class="src">${inline(m.credit)}</p>` : '');
+    const hint = s.kind === 'opener'
+      ? 'The opener sits under the chapter title. Pick a striking local scene that fits the chapter.'
+      : `The text refers to this photo as ${esc(m.label.replace(/\.$/, ''))}, so choose one that shows the same idea; your caption keeps that number.`;
+    fields = `<div class="note">${hint} Leave it blank to keep the Arizona photo.</div>
+      <label>Link to the image file <span class="hintl">(must end in a picture, not a web page; e.g., https://upload.wikimedia.org/…jpg)</span></label>
+      <input type="text" data-k="image" value="${esc(v.image||'')}" placeholder="https://upload.wikimedia.org/wikipedia/commons/…">
+      <label>Description for screen readers <span class="hintl">(what the photo shows, in a sentence)</span></label>
+      <input type="text" data-k="alt" value="${esc(v.alt||'')}">
+      <label>Caption</label>
+      <textarea class="short" data-k="caption">${esc(v.caption||'')}</textarea>
+      <label>Photographer and license <span class="hintl">(e.g., “Jane Doe, via Wikimedia Commons, CC BY 4.0”)</span></label>
+      <input type="text" data-k="credit" value="${esc(v.credit||'')}">`;
   } else {
     const t = m.title ? `<p><b>${inline(m.title)}</b></p>` : '';
     model = t + md(m.body) + (m.sources ? `<p class="src">Sources: ${inline(m.sources)}</p>` : '');
@@ -231,7 +254,7 @@ function render(){
   for (const c of DATA.chapters){
     nav.push(`<a href="#${c.id}"><span>${c.number}. ${esc(c.title)}</span><small></small></a>`);
     out.push(`<section class="panel" id="${c.id}"><h2>Chapter ${c.number}: ${esc(c.title)}</h2>
-      <p class="lead">${c.slots.filter(s=>s.kind==='box').length} green boxes, ${c.slots.filter(s=>s.kind==='question').length} local review questions, a chapter summary and “Apply it locally” activities${c.slots.some(s=>s.kind==='section') ? ', and one whole local section' : ''}.</p></section>`);
+      <p class="lead">${c.slots.filter(s=>s.kind==='box').length} green boxes, ${c.slots.filter(s=>s.kind==='question').length} local review questions, a chapter summary and “Apply it locally” activities${c.slots.some(s=>s.kind==='section') ? ', one whole local section' : ''}, ${(n => n + (n === 1 ? ' photo' : ' photos'))(c.slots.filter(s=>s.kind==='photo'||s.kind==='opener').length)}${(n => n ? ', and ' + n + (n === 1 ? ' local sentence' : ' local sentences') + ' in the main text' : '')(c.slots.filter(s=>s.kind==='note').length)}.</p></section>`);
     out.push(c.slots.map(s => slotHTML(c, s)).join(''));
   }
   nav.push('<div class="grp">Finish</div><a href="#send">Send your edition</a>');

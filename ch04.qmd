@@ -1,6 +1,6 @@
 # Chapter 4: Community & Population Ecology
 
-![](images/ch04/ch04_opener_asian-carp_ConceptsBio-19.1.jpg){fig-alt="Dozens of silver carp leap out of a river, with an inset photo of a large pile of harvested carp on a boat deck."}
+![](images/ch04/ch04_opener_asian-carp_ConceptsBio-19.1.jpg){fig-alt="Dozens of silver carp leap out of a river, with an inset photo of a large pile of harvested carp on a boat deck." slot="ch04-opener"}
 
 *Asian carp jump out of the water in response to electrofishing. The Asian carp in the inset photograph were harvested from the Little Calumet River in Illinois in May 2010, using rotenone, a toxin often used as an insecticide, in an effort to learn more about the population of the species. (credit main image: modification of work by USGS; credit inset: modification of work by Lt. David French, USCG; OpenStax, [Concepts of Biology]{.ital}, Fig. 19.1. CC BY 4.0. Access for free at openstax.org.)*
 
@@ -15,7 +15,7 @@ The U.S. Fish and Wildlife Service and its partners use the name invasive carp f
 
 Invasive carp are still spreading through the Mississippi River basin, and keeping them out of the Great Lakes remains a major management goal.
 
-**Arizona connection.** Arizona has its own aquatic invaders. Quagga mussels were found in Lake Mead in 2007 and have since spread down the Colorado River and into the Central Arizona Project canal, where they clog pipes and pumps. Grass carp are an interesting twist: Arizona allows **sterile (triploid) grass carp** to be stocked in canals and some lakes to eat aquatic weeds; the Salt River Project has used them in metro Phoenix canals since 1989. Because they cannot reproduce, they control weeds without founding an invasive population.
+[**Arizona connection.** Arizona has its own aquatic invaders. Quagga mussels were found in Lake Mead in 2007 and have since spread down the Colorado River and into the Central Arizona Project canal, where they clog pipes and pumps. Grass carp are an interesting twist: Arizona allows **sterile (triploid) grass carp** to be stocked in canals and some lakes to eat aquatic weeds; the Salt River Project has used them in metro Phoenix canals since 1989. Because they cannot reproduce, they control weeds without founding an invasive population.]{slot="ch04-n01"}
 
 *Sources: U.S. Fish and Wildlife Service, “Invasive Carp”; Illinois Department of Natural Resources, Copi campaign (2022); Arizona Game and Fish Department, aquatic invasive species and White Amur stocking license pages; Salt River Project, “Stocking our canals.”*
 

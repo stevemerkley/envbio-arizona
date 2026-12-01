@@ -1,6 +1,6 @@
 # Chapter 7: Water Availability and Use
 
-![](images/ch07/ch07_opener_san-pedro-riparian_BLM-PD.jpg){fig-alt="A pale ribbon of leafless cottonwood trees winds across brown desert grassland under a pink evening sky, with low mountains on the horizon."}
+![](images/ch07/ch07_opener_san-pedro-riparian_BLM-PD.jpg){fig-alt="A pale ribbon of leafless cottonwood trees winds across brown desert grassland under a pink evening sky, with low mountains on the horizon." slot="ch07-opener"}
 
 *The San Pedro River's path across the desert is traced by its ribbon of cottonwood trees, seen here in winter in the San Pedro Riparian National Conservation Area. Section 7.6 tells the river's story. (credit: Bureau of Land Management, via Wikimedia Commons, public domain)*
 
@@ -53,7 +53,7 @@ Under the 1971–2000 normals, July and August averaged about 3.0 and 3.9 inches
 
 ### Surface Water Resources: Rivers, Lakes, Glaciers
 
-![](images/ch07/ch07_7-1_fig4_flash-flood-tucson_CC-BY-3.0.jpg){fig-alt="Muddy brown floodwater flows across a paved road in the desert, with mesquite trees and mountains behind."}
+![](images/ch07/ch07_7-1_fig4_flash-flood-tucson_CC-BY-3.0.jpg){fig-alt="Muddy brown floodwater flows across a paved road in the desert, with mesquite trees and mountains behind." slot="ch07-p01"}
 
 *Figure 4. Surface Runoff. Flash flooding of the Brawley Wash over Manville Road near Tucson. When a monsoon storm drops rain faster than dry desert soil can absorb it, the water runs off over the surface and into washes. (credit: Owen Kelly, via Wikimedia Commons, CC BY 3.0)*
 
@@ -80,7 +80,7 @@ The playa became a National Natural Landmark in 1966 for its buried fossil polle
 
 :::
 
-![](images/ch07/ch07_7-1_fig6_colorado-river-horseshoe-bend_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="Seen from a high cliff edge, the blue-green Colorado River loops in a tight horseshoe around a massive red sandstone butte, with sheer canyon walls on both sides."}
+![](images/ch07/ch07_7-1_fig6_colorado-river-horseshoe-bend_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="Seen from a high cliff edge, the blue-green Colorado River loops in a tight horseshoe around a massive red sandstone butte, with sheer canyon walls on both sides." slot="ch07-p02"}
 
 *Figure 6. River Discharge. The Colorado River at Horseshoe Bend, near Page, Arizona, in June 2019. Rivers are part of overland flow in the water cycle and an important surface water resource. The water here is clear because it was just released from Glen Canyon Dam, a few miles upstream, and the river's sediment has settled out in Lake Powell. (credit: Steve Merkley, June 2019, CC BY-NC 4.0)*
 
@@ -213,7 +213,7 @@ Fisher’s paragraph draws on a 2006 UN Development Programme report. Newer UN-a
 
 The current and future water crisis described above requires multiple approaches to extending our fresh water supply and moving towards sustainability. Some of the longstanding traditional approaches include dams and aqueducts.
 
-![](images/ch07/ch07_7-2_fig3_lake-mead-bathtub-ring_ChristianDavid-CC-BY-SA-4.0.jpg){fig-alt="Deep blue water of Lake Mead fills a rugged desert canyon; a wide band of white mineral-stained rock rises well above the waterline on the canyon walls."}
+![](images/ch07/ch07_7-2_fig3_lake-mead-bathtub-ring_ChristianDavid-CC-BY-SA-4.0.jpg){fig-alt="Deep blue water of Lake Mead fills a rugged desert canyon; a wide band of white mineral-stained rock rises well above the waterline on the canyon walls." slot="ch07-p03"}
 
 *Figure 3. Lake Mead, upstream of Hoover Dam on the Arizona–Nevada border, in April 2026. Lake Mead is the largest reservoir in the U.S. The white band on the canyon walls marks where the water once stood; drought since 2000 has lowered the reservoir far below that line. (credit: Christian David, via Wikimedia Commons, CC BY-SA 4.0)*
 
@@ -236,7 +236,7 @@ The current and future water crisis described above requires multiple approaches
 
 One method that can actually increase the amount of fresh water on Earth is **desalination**, which involves removing dissolved salt from seawater or saline groundwater. There are several ways to desalinate seawater including boiling, filtration, and electrodialysis. All of these procedures are moderately to very expensive and require considerable energy input, making the water produced much more expensive than fresh water from conventional sources. In addition, the process creates highly saline wastewater, which must be disposed of and creates significant environmental impact. Desalination is most common in the Middle East, where energy from oil is abundant but water is scarce.
 
-![](images/ch07/ch07_7-2_fig4_CAP-canal_PD.jpg){fig-alt="Aerial view of a concrete-lined canal winding for miles across flat brown desert past a dark volcanic hill."}
+![](images/ch07/ch07_7-2_fig4_CAP-canal_PD.jpg){fig-alt="Aerial view of a concrete-lined canal winding for miles across flat brown desert past a dark volcanic hill." slot="ch07-p04"}
 
 *Figure 4. The Central Arizona Project canal crossing the desert in Pima County, Arizona. Its 336 miles of canals, tunnels, and pumping plants carry Colorado River water from Lake Havasu to central and southern Arizona. (credit: U.S. Bureau of Reclamation, via Wikimedia Commons, public domain)*
 
@@ -405,7 +405,7 @@ A **septic tank system** is an individual sewage treatment system for homes in t
 
 ![](images/ch07/ch07_7-4_fig2_septic-system_Penciljockey-CC0.jpg){fig-alt="Hand-drawn cross-section of a septic tank: wastewater enters through an inlet pipe, a scum layer floats on top, sludge settles on the bottom, a baffle divides the tank, and water exits to the drain field. An inspection and cleanout port sits on top."}
 
-*Figure 2. Septic System. A septic tank holds household wastewater long enough for heavy solids to settle as sludge and grease to float as scum. The partly treated water then flows to a drain field, where the soil filters it further. Many rural homes in Cochise County use septic systems. (credit: “Septic Tank Typical Arrangement” by Penciljockey, via Wikimedia Commons, CC0)*
+*Figure 2. Septic System. A septic tank holds household wastewater long enough for heavy solids to settle as sludge and grease to float as scum. The partly treated water then flows to a drain field, where the soil filters it further. [Many rural homes in Cochise County use septic systems.]{slot="ch07-n01"} (credit: “Septic Tank Typical Arrangement” by Penciljockey, via Wikimedia Commons, CC0)*
 
 For many developing countries, financial aid is necessary to build adequate sewage treatment facilities. The World Health Organization estimates a cost savings of between \$3 and \$34 for every \$1 invested in clean water delivery and sanitation. The cost savings are from health care savings, gains in work and school productivity, and prevented deaths. Simple and inexpensive techniques for treating water at home include chlorination, filters, and solar disinfection. Another alternative is to use constructed wetlands technology (marshes built to treat contaminated water), which is simpler and cheaper than a conventional sewage treatment plant.
 
@@ -435,7 +435,7 @@ The Clean Water Act protects “waters of the United States,” and the meaning 
 
 In November 2025, EPA and the Army Corps of Engineers proposed a new definition, and in September 2026 they asked for comment on narrowing it further. As of this edition, no final rule has been published.
 
-Arizona has partly filled the gap. A 2021 state law created a **Surface Water Protection Program** and a Protected Surface Waters List of about 900 rivers, streams, and lakes, including some that lack federal protection.
+[Arizona has partly filled the gap. A 2021 state law created a **Surface Water Protection Program** and a Protected Surface Waters List of about 900 rivers, streams, and lakes, including some that lack federal protection.]{slot="ch07-n02"}
 
 *Sources: Sackett v. Environmental Protection Agency, 598 U.S. 651 (2023); U.S. EPA, “Updated Definition of Waters of the United States” and rule status pages (Sept. 2026); ADEQ press release on the Protected Surface Waters List (Oct. 29, 2021).*
 

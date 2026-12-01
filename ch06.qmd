@@ -1,6 +1,6 @@
 # Chapter 6: Environmental Hazards & Human Health
 
-![](images/ch06/ch06_opener_coccidioides-spherule_CDC-PHIL-480-PD.jpg){fig-alt="Microscope view of pink-stained lung tissue with a large round spherule, its wall enclosing many small spores, among smaller dark cells."}
+![](images/ch06/ch06_opener_coccidioides-spherule_CDC-PHIL-480-PD.jpg){fig-alt="Microscope view of pink-stained lung tissue with a large round spherule, its wall enclosing many small spores, among smaller dark cells." slot="ch06-opener"}
 
 *[Coccidioides]{.ital}, the soil fungus that causes Valley fever, forms round spherules packed with spores inside infected lung tissue. The fungus lives in the desert soils of southern Arizona, and people breathe in its spores with dust (see Section 5.1). (credit: Dr. Lucille K. Georg, CDC Public Health Image Library #480, public domain)*
 
@@ -336,7 +336,7 @@ Arizona’s arsenic is mostly natural. It comes from volcanic rocks and the sedi
 
 Although fish and shellfish have many nutritional benefits, consuming large quantities of fish increases a person’s exposure to mercury. Pregnant women who eat fish high in mercury on a regular basis run the risk of permanently damaging their developing fetuses. Children born to these mothers may exhibit motor difficulties, sensory problems and cognitive deficits. Figure 1 identifies the typical (average) amounts of mercury in commonly consumed commercial and sport-caught fish.
 
-![](images/ch06/ch06_6-3_fig1_pena-blanca-lake_BurleyPackwood-CC-BY-SA-4.0.jpg){fig-alt="A small lake surrounded by green trees and rocky, grassy hills under a blue sky."}
+![](images/ch06/ch06_6-3_fig1_pena-blanca-lake_BurleyPackwood-CC-BY-SA-4.0.jpg){fig-alt="A small lake surrounded by green trees and rocky, grassy hills under a blue sky." slot="ch06-p01"}
 
 *Figure 1. Mercury concentrations in fish can reach potentially dangerous levels. Peña Blanca Lake, near Nogales, is one of three southern Arizona lakes where the state advised people in 2022 not to eat certain fish because of mercury (see the Arizona connection in Section 6.1). (credit: “Peña Blanca Lake, Arizona” by Burley Packwood, via Wikimedia Commons, CC BY-SA 4.0)*
 
@@ -402,7 +402,7 @@ In general, indoor environments consistently have higher concentrations than out
 
 **Radiation** is energy given off by atoms and is all around us. We are exposed to radiation every day from natural sources like soil, rocks, and the sun. We are also exposed to radiation from man-made sources like medical X-rays and smoke detectors. We're even exposed to low levels of radiation on cross-country flights and from some construction materials. You cannot see, smell or taste radiation. Some types of radioactive materials are more dangerous than others. So it's important to carefully manage radiation and radioactive substances to protect health and the environment.
 
-**Radon** is a radioactive gas that is naturally-occurring, colorless, and odorless. It comes from the natural decay of uranium or thorium found in nearly all soils. It typically moves up through the ground and into the home through cracks in floors, walls and foundations. It can also be released from building materials or from well water. Radon breaks down quickly, giving off radioactive particles. Long-term exposure to these particles can lead to lung cancer. Radon is the leading cause of lung cancer among nonsmokers, according to the U.S. Environmental Protection Agency, and the second leading cause behind smoking. EPA estimates that radon causes about 21,000 lung cancer deaths a year in the United States. In Arizona, about 15% of home radon tests are at or above EPA’s action level of 4 picocuries per liter, so every home should be tested.
+**Radon** is a radioactive gas that is naturally-occurring, colorless, and odorless. It comes from the natural decay of uranium or thorium found in nearly all soils. It typically moves up through the ground and into the home through cracks in floors, walls and foundations. It can also be released from building materials or from well water. Radon breaks down quickly, giving off radioactive particles. Long-term exposure to these particles can lead to lung cancer. Radon is the leading cause of lung cancer among nonsmokers, according to the U.S. Environmental Protection Agency, and the second leading cause behind smoking. EPA estimates that radon causes about 21,000 lung cancer deaths a year in the United States. [In Arizona, about 15% of home radon tests are at or above EPA’s action level of 4 picocuries per liter, so every home should be tested.]{slot="ch06-n01"}
 
 #### Attribution
 
@@ -492,7 +492,7 @@ The Love Canal tragedy helped to create Superfund, which has analyzed tens of th
 
 - **New hazards.** In 2024, EPA designated PFOA and PFOS (Section 6.3) as hazardous substances under the Superfund law, so polluters can be made to pay for cleaning them up. That designation remains in place in 2026. A 2019 federal study found that about 60% of Superfund sites are in areas that could be affected by flooding, storm surge, wildfire, or sea level rise, which could spread buried contamination.
 
-- **Arizona.** Arizona has its own state program, the Water Quality Assurance Revolving Fund (WQARF, created in 1986), for contaminated sites that are not on the federal list. The Apache Powder site near St. David (Section 6.4) is one of Arizona’s federal Superfund sites.
+- [**Arizona.** Arizona has its own state program, the Water Quality Assurance Revolving Fund (WQARF, created in 1986), for contaminated sites that are not on the federal list. The Apache Powder site near St. David (Section 6.4) is one of Arizona’s federal Superfund sites.]{slot="ch06-n02"}
 
 **Think about it.** Should the companies that make chemicals and fuels pay for cleaning up abandoned waste sites, or should all taxpayers share the cost? What are the arguments on each side?
 

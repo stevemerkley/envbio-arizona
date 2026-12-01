@@ -1,6 +1,6 @@
 # Chapter 2: Matter, Energy, & Life
 
-![](images/ch02/ch02_opener_curve-billed-thrasher_LorieShaull-CC-BY-2.0.jpg){fig-alt="A curve-billed thrasher, a brown bird with a long down-curved bill and orange eyes, perched on a rock."}
+![](images/ch02/ch02_opener_curve-billed-thrasher_LorieShaull-CC-BY-2.0.jpg){fig-alt="A curve-billed thrasher, a brown bird with a long down-curved bill and orange eyes, perched on a rock." slot="ch02-opener"}
 
 *This curve-billed thrasher in Tucson depends on photosynthesis for its food, like almost every other living thing. (credit: “Curve-billed Thrasher in Tucson, Arizona” by Lorie Shaull, via Wikimedia Commons, CC BY 2.0)*
 
@@ -384,7 +384,7 @@ Cells run on the chemical energy found mainly in carbohydrate molecules, and th
 
 Some organisms can carry out photosynthesis, whereas others cannot. An **autotroph** is an organism that can produce its own food. The Greek roots of the word autotroph mean “self” (auto) “feeder” (troph). Plants are the best-known autotrophs, but others exist, including certain types of bacteria and algae (Figure 1). Oceanic algae contribute enormous quantities of food and oxygen to global food chains. Marine phytoplankton, the microscopic algae and cyanobacteria that drift in sunlit surface waters, carry out about half of all photosynthesis on Earth. More specifically, plants are **photoautotrophs**, a type of autotroph that uses sunlight and carbon from carbon dioxide to synthesize chemical energy in the form of carbohydrates. All organisms carrying out photosynthesis require sunlight.
 
-![](images/ch02/ch02_2-4_fig2_coues-deer-ramsey-canyon_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="A small Coues white-tailed deer stands among fallen oak leaves and tree trunks in a wooded canyon."}
+![](images/ch02/ch02_2-4_fig2_coues-deer-ramsey-canyon_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="A small Coues white-tailed deer stands among fallen oak leaves and tree trunks in a wooded canyon." slot="ch02-p01"}
 
 *Figure 2. The energy stored in carbohydrate molecules from photosynthesis passes through the food chain. This Coues white-tailed deer in Ramsey Canyon, in the Huachuca Mountains, gets its energy from the plants it eats. A predator that eats the deer is getting energy that originated in that photosynthetic vegetation. (credit: Steve Merkley, November 2020, CC BY-NC 4.0)*
 

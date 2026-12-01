@@ -1,6 +1,6 @@
 # Chapter 1: Environmental Science
 
-![](images/ch01/ch01_opener_environmental-protection_ejaugsburg-CC0.jpg){fig-alt="A small green tree growing inside a cracked glass sphere of soil, set on a blurred background framed by leaves."}
+![](images/ch01/ch01_opener_environmental-protection_ejaugsburg-CC0.jpg){fig-alt="A small green tree growing inside a cracked glass sphere of soil, set on a blurred background framed by leaves." slot="ch01-opener"}
 
 *“Environmental Protection” by ejaugsburg (Pixabay), public domain (CC0).*
 
@@ -474,7 +474,7 @@ His wolves have returned. Mexican gray wolves were reintroduced to the Blue Rang
 
 In 1913, the Hetch Hetchy Valley - located in Yosemite National Park in California - was the site of a conflict between two factions, one with an anthropocentric ethic and the other, a biocentric ethic. As the last American frontiers were settled, the rate of forest destruction started to concern the public.
 
-![](images/ch01/ch01_1-4_fig1_chiricahua-hoodoos_SonoranDesertNPS-CC-BY-2.0.jpg){fig-alt="Hundreds of stone hoodoos (rock spires) rise from a hillside covered in pine and oak trees in Chiricahua National Park."}
+![](images/ch01/ch01_1-4_fig1_chiricahua-hoodoos_SonoranDesertNPS-CC-BY-2.0.jpg){fig-alt="Hundreds of stone hoodoos (rock spires) rise from a hillside covered in pine and oak trees in Chiricahua National Park." slot="ch01-p01"}
 
 *Figure 1. Hoodoos along the Massai Nature Trail in Chiricahua National Park, near Willcox. Like Yosemite, the Chiricahuas were protected for their scenery: first as a national monument in 1924, and as a national park since October 2026. (credit: “Hoodoos, Massai Nature Trail, Chiricahua National Park” by SonoranDesertNPS, National Park Service, via Wikimedia Commons, CC BY 2.0)*
 

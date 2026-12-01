@@ -1,8 +1,8 @@
 # Regional editions
 
 Other instructors can make their own edition of the book, with local green boxes, local review questions,
-"Apply it locally" activities and (in Chapter 7) a local case study, while sharing the core text and its
-yearly updates.
+"Apply it locally" activities, (in Chapter 7) a local case study, local versions of the Arizona sentences in the
+main text, and their own chapter opener and photos, while sharing the core text and its yearly updates.
 
 ## How it works
 
@@ -20,9 +20,12 @@ yearly updates.
 5. To update a region, add the new file the same way (it replaces the old one). To remove a region,
    delete its file in `regional/regions/`.
 
-A blank slot is left out of that edition. Removing Section 7.6 renumbers 7.7 as 7.6.
-What is **not** replaced: the shared core text, chapter opener photos and figures. The build report lists
-places outside the slots that still mention Arizona, so the instructor can see them.
+A blank slot is left out of that edition (a blank photo slot keeps the Arizona photo). Removing Section 7.6
+renumbers 7.7 as 7.6. Photos are given as a link to the image file (downloaded at build time into
+`images/regional/<slug>/`) or as a file name in `regional/images/<slug>/` (for photos an instructor emails in).
+What is **not** replaced: the shared core text and the general figures (OpenStax figures, charts, diagrams).
+The build report lists photos it could not download, Arizona photos that were kept, and places outside the
+slots that still mention Arizona, so the instructor can see them.
 
 ## Starter ideas
 
@@ -39,6 +42,7 @@ then run `python3 regional/ideas/build_ideas.py`. When a new Arizona box is adde
 
 - `builder/index.html`: the builder page (copied into the website by `_scripts/make_slots.py`, which also
   writes `builder/slots.json` from the current book).
+- `images/<slug>/`: photos for a region that were sent as files rather than links (optional).
 - `local_questions.json`: which Arizona Edition review questions are local (chapter → question numbers).
   The builder offers these for replacement; the others stay in every edition. Edit it when local questions
   are added or removed.
@@ -53,3 +57,18 @@ When a new green box is added to the Arizona Edition, give it the next unused nu
 (never renumber existing ones), so regional files keep matching. Summaries are `chNN-summary`,
 activities `chNN-apply`, and the Chapter 7 case study heading carries `{slot="ch07-s76"}`.
 Local review questions are matched by their number, so avoid renumbering them.
+
+Arizona material outside the green boxes also needs a slot, or it carries into every regional edition:
+
+- **Local sentences** (`chNN-nKK`): an Arizona sentence, phrase, paragraph or list item in the shared text,
+  a blue box or a caption is wrapped in a span: `[In Arizona, about 15% of home radon tests …]{slot="ch06-n01"}`.
+  Wrap a whole list item after its `- `. A blank region value removes the text (and the whole line, for a
+  paragraph or list item).
+- **Photos**: every chapter opener carries `slot="chNN-opener"`, and each Arizona photo in the shared text
+  carries `slot="chNN-pKK"`, inside the image's attributes: `![](images/…){fig-alt="…" slot="ch07-p03"}`.
+  The italic line after the image is its caption; a region keeps the "Figure N." label.
+- **Review questions** that ask about a green box, or about anything only in a green box, are local: list them
+  in `local_questions.json`.
+
+The build report's "Places outside the slots that still mention Arizona" list is the check: after adding
+Arizona material, build a test region and give anything that reads oddly a slot. (Last full audit: November 2026.)

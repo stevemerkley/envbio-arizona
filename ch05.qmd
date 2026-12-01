@@ -1,6 +1,6 @@
 # Chapter 5: Conservation & Biodiversity
 
-![](images/ch05/ch05_opener_amazon-deforestation_ConceptsBio-21.1.jpg){fig-alt="Satellite view of the Amazon rainforest in Brazil, dark green forest cut by a branching pattern of light brown cleared land along roads."}
+![](images/ch05/ch05_opener_amazon-deforestation_ConceptsBio-21.1.jpg){fig-alt="Satellite view of the Amazon rainforest in Brazil, dark green forest cut by a branching pattern of light brown cleared land along roads." slot="ch05-opener"}
 
 *Habitat destruction through deforestation, especially of tropical rainforests as seen in this satellite view of Amazon rainforests in Brazil, is a major cause of the current decline in biodiversity. (credit: modification of work by Jesse Allen and Robert Simmon, NASA Earth Observatory; OpenStax, [Concepts of Biology]{.ital}, Fig. 21.1. CC BY 4.0. Access for free at openstax.org.)*
 
@@ -622,7 +622,7 @@ Global warming is expected to be a major driver of biodiversity loss. Many gover
 
 ### Conservation in Preserves
 
-![](images/ch05/ch05_5-5_fig4_chiricahua-national-park_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="A huge boulder balanced on a narrow rock pedestal beside a hiking trail, with a canyon full of rock spires and pine-oak woodland behind it under a clear blue sky."}
+![](images/ch05/ch05_5-5_fig4_chiricahua-national-park_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="A huge boulder balanced on a narrow rock pedestal beside a hiking trail, with a canyon full of rock spires and pine-oak woodland behind it under a clear blue sky." slot="ch05-p01"}
 
 *Figure 4. National parks, such as Chiricahua National Park in southeastern Arizona, help conserve biodiversity. The park’s rock spires and balanced rocks rise above pine-oak woodland in the Chiricahua Mountains, one of the Sky Islands. (credit: Steve Merkley, November 2026, CC BY-NC 4.0)*
 
@@ -645,7 +645,7 @@ The hotspot holds about 5,300 species of flowering plants, nearly 4,000 of them 
 
 ![](images/ch05/ch05_5-5_fig5_biodiversity-hotspots-36_ConservationIntl-CC-BY-SA-4.0.jpg){fig-alt="World map with 36 biodiversity hotspots shaded in orange, including the Madrean Pine-Oak Woodlands in Mexico and the southwestern United States, the California Floristic Province, the North American Coastal Plain, the Tropical Andes, the Atlantic Forest, Madagascar, the Mediterranean Basin, the Himalaya, Sundaland, and the Forests of East Australia."}
 
-*Figure 5. Conservation International recognizes 36 biodiversity hotspots. Their remaining natural habitat covers only about 2.5 percent of Earth’s land surface, yet more than half of the world’s plant species and about 43 percent of bird, mammal, reptile, and amphibian species are found only in hotspots. One of them, the Madrean Pine-Oak Woodlands, reaches into Cochise County. (credit: Conservation International, “Biodiversity Hotspots Map 2017,” via Wikimedia Commons, CC BY-SA 4.0)*
+*Figure 5. Conservation International recognizes 36 biodiversity hotspots. Their remaining natural habitat covers only about 2.5 percent of Earth’s land surface, yet more than half of the world’s plant species and about 43 percent of bird, mammal, reptile, and amphibian species are found only in hotspots. [One of them, the Madrean Pine-Oak Woodlands, reaches into Cochise County.]{slot="ch05-n01"} (credit: Conservation International, “Biodiversity Hotspots Map 2017,” via Wikimedia Commons, CC BY-SA 4.0)*
 
 There has been extensive research into optimal preserve designs for maintaining biodiversity. The fundamental principles behind much of the research have come from the seminal theoretical work of Robert H. MacArthur and Edward O. Wilson published in 1967 on island biogeography.^1^ This work sought to understand the factors affecting biodiversity on islands. Conservation preserves can be seen as “islands” of habitat within “an ocean” of non-habitat. In general, large preserves are better because they support more species, including species with large home ranges; they have more core area of optimal habitat for individual species; they have more niches to support more species; and they attract more species because they can be found and reached more easily. One large preserve is better than the same area of several smaller preserves because there is more core habitat unaffected by less hospitable ecosystems outside the preserve boundary. For this same reason, preserves in the shape of a square or circle will be better than a preserve with many thin “arms.” If preserves must be smaller, then providing **wildlife corridors** (narrow strips of protected land) between two preserves is important so that species and their genes can move between them. All of these factors are taken into consideration when planning the nature of a preserve before the land is set aside.
 

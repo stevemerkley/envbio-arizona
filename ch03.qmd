@@ -1,6 +1,6 @@
 # Chapter 3: Ecosystems and the Biosphere
 
-![](images/ch03/ch03_opener_arizona-checkerspot-san-pedro_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="An orange butterfly with a checkered pattern of black lines and white-spotted wing edges rests with open wings on the deeply lobed green leaves of a native plant."}
+![](images/ch03/ch03_opener_arizona-checkerspot-san-pedro_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="An orange butterfly with a checkered pattern of black lines and white-spotted wing edges rests with open wings on the deeply lobed green leaves of a native plant." slot="ch03-opener"}
 
 *An Arizona checkerspot butterfly rests on a native plant at San Pedro House, in the San Pedro Riparian National Conservation Area, August 31, 2026. Like most butterflies, it depends on plants twice over: its caterpillars eat the leaves of particular host plants, and the adults drink nectar from flowers. (credit: Steve Merkley, CC BY-NC 4.0)*
 
@@ -288,7 +288,7 @@ Human activities have played a major role in altering the balance of the global 
 
 Acid rain is one environmental problem that has been greatly reduced. Under the Clean Air Act Amendments of 1990, the U.S. Acid Rain Program set a cap on sulfur dioxide from power plants and let companies trade emission allowances. Power plants also installed scrubbers and switched to lower-sulfur coal and natural gas. U.S. power-plant sulfur dioxide emissions have fallen by more than 90% since 1990, and many lakes and forests in the eastern United States are slowly recovering.
 
-Southeastern Arizona had its own sulfur problem: the copper smelter at Douglas released hundreds of thousands of tons of sulfur dioxide a year until it closed in 1987 (see Section 1.5).
+[Southeastern Arizona had its own sulfur problem: the copper smelter at Douglas released hundreds of thousands of tons of sulfur dioxide a year until it closed in 1987 (see Section 1.5).]{slot="ch03-n01"}
 
 *Sources: U.S. EPA, Acid Rain Program and Power Sector Programs progress reports; U.S. EPA, Clean Air Status and Trends Network (CASTNET).*
 

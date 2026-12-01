@@ -8,7 +8,7 @@ _book/regions/<slug>/ (or DIR). It also writes a build report:
 a list of places outside the slots that still mention Arizona, for the editor to look at.
 (The report goes to regional/reports/<slug>-report.md; it is not published.)
 """
-import json, os, re, shutil, subprocess, sys, tempfile
+import json, os, re, shutil, subprocess, sys, tempfile, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import regional as R
@@ -45,8 +45,102 @@ def esc_md(s):
     return clean(s).replace('\n', ' ')
 
 
-def build_chapter(ch, lines, region, label, report):
+IMG_TYPES = {'image/jpeg': '.jpg', 'image/png': '.png', 'image/webp': '.webp', 'image/gif': '.gif'}
+MAX_IMG = 25 * 1024 * 1024
+
+
+def fetch_image(src, slug, sid, work, report):
+    """Copy a region photo into the build: a web link to the image file, or a file name in regional/images/<slug>/.
+    Returns the path to use in the .qmd, or None (and a report line) if it cannot be used."""
+    src = clean(src)
+    dest_dir = os.path.join(work, 'images', 'regional', slug)
+    os.makedirs(dest_dir, exist_ok=True)
+    if re.match(r'https?://', src):
+        req = urllib.request.Request(src, headers={'User-Agent': 'envbio-arizona regional build (github.com/stevemerkley/envbio-arizona)'})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                ctype = r.headers.get('Content-Type', '').split(';')[0].strip().lower()
+                data = r.read(MAX_IMG + 1)
+        except Exception as e:
+            report['photos'].append(f'{sid}: could not download {src} ({e}); kept the Arizona photo')
+            return None
+        if ctype not in IMG_TYPES or len(data) > MAX_IMG:
+            report['photos'].append(f'{sid}: {src} is not a JPEG, PNG, WebP or GIF image under 25 MB (it may be a web page about the '
+                                    'image; use the link to the image file itself); kept the Arizona photo')
+            return None
+        ext = IMG_TYPES[ctype]
+    else:
+        path = os.path.join(R.ROOT, 'regional', 'images', slug, os.path.basename(src))
+        ext = os.path.splitext(path)[1].lower().replace('.jpeg', '.jpg')
+        if not os.path.isfile(path) or ext not in IMG_TYPES.values():
+            report['photos'].append(f'{sid}: no image file regional/images/{slug}/{os.path.basename(src)}; kept the Arizona photo')
+            return None
+        data = open(path, 'rb').read()
+    name = f'{sid}{ext}'
+    open(os.path.join(dest_dir, name), 'wb').write(data)
+    return f'images/regional/{slug}/{name}'
+
+
+def ital(s):
+    """Caption text for inside *…*: inner *italics* become [italics]{.ital}; stray asterisks are dropped."""
+    s = re.sub(r'\*([^*\n]+)\*', r'[\1]{.ital}', esc_md(s))
+    return s.replace('*', '')
+
+
+def swap_notes_and_photos(ch, lines, region, report, work):
     slots = region.get('slots', {})
+    # photos (chapter openers and Arizona photos in the shared text)
+    for sid, i, cap, img, alt in reversed(R.photo_slots(lines)):
+        s = slots.get(sid, {})
+        path = fetch_image(s.get('image'), region['slug'], sid, work, report) if clean(s.get('image')) and work else None
+        if not path:
+            if not clean(s.get('image')):
+                report['kept_photos'].append(f'{sid}: {os.path.basename(img)}')
+            continue
+        alt_new = esc_md(s.get('alt')).replace('"', "'")
+        lines[i] = f'![]({path}){{fig-alt="{alt_new}"}}'
+        label = R.caption_parts(lines[cap])[0] if cap is not None else ''
+        credit = esc_md(s.get('credit'))
+        if credit and not credit.startswith('('):
+            credit = f'(credit: {credit})'
+        newcap = f'*{label}{ital(s.get("caption"))}{(" " + ital(credit)) if credit else ""}*'
+        if cap is not None:
+            lines[cap] = newcap
+        else:
+            lines[i + 1:i + 1] = ['', newcap]
+    # notes (Arizona sentences or paragraphs in shared text and blue boxes)
+    i = len(lines) - 1
+    while i >= 0:
+        l = lines[i]
+        ms = list(R.NOTE_RE.finditer(l))
+        drop = False
+        for m in reversed(ms):
+            sid = m.group(2)
+            new = esc_md(slots.get(sid, {}).get('body'))
+            if new:
+                new = re.sub(r'^-\s+', '', new)
+                l = l[:m.start()] + new + l[m.end():]
+            elif l.strip() == m.group(0) or re.fullmatch(r'\s*-\s+' + re.escape(m.group(0)) + r'\s*', l):
+                drop = True
+                break
+            else:
+                k = m.start()
+                l = l[:k] + l[m.end():]
+                if k > 0 and l[k - 1:k] == ' ' and (k == len(l) or l[k] in ' .,;:)'):
+                    l = l[:k - 1] + l[k:]   # no double space or space before punctuation where the note was
+        if drop:
+            del lines[i]
+            if i < len(lines) and not lines[i].strip() and (i == 0 or not lines[i - 1].strip()):
+                del lines[i]
+        else:
+            lines[i] = l
+        i -= 1
+    return lines
+
+
+def build_chapter(ch, lines, region, label, report, work=None):
+    slots = region.get('slots', {})
+    lines = swap_notes_and_photos(ch, lines, region, report, work)
 
     # 1. boxes, summaries, Apply it locally (work from the bottom up so indexes stay valid)
     for sid, a, b in reversed(R.box_spans(lines)):
@@ -136,7 +230,7 @@ def build_chapter(ch, lines, region, label, report):
     for i, l in enumerate(lines):
         if l.startswith(('::: {.callout-tip}', '#### Attribution', 'Page attribution')):
             continue
-        if LOCAL_WORDS.search(l) and not l.startswith('*Sources'):
+        if LOCAL_WORDS.search(re.sub(r'images/\S+', '', l)) and not l.startswith('*Sources'):
             report['leftovers'].append(f'{ch} line {i + 1}: {l[:160]}')
     return lines
 
@@ -162,7 +256,7 @@ def main():
         if item in SKIP_COPY: continue
         s = os.path.join(R.ROOT, item); d = os.path.join(work, item)
         (shutil.copytree if os.path.isdir(s) else shutil.copy2)(s, d)
-    report = {'questions': {}, 'leftovers': []}
+    report = {'questions': {}, 'leftovers': [], 'photos': [], 'kept_photos': []}
 
     # edition settings for postrender.py and build_pdf.py
     pdf = 'Environmental-Biology-' + re.sub(r'[^A-Za-z0-9]+', '-', name).strip('-') + '-Edition.pdf'
@@ -208,7 +302,7 @@ def main():
     for ch in R.CHAPTERS:
         p = os.path.join(work, f'{ch}.qmd')
         lines = R.read(p).split('\n')
-        lines = build_chapter(ch, lines, region, label, report)
+        lines = build_chapter(ch, lines, region, label, report, work)
         open(p, 'w', encoding='utf-8').write('\n'.join(lines))
 
     # change log: drop the Arizona "Local addition" rows, add a note
@@ -231,6 +325,9 @@ def main():
     rep = [f'# Build report: {edition}\n',
            f'Region file: {os.path.basename(src)}. Slots filled: {sum(1 for v in region.get("slots", {}).values() if any(clean(x) if isinstance(x, str) else any(clean(y) for y in x) for x in v.values()))}.\n',
            '## Review questions\n'] + [f'- {ch}: {v["kept_or_replaced"]} kept or replaced, {v["removed"]} removed' for ch, v in report['questions'].items()] + \
+          ['\n## Photos\n'] + ([f'- {l}' for l in report['photos']] or ['- All submitted photos were used.']) + \
+          ['\nArizona photos kept because no replacement was given (fine for general scenes; replace any that read oddly):\n'] + \
+          [f'- {l}' for l in sorted(report['kept_photos'])] + \
           ['\n## Places outside the slots that still mention Arizona\n',
            'These are in the shared core text (or captions and figures) and are not replaced automatically. '
            'Most are fine (Fisher\'s text, cross-references, credits), but check any that read oddly for this region.\n'] + \

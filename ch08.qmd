@@ -1,6 +1,6 @@
 # Chapter 8: Food & Hunger
 
-![](images/ch08/ch08_opener_sulphur-springs-valley-farm_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="Long rows of leafy green vegetables on a farm, some under white fabric row covers weighted with black sandbags, with drip lines along the beds and a mountain range on the horizon."}
+![](images/ch08/ch08_opener_sulphur-springs-valley-farm_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="Long rows of leafy green vegetables on a farm, some under white fabric row covers weighted with black sandbags, with drip lines along the beds and a mountain range on the horizon." slot="ch08-opener"}
 
 *Spring greens on a farm in the Sulphur Springs Valley, Cochise County. Fabric row covers protect young plants from frost and wind, and drip lines deliver water straight to the roots. (credit: Steve Merkley, March 2019, CC BY-NC 4.0)*
 
@@ -124,7 +124,7 @@ Nearly all the fruits and vegetables found in your local market would not occur 
 
 *Figure 3. [Brassica oleracea]{.ital}, wild cabbage, is a plant in the mustard family. From it were developed many familiar crops, such as cauliflower, broccoli, Brussels sprouts, kale, and of course, cabbage. (credit: “Brassica oleracea wild” by Kulac, via Wikimedia Commons, CC BY-SA 3.0)*
 
-This history of genetic modification is common to nearly all crop species. For example, cabbage, broccoli, Brussels sprouts, cauliflower, kohlrabi, and kale were all developed from a single species of wild mustard plant (Figure 3). Tomatoes, eggplant, chile peppers, tobacco, and potatoes all belong to the nightshade family (Solanaceae), but each was domesticated from its own wild ancestors. Potatoes, for example, were domesticated in the Andes of South America about 7,000–10,000 years ago. Wild potatoes and wild chiles still grow in the mountains of southeastern Arizona (see Section 5.3).
+This history of genetic modification is common to nearly all crop species. For example, cabbage, broccoli, Brussels sprouts, cauliflower, kohlrabi, and kale were all developed from a single species of wild mustard plant (Figure 3). Tomatoes, eggplant, chile peppers, tobacco, and potatoes all belong to the nightshade family (Solanaceae), but each was domesticated from its own wild ancestors. Potatoes, for example, were domesticated in the Andes of South America about 7,000–10,000 years ago. [Wild potatoes and wild chiles still grow in the mountains of southeastern Arizona (see Section 5.3).]{slot="ch08-n01"}
 
 ::: {.callout-tip slot="ch08-g03"}
 ## Arizona connection: Maize in the borderlands
@@ -254,7 +254,7 @@ An early study indicated the pollen from a particular type of genetically modifi
 
 - **Protection delayed.** In December 2024 the U.S. Fish and Wildlife Service proposed listing the monarch as threatened under the Endangered Species Act. The final decision was due in December 2025 but was postponed. Under a 2026 court settlement, the agency now has until June 2030 to decide.
 
-- **Monarchs in Arizona.** Monarchs pass through southeastern Arizona each fall. Tagging by the Southwest Monarch Study has shown that some fly to Mexico and others to the California coast. You can help by planting native milkweeds such as antelope horns (*Asclepias asperula*) or pineleaf milkweed (*A. linaria*).
+- [**Monarchs in Arizona.** Monarchs pass through southeastern Arizona each fall. Tagging by the Southwest Monarch Study has shown that some fly to Mexico and others to the California coast. You can help by planting native milkweeds such as antelope horns (*Asclepias asperula*) or pineleaf milkweed (*A. linaria*).]{slot="ch08-n02"}
 
 *Sources: USFWS proposed rule, Federal Register docket FWS-R3-ES-2024-0137 (Dec. 12, 2024); DTN Progressive Farmer, “Monarch Listing Decision Due by 2030” (Oct. 23, 2026); Xerces Society (Dec. 15, 2025); Southwest Monarch Study.*
 

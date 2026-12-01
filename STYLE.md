@@ -36,6 +36,10 @@ the Arizona Edition was first prepared (Nov 2026). When a new rule is decided, a
 - Blue box: `::: {.callout-note}` with the title `## Update: …`. Green box: `::: {.callout-tip slot="chNN-gKK"}` with
   `## Arizona connection: …`, where `slot` is a permanent id for regional editions (give a new box the next unused
   number in its chapter; never renumber; see `regional/README.md`). End each box with an italic sources line: `*Sources: …*`.
+- **Arizona material outside a green box** needs a regional slot so other editions can replace it (see
+  `regional/README.md`): wrap an Arizona sentence, paragraph or list item in the main text, a blue box or a caption
+  as `[…]{slot="chNN-nKK"}`; add `slot="chNN-pKK"` to an Arizona photo's attributes; and add any review question
+  about a green box to `regional/local_questions.json`. Chapter openers carry `slot="chNN-opener"`.
 - **Figures:** an italic caption, then the credit in parentheses, e.g.
   `(credit: “Title” by Author, via Wikimedia Commons, CC BY-SA 4.0)`. Every image needs `fig-alt` text.
   Captions don't say that a figure replaces Fisher's; that goes only in the changes appendix.

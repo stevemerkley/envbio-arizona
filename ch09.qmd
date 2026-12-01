@@ -1,6 +1,6 @@
 # Chapter 9: Conventional & Sustainable Agriculture
 
-![](images/ch09/ch09_opener_center-pivot-arizona_USGS-PD.jpg){fig-alt="A long center-pivot sprinkler on wheeled towers sprays water over rows of young green crops on red soil, with mountains in the distance."}
+![](images/ch09/ch09_opener_center-pivot-arizona_USGS-PD.jpg){fig-alt="A long center-pivot sprinkler on wheeled towers sprays water over rows of young green crops on red soil, with mountains in the distance." slot="ch09-opener"}
 
 *A center-pivot sprinkler waters a field in Arizona. Much of the irrigated farmland in Cochise County's Sulphur Springs and San Simon valleys is watered with groundwater pumped from wells (see Sections 7.1 and 9.3). (credit: U.S. Geological Survey, public domain)*
 
@@ -8,7 +8,7 @@
 
 ### What is Soil?
 
-![](images/ch09/ch09_9-1_fig1_duripan-arizona_PD.jpg){fig-alt="A soil pit about a meter deep with a measuring tape down its face, showing a brown surface layer over darker and lighter bands of soil."}
+![](images/ch09/ch09_9-1_fig1_duripan-arizona_PD.jpg){fig-alt="A soil pit about a meter deep with a measuring tape down its face, showing a brown surface layer over darker and lighter bands of soil." slot="ch09-p01"}
 
 *Figure 1. A soil profile in Arizona. The pit shows distinct horizons, including a duripan: a layer cemented hard by silica that roots and water have trouble getting through. Dry-climate soils often build hard layers like this one and caliche (see the Arizona connection in this section). (credit: U.S. government, via Wikimedia Commons, public domain)*
 
@@ -33,7 +33,7 @@ These layers (Figure 2) show that a soil profile is also a history book. A dark,
 
 ### Importance of Soil
 
-![](images/ch09/ch09_9-1_fig2_murray-springs-black-mat_Ammodramus-CC0.jpg){fig-alt="A steep earthen bank of an arroyo seen through bare winter shrubs, with layers of reddish-brown sediment and a grayish band low in the bank."}
+![](images/ch09/ch09_9-1_fig2_murray-springs-black-mat_Ammodramus-CC0.jpg){fig-alt="A steep earthen bank of an arroyo seen through bare winter shrubs, with layers of reddish-brown sediment and a grayish band low in the bank." slot="ch09-p02"}
 
 *Figure 2. A buried layer at the Murray Springs Clovis Site near Sierra Vista. A sign at the site identifies the dark layer in this arroyo bank as the “black mat,” which buried Clovis campsites and mammoth bones about 12,900 years ago (see the Arizona connection below). (credit: Ammodramus, via Wikimedia Commons, CC0)*
 
@@ -52,7 +52,7 @@ Soil plays a role in nearly all biogeochemical cycles on the Earth's surface. Gl
 
 - **Degraded land, lower yields.** FAO’s State of Food and Agriculture 2025 found that about 1.7 billion people live in areas where human-caused land degradation has cut crop yields by at least 10%. Reversing just one-tenth of that degradation on cropland could grow enough food for about 154 million more people each year.
 
-- **Drying lands.** A 2024 UN report found that more than three-quarters of Earth’s land became drier from 1990 to 2020 than in the previous 30 years. Drylands now cover about 40% of the land surface, including nearly all of Arizona.
+- **Drying lands.** A 2024 UN report found that more than three-quarters of Earth’s land became drier from 1990 to 2020 than in the previous 30 years. Drylands now cover about 40% of the land surface[, including nearly all of Arizona]{slot="ch09-n01"}.
 
 *Sources: Anthony et al., “Enumerating soil biodiversity,” PNAS 120:e2304663120 (2023); FAO and ITPS, Status of the World’s Soil Resources (2015); FAO, The State of Food and Agriculture 2025 (Nov. 3, 2025); UNCCD, The Global Threat of Drying Lands (Dec. 2024).*
 
@@ -93,7 +93,7 @@ Plant life provides organic matter to soil and helps to recycle nutrients with u
 
 ### Relief (Topography and Drainage)
 
-The local landscape can have a surprisingly strong effect on the soils that form on site. The local topography (**relief**) can have important microclimatic effects as well as affecting rates of soil erosion. In comparison to flat regions, areas with steep slopes overall have more soil erosion, more runoff of rainwater, and less water infiltration. All of these lead to more limited soil development in very hilly or mountainous areas. In the northern hemisphere, south-facing slopes are exposed to more direct sunlight angles and are thus warmer and drier than north-facing slopes. The cooler, moister north-facing slopes have a more dynamic plant community due to less evapotranspiration and, consequently, experience less erosion because of plant rooting of soil and have thicker soil development. In southeastern Arizona’s Sky Islands, for example, oak and pine woodlands often grow on north-facing canyon slopes, while the opposite south-facing slopes support grassland or desert scrub.
+The local landscape can have a surprisingly strong effect on the soils that form on site. The local topography (**relief**) can have important microclimatic effects as well as affecting rates of soil erosion. In comparison to flat regions, areas with steep slopes overall have more soil erosion, more runoff of rainwater, and less water infiltration. All of these lead to more limited soil development in very hilly or mountainous areas. In the northern hemisphere, south-facing slopes are exposed to more direct sunlight angles and are thus warmer and drier than north-facing slopes. The cooler, moister north-facing slopes have a more dynamic plant community due to less evapotranspiration and, consequently, experience less erosion because of plant rooting of soil and have thicker soil development. [In southeastern Arizona’s Sky Islands, for example, oak and pine woodlands often grow on north-facing canyon slopes, while the opposite south-facing slopes support grassland or desert scrub.]{slot="ch09-n02"}
 
 Soil drainage affects organic matter accumulation and preservation, and local vegetation types. Well-drained soils, generally on hills or sideslopes, are more brownish or reddish due to conversion of ferrous iron (Fe^2+^) to minerals with ferric (Fe^3+^) iron. More poorly drained soils, in lowland, alluvial plains or upland depressions, tend to be more greyish, greenish-grey (gleyed), or dark colored, due to iron reduction (to Fe^2+^) and accumulation and preservation of organic matter in areas tending towards anoxic. Areas with poor drainage also tend to be lowlands into which soil material may wash and accumulate from surrounding uplands, often resulting in overthickened A or O horizons. In contrast, steeply sloping areas in highlands may experience erosion and have thinner surface horizons.
 
@@ -420,7 +420,7 @@ By 2006 growers were spraying only about **1.3 times** a season, and the amount 
 
 ![](images/ch09/ch09_9-5_fig1_tamarisk-beetle-larva_JudyGallagher-CC-BY-2.0.jpg){fig-alt="Close-up of a striped yellow-and-black beetle larva with small spines, crawling on a green tamarisk twig."}
 
-*Figure 1. A larva of the northern tamarisk beetle ([Diorhabda carinulata]{.ital}) on tamarisk, photographed in Nevada. Larvae and adults eat tamarisk leaves, and repeated defoliation can kill the plant. Leaf beetles like this one are used as biocontrol for invasive plants (see the Arizona connection below). (credit: Judy Gallagher, via Wikimedia Commons, CC BY 2.0)*
+*Figure 1. A larva of the northern tamarisk beetle ([Diorhabda carinulata]{.ital}) on tamarisk, photographed in Nevada. Larvae and adults eat tamarisk leaves, and repeated defoliation can kill the plant. Leaf beetles like this one are used as biocontrol for invasive plants [(see the Arizona connection below)]{slot="ch09-n03"}. (credit: Judy Gallagher, via Wikimedia Commons, CC BY 2.0)*
 
 **Biological control** (biocontrol) is the use of one biological species to reduce populations of a different species. There has been a substantial increase in commercialization of biocontrol products, such as beneficial insects, cultivated predators and natural or non-toxic pest control products. Biocontrol is being mainstreamed to major agricultural commodities, such as cotton, corn and most commonly vegetable crops. Biocontrol is also slowly emerging in vector control in public health and in areas that for a long time mainly focused on chemical vector control in mosquito/malaria—and black fly/onchocerciasis—control programs. Successful and commercialized examples of biocontrol include ladybugs to depress aphid populations, parasitic wasps to reduce moth populations, use of the bacterium *Bacillus thuringiensis* to kill mosquito and moth larvae, and introduction of fungi, such as Trichoderma, to suppress fungal-caused plant diseases, leaf beetle (*Galerucella calmariensis*) to suppress purple loosestrife, a noxious weed (Figure 1). In all of these cases, the idea is not to completely destroy the pathogen or pest, but rather to reduce the damage below economically significant values.
 
@@ -472,7 +472,7 @@ Tillage of fields does help to break up clods that were previously compacted, so
 
 - **Regenerative agriculture** is a popular label with no single legal definition. It usually means farming that builds soil health by disturbing the soil as little as possible, keeping it covered, keeping living roots in it year-round, increasing crop diversity, and often adding grazing animals. Scientists are still measuring how much carbon these practices can store over the long term.
 
-- **In the desert,** cover crops are harder to grow because they need water. Arizona farmers and ranchers often protect soil instead by leaving crop residue, timing tillage to avoid windy seasons, and managing grazing so that grass cover remains (see the Malpai Borderlands in Chapter 5).
+- [**In the desert,** cover crops are harder to grow because they need water. Arizona farmers and ranchers often protect soil instead by leaving crop residue, timing tillage to avoid windy seasons, and managing grazing so that grass cover remains (see the Malpai Borderlands in Chapter 5).]{slot="ch09-n04"}
 
 *Sources: Zulauf et al., “Cover Crops and Covered Cropland, 2022 US Census of Agriculture,” farmdoc daily 14:37 (Feb. 22, 2024); American Farm Bureau Federation, “Conservation Practices: Not a One-Size-Fits-All” (2024); No-Till Farmer analysis of the 2022 Census of Agriculture (2024); USDA NRCS, Windbreak/Shelterbelt Establishment (Practice 380).*
 

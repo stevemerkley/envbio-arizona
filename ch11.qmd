@@ -1,6 +1,6 @@
 # Chapter 11: Conventional & Sustainable Energy
 
-![](images/ch11/ch11_opener_solana-solar-aerial_EnergyGov-PD.jpg){fig-alt="Long rows of curved mirrors stretch toward desert mountains at sunset, with a construction crane working at the end of one row."}
+![](images/ch11/ch11_opener_solana-solar-aerial_EnergyGov-PD.jpg){fig-alt="Long rows of curved mirrors stretch toward desert mountains at sunset, with a construction crane working at the end of one row." slot="ch11-opener"}
 
 *Rows of curved mirrors (parabolic troughs) at the Solana Generating Station near Gila Bend, Arizona, during construction. The mirrors focus sunlight to heat a fluid, and tanks of molten salt store the heat so the plant can make electricity after dark (see the Arizona connection on solar power in Section 11.3). (credit: U.S. Department of Energy, via Wikimedia Commons, public domain)*
 
@@ -152,7 +152,7 @@ Coal is plentiful and inexpensive, when looking only at the market cost relative
 
 - **A short-term rebound.** In 2025, coal generation rose about 12% and its share of electricity rose to 17%, because natural gas prices jumped and electricity demand grew, partly from new data centers.
 
-- **Federal support.** In April 2025, executive orders directed agencies to “reinvigorate” the coal industry. The Department of Energy used emergency powers under the Federal Power Act, rarely used since the 1940s, to order at least five coal plants to stay open past their planned retirement dates, beginning with the J. H. Campbell plant in Michigan in May 2025. It also announced \$625 million in coal funding in September 2025. In October 2026 it awarded \$21 million to keep the coal unit at Cochise County’s Apache Generating Station running (see Section 11.1). The EIA still projects coal use for electricity to decline in 2026 and 2027.
+- **Federal support.** In April 2025, executive orders directed agencies to “reinvigorate” the coal industry. The Department of Energy used emergency powers under the Federal Power Act, rarely used since the 1940s, to order at least five coal plants to stay open past their planned retirement dates, beginning with the J. H. Campbell plant in Michigan in May 2025. It also announced \$625 million in coal funding in September 2025. [In October 2026 it awarded \$21 million to keep the coal unit at Cochise County’s Apache Generating Station running (see Section 11.1).]{slot="ch11-n01"} The EIA still projects coal use for electricity to decline in 2026 and 2027.
 
 - **Worldwide,** coal remains the largest single source of electricity, about a third of global generation in 2025, and China uses roughly half of the world’s coal.
 
@@ -368,7 +368,7 @@ Geothermal power plants do not burn fuel to generate electricity so their emissi
 
 ### Solar Energy
 
-![](images/ch11/ch11_11-3_fig4_rooftop-solar-tonto-apache-payson_EnergyGov-PD.jpg){fig-alt="Rows of dark blue solar panels on a flat hotel roof, with the building's peaked red roofs and pine-covered hills behind."}
+![](images/ch11/ch11_11-3_fig4_rooftop-solar-tonto-apache-payson_EnergyGov-PD.jpg){fig-alt="Rows of dark blue solar panels on a flat hotel roof, with the building's peaked red roofs and pine-covered hills behind." slot="ch11-p01"}
 
 *Figure 4. About 816 solar panels on the roof of the Mazatzal Hotel, on the Tonto Apache Reservation in Payson, Arizona, supply an estimated 47% of the hotel’s electricity. Rooftop solar uses no extra land and produces electricity with zero emissions. (credit: U.S. Department of Energy, via Wikimedia Commons, public domain)*
 
@@ -391,7 +391,7 @@ Arizona has also been a testing ground. The Solana plant near Gila Bend (2013) u
 
 **Wind energy** is a renewable energy source that is clean and has very few environmental challenges. Wind turbines are becoming a more prominent sight across the United States, even in regions that are considered to have less wind potential. Wind turbines (often called windmills) do not release emissions that pollute the air or water (with rare exceptions), and they do not require water for cooling. U.S. wind capacity grew from about 40,000 megawatts (MW) at the end of 2010 to about 170,000 MW by 2025, and wind generated about 11% of U.S. electricity in 2025, more than any other renewable source. Texas, Iowa, and Oklahoma produce the most wind power, and in Iowa and South Dakota wind supplies more than half of all electricity.
 
-![](images/ch11/ch11_11-3_fig5_wind-turbine-snowflake-az_TLPOSCHARSKY-CC-BY-2.0.jpg){fig-alt="Silhouette of a tall three-bladed wind turbine against an orange and blue sky at dusk, with a line of power poles on the flat horizon."}
+![](images/ch11/ch11_11-3_fig5_wind-turbine-snowflake-az_TLPOSCHARSKY-CC-BY-2.0.jpg){fig-alt="Silhouette of a tall three-bladed wind turbine against an orange and blue sky at dusk, with a line of power poles on the flat horizon." slot="ch11-p02"}
 
 *Figure 5. A wind turbine at dusk near Snowflake, in northeastern Arizona, in 2010. Wind power is becoming a more popular source of energy in the United States. (credit: TLPOSCHARSKY, via Wikimedia Commons, CC BY 2.0)*
 

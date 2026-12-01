@@ -6,6 +6,9 @@ Slots in the .qmd source:
   - Apply it locally   ::: {.callout-tip slot="ch07-apply"}
   - a local section    ## 7.6 Case Study: … {slot="ch07-s76"}   (up to the next numbered section)
   - local review questions, listed in regional/local_questions.json (chapter -> question numbers)
+  - local notes        [Arizona sentence or paragraph]{slot="ch06-n01"}   (inside shared text or blue boxes)
+  - photos             ![](images/…){fig-alt="…" slot="ch07-opener"}      (chapter openers, chNN-opener, and Arizona
+                       photos in the shared text, chNN-pKK; the caption is the italic line after the image)
 """
 import json, os, re
 
@@ -14,6 +17,8 @@ CHAPTERS = [f'ch{n:02d}' for n in range(1, 12)]
 OPEN_RE = re.compile(r'^:::\s*\{\.callout-tip slot="([^"]+)"\}\s*$')
 FENCE_OPEN = re.compile(r'^:::+\s*(\{|\w)')
 FENCE_CLOSE = re.compile(r'^:::+\s*$')
+NOTE_RE = re.compile(r'\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\{slot="(ch\d\d-n\d\d)"\}')
+PHOTO_RE = re.compile(r'^!\[[^\]]*\]\(([^)]+)\)\{([^}]*)\bslot="(ch\d\d-(?:opener|p\d\d))"\}\s*$')
 Q_RE = re.compile(r'^(\d+)\\\.\s+(.*)$')
 OPT_RE = re.compile(r'^([A-E])\\\.\s+(.*)$')
 
@@ -49,6 +54,40 @@ def box_spans(lines):
             out.append((m.group(1), i, j)); i = j
         i += 1
     return out
+
+
+def note_spans(lines):
+    """[(slot, line index, match)] for inline note slots."""
+    return [(m.group(2), i, m) for i, l in enumerate(lines) for m in NOTE_RE.finditer(l)]
+
+
+def photo_slots(lines):
+    """[(slot, image line index, caption line index or None, image path, alt text)]."""
+    out = []
+    for i, l in enumerate(lines):
+        m = PHOTO_RE.match(l)
+        if m:
+            cap = next((j for j in range(i + 1, min(i + 4, len(lines))) if lines[j].strip()), None)
+            if cap is not None and not lines[cap].startswith('*'):
+                cap = None
+            alt = re.search(r'fig-alt="([^"]*)"', m.group(2))
+            out.append((m.group(3), i, cap, m.group(1), alt.group(1) if alt else ''))
+    return out
+
+
+def caption_parts(text):
+    """('Figure 3. ' or '', caption text, credit) from an italic caption line."""
+    t = text.strip()
+    if t.startswith('*') and t.endswith('*'):
+        t = t[1:-1]
+    m = re.match(r'^(Figure\s+\d+[a-z]?\.\s*)', t)
+    label = m.group(1) if m else ''
+    t = t[len(label):]
+    c = re.search(r'\s*(\((?:credit|OpenStax|Photo|photo)[^()]*(?:\([^()]*\)[^()]*)*\))\s*$', t)
+    credit = c.group(1) if c else ''
+    if c:
+        t = t[:c.start()]
+    return label, t.strip(), credit
 
 
 def section_span(lines, slot):
@@ -140,6 +179,14 @@ def collect_slots(root=ROOT):
                 slots.append({'id': m.group(1), 'kind': 'section', 'section': sec, 'pos': a,
                               'model': {'title': title.replace('Case Study: ', ''), 'body': paras[0] if paras else '', 'sources': '',
                                         'note': 'This whole section is local to Arizona. Write your own case study, or leave it blank to leave it out.'}})
+        for slot, i, m in note_spans(lines):
+            slots.append({'id': slot, 'kind': 'note', 'section': section_of(lines, i), 'pos': i + m.start() / 10000,
+                          'model': {'body': m.group(1).strip()}})
+        for slot, i, cap, img, alt in photo_slots(lines):
+            label, text, credit = caption_parts(lines[cap]) if cap is not None else ('', '', '')
+            slots.append({'id': slot, 'kind': 'opener' if slot.endswith('-opener') else 'photo',
+                          'section': section_of(lines, i) or str(int(ch[2:])), 'pos': i,
+                          'model': {'image': img, 'alt': alt, 'caption': text, 'credit': credit, 'label': label.strip()}})
         qs = questions(lines); _, key = answer_key(lines, ch)
         for n in lq.get(ch, []):
             if n in qs:
