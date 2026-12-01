@@ -33,8 +33,9 @@ the Arizona Edition was first prepared (Nov 2026). When a new rule is decided, a
 
 ## Boxes, figures and links (Quarto markdown)
 
-- Blue box: `::: {.callout-note}` with the title `## Update: …`. Green box: `::: {.callout-tip}` with
-  `## Arizona connection: …`. End each box with an italic sources line: `*Sources: …*`.
+- Blue box: `::: {.callout-note}` with the title `## Update: …`. Green box: `::: {.callout-tip slot="chNN-gKK"}` with
+  `## Arizona connection: …`, where `slot` is a permanent id for regional editions (give a new box the next unused
+  number in its chapter; never renumber; see `regional/README.md`). End each box with an italic sources line: `*Sources: …*`.
 - **Figures:** an italic caption, then the credit in parentheses, e.g.
   `(credit: “Title” by Author, via Wikimedia Commons, CC BY-SA 4.0)`. Every image needs `fig-alt` text.
   Captions don't say that a figure replaces Fisher's; that goes only in the changes appendix.

@@ -44,7 +44,7 @@ There is one problem when using food chains to describe most ecosystems. Even wh
 
 Two general types of food webs are often shown interacting within a single ecosystem. A grazing food web has plants or other photosynthetic organisms at its base, followed by herbivores and various carnivores. A detrital food web consists of a base of organisms that feed on decaying organic matter (dead organisms), including **decomposers** (which break down dead and decaying organisms) and **detritivores** (which consume organic detritus). These organisms are usually bacteria, fungi, and invertebrate animals that recycle organic material back into the biotic part of the ecosystem as they themselves are consumed by other organisms.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch03-g01"}
 ## Arizona connection: A grassland food web in Cochise County
 
 The semidesert grasslands of the Sulphur Springs and San Rafael valleys support a food web you can see on a drive across the county.
@@ -106,7 +106,7 @@ Another substance that biomagnifies is polychlorinated biphenyl (PCB), which was
 
 Other concerns have been raised by the biomagnification of heavy metals, such as mercury and cadmium, in certain types of seafood. The United States Environmental Protection Agency recommends that pregnant women and young children should avoid the seven kinds of fish with the highest mercury levels: king mackerel, marlin, orange roughy, shark, swordfish, tilefish from the Gulf of Mexico, and bigeye tuna. These individuals are advised to eat fish low in mercury: salmon, shrimp, pollock, and catfish. Biomagnification is a good example of how ecosystem dynamics can affect our everyday lives, even influencing the food we eat.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch03-g02"}
 ## Arizona connection: Mercury in a mountain lake
 
 Biomagnification is not just a Great Lakes problem. Parker Canyon Lake is a popular fishing lake in the Huachuca Mountains of Cochise County. It is one of several southern Arizona lakes, along with Peña Blanca and Arivaca lakes, where the Arizona Department of Environmental Quality (ADEQ) and Arizona Game and Fish Department have issued fish consumption advisories because of mercury.
@@ -191,7 +191,7 @@ As stated, the atmosphere is a major reservoir of carbon in the form of carbon d
 
 On land, carbon is stored in soil as organic carbon as a result of the decomposition of organisms or from weathering of terrestrial rock and minerals. For comparison, the world's soils hold significantly more carbon than the atmosphere. Deeper underground are fossil fuels, the anaerobically decomposed remains of plants  and algae that lived millions of years ago. Fossil fuels are considered a non-renewable resource because their use far exceeds their rate of formation. A **non-renewable resource** is either regenerated very slowly or not at all. Another way for carbon to enter the atmosphere is from land (including land beneath the surface of the ocean) by the eruption of volcanoes and other geothermal systems. Carbon sediments from the ocean floor are taken deep within Earth by the process of **subduction**: the movement of one tectonic plate beneath another. Carbon is released as carbon dioxide when a volcano erupts or from volcanic hydrothermal vents.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch03-g03"}
 ## Arizona connection: Carbon stored in desert soils
 
 Dig a hole in many Cochise County valleys and you will hit **caliche**, a hard, whitish layer of calcium carbonate (CaCO₃), the same mineral as limestone (see the Kartchner Caverns box in Section 2.1). Caliche forms slowly: carbon dioxide from plant roots and soil microbes dissolves in soil water as carbonic acid, combines with calcium, and precipitates as carbonate when the soil dries. A thick caliche layer can take tens of thousands of years to build.
@@ -208,7 +208,7 @@ This is part of the slow, geologic carbon cycle. Worldwide, soils hold roughly 7
 
 Getting nitrogen into living organisms is difficult. Plants and phytoplankton are not equipped to incorporate nitrogen from the atmosphere (where it exists as tightly bonded, triple covalent N~2~) even though this molecule comprises approximately 78 percent of the atmosphere. Nitrogen enters the living world through free-living and symbiotic bacteria, which incorporate nitrogen into their organic molecules through specialized biochemical processes. Certain species of bacteria are able to perform **nitrogen fixation**, the process of converting nitrogen gas into ammonia (NH~3~), which spontaneously becomes ammonium (NH~4~^+^). Ammonium is converted by bacteria into nitrites (NO~2~^−^) and then nitrates (NO~3~^−^). At this point, the nitrogen-containing molecules are used by plants and other producers to make organic molecules such as DNA and proteins. This nitrogen is now available to consumers.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch03-g04"}
 ## Arizona connection: Mesquite, a nitrogen-fixing tree on the move
 
 Velvet mesquite, the most common tree in Cochise County’s valleys, is a legume, like beans and alfalfa. Its roots form partnerships with nitrogen-fixing bacteria, so mesquite can grow in poor desert soils and enrich the ground beneath it. Soil under a mesquite canopy is often noticeably richer in nitrogen and organic matter than the open ground between trees, creating “islands of fertility” where other plants and animals gather.
@@ -342,7 +342,7 @@ The low species diversity of this biome is closely related to its low and unpred
 
 In addition to subtropical deserts there are **cold deserts** that experience freezing temperatures during the winter and any precipitation is in the form of snowfall. The largest of these deserts are the Gobi Desert in northern China and southern Mongolia, the Taklimakan Desert in western China, the Turkestan Desert, and the Great Basin Desert of the United States.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch03-g05"}
 ## Arizona connection: Which desert is Cochise County?
 
 Fisher mentions the Mojave and Sonoran deserts, but most of Cochise County lies at the northwestern edge of a third North American desert: the **Chihuahuan Desert**. The largest desert in North America, it stretches south through New Mexico and Texas deep into Mexico. The Sonoran Desert begins to the west, around Tucson.
@@ -379,7 +379,7 @@ Annual precipitation ranges from 25.4 cm to 88.9 cm (10–35 in). Temperate gras
 
 Fires, which are a natural disturbance in temperate grasslands, can be ignited by lightning strikes. It also appears that the lightning-caused fire regime in North American grasslands was enhanced by intentional burning by humans. When fire is suppressed in temperate grasslands, the vegetation eventually converts to scrub and dense forests. Often, the restoration or management of temperate grasslands requires the use of controlled burns to suppress the growth of trees and maintain the grasses.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch03-g06"}
 ## Arizona connection: Fire and southeastern Arizona’s grasslands
 
 Fisher’s description of temperate grasslands applies to the semidesert grasslands of the San Rafael Valley, the Sonoita–Elgin area, and the Sulphur Springs Valley. Lightning-sparked fires once swept through these grasslands every few years, killing young shrubs while grasses resprouted from their roots. Today land managers use prescribed burns to keep grasslands open. The Audubon Society’s Appleton-Whittell Research Ranch near Elgin, just west of the Cochise County line, covers about 8,000 acres that have not been grazed by livestock since 1968. There, scientists have studied for decades how fire, grazing, and drought shape these grasslands.
@@ -416,7 +416,7 @@ The Arctic **tundra** lies north of the subarctic boreal forests and is locate
 
 Plants in the Arctic tundra are generally low to the ground and include low shrubs, grasses, lichens, and small flowering plants (Figure 12). There is little species diversity, low net primary productivity, and low above-ground biomass. The soils of the Arctic tundra may remain in a perennially frozen state referred to as permafrost. The permafrost makes it impossible for roots to penetrate far into the soil and slows the decay of organic matter, which inhibits the release of nutrients from organic matter. The melting of the permafrost in the brief summer provides water for a burst of productivity while temperatures and long days permit it. During the growing season, the ground of the Arctic tundra can be completely covered with plants or lichens.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch03-g07"}
 ## Arizona connection: Biomes stacked on a mountain
 
 Fisher notes that boreal forest and tundra also occur at high elevations. In Cochise County you can drive through several biomes in an hour. Climbing the Chiricahua Mountains from the San Simon Valley (about 4,000 feet) toward Chiricahua Peak (nearly 9,800 feet), you pass through these zones, from lowest to highest:
@@ -553,7 +553,7 @@ The fast-moving water results in minimal silt accumulation at the bottom of the 
 
 As the river or stream flows away from the source, the width of the channel gradually widens and the current slows. This slow-moving water, caused by the gradient decrease and the volume increase as tributaries unite, has more sedimentation. Phytoplankton can also be suspended in slow-moving water. Therefore, the water will not be as clear as it is near the source. The water is also warmer. Worms (phylum Annelida) and insects (phylum Arthropoda) can be found burrowing into the mud. The higher order predator vertebrates (phylum Chordata) include waterfowl, frogs, and fishes. These predators must find food in these slow moving, sometimes murky, waters. Unlike the trout in the waters at the source, these vertebrates may not be able to use vision as their primary sense to find food. Instead, they are more likely to use taste or chemical cues to find prey.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch03-g08"}
 ## Arizona connection: Desert rivers: wet, dry, and in between
 
 Fisher describes rivers that flow continuously from a cold headwater to the sea. Rivers in southeastern Arizona behave differently. The San Pedro River flows north out of Sonora, Mexico, for about 140 miles to the Gila River. Along the way it changes from **perennial** reaches (flowing all year, usually where groundwater reaches the surface) to **intermittent** reaches (flowing only part of the year) and **ephemeral** reaches (flowing only after storms). During the monsoon, flash floods can turn a dry sandy channel into a muddy torrent within minutes.
@@ -574,7 +574,7 @@ Since 1999, The Nature Conservancy and its partners have organized volunteers ea
 
 **Wetlands** are environments in which the soil is either permanently or periodically saturated with water. Wetlands are different from lakes because wetlands are shallow bodies of water that may periodically dry out. Emergent vegetation consists of wetland plants that are rooted in the soil but have portions of leaves, stems, and flowers extending above the water’s surface. There are several types of wetlands including marshes, swamps, bogs, mudflats, and salt marshes (Figure 5).
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch03-g09"}
 ## Arizona connection: Ciénegas, wetlands in the desert
 
 Southeastern Arizona has its own kind of wetland: the **ciénega**, a marsh fed by springs and shallow groundwater in a desert valley. Before the 1880s, ciénegas dotted the valleys of the San Pedro, Santa Cruz, and San Bernardino rivers. Many disappeared after the cattle boom and floods of the 1890s cut deep arroyos that drained them (see Section 1.4), and groundwater pumping dried up others.
@@ -610,7 +610,7 @@ Ecosystems exist underground, on land, at sea, and in the air. Organisms in an e
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch03-summary"}
 ## Summary of local connections
 
 Cochise County’s semidesert grasslands support a food web from grama grass and harvester ants to coyotes and golden eagles, while mercury biomagnifies in the bass of Parker Canyon Lake. Caliche stores carbon in our soils, and nitrogen-fixing mesquite has spread across former grasslands since the late 1800s.
@@ -932,7 +932,7 @@ Answers to questions 1–10 are in Fisher’s Appendix: 1. C, 2. A, 3. A, 4. D, 
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch03-apply"}
 ## Apply it locally
 
 - **Build a food web.** Over one week, record at least eight organisms you see near your home or campus (plants, insects, birds, lizards, mammals, fungi). Draw a food web connecting them, and label each organism’s trophic level.

@@ -16,7 +16,7 @@ A global population that nears the carrying capacity of the planet needs to use 
 
 From global climate change to habitat loss driven by human population growth and development, Earth is becoming a different planet—right before our eyes. The global scale and rate of environmental change are beyond anything in recorded human history. Our challenge is to acquire an improved understanding of Earth’s complex environmental systems. These systems are characterized by interactions within and among their natural and human components that link local to global and short-term to long-term phenomena, and individual behavior to collective action. The complexity of environmental challenges demands that we all participate in finding and implementing solutions leading to long-term environmental sustainability.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch01-g01"}
 ## Arizona connection: Your backyard is a laboratory
 
 Cochise County is one of the best places in North America to study environmental science. It lies in the **Madrean Sky Islands**, where isolated mountain ranges such as the Chiricahua, Huachuca, and Dragoon Mountains rise like islands above a “sea” of desert and grassland. Two great mountain chains (the Rocky Mountains to the north and the Sierra Madre Occidental to the south) and two deserts (the Sonoran and the Chihuahuan) meet here. Driving from a valley floor at about 4,000 feet to forested peaks above 9,000 feet passes through plant communities you would otherwise see only by traveling hundreds of miles north.
@@ -71,7 +71,7 @@ One thing is common to all forms of science: an ultimate goal to know. Curiosity
 
 **Deductive reasoning** or deduction is the type of logic used in hypothesis-based science. In deductive reasoning, the pattern of thinking moves in the opposite direction as compared to inductive reasoning. Deductive reasoning is a form of logical thinking that uses a general principle or law to forecast specific results. From those general principles, a scientist can extrapolate and predict the specific results that would be valid as long as the general principles are valid. For example, a prediction would be that if the climate is becoming warmer in a region, the distribution of plants and animals should change. Comparisons have been made between distributions in the past and the present, and the many changes that have been found are consistent with a warming climate. Finding the change in distribution is evidence that the climate change conclusion is a valid one.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch01-g02"}
 ## Arizona connection: Testing a prediction on a Sky Island
 
 Fisher’s example of deductive reasoning has been tested on a mountain near us. In 1963, ecologist Robert Whittaker and a colleague recorded which plants grew at each elevation along the Catalina Highway. The highway climbs from desert near Tucson to the top of Mount Lemmon in the Santa Catalina Mountains.
@@ -108,7 +108,7 @@ Each experiment will have one or more variables and one or more controls. **Expe
 
 An experiment might be conducted to test the hypothesis that phosphate (a nutrient) promotes the growth of algae in freshwater ponds. A series of artificial ponds are filled with water. Half of them are treated by adding phosphate each week, while the other half are treated by adding a non-nutritional mineral that is not used by algae. The experimental variable here is presence/absence of a nutrient (phosphate). One potential controlled variable would be the volume of water in each tank. The amount of water that algae have access to may influence the results, thus researchers want to *control* its influence on the results by making sure all test subjects get the same amount. The control group consists of the tanks that received a placebo (non-nutritional mineral) instead of the phosphate. If the ponds with phosphate show more algal growth, then we have found support for the hypothesis. If they do not, then we reject our hypothesis. Be aware that rejecting one hypothesis does not determine whether or not the other hypotheses can be accepted; it simply eliminates one hypothesis that is not valid (Figure 4). Using the scientific method, the hypotheses that are inconsistent with experimental data are rejected.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch01-g03"}
 ## Arizona connection: A 49-year controlled experiment near Portal
 
 One of the longest-running ecology experiments in the world is in Cochise County. In 1977, ecologists James Brown, Diane Davidson, and O. James Reichman laid out 24 plots, each about a quarter hectare (0.6 acre), on Chihuahuan Desert land about 6 km northeast of Portal, at the foot of the Chiricahua Mountains. Every plot is fenced, but the gates in the fences differ:
@@ -178,7 +178,7 @@ Costs have fallen dramatically. The Human Genome Project cost about \$2.7 billio
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch01-g04"}
 ## Arizona connection: Basic and applied science at Walnut Gulch
 
 Since 1953, scientists with the U.S. Department of Agriculture’s Southwest Watershed Research Center have studied the **Walnut Gulch Experimental Watershed**, about 150 km² (58 square miles) of desert shrubland and grassland surrounding the town of Tombstone. Walnut Gulch drains into the San Pedro River. A network of 88 rain gauges, one of the densest in the world, records every storm.
@@ -245,7 +245,7 @@ Of the different forms of life that have inhabited the Earth in its three to fou
 
 Evolution normally results in the generation of new lifeforms at a rate that outstrips the extinction of other species;  this results in strong biological diversity. However, scientists have evidence that, for the first observable time in evolutionary history, another species — *Homo sapiens* — has upset this balance. The rate of species extinction is now estimated at 10,000 times the rate of species renewal. Human beings, just one species among millions, are crowding out the other species we share the planet with. Evidence of human interference with the natural world is visible in practically every ecosystem from the presence of pollutants in the stratosphere to the artificially changed courses of the majority of river systems on the planet. It is argued that ever since we abandoned nomadic, gatherer-hunter ways of life for settled societies some 12,000 years ago, humans have continually manipulated their natural world to meet their needs. While this observation is a correct one, the rate, scale, and the nature of human-induced global change — particularly in the post-industrial period — is unprecedented in the history of life on Earth.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch01-g05"}
 ## Arizona connection: Mammoth hunters on the San Pedro
 
 Some of the best evidence for early human impact in North America comes from the San Pedro Valley. About 13,000 years ago, people of the **Clovis** culture camped at Murray Springs, a few miles east of today’s Sierra Vista. They killed and butchered mammoths and bison, and left behind spear points and other stone tools. Mammoths, horses, camels, and dire wolves still roamed the valley. The nearby Lehner Mammoth-Kill Site and several other Clovis sites make the upper San Pedro the densest concentration of Clovis mammoth kills known.
@@ -336,7 +336,7 @@ The average American’s footprint is about 8 gha, compared with about 1.5 gha o
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch01-g06"}
 ## Arizona connection: Efficiency vs. total demand at Fort Huachuca
 
 Cochise County offers a real test of what “sustainable” means. Fort Huachuca, the county’s largest employer, depends on the same aquifer that feeds the San Pedro River. Starting in the 1990s, the fort installed water-efficient fixtures and irrigation, replaced grass fields with artificial turf, reused treated wastewater, and recharged effluent back into the aquifer. By about 2010, it had cut its groundwater pumping by more than 60% (from about 3,000 to about 1,100 acre-feet a year). The Army and its partners also bought conservation easements on nearby farms and ranches, retiring about 1,000 acre-feet a year of irrigation pumping.
@@ -394,7 +394,7 @@ Waste — Domestic and industrial waste production continues to increase in both
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch01-g07"}
 ## Arizona connection: Environmental indicators close to home
 
 - **Drought:** Tree-ring records show that 2000–2021 was the driest 22-year period in southwestern North America in at least 1,200 years, and human-caused warming made it substantially worse.
@@ -455,7 +455,7 @@ Leopold divided conservationists into two groups: one group that regards the soi
 
 “Anything is right when it tends to preserve the integrity, stability and beauty of the biotic community. It is wrong when it tends to do otherwise.” (Aldo Leopold, 1949)
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch01-g08"}
 ## Arizona connection: Aldo Leopold’s Arizona years
 
 Aldo Leopold’s ideas took shape in our part of the world. In 1909, fresh out of Yale’s forestry school, he was assigned to the brand-new Apache National Forest in the Arizona Territory, near Springerville. That September, on a rimrock above the Black River, he and his crew shot a mother wolf and her pups, as government policy then encouraged. Decades later, in his essay “Thinking Like a Mountain,” he described reaching the dying wolf in time “to watch a fierce green fire dying in her eyes.” He came to see that killing predators led to exploding deer herds that stripped the mountains of plants.
@@ -496,7 +496,7 @@ Despite public protest, Congress voted to dam the valley. The preservationists l
 
 In his essay, The Tragedy of the Commons, Garrett Hardin (1968) looked at what happens when humans do not limit their actions by including the land as part of their ethic. The **tragedy of the commons** develops in the following way: Imagine a pasture open to all (the 'commons'). It is to be expected that each herdsman will try to keep as many cattle as possible on the commons. As rational beings, each herdsman seeks to maximize their gain. Adding more cattle increases their profit, and they do not suffer any immediate negative consequence because the commons are shared by all.  The rational herdsman concludes that the only sensible course is to add another animal to their herd, and then another, and so forth. However, this same conclusion is reached by each and every rational herdsman sharing the commons. Therein lies the tragedy: each person is locked into a system that compels them to increase their herd, without limit, in a world that is limited. Eventually this leads to the ruination of the commons. In a society that believes in the freedom of the commons, freedom brings ruin to all because each person acts selfishly.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch01-g09"}
 ## Arizona connection: A tragedy of the commons on the San Pedro
 
 Southeastern Arizona lived through Hardin’s scenario. After the railroad arrived in the early 1880s, ranchers poured cattle onto the open, unfenced grasslands of the San Pedro and Sulphur Springs valleys. No one owned the range, so each rancher gained by adding more animals. By the mid-1880s, some stockmen warned that the San Pedro ranges were “already stocked to their full capacity,” and the Tombstone Stock Growers Association called for a halt to bringing in more cattle. Few listened.
@@ -546,7 +546,7 @@ Decisions in siting hazardous waste facilities are generally made on the basis o
 
 In an ideal world, there would be no hazardous waste facilities, but we do not live in an ideal world. Unfortunately, we live in a world plagued by rampant pollution and dumping of hazardous waste. Our industrialized society has necessarily produced wastes during the manufacture of products for our basic needs. Until technology can find a way to manage (or eliminate) hazardous waste, disposal facilities will be necessary to protect both humans and the environment. By the same token, this problem must be addressed. Industry and society must become more socially sensitive in the selection of future hazardous waste sites. All humans who help produce hazardous wastes must share the burden of dealing with those wastes, not just the poor and minorities.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch01-g10"}
 ## Arizona connection: The “Gray Triangle” over Douglas
 
 For most of the 20th century, the copper smelter just west of Douglas processed ore from Bisbee and Mexico. It released huge amounts of sulfur dioxide (SO₂), a gas that irritates the lungs and forms acid rain (see Section 10.3). In 1984, the Douglas smelter emitted about 330,000 tons of SO₂. Douglas, a mostly Hispanic border town, and its sister city of Agua Prieta, Sonora, breathed air that failed federal standards. Together with smelters at Cananea and Nacozari in Sonora, the region became known as the **Gray Triangle**.
@@ -595,7 +595,7 @@ The Gwich’in call the coastal plain “the sacred place where life begins,” 
 
 The heart of most environmental conflicts faced by governments usually involves what constitutes proper and sustainable levels of development. For many indigenous peoples, sustainable development constitutes an integrated wholeness, where no single action is separate from others. They believe that sustainable development requires the maintenance and continuity of life, from generation to generation. They also believe that humans are not isolated entities, but are part of larger communities, which include the seas, rivers, mountains, trees, fish, animals and ancestral spirits. These, along with the sun, moon and cosmos, constitute a whole. From the point of view of indigenous people, sustainable development is a process that must integrate spiritual, cultural, economic, social, political, territorial and philosophical ideals.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch01-g11"}
 ## Arizona connection: Whose land is Cochise County?
 
 Cochise County is named for **Cochise** (c. 1810–1874), a leader of the Chokonen band of Chiricahua Apache, whose homeland included the Dragoon and Chiricahua Mountains. After years of war with the United States, Cochise agreed to peace in 1872 in return for a reservation in his homeland. When he died in 1874, he was buried in a secret place in the Dragoons, near the area now called Cochise Stronghold in the Coronado National Forest. In 1876, the government closed the reservation and ordered the Chiricahua moved to San Carlos.
@@ -639,7 +639,7 @@ Sustainability refers to three simple concerns: the need to arrest environmenta
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch01-summary"}
 ## Summary of local connections
 
 Cochise County is an outdoor laboratory where Sky Island mountain ranges, two deserts, and two mountain chains meet. Local research shows the process of science in action: Whittaker’s 1963 plant transect revisited in the Santa Catalinas tested a climate prediction. The Portal Project has run a controlled experiment on kangaroo rats since 1977, and Walnut Gulch near Tombstone shows basic science becoming applied science.
@@ -961,7 +961,7 @@ Answers to questions 1–10 are in Fisher’s Appendix: 1. A, 2. D, 3. E, 4. B, 
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch01-apply"}
 ## Apply it locally
 
 - **Climb a Sky Island.** Choose a mountain range you can see from home or campus (for example, the Huachuca, Dragoon, or Chiricahua Mountains). List the plant communities you would pass through from the valley floor to the peak. Predict how each might change if average temperatures rose by 2 °C.

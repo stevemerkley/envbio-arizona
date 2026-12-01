@@ -19,10 +19,13 @@ Each page is marked when done, so running the script twice changes nothing.
 """
 import glob, os, re, sys
 from bs4 import BeautifulSoup, NavigableString
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import edition as _edition
 
 OUT = os.environ.get('QUARTO_PROJECT_OUTPUT_DIR', '_book')
 MARK = 'az-styled'
-BANNER = 'images/front/banner_dragoon-mountains_2400x800.jpg'
+E = _edition.load('.')
+BANNER = E['banner']
 
 def edition():
     """'Fall 2026' from the book subtitle in _quarto.yml."""
@@ -116,13 +119,13 @@ def style_page(path):
 
     # ---- sidebar: brand + numbered chapter list ----
     st = soup.select_one('.sidebar-title a')
-    if st and 'Arizona Edition' in st.get_text():
+    if st and E['edition'] in st.get_text():
         st.clear()
         b = soup.new_tag('span', attrs={'class': 'bk'}); b.string = 'Environmental Biology'
-        e = soup.new_tag('span', attrs={'class': 'ed'}); e.string = 'Arizona Edition'
+        e = soup.new_tag('span', attrs={'class': 'ed'}); e.string = E['edition']
         st.append(b); st.append(soup.new_tag('br')); st.append(e)
         # link to the PDF edition (built by _scripts/build_pdf.py)
-        dl = BeautifulSoup('<div class="az-pdf"><a href="Environmental-Biology-Arizona-Edition.pdf" download>'
+        dl = BeautifulSoup(f'<div class="az-pdf"><a href="{E["pdf"]}" download>'
                            '<i class="bi bi-file-earmark-pdf"></i> Download the PDF</a></div>', 'html.parser')
         st.parent.insert_after(dl)
     for span in soup.select('#quarto-sidebar span.chapter-title, #quarto-sidebar span.menu-text'):
@@ -166,10 +169,10 @@ def style_page(path):
                 else:
                     anchor = header
                 key = BeautifulSoup(
-                    '<div class="az-intro"><span><b>Arizona Edition</b> of Matthew R. Fisher’s '
+                    f'<div class="az-intro"><span><b>{E["edition"]}</b> of Matthew R. Fisher’s '
                     '<i>Environmental Biology</i> (CC BY 4.0)</span>'
                     f'<span class="key"><i class="k-upd"></i>Updated{(" for " + ED) if ED else ""}</span>'
-                    '<span class="key"><i class="k-az"></i>Arizona connection</span></div>',
+                    f'<span class="key"><i class="k-az"></i>{E["label"]}</span></div>',
                     'html.parser')
                 anchor.insert_after(key)
             elif h1 is not None:
@@ -182,13 +185,13 @@ def style_page(path):
         # ---- book front page (index.html): banner hero ----
         if os.path.basename(path) == 'index.html' and header is not None and not m:
             tb = header.select_one('h1.title')
-            if tb is not None and os.path.exists(os.path.join(OUT, BANNER)):
+            if tb is not None and BANNER and os.path.exists(os.path.join(OUT, BANNER)):
                 hero = BeautifulSoup(
-                    f'<figure class="hero book-hero"><img src="{BANNER}" alt="Granite peaks of the Dragoon Mountains near Cochise Stronghold under a cloudy sky.">'
-                    '<div class="ttl"><div class="kick">Arizona Edition' + (f' · {ED}' if ED else '') + '</div>'
+                    f'<figure class="hero book-hero"><img src="{BANNER}" alt="{E["banner_alt"]}">'
+                    f'<div class="ttl"><div class="kick">{E["edition"]}' + (f' · {ED}' if ED else '') + '</div>'
                     '<h1 class="title">Environmental Biology</h1></div></figure>'
-                    '<p class="hero-cap">The Dragoon Mountains near Cochise Stronghold, Cochise County.'
-                    '<span class="credit">Steve Merkley, April 2019, CC BY-NC 4.0</span></p>', 'html.parser')
+                    f'<p class="hero-cap">{E["banner_caption"]}'
+                    f'<span class="credit">{E["banner_credit"]}</span></p>', 'html.parser')
                 sub = header.select_one('.subtitle')
                 if sub is not None:
                     sub.decompose()
@@ -237,14 +240,14 @@ def style_page(path):
             is_az = 'callout-tip' in c.get('class', [])
             is_upd = 'callout-note' in c.get('class', [])
             tag, title = None, t
-            mm = re.match(r'^(Update|Arizona connection)\s*:\s*(.+)$', t)
+            mm = re.match(r'^(Update|' + re.escape(E['label']) + r')\s*:\s*(.+)$', t)
             if mm:
-                tag = f'Updated · {ED}' if (mm.group(1) == 'Update' and ED) else ('Updated' if mm.group(1) == 'Update' else 'Arizona connection')
+                tag = f'Updated · {ED}' if (mm.group(1) == 'Update' and ED) else ('Updated' if mm.group(1) == 'Update' else E['label'])
                 title = mm.group(2)
-            elif t in ('Update', 'Arizona connection'):
+            elif t in ('Update', E['label']):
                 tag, title = (f'Updated · {ED}' if t == 'Update' and ED else t), ''
             elif is_az:
-                tag = 'Arizona Edition'
+                tag = E['edition']
             elif is_upd:
                 tag = 'Note'
             if tag:

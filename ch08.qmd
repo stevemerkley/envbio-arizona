@@ -25,7 +25,7 @@ Progress continues in the fight against hunger, yet an unacceptably large number
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch08-g01"}
 ## Arizona connection: Food insecurity close to home
 
 Hunger is not only a problem of faraway countries. In 2023, 13.5% of U.S. households were food insecure. Feeding America estimated that **14.4% of Arizonans** were food insecure in 2023, up from about 10% in 2021. Its county estimates for **Cochise County** have ranged from about 11% to 14% of residents in recent years, with even higher rates for children. In rural parts of the county, the nearest full-service grocery store can be many miles away.
@@ -81,7 +81,7 @@ The first drug of this class, exenatide, came from Gila monster venom (see Secti
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch08-g02"}
 ## Arizona connection: Desert foods against diabetes
 
 For thousands of years the **Tohono O’odham** (“Desert People”) of southern Arizona and northern Sonora farmed with monsoon floodwater and gathered wild foods: **tepary beans**, squash, cholla cactus buds, prickly pear, saguaro fruit, mesquite pods, and acorns. Many of these foods are rich in soluble fiber and gummy compounds that slow the absorption of sugar into the blood.
@@ -126,7 +126,7 @@ Nearly all the fruits and vegetables found in your local market would not occur 
 
 This history of genetic modification is common to nearly all crop species. For example, cabbage, broccoli, Brussels sprouts, cauliflower, kohlrabi, and kale were all developed from a single species of wild mustard plant (Figure 3). Tomatoes, eggplant, chile peppers, tobacco, and potatoes all belong to the nightshade family (Solanaceae), but each was domesticated from its own wild ancestors. Potatoes, for example, were domesticated in the Andes of South America about 7,000–10,000 years ago. Wild potatoes and wild chiles still grow in the mountains of southeastern Arizona (see Section 5.3).
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch08-g03"}
 ## Arizona connection: Maize in the borderlands
 
 **From teosinte to tortillas.** Genetic studies show that maize was domesticated only once, about 9,000 years ago, from a teosinte that grows in the Balsas River valley of southern Mexico. A small number of genes made a big difference. For example, a change in one gene (*tga1*) freed the kernel from the hard case that protects teosinte seeds, so people could eat the grain.
@@ -199,7 +199,7 @@ Biotechnology may provide farmers with tools that can make production cheaper an
 
 Biotechnology has helped to make both pest control and weed management safer and easier while safeguarding crops against disease. For example, genetically engineered insect-resistant cotton has allowed for a significant reduction in the use of persistent, synthetic pesticides that may contaminate groundwater and the environment. In terms of improved weed control, herbicide-tolerant soybeans, cotton, and corn enable the use of herbicides such as glyphosate. Glyphosate breaks down relatively quickly in soil and is less toxic to wildlife than many older herbicides. Glyphosate’s safety for people is still debated: in 2015 the World Health Organization’s cancer agency classified it as “probably carcinogenic to humans,” while the U.S. EPA has concluded it is not likely to cause cancer at normal exposures. Heavy reliance on a single herbicide has also produced herbicide-resistant weeds (see the box on Palmer amaranth below).
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch08-g04"}
 ## Arizona connection: How Arizona got rid of the pink bollworm
 
 The **pink bollworm** is the caterpillar of a small moth from Asia that bores into cotton bolls and destroys the fiber and seeds. It reached the United States by 1917 and became the worst pest of Arizona cotton. In 1969 more than 200 billion pink bollworm caterpillars infested Arizona’s cotton fields. In 1990 the pest still cost Arizona growers \$32 million in damage, even though they spent \$16 million on insecticides and sprayed their fields about 12 times a season.
@@ -222,7 +222,7 @@ The complexity of ecological systems presents considerable challenges for experi
 
 Through interbreeding, or hybridization, GE crops might share their genetically-modified DNA with wild relatives. This could affect the genetics of those wild relatives and have unforeseen consequences on their populations, and could even have implications for the larger ecosystem. For example, a gene engineered to confer herbicide resistance might pass from a GE crop to a wild relative. This could transform the wild species into a **‘super weed’**: a species that could not be controlled by herbicide. Its rampant growth could then displace other wild species and the wildlife that depends on it, thus inflicting ecological harm. NASEM’s GE Crop Report did find some evidence of genetic transfer between GE crops and wild relatives. However, there was no evidence of ecological harm from that transfer. Clearly, continued monitoring, especially for newly-developed crops, is warranted.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch08-g05"}
 ## Arizona connection: Palmer amaranth, a desert native turned superweed
 
 One of the most feared weeds in American farming is a native of our own deserts. **Palmer amaranth** (*Amaranthus palmeri*), also called careless weed, grows naturally in the Sonoran and Chihuahuan deserts and springs up in fields and along roadsides in southeastern Arizona after the summer monsoon. Native peoples of the region, including the Pima, Cocopah, and Mohave, ate its young leaves, and others ground its seeds into meal.
@@ -303,7 +303,7 @@ Progress continues in the fight against hunger, yet an unacceptably large number
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch08-summary"}
 ## Summary of local connections
 
 Food security is a local issue. About 1 in 7 Arizonans was food insecure in 2023, and more than 400,000 Arizonans lost SNAP benefits after the 2025 federal changes. The Tohono O’odham are fighting type 2 diabetes by bringing back desert foods such as tepary beans, cholla buds, and mesquite. The first GLP-1 drug came from the venom of the Gila monster (Section 8.1).
@@ -563,7 +563,7 @@ Answers to questions 1–5 are in Fisher’s Appendix: 1. D, 2. C, 3. A, 4. D, 5
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch08-apply"}
 ## Apply it locally
 
 - **Map the meal gap.** Look up Cochise County on Feeding America’s Map the Meal Gap website. How does its food insecurity rate compare with Arizona’s and the nation’s? Then find the food bank or pantry closest to your home or campus and note its hours.

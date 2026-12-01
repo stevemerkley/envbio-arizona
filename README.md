@@ -16,6 +16,11 @@ The book is checked and updated once a year (starting in mid-January). The whole
 [UPDATING.md](UPDATING.md); editorial rules are in [STYLE.md](STYLE.md); the scripts and the watchlist of
 fast-changing facts are in `_updates/`.
 
+## Regional editions
+
+Instructors elsewhere can build their own regional edition at https://stevemerkley.github.io/envbio-arizona/builder/ ;
+see [regional/README.md](regional/README.md).
+
 ## How the book is published
 
 The website and the PDF are rebuilt automatically every time changes are pushed to the `main` branch

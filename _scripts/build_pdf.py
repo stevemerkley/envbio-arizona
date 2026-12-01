@@ -17,13 +17,16 @@ from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 from pypdf import PdfReader, PdfWriter
 from PIL import Image
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import edition as _edition
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 OUT = os.path.join(ROOT, '_book')
-PDF = os.path.join(OUT, 'Environmental-Biology-Arizona-Edition.pdf')
+E = _edition.load(ROOT)
+PDF = os.path.join(OUT, E['pdf'])
 PAGES = ['index.html'] + [f'ch{n:02d}.html' for n in range(1, 12)] + ['changes.html']
-BANNER = 'images/front/banner_dragoon-mountains_2400x800.jpg'
+BANNER = E['banner']
 PRINT_IMG = '_print_img'   # downsized copies for print, kept in _book/_print_img (not published)
 MAX_PX = 1100              # about 170 dpi across a 6.5-inch text column
 
@@ -162,17 +165,19 @@ def build_html(info, toc_pages=None):
     rows = ''.join(
         f'<li><span class="n">{html.escape(n)}</span><span class="t">{html.escape(t)}</span>'
         f'<span class="p">{(toc_pages or {}).get(m, "")}</span></li>' for n, t, m in toc)
+    hero = (f'<figure class="hero book-hero"><img src="{print_copy(BANNER)}" alt="">'
+            f'<div class="ttl"><div class="kick">{html.escape(E["edition"])} · {html.escape(info["subtitle"])}</div>'
+            f'<h1 class="title">Environmental Biology</h1></div></figure>'
+            f'<p class="hero-cap">{E["banner_caption"]}<span class="credit">{E["banner_credit"]}</span></p>') if BANNER else (
+            f'<div class="kick">{html.escape(E["edition"])} · {html.escape(info["subtitle"])}</div>'
+            f'<h1 class="title">Environmental Biology</h1>')
     title_page = (
-        f'<section class="title-page"><figure class="hero book-hero"><img src="{print_copy(BANNER)}" alt="">'
-        f'<div class="ttl"><div class="kick">Arizona Edition · {html.escape(info["subtitle"])}</div>'
-        f'<h1 class="title">Environmental Biology</h1></div></figure>'
-        f'<p class="hero-cap">The Dragoon Mountains near Cochise Stronghold, Cochise County.'
-        f'<span class="credit">Steve Merkley, April 2019, CC BY-NC 4.0</span></p>'
-        f'<div class="tp-sub">An Arizona Edition of Matthew R. Fisher’s <i>Environmental Biology</i></div>'
+        f'<section class="title-page">{hero}'
+        f'<div class="tp-sub">{E["lineage"]}</div>'
         f'<p class="tp-desc">{html.escape(info["description"])}</p>'
         f'<div class="tp-ed"><b>{html.escape(info["editor"])}</b><br>{html.escape(info["affiliation"])}</div>'
         f'<p class="tp-lic">Licensed under a Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0). '
-        f'Adapted from <i>Environmental Biology</i> by Matthew R. Fisher (CC BY 4.0). Images keep the licenses given in their credit lines. '
+        f'{E["adapted_from"]} Images keep the licenses given in their credit lines. '
         f'The online edition, with the latest updates, is the version of record.</p></section>')
     toc_page = f'<section class="toc-page"><h2>Contents</h2><ol>{rows}</ol></section>'
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
@@ -184,7 +189,7 @@ def build_html(info, toc_pages=None):
 
 FOOTER = ('<div style="width:100%;font-family:Helvetica,Arial,sans-serif;font-size:7.5px;color:#5d6b75;'
           'padding:0 0.9in;display:flex;justify-content:space-between;">'
-          '<span>Environmental Biology: Arizona Edition</span><span class="pageNumber"></span></div>')
+          f'<span>Environmental Biology: {html.escape(E["edition"])}</span><span class="pageNumber"></span></div>')
 
 
 def render(pw_page, html_text, path):

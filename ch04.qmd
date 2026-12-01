@@ -45,7 +45,7 @@ Using our example, the equation would be:
 
 These results give us an estimate of 400 total individuals in the original population. The true number usually will be a bit different from this because of chance errors and possible bias caused by the sampling methods.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-g01"}
 ## Arizona connection: Mark and recapture at the Portal Project
 
 One of the longest-running population studies in the world is in Cochise County. Since 1977, scientists at the **Portal Project**, 6 km northeast of the town of Portal in the San Simon Valley (see Section 1.2), have trapped desert rodents on 24 fenced plots about once a month. Each animal caught is identified, individually marked, measured, and released, so researchers can recognize it when it is caught again. Plants are also counted in permanent quadrats on every plot.
@@ -68,7 +68,7 @@ In addition to measuring size and density, further information about a populatio
 
 Individuals within a population can be distributed at random, in groups, or equally spaced apart (more or less). These are known as **random, clumped, and uniform distribution patterns**, respectively (Figure 2). Different distributions reflect important aspects of the biology of the species. They also affect the mathematical methods required to estimate population sizes. An example of random distribution occurs with dandelion and other plants that have wind-dispersed seeds that germinate wherever they happen to fall in favorable environments. A clumped distribution may be seen in plants that drop their seeds straight to the ground, such as oak trees. It can also be seen in animals that live in social groups (schools of fish or herds of elephants). Uniform distribution is observed in plants that secrete substances inhibiting the growth of nearby individuals (such as the release of toxic chemicals by sage plants). It is also seen in territorial animal species, such as penguins that maintain a defined territory for nesting. The territorial defensive behaviors of each individual create a regular pattern of distribution of similar-sized territories and individuals within those territories. Thus, the distribution of the individuals within a population provides more information about how they interact with each other than does a simple density measurement. Just as lower density species might have more difficulty finding a mate, solitary species with a random distribution might have a similar difficulty when compared to social species clumped together in groups.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-g02"}
 ## Arizona connection: Counting clumped cranes in the Sulphur Springs Valley
 
 Every winter, from about October to February, tens of thousands of sandhill cranes from breeding grounds far to the north spend the season in the Sulphur Springs Valley. They are a textbook example of a **clumped distribution**. At night the cranes roost together, standing in shallow water at places such as the Whitewater Draw Wildlife Area near McNeal and the Willcox Playa, where water helps protect them from predators. At dawn they fly out in large flocks to feed on waste grain in harvested farm fields, then return to the roosts.
@@ -81,7 +81,7 @@ The clumping makes cranes easier to count. Each January, the Arizona Game and Fi
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-g03"}
 ## Arizona connection: Why creosote bushes look evenly spaced
 
 Drive across the valley floors near Willcox, Douglas, or the San Simon Valley and you will see stands of **creosote bush** (*Larrea tridentata*) that look almost planted, with bare ground between shrubs. This is close to a **uniform distribution**, and researchers have spent decades working out why.
@@ -168,7 +168,7 @@ The best example of exponential growth in organisms is seen in bacteria. Bacteri
 
 The bacteria-in-a-flask example is not truly representative of the real world where resources are usually limited. However, when a species is introduced into a new habitat that it finds suitable, it may show exponential growth for a while. In the case of the bacteria in the flask, some bacteria will die during the experiment and thus not reproduce. Therefore, the growth rate is lowered from a maximal rate in which there is no mortality.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-g04"}
 ## Arizona connection: Africanized honey bees, a population explosion in a new habitat
 
 The text notes that a species introduced into a suitable new habitat may grow exponentially for a while. Southern Arizona watched this happen in the 1990s. Africanized honey bees descend from African honey bees brought to Brazil in 1956. Swarms escaped in 1957 and spread north through South and Central America, reaching Mexico in the mid-1980s and Texas in 1990.
@@ -240,7 +240,7 @@ The maintenance of stable populations was and is very complex, with many interac
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-g05"}
 ## Arizona connection: A population model born in the San Pedro Valley
 
 Cochise County has some of the best evidence that people hunted mammoths. Mammoth bones eroding out of Greenbush Draw near Naco were reported in 1951 by local residents Fred and Marc Navarrete. When archaeologist Emil Haury excavated the site in 1952, he found eight Clovis spear points with the skeleton of a single Columbian mammoth, a southern relative of the woolly mammoth. The nearby Lehner and Murray Springs sites hold more Clovis kills (see Section 1.3).
@@ -259,7 +259,7 @@ The model is a good example of how ecologists use growth equations to test an id
 
 Population ecologists have hypothesized that suites of characteristics may evolve in species that lead to particular adaptations to their environments. These adaptations impact the kind of population growth their species experience. Life history characteristics such as birth rates, age at first reproduction, the numbers of offspring, and even death rates evolve just like anatomy or behavior, leading to adaptations that affect population growth. Population ecologists have described a continuum of life-history “strategies” with *K*-selected species on one end and *r*-selected species on the other. ***K*-selected species** are adapted to stable, predictable environments. Populations of *K*-selected species tend to exist close to their carrying capacity. These species tend to have larger, but fewer, offspring and contribute large amounts of resources to each offspring. Elephants would be an example of a *K*-selected species. ***r*-selected species** are adapted to unstable and unpredictable environments. They have large numbers of small offspring. Animals that are *r*-selected do not provide a lot of resources or parental care to offspring, and the offspring are relatively self-sufficient at birth. Examples of *r*-selected species are marine invertebrates such as jellyfish and plants such as the dandelion. The two extreme strategies are at two ends of a continuum on which real species life histories will exist. In addition, life history strategies do not need to evolve as suites, but can evolve independently of each other. As a result, each species may have some characteristics that trend toward one extreme or the other.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-g06"}
 ## Arizona connection: Two answers to the monsoon
 
 In Cochise County, the summer monsoon sets the carrying capacity for many animals: a wet summer means more plants, insects, and water, and a dry one means less. Two animals that come out with the first big storms show the two ends of the life-history continuum.
@@ -302,7 +302,7 @@ The fundamental cause of the acceleration of growth rate for humans in the past 
 
 The age structure of a population is an important factor in population dynamics. **Age structure** is the proportion of a population in different age classes. Models that incorporate age structure allow better prediction of population growth, plus the ability to associate this growth with the level of economic development in a region. Countries with rapid growth have a pyramidal shape in their age structure diagrams, showing a preponderance of younger individuals, many of whom are of reproductive age (Figure 3). This pattern is most often observed in underdeveloped countries where individuals do not live to old age because of less-than-optimal living conditions, and there is a high birth rate. Age structures of areas with slow growth, including developed countries such as the United States, still have a pyramidal structure, but with many fewer young and reproductive-aged individuals and a greater proportion of older individuals. Other developed countries, such as Italy and Japan, now have more deaths than births each year, and their populations are slowly shrinking. The age structure of these populations is more conical, with an even greater percentage of middle-aged and older individuals. The actual growth rates in different countries are shown in Figure 4, with the highest rates tending to be in the less economically developed countries of Africa and Asia.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-g07"}
 ## Arizona connection: Cochise County’s age structure
 
 You do not have to look overseas to see how age structure shapes a population. Compare Cochise County with the state and the nation:
@@ -408,7 +408,7 @@ Some predators learn to avoid eating certain potential prey because of their col
 
 In other cases of mimicry, multiple species share the same warning coloration, but all of them actually have defenses. This is called Müllerian mimicry. The commonness of the signal improves the compliance of all the potential predators. Figure 6 shows a variety of foul-tasting butterflies with similar coloration.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-g08"}
 ## Arizona connection: Defenses on display in Cochise County
 
 Every defense described above can be found within a short drive of campus.
@@ -435,7 +435,7 @@ Every defense described above can be found within a short drive of campus.
 
 Resources are often limited within a habitat and multiple species may compete to obtain them. Ecologists have come to understand that all species have an **ecological niche**: the unique set of resources used by a species, which includes its interactions with other species. The **competitive exclusion principle** states that two species cannot occupy the exact same niche in a habitat. In other words, different species cannot coexist in a community if they are competing for all the same resources. It is important to note that competition is bad for both competitors because it wastes energy. The competitive exclusion principle works because if there is competition between two species for the same resources, then natural selection will favor traits that lessen reliance on the shared resource, thus reducing competition. If either species is unable to evolve to reduce competition, then the species that most efficiently exploits the resource will drive the other species to extinction. An experimental example of this principle is shown in Figure 7 with two protozoan species: *Paramecium aurelia* and *Paramecium caudatum*. When grown individually in the laboratory, they both thrive. But when they are placed together in the same test tube (habitat), *P. aurelia* outcompetes *P. caudatum* for food, leading to the latter’s eventual extinction.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-g09"}
 ## Arizona connection: Competition among seed-eaters at the Portal Project
 
 The Portal Project (see Section 4.1) was started in 1977 to test competition. Kangaroo rats, the largest seed-eating rodents, were kept out of some fenced plots with gates too small for them, while smaller seed-eaters such as pocket mice could still pass through.
@@ -466,7 +466,7 @@ The experiment shows both sides of competition: the kangaroo rats had been holdi
 
 A second type of symbiotic relationship is called **mutualism**, in which two species benefit from their interaction. For example, termites have a mutualistic relationship with protists that live in the insect’s gut (Figure 9a). The termite benefits from the ability of the protists to digest cellulose. However, the protists are able to digest cellulose only because of the presence of symbiotic bacteria within their cells that produce the cellulase enzyme. The termite itself cannot do this; without the protozoa, it would not be able to obtain energy from its food (cellulose from the wood it chews and eats). The protozoa benefit by having a protective environment and a constant supply of food from the wood chewing actions of the termite. In turn, the protists benefit from the enzymes provided by their bacterial endosymbionts, while the bacteria benefit from a doubly protective environment and a constant source of nutrients from two hosts. Lichens are a mutualistic relationship between a fungus and photosynthetic algae or cyanobacteria (Figure 9b). The glucose produced by the algae provides nourishment for both organisms, whereas the physical structure of the lichen protects the algae from the elements and makes certain nutrients in the atmosphere more available to the algae. The algae of lichens can live independently given the right environment, but many of the fungal partners are unable to live on their own.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-g10"}
 ## Arizona connection: Partners and parasites in southeastern Arizona
 
 - **Agaves and bats (mutualism).** In late summer, lesser long-nosed bats migrate north from Mexico and feed on nectar from the tall flower stalks of Palmer’s agave in the grasslands and foothills. The bats get food; the agaves get pollinated. In 2018 the lesser long-nosed bat became the first bat ever removed from the U.S. endangered species list because it had recovered. Southern Arizona residents helped by reporting the bats that visit hummingbird feeders at night.
@@ -528,7 +528,7 @@ The die-off became a real-world keystone experiment. Sunflower sea stars eat sea
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-g11"}
 ## Arizona connection: Keystones and engineers on our own ground
 
 **Kangaroo rats.** At the Portal Project, the kangaroo rats turned out to be keystone species. Twelve years after they were fenced out, tall grasses on those plots had become about three times as dense, and grassland rodents had moved in. By eating large seeds and constantly digging, kangaroo rats help keep this transition zone a desert shrubland rather than a grassland.
@@ -559,7 +559,7 @@ Voracious feeders and rapid reproducers, invasive carp may outcompete native spe
 
 The Great Lakes and their prized salmon and lake trout fisheries are threatened by invasive carp. Bighead and silver carp have not established populations in the Great Lakes, and attempts are being made to prevent their access to the lakes through the Chicago Ship and Sanitary Canal. The canal is the only connection between the Mississippi River and Great Lakes basins. To prevent the carp from leaving the canal, a series of electric barriers have been used to discourage their migration. However, the threat is significant enough that several Great Lakes states sued, unsuccessfully, to have the Chicago channel permanently cut off from Lake Michigan. In 2025 the U.S. Army Corps of Engineers began building a new line of defense, the Brandon Road Interbasin Project near Joliet, Illinois. The project layers underwater sound, an air-bubble curtain, an electric barrier, and a flushing lock to turn carp back. Construction was paused twice for federal reviews and resumed in September 2026. Local and national politicians have weighed in on how to solve the problem. In general, governments have been ineffective in preventing or slowing the introduction of invasive species.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-g12"}
 ## Arizona connection: Bullfrogs, crayfish, and the Chiricahua leopard frog
 
 Cochise County has its own invasive-species story. American bullfrogs, native to the eastern United States, were brought to Arizona from the 1920s through the 1980s for food and sport. Along with nonnative crayfish and fish, they now live in many of the region’s streams, ciénegas, ponds, and stock tanks. Bullfrogs eat almost anything they can swallow, including native frogs, tadpoles, and young Mexican gartersnakes, and they can spread chytrid fungus, a disease that kills amphibians.
@@ -594,7 +594,7 @@ A classic example of secondary succession occurs in forests cleared by wildfire,
 
 Before the fire, the vegetation was dominated by tall trees with access to the major plant energy resource: sunlight. Their height gave them access to sunlight while also shading the ground and other low-lying species. After the fire, though, these trees are no longer dominant. Thus, the first plants to grow back are usually annual plants followed within a few years by quickly growing and spreading grasses and other pioneer species. Due, at least in part, to changes in the environment brought on by the growth of grasses and forbs, over many years, shrubs emerge along with small trees. These organisms are called intermediate species. Eventually, over 150 years or more, the forest will reach its equilibrium point and resemble the community before the fire. This equilibrium state is referred to as the **climax community**, which will remain until the next disturbance. The climax community is typically characteristic of a given climate and geology. Although the community in equilibrium looks the same once it is attained, the equilibrium is a dynamic one with constant changes in abundance and sometimes species identities.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-g13"}
 ## Arizona connection: Will the Chiricahua forests come back?
 
 On May 8, 2011, a human-caused fire started in Horseshoe Canyon near Portal. Before it was put out in late June, the **Horseshoe 2 Fire** had burned about 223,000 acres, most of the Chiricahua Mountains, including nearly all of what is now Chiricahua National Park.
@@ -636,7 +636,7 @@ Populations are individuals of a species that live in a particular habitat. Ecol
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-summary"}
 ## Summary of local connections
 
 Population ecology is on display across Cochise County. Researchers at the Portal Project have marked and recaptured desert rodents every month since 1977. Sandhill cranes crowd into roosts at Whitewater Draw in a clumped distribution, while creosote bushes on the valley floors space themselves almost evenly as their roots compete for water. Africanized honey bees, which arrived in 1993, showed how a population can explode in a new habitat and then level off. Spadefoots and box turtles respond to the same monsoon with opposite life histories, and Clovis hunters at Naco, Lehner, and Murray Springs inspired one of the first computer models of human-caused extinction. Our own county is older and growing more slowly than Arizona as a whole.
@@ -958,7 +958,7 @@ Answers to questions 1–10 are in Fisher’s Appendix: 1. D, 2. B, 3. A, 4. A, 
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch04-apply"}
 ## Apply it locally
 
 - **Measure a distribution pattern.** In a stand of creosote bush or mesquite, measure the distance from each of 20 shrubs to its nearest neighbor. Are the distances similar (uniform), mixed short and long (random), or mostly very short with large gaps (clumped)?

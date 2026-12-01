@@ -14,7 +14,7 @@ Each of these types of energy can be defined as **renewable** or **non-renewable
 
 The environmental impacts of energy use on humans and the planet can happen anywhere during the life cycle of the energy source. The impacts begin with the extraction of the resource. They continue with the processing, purification or manufacture of the source; its transportation to place of energy generation, and ends with the disposal of waste generated during use.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch11-g01"}
 ## Arizona connection: The energy transition runs on copper
 
 Fisher points out that the impacts of energy begin with extraction. That is true of clean energy too. Electric vehicles can contain up to four times as much copper as gasoline cars, and wind turbines, solar farms, batteries, and power lines all need large amounts of copper. Arizona produced about **70% of the copper mined in the United States** in 2025, mostly from huge open-pit mines such as Morenci.
@@ -29,7 +29,7 @@ Cochise County knows both sides of mining. Bisbee’s Copper Queen mines and the
 
 Extraction of fossil fuels can be used as a case study because its use has significant impacts on the environment. As we mine deeper into mountains, farther out at sea, or farther into pristine habitats, we risk damaging fragile environments, and the results of accidents or natural disasters during extraction processes can be devastating. Fossil fuels are often located far from where they are utilized so they need to be transported by pipeline, tankers, rail or trucks. These all present the potential for accidents, leakage and spills. When transported by rail or truck energy must be expended and pollutants are generated. Processing of petroleum, gas and coal generates various types of emissions and wastes, as well as utilizes water resources. Production of energy at power plants results in air, water, and, often, waste emissions. Power plants are highly regulated in the United States by federal and state law under the Clean Air and Clean Water Acts, while nuclear power plants are regulated by the Nuclear Regulatory Commission.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch11-g02"}
 ## Arizona connection: Where Cochise County’s energy comes from
 
 **Gasoline and diesel.** Arizona has no oil refineries. Almost all of its gasoline, diesel, and jet fuel arrives by pipeline: Kinder Morgan’s West Line from Los Angeles-area refineries to Phoenix, and its East Line from El Paso, Texas, to Tucson, the line that supplies southern Arizona. When the East Line ruptured in 2003, Phoenix gas stations ran dry. Because several California refineries are closing, pipeline companies are now expanding the East Line and planning new pipelines from Texas.
@@ -168,7 +168,7 @@ There are also significant health effects and risks to coal miners and those liv
 
 **Mountaintop mining** (MTM), while less hazardous to workers, has particularly detrimental effects on land resources. MTM is a surface mining practice involving the removal of mountaintops to expose coal seams, and disposing of the associated mining waste in adjacent valleys. This form of mining is very damaging to the environment because it literally removes the tops  of mountains, destroying the existing habitat. Additionally, the debris from MTM is dumped into valleys burying streams and other important habitat. By the early 2000s, these “valley fills” had buried roughly 2,000 miles of headwater streams in Appalachia.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch11-g03"}
 ## Arizona connection: Arizona’s coal plants and the communities that depended on them
 
 For decades, much of the Southwest’s electricity came from coal mined on **Black Mesa**, in the Navajo Nation and Hopi Reservation of northeastern Arizona. Peabody Energy’s Kayenta Mine fed the **Navajo Generating Station** near Page, a 2,250-megawatt plant that was the largest coal-fired power plant in the West. Its power pumped Colorado River water uphill to Phoenix and Tucson through the Central Arizona Project. Another Black Mesa mine sent crushed coal mixed with groundwater through a 273-mile slurry pipeline to a power plant in Nevada until 2005. The pipeline drew heavily on an aquifer that Navajo and Hopi communities depend on for drinking water.
@@ -223,7 +223,7 @@ The future development of coal and natural gas depend on the degree of public an
 
 There are environmental challenges with nuclear power. Mining and refining uranium ore and making reactor fuel demands a lot of energy. Also, nuclear power plants are very expensive and require large amounts of metal, concrete, and energy to build. The main environmental challenge for nuclear power is the wastes including uranium mill tailings, spent (used) reactor fuel, and other radioactive wastes. These materials have long radioactive half-lives and thus remain a threat to human health for thousands of years. The **half life** of a radioactive element is the time it takes for 50% of the material to radioactively decay. The U.S. Nuclear Regulatory Commission regulates the operation of nuclear power plants and the handling, transportation, storage, and disposal of radioactive materials to protect human health and the environment.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch11-g04"}
 ## Arizona connection: Palo Verde, a nuclear plant in the desert
 
 Arizona is home to the largest power plant in the United States by electricity produced: the **Palo Verde Generating Station**, about 50 miles west of Phoenix. Its three reactors generate about 32 million megawatt-hours a year, roughly a third of all the electricity produced in Arizona and about two-thirds of the state’s carbon-free electricity. Utilities across the Southwest own shares of it.
@@ -238,7 +238,7 @@ Palo Verde is the only large nuclear plant in the world that is not on a lake, r
 
 By volume**,** the waste produced from mining uranium, called **uranium mill tailings,** is the largest waste and contains the radioactive element radium, which decays to produce radon, a radioactive gas. **High-level radioactive waste** consists of used nuclear reactor fuel. This fuel is in a solid form consisting of small fuel pellets in long metal tubes. It must be stored and handled with multiple containment, first cooled by water and later in special outdoor concrete or steel containers that are cooled by air. There is no long-term storage facility for this fuel in the United States. More than 90,000 metric tons of spent fuel are stored at about 75 sites across the country, most of them at the power plants that produced it. Congress chose Yucca Mountain, Nevada, as the national repository in 1987, but the project was halted in 2010 and has not been revived.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch11-g05"}
 ## Arizona connection: The uranium legacy of the Colorado Plateau
 
 Fisher notes that uranium mill tailings are the largest nuclear waste by volume. On the Colorado Plateau, that waste has a human history. During the Cold War, about 30 million tons of uranium ore were mined on the Navajo Nation, mostly for nuclear weapons. More than 500 abandoned uranium mines remain on and near Navajo land, many with radiation levels above federal safety limits. Navajo miners and families who lived near the mines suffered high rates of lung cancer and kidney disease. In 1979, a tailings dam at Church Rock, New Mexico, broke and released more radioactivity than the Three Mile Island accident the same year. The Navajo Nation banned uranium mining and processing on its lands in 2005.
@@ -335,7 +335,7 @@ Using wood, and charcoal made from wood, for heating and cooking can replace fos
 
 Biomass can be used in small power plants. For instance, Colgate University has had a wood-burning boiler since the mid-1980’s. In one year it processed approximately 20,000 tons of locally and sustainably harvested wood chips, the equivalent of 1.17 million gallons (4.43 million liters) of fuel oil. This avoided 13,757 tons of emissions and saved the university over \$1.8 million in heating costs. The University’s steam-generating wood-burning facility now satisfies more than 75% of the campus's heat and domestic hot water needs.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch11-g06"}
 ## Arizona connection: Turning forest thinning into power
 
 Arizona’s ponderosa pine forests are much denser than they were before a century of fire suppression. This helps explain why wildfires such as the 2011 Wallow and Horseshoe 2 fires burned so hot (see Section 4.4). Thinning these forests produces hundreds of thousands of tons of small trees, branches, and slash each year that have little value as lumber.
@@ -374,7 +374,7 @@ Geothermal power plants do not burn fuel to generate electricity so their emissi
 
 **Solar power** converts the energy of light into electrical energy and has minimal impact on the environment, depending on where it is placed. In 2009, solar power supplied only about 1% of U.S. renewable electricity, and renewables supplied about 8% of all U.S. electricity. By 2025, solar generated about 9% of all U.S. electricity (counting rooftop systems), renewables supplied about a quarter, and solar was the fastest-growing source of new power (see the blue box below). The manufacturing of **photovoltaic** (PV) cells generates some hazardous waste from the chemicals and solvents used in processing. Often solar arrays are placed on roofs of buildings or over parking lots or integrated into construction in other ways. However, large systems may be placed on land and particularly in deserts where those fragile ecosystems could be damaged if care is not taken. Some solar thermal systems use potentially hazardous fluids (to transfer heat) that require proper handling and disposal. Concentrated solar systems may need to be cleaned regularly with water, which is also needed for cooling the turbine-generator. Using water from underground wells may affect the ecosystem in some arid locations.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch11-g07"}
 ## Arizona connection: Arizona’s solar boom
 
 With more than 300 sunny days a year in many places, Arizona is one of the best places in the world for solar power. By 2026 solar supplied about 18% of the electricity generated in the state. Arizona ranked fourth in the nation for installed solar capacity, and it ranked near the top for **battery storage**, which stores midday solar power for use in the evening when demand peaks.
@@ -397,7 +397,7 @@ Arizona has also been a testing ground. The Solana plant near Gila Bend (2013) u
 
 Because a wind turbine has a small physical footprint relative to the amount of electricity it produces, many wind farms are located on crop and pasture land. They contribute to economic sustainability by providing extra income to farmers and ranchers, allowing them to stay in business and keep their property from being developed for other uses. For example, energy can be produced by installing wind turbines in the Appalachian mountains of the United States instead of engaging in mountain top removal for coal mining. Offshore wind turbines on lakes or the ocean may have smaller environmental impacts than turbines on land.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch11-g08"}
 ## Arizona connection: Wind from New Mexico, through the San Pedro Valley
 
 Arizona has only modest wind resources, but it now receives a large share of wind power from next door. In June 2026, the **SunZia** project became fully operational. Its 916 wind turbines in central New Mexico can together produce about 3,650 megawatts, more than the Hoover Dam can generate. It is the largest wind project in the country. Their power travels west on a 550-mile high-voltage direct current line to a substation in Pinal County, Arizona, enough electricity for about a million homes in Arizona and California. New Mexico’s winds often blow hardest in the evening, just as solar power fades.
@@ -468,7 +468,7 @@ Strong interest in renewable energy arose in the 1970s as a response to the shor
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch11-summary"}
 ## Summary of local connections
 
 Arizona has no oil refineries; Cochise County’s gasoline arrives by pipeline from El Paso. Its electricity comes partly from the Apache Generating Station near Willcox, home to the last coal unit in southern Arizona, which a 2026 federal grant is keeping open. Arizona mines about 70% of U.S. copper, the metal that clean energy depends on, from Morenci to the historic pits at Bisbee.
@@ -794,7 +794,7 @@ Answers to questions 1–10 are in Fisher’s Appendix: 1. A, 2. A, 3. B, 4. E, 
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch11-apply"}
 ## Apply it locally
 
 - **Read your electric bill.** Find your utility’s power mix on its website or bill. What share comes from natural gas, coal, nuclear, solar, and wind? How does it compare with the U.S. mix in Section 11.1?

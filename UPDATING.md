@@ -81,6 +81,11 @@ Choices save automatically. When finished, tell Claude: "apply the accepted chan
 
 ## Notes
 
+- Regional editions (`regional/`) share the core text, so they get every accepted update automatically when the
+  new edition is merged. Their local boxes belong to their instructors; the yearly check covers only the Arizona
+  Edition. If an update adds or removes a green box or a local review question, follow "Keeping slots stable" in
+  `regional/README.md`.
+
 - The first edition (Fall 2026, current as of November 25, 2026) should be archived as release `edition-2026`.
 - Run the yearly task again by hand at any time by asking Claude to "start the yearly update" and pointing it to
   this file.

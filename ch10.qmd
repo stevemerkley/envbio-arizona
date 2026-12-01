@@ -27,7 +27,7 @@ Air pollution  is typically separated into two categories: outdoor air pollutio
 
 A **stationary source** of air pollution refers to an emission source that does not move, also known as a point source. Stationary sources include factories, power plants, and dry cleaners. The term **area source** is used to describe many small sources of air pollution located together whose individual emissions may be below thresholds of concern, but whose collective emissions can be significant. Residential wood burners are a good example of a small source, but when combined with many other small sources, they can contribute to local and regional air pollution levels. Area sources can also be thought of as non-point sources, such as construction of housing developments, dry lake beds (such as the Willcox Playa; see Section 7.1), and landfills. A **mobile source** of air pollution refers to a source that is capable of moving under its own power. In general, mobile sources imply "on-road" transportation, which includes vehicles such as cars, sport utility vehicles, and buses. In addition, there is also a "non-road" or "off-road" category that includes gas-powered lawn tools and mowers, farm and construction equipment, recreational vehicles, boats, planes, and trains. **Agricultural sources** arise from operations that raise animals and grow crops, which can generate emissions of gases and particulate matter. For example, animals confined to a barn or restricted area produce large amounts of manure. Manure emits various gases, particularly ammonia into the air. This ammonia can be emitted from the animal houses, manure storage areas, or from the land after the manure is applied. In crop production, the misapplication of fertilizers, herbicides, and pesticides can potentially result in aerial drift of these materials and harm may be caused. Unlike the above mentioned sources of air pollution, air pollution caused by **natural sources** is not caused by people or their activities. An erupting volcano emits particulate matter and gases, forest and prairie fires can emit large quantities of "pollutants", dust storms can create large amounts of particulate matter, and plants and trees naturally emit volatile organic compounds which can form aerosols that can cause a natural blue haze. Wild animals in their natural habitat are also considered natural sources of "pollution".
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch10-g01"}
 ## Arizona connection: Douglas on the EPA’s air quality map
 
 Under the Clean Air Act, places that do not meet a national air quality standard are labeled **nonattainment areas** and must make a plan to clean up. Douglas has been on that list twice.
@@ -151,7 +151,7 @@ The Montreal Protocol was a success. Scientists have found that the ozone layer 
 
 There are three types of UV light, each distinguished by their wavelengths: UV-A, UV-B, and UV-C. Stratospheric ozone molecules absorb all of the sun’s UV-C light and most of its UV-B light (Figure 5). Reductions in stratospheric ozone levels led to higher levels of UV-B reaching the Earth's surface, which is a serious hazard to human health. Studies have shown that in the Antarctic the amount of UV-B measured at the surface can double due to thinning of the ozone layer. UV-B is harmful to cells because it can interact with biomolecules like DNA and damage it. This can lead to mutations and cell death. UV-B cannot penetrate multicellular organisms very far and thus tends to only affect cells near the surface, such as in the skin of animals. Microbes like bacteria, however, are composed of only one cell and can therefore be killed by UV-B. Laboratory and epidemiological studies demonstrate that UV-B causes certain types of skin cancers in humans and plays a major role in development of malignant melanoma (a particularly dangerous form of skin cancer). In addition, UV-B causes cataracts, a clouding of the lens in the eye that can lead to poor vision or even blindness. It is important to note that all sunlight contains some UV-B light, even with normal stratospheric ozone levels. Therefore, it is important to protect your skin and eyes from the sun. Ozone layer depletion increases the amount of UV-B and the risk of health effects.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch10-g02"}
 ## Arizona connection: Sun, altitude, and skin cancer in Arizona
 
 Arizona combines three things that raise UV exposure: a low latitude, where the sun is high overhead; high elevation; and sunny weather all year. In summer the **UV Index** in southern Arizona often reaches 11 or higher, the “extreme” category. UV radiation also increases by roughly 10% for every 1,000 meters of elevation. As a result, people in Sierra Vista (about 1,400 m) or Bisbee (about 1,650 m) receive noticeably more UV than people in low-desert cities such as Yuma.
@@ -178,7 +178,7 @@ Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 
 
 Acid rain is a term referring to a mixture of wet and dry deposition (deposited material) from the atmosphere containing higher than normal amounts of nitric and sulfuric acids. The precursors, or chemical forerunners, of acid rain formation result from both natural sources, such as volcanoes and decaying vegetation, and man-made sources, primarily emissions of sulfur dioxide (SO~2~) and nitrogen oxides (NO~x~) resulting from fossil fuel combustion. Acid rain occurs when these gases react in the atmosphere with water, oxygen, and other chemicals to form various acidic compounds. The result is a mild solution of sulfuric acid and nitric acid. When sulfur dioxide and nitrogen oxides are released from power plants and other sources, prevailing winds blow these compounds across state and national borders, sometimes over hundreds of miles.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch10-g03"}
 ## Arizona connection: Copper smelters and acid rain in the Southwest
 
 Fisher notes that winds can carry sulfur dioxide hundreds of miles. In the Southwest, the main source was not power plants but **copper smelters**, which roast sulfide ores and release the sulfur. In the 1960s, smelters produced about 90% of the sulfur emissions in Arizona, New Mexico, Utah, and Nevada.
@@ -214,7 +214,7 @@ Acid rain causes **acidification** of lakes and streams and contributes to the d
 
 The ecological effects of acid rain are most clearly seen in the aquatic, or water, environments, such as streams, lakes, and marshes. Most lakes and streams have a pH between 6 and 8, although some lakes are naturally acidic even without the effects of acid rain. Acid rain primarily affects sensitive bodies of water, which are located in watersheds whose soils have a limited ability to neutralize acidic compounds (called “buffering capacity”). Lakes and streams become acidic (i.e., the pH value goes down) when the water itself and its surrounding soil cannot buffer the acid rain enough to neutralize it. In areas where buffering capacity is low, acid rain releases aluminum from soils into lakes and streams; aluminum is highly toxic to many species of aquatic organisms. Acid rain causes slower growth, injury, or death of **forests**. Of course, acid rain is not the only cause of such conditions. Other factors contribute to the overall stress of these areas, including air pollutants, insects, disease, drought, or very cold weather. In most cases, in fact, the impacts of acid rain on trees are due to the combined effects of acid rain and these other environmental stressors.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch10-g04"}
 ## Arizona connection: Watching the air at Chiricahua National Park
 
 **Chiricahua National Park**, a national monument from 1924 until Congress made it Arizona’s fourth national park in October 2026, is a **Class I area** under the Clean Air Act, a category that gets the highest level of air quality protection, including protection of its views. Since 1989 an air quality station in the park, about 1,570 meters (5,150 feet) up, has been part of EPA’s **Clean Air Status and Trends Network (CASTNET)** and the **National Atmospheric Deposition Program**. It measures ozone, sulfur and nitrogen compounds in the air, the chemistry of rain and snow, and visibility. Because the park is close to the border, its data also help track pollution blown in from Mexico.
@@ -253,7 +253,7 @@ Earth’s temperature depends on the balance between energy entering and leavin
 
 Scientists have pieced together a picture of Earth’s climate, dating back hundreds of thousands of years, by analyzing a number of indirect measures of climate such as ice cores, tree rings, glacier size, pollen counts, and ocean sediments. Scientists have also studied changes in Earth’s orbit around the sun and the activity of the sun itself.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch10-g05"}
 ## Arizona connection: Reading Arizona’s past climate in tree rings
 
 One of the tools Fisher mentions for reconstructing past climate, tree-ring dating, was developed in Arizona. In the early 1900s, **A. E. Douglass**, an astronomer at the University of Arizona, noticed that wide and narrow rings in Southwestern trees lined up in the same pattern from tree to tree. A wide ring meant a wet year and a narrow ring meant a dry one, because water is what limits tree growth here. By matching patterns from living trees, old timbers, and ancient roof beams, he built a year-by-year calendar stretching back centuries. In 1937 he founded the **Laboratory of Tree-Ring Research** in Tucson, the oldest tree-ring laboratory in the world.
@@ -333,7 +333,7 @@ Natural changes in albedo, like the melting of sea ice or increases in cloud cov
 
 **Human changes** in land use and land cover have changed Earth’s albedo. Processes such as deforestation, reforestation, desertification, and urbanization often contribute to changes in climate in the places they occur. These effects may be significant regionally, but are smaller when averaged over the entire globe.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch10-g06"}
 ## Arizona connection: Changing the surface, changing the heat
 
 Fisher notes that urbanization changes albedo. Dark asphalt and roofs absorb sunlight during the day and release the heat at night, so cities stay hotter than the surrounding desert, a pattern called the **urban heat island**. In the Phoenix area, paved surfaces cover about 40% of urban land and can reach 180 °F on a summer afternoon. The heat island is strongest at night, when warm pavement keeps temperatures from dropping. This matters for health because people need cool nights to recover from hot days (see extreme heat in Section 6.2).
@@ -436,7 +436,7 @@ The strength of the winds associated with tropical storms is likely to increase.
 
 Annual average precipitation is projected to increase in some areas and decrease in others.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch10-g07"}
 ## Arizona connection: Southeastern Arizona is heating up
 
 Arizona’s average temperature has risen about **2.5 °F since the early 1900s**, and the first 25 years of this century were the warmest on record for the state. Heat records keep falling. In 2024 Phoenix had its hottest summer ever and a record **113 days in a row at or above 100 °F**, shattering the old record of 76 days set in 1993. Our higher elevations keep Cochise County cooler than Phoenix, but the statewide warming trend includes our region too (see extreme heat in Section 6.2).
@@ -483,7 +483,7 @@ This rise in global temperatures will increase the range of disease-carrying ins
 
 Our lives are connected to the climate**.** Human societies have adapted to the relatively stable climate we have enjoyed since the last ice age, which ended about 11,700 years ago. A warming climate will bring changes that can affect our water supplies, agriculture, power and transportation systems, the natural environment, and even our own health and safety.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch10-g08"}
 ## Arizona connection: The escalator to nowhere on our Sky Islands
 
 As the climate warms, many species shift uphill to stay within the temperatures they can tolerate. On a Sky Island this is sometimes called the **escalator effect**. Species near the top of a mountain have nowhere higher to go, and the desert “sea” around the mountain keeps them from moving to another range. At the end of the last ice age, woodlands could retreat upslope over thousands of years, as packrat middens show (Section 2.1). Today’s warming is happening in decades, on mountains whose tops are already occupied.
@@ -558,7 +558,7 @@ The primary human activity affecting the amount and rate of climate change is gr
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch10-summary"}
 ## Summary of local connections
 
 Air quality in southeastern Arizona is shaped by dust and by our mining history. The Douglas area was once in violation of the federal sulfur dioxide standard because of its copper smelter and is still a nonattainment area for coarse dust (PM₁₀). In the 1960s, Southwest copper smelters produced about 90% of the region’s sulfur pollution, enough to raise the acidity of rain and snow in the Rocky Mountains. Today an air-monitoring station in Chiricahua National Park tracks ozone, sulfur, nitrogen, and visibility, and our carbonate-rich soils and dust protect us from most acid damage.
@@ -884,7 +884,7 @@ Answers to questions 1–10 are in Fisher’s Appendix: 1. C, 2. B, 3. A, 4. B, 
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch10-apply"}
 ## Apply it locally
 
 - **Check the air.** Look up today’s Air Quality Index for your town on AirNow or the ADEQ website. Which pollutant is highest? Check again on a windy spring day or during a monsoon dust storm. What changes?

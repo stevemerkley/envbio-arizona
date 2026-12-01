@@ -38,7 +38,7 @@ Precipitation levels are unevenly distributed around the globe, affecting fresh 
 
 *Figure 3. World Rainfall Map. Average yearly precipitation over land, 1951–2000, in millimeters. Areas of high rainfall include Central and South America, western Africa, and Southeast Asia. Since these areas receive so much rainfall, they are where most of the world's rainforests grow. Areas with very little rainfall usually turn into deserts. The desert areas include North Africa, the Middle East, western North America, and Central Asia. (credit: E. Rustemeier, A. Becker, P. Finger, U. Schneider, and M. Ziese, GPCC Climatology Version 2020, Global Precipitation Climatology Centre, Deutscher Wetterdienst, via Wikimedia Commons, attribution license)*
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch07-g01"}
 ## Arizona connection: Two rainy seasons at 31° north
 
 Cochise County sits at about 31 to 32 degrees north latitude, right in the dry belt Fisher describes, where sinking air produces deserts. Yet southeastern Arizona gets rain in two seasons: Pacific storms in winter and the **North American Monsoon** in summer. From July through September, moist air flowing in from the south and intense surface heating build afternoon thunderstorms. Across parts of southern Arizona, the monsoon supplies about half of the year’s rain.
@@ -65,7 +65,7 @@ Flowing water from rain and melted snow on land enters river channels by surface
 
 In addition to rivers, lakes can also be an excellent source of freshwater for human use. They usually receive water from surface runoff and groundwater discharge. They tend to be short-lived on a geological time-scale because they are constantly filling in with sediment supplied by rivers. Lakes form in a variety of ways including glaciation, recent tectonic uplift (e.g., Lake Tanganyika, Africa), and volcanic eruptions (e.g., Crater Lake, Oregon). People also create artificial lakes (**reservoirs**) by damming rivers. Large changes in climate can result in major changes in a lake's size. As Earth was coming out of the last Ice Age about 15,000 years ago, the climate in the western U.S. changed from cool and moist to warm and arid. This change caused more than 100 large lakes to disappear. The Great Salt Lake in Utah is a remnant of a much larger lake called Lake Bonneville.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch07-g02"}
 ## Arizona connection: Lake Cochise and the Willcox Playa
 
 Southeastern Arizona had its own vanished Ice Age lake. During the late Pleistocene, **Lake Cochise** filled the floor of the Sulphur Springs Valley near Willcox. Its remnant is the **Willcox Playa**, a dry lakebed about 8 miles wide and 10 miles long (about 40 square miles). The valley has no outlet to the sea (it is a closed, or endorheic, basin), so water that collects there leaves only by evaporation or by soaking into the ground. After winter rains or monsoon storms, shallow sheets of water still spread across the playa.
@@ -105,7 +105,7 @@ Although most people in the world use surface water, groundwater is a much large
 
 Other sources of groundwater include seepage from surface water (lakes, rivers, reservoirs, and swamps), surface water deliberately pumped into the ground, irrigation, and underground wastewater treatment systems (septic tanks). **Recharge areas** are locations where surface water infiltrates the ground rather than running into rivers or evaporating. Wetlands, for example, are excellent recharge areas. A large area of sub-surface, porous rock that holds water is an aquifer. Aquifers are commonly drilled, and wells installed, to provide water for agriculture and personal use.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch07-g03"}
 ## Arizona connection: Groundwater under the Sulphur Springs Valley
 
 Cochise County’s valleys are classic **basin-and-range** country. Mountain ranges rise between deep basins filled with thousands of feet of sand, gravel, and clay eroded from the mountains. The pore spaces in these sediments hold the region’s main water supply, an alluvial aquifer. Most recharge happens along the mountain fronts, where runoff from storms soaks into coarse gravels.
@@ -136,7 +136,7 @@ People need water, oftentimes large quantities, to produce the food, energy, and
 |  |
 |---|
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch07-g04"}
 ## Arizona connection: Arizona’s water budget
 
 Statewide, Arizona gets about 41% of its water from groundwater, 36% from the Colorado River, 18% from in-state rivers such as the Salt and Verde, and 5% from reclaimed (treated) wastewater. About 72% goes to agriculture, 22% to cities and towns, and 6% to industry. Those are statewide numbers. In Cochise County, which receives no Colorado River water (see Section 7.2), nearly all water comes from wells.
@@ -172,7 +172,7 @@ As groundwater is pumped from water wells, there usually is a localized drop in 
 
 Another water resource problem associated with groundwater mining is saltwater intrusion, where overpumping of fresh water aquifers near ocean coastlines causes saltwater to enter fresh water zones. The drop of the water table around a **cone of depression** in an unconfined aquifer can change the direction of regional groundwater flow. This could send nearby pollution toward the pumping well instead of away from it. Finally, problems of **subsidence** (gradual sinking of the land surface over a large area) and **sinkholes** (rapid sinking of the land surface over a small area) can develop due to a drop in the water table.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch07-g05"}
 ## Arizona connection: Local connection
 
 Groundwater pumping in the Sierra Vista area, and what it may mean for the San Pedro River, is examined in Section 7.6.
@@ -221,7 +221,7 @@ The current and future water crisis described above requires multiple approaches
 
 **Aqueducts** can move water from where it is plentiful to where it is needed. Aqueducts can be controversial and politically difficult especially if the water transfer distances are large. One drawback is the water diversion can cause drought in the area from where the water is drawn. For example, Owens Lake and Mono Lake in central California began to disappear after their river flow was diverted to the Los Angeles aqueduct. Owens Lake remains almost completely dry, but Mono Lake has recovered more significantly due to legal intervention.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch07-g06"}
 ## Arizona connection: Lake Mead, the CAP canal, and Arizona’s water cuts
 
 **Lake Mead and the 2027–2028 cuts.** Figure 3 shows the white “bathtub ring” that drought since 2000 has left on Lake Mead’s canyon walls. By summer 2026, combined storage in Lake Mead and Lake Powell had fallen to its lowest level since Lake Powell began filling in 1963. The shortage rules adopted in 2007 expire at the end of 2026, and on August 21, 2026, the U.S. Department of the Interior adopted new operating guidelines for 2027 and 2028. They declare a shortage at Lake Mead in both years and cut the Colorado River water available to Arizona, California, and Nevada by a combined 1.25 million acre-feet a year. Arizona takes the largest cut, 760,000 acre-feet a year, about 27% of its 2.8-million-acre-foot allocation. Nevada sued to block the new rules three days later.
@@ -270,7 +270,7 @@ Any natural water contains dissolved chemicals, some of which are important huma
 
 **Water pollution** is the contamination of water by an excess amount of a substance that can cause harm to human beings and/or the ecosystem. The level of water pollution depends on the abundance of the pollutant, the ecological impact of the pollutant, and the use of the water. Pollutants are derived from biological, chemical, or physical processes. Although natural processes such as volcanic eruptions or evaporation sometimes can cause water pollution, most pollution is derived from human, land-based activities (Figure 2). Water pollutants can move through different water reservoirs, as the water carrying them progresses through stages of the water cycle (Figure 3). **Water residence time** (the average time that a water molecule spends in a water reservoir) is very important to pollution problems because it affects pollution potential. Water in rivers has a relatively short residence time, so pollution usually is there only briefly. Of course, pollution in rivers may simply move to another reservoir, such as the ocean, where it can cause further problems. Groundwater is typically characterized by slow flow and longer residence time, which can make groundwater pollution particularly problematic. Finally, **pollution residence time** can be much greater than the water residence time because a pollutant may be taken up for a long time within the ecosystem or absorbed onto sediment.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch07-g07"}
 ## Arizona connection: Bisbee’s mining legacy, part 1 — a sulfate plume near Naco
 
 For nearly a century, from about 1880 to 1975, the Warren Mining District around Bisbee was one of the richest copper districts in the world. The Copper Queen and other underground mines, and later the Lavender Pit (1950–1974), produced billions of pounds of copper. Mining stopped in 1975, but the waste it left behind did not go away.
@@ -297,7 +297,7 @@ Pollutants enter water supplies from **point sources**, which are readily identi
 
 Nonpoint sources of pollution include agricultural fields, cities, and abandoned mines. Rainfall runs over the land and through the ground, picking up pollutants such as herbicides, pesticides, and fertilizer from agricultural fields and lawns; oil, antifreeze, animal waste, and road salt from urban areas; and acid and toxic elements from abandoned mines. Then, this pollution is carried into surface water bodies and groundwater. Nonpoint source pollution is the leading cause of water pollution in the U.S. It is usually much more difficult and expensive to control than point source pollution because of its low concentration, multiple sources, and much greater volume of water.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch07-g08"}
 ## Arizona connection: Bisbee’s mining legacy, part 2 — acid mine drainage in Mule Gulch
 
 Much of the ore at Bisbee was rich in sulfide minerals such as pyrite (FeS₂, “fool’s gold”). When mining exposes these minerals to air and water, they react to form sulfuric acid and dissolved iron:
@@ -353,7 +353,7 @@ Toxic chemicals involve many different kinds and sources, primarily from industr
 
 Arsenic (As) has been famous as an agent of death for many centuries. Only recently have scientists recognized that health problems can be caused by drinking small arsenic concentrations in water over a long time. It enters the water supply naturally from weathering of arsenic-rich minerals and from human activities such as coal burning and smelting of metallic ores. The worst case of arsenic poisoning occurred in the densely populated impoverished country of Bangladesh. The country had experienced 100,000s of deaths from diarrhea and cholera each year from drinking surface water contaminated with pathogens due to improper sewage treatment. In the 1970s the United Nations provided aid for millions of shallow water wells, which resulted in a dramatic drop in pathogenic diseases. Unfortunately, many of the wells produced water naturally rich in arsenic. Tragically, there are an estimated 77 million people (about half of the population) who inadvertently may have been exposed to toxic levels of arsenic in Bangladesh as a result. The World Health Organization has called it the largest mass poisoning of a population in history.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch07-g09"}
 ## Arizona connection: Arsenic in Arizona’s groundwater, a natural problem
 
 Bangladesh is not the only place where arsenic comes out of the ground. Arizona’s volcanic rocks, and the sediments eroded from them, naturally contain arsenic. It dissolves into groundwater most readily when the water is alkaline (high pH) and has spent a long time underground. A University of Arizona guide for well owners estimates that a private well in Arizona has about a 22% chance of exceeding the federal drinking water limit for arsenic. The highest value on record, 2,900 parts per billion (ppb), came from a private well near Paulden in Yavapai County.
@@ -384,7 +384,7 @@ The concentrated organic solid produced during primary and secondary treatment i
 
 *Figure 1. Steps at a Sewage Treatment Plant. Wastewater gets cleaner at each step: (1) pretreatment, where screens catch trash and grit settles out; (2) primary settling, where heavy solids (sludge) sink and grease floats; (3) secondary treatment, where bacteria break down dissolved organic waste in aerated basins; (4) advanced treatment, where filters remove fine particles and ultraviolet light or chlorine kills remaining germs; and (5) wetlands and recharge basins, where plants polish the water before it soaks back into the aquifer. Many plants instead discharge to a river or reuse the water for irrigation. (credit: original figure for the Arizona Edition, CC BY-NC 4.0)*
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch07-g10"}
 ## Arizona connection: Follow your water — Sierra Vista’s Environmental Operations Park
 
 Every toilet flush and shower drain in Sierra Vista ends up at the city’s **Environmental Operations Park (EOP)**, a 640-acre site between the city and the San Pedro River. Its treatment steps match Figure 1 closely:
@@ -441,7 +441,7 @@ Arizona has partly filled the gap. A 2021 state law created a **Surface Water Pr
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch07-g11"}
 ## Arizona connection: “Forever chemicals” in Cochise County
 
 Fisher’s chapter predates the biggest new drinking water issue of the past decade: **PFAS** (per- and polyfluoroalkyl substances). These human-made chemicals were used in nonstick coatings, stain repellents, and firefighting foam. They break down so slowly that they are nicknamed “forever chemicals.”
@@ -478,7 +478,7 @@ The wetlands of the two river deltas and their associated ecosystems have disapp
 
 Attribution: Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
 
-## 7.6 Case Study: The San Pedro River – Water Beneath the Desert
+## 7.6 Case Study: The San Pedro River – Water Beneath the Desert {slot="ch07-s76"}
 
 ::: {.callout-tip}
 ## Section 7.6 is new content
@@ -619,7 +619,7 @@ U.S. Fish and Wildlife Service (2019, Jan.). Biological opinion for the San Pedr
 
 Precipitation—a major control of fresh water availability—is unevenly distributed around the globe. More precipitation falls near the equator, and landmasses there are characterized by a tropical rainforest climate. Less precipitation tends to fall near 30° north and south latitude, where the world's largest deserts are located. The water crisis refers to a global situation where people in many areas lack access to sufficient water or clean water or both. The current and future water crisis requires multiple approaches to extending our fresh water supply and moving towards sustainability. Some of the longstanding traditional approaches include dams and aqueducts. Water pollution is the contamination of water by an excess amount of a substance that can cause harm to human beings and the ecosystem. The level of water pollution depends on the abundance of the pollutant, the ecological impact of the pollutant, and the use of the water. The most deadly form of water pollution, pathogenic microorganisms that cause waterborne diseases, contributes to about 1.4 million deaths a year, almost all of them in developing countries. Resolution of the global water pollution crisis requires multiple approaches to improve the quality of fresh water. The best strategy for addressing this problem is proper sewage treatment. Untreated sewage is not only a major cause of pathogenic diseases, but also a major source of other pollutants, including oxygen-demanding waste, plant nutrients, and toxic heavy metals.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch07-summary"}
 ## Summary of the local connections
 
 Southeastern Arizona sits in the dry subtropical belt but gets two rainy seasons, and the summer monsoon supplies about half of its rain. Its valleys hold alluvial aquifers that supply nearly all of Cochise County’s water. Where pumping exceeds recharge, as in the Willcox Basin, water tables fall, wells go dry, and land subsides; the state has responded with Active Management Areas in the Douglas and Willcox basins. Groundwater pumping and drought also threaten the base flow of the San Pedro River, whose Charleston gauge went dry in 2005 and again in 2026.
@@ -934,7 +934,7 @@ E\. irrigation canals
 
 *Answers to questions 11–25: 11. B, 12. C, 13. D, 14. D, 15. A, 16. A, 17. A, 18. B, 19. A, 20. E, 21. C, 22. A, 23. C, 24. A, 25. D*
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch07-apply"}
 ## Apply it locally (short answer)
 
 1\. **Trace your own water.** Find out who supplies the water where you live (city, private water company, or your own well) and where it comes from. Is it groundwater, Colorado River water, or both? Use Sections 7.1 and 7.2 to explain what could threaten that supply.

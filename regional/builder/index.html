@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build a regional edition · Environmental Biology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Archivo:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f8f6; --surface:#fff; --ink:#1f2a33; --muted:#5d6b75; --rule:#dbe1e4;
+  --sky:#2f6ea5; --sky-wash:#e8f1f9; --mes:#4f7a3a; --mes-wash:#ecf4e6; --dusk:#b4532a; --warn:#b3261e;
+  --display:"Archivo","Helvetica Neue",Arial,sans-serif; --body:"Literata",Georgia,serif; color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --paper:#141a1f; --surface:#1b2329; --ink:#e4e9ec; --muted:#9fb0bb; --rule:#2c3740;
+  --sky:#7fb4e3; --sky-wash:#172838; --mes:#9dcb7f; --mes-wash:#1a2a1b; --dusk:#f0a27a; --warn:#ff9a8f; color-scheme:dark;}}
+*{box-sizing:border-box} html,body{margin:0}
+body{background:var(--paper); color:var(--ink); font-family:var(--display); font-size:15px; line-height:1.45}
+a{color:var(--sky)}
+header{position:sticky; top:0; z-index:5; background:var(--surface); border-bottom:1px solid var(--rule)}
+.hwrap{max-width:1240px; margin:0 auto; padding:12px 20px; display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center}
+h1{font-size:19px; font-weight:800; margin:0} h1 span{color:var(--mes)}
+.prog{flex:1; min-width:220px; display:flex; align-items:center; gap:10px}
+.bar{flex:1; height:8px; background:var(--rule); border-radius:5px; overflow:hidden} .bar i{display:block; height:100%; background:var(--mes); width:0}
+.count{color:var(--muted); font-variant-numeric:tabular-nums; white-space:nowrap; font-size:13.5px}
+.btn{font:inherit; font-weight:700; border:1px solid var(--rule); background:var(--surface); color:var(--ink); border-radius:8px; padding:7px 13px; cursor:pointer}
+.btn:hover{border-color:var(--ink)} .btn.primary{background:var(--mes); border-color:var(--mes); color:#fff}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--dusk); outline-offset:2px}
+.status{font-size:12.5px; color:var(--muted); min-width:120px}
+.layout{max-width:1240px; margin:0 auto; display:grid; grid-template-columns:250px 1fr; gap:24px; padding:20px}
+nav{position:sticky; top:74px; align-self:start; max-height:calc(100vh - 90px); overflow:auto}
+nav a{display:flex; justify-content:space-between; gap:8px; padding:6px 10px; border-radius:8px; text-decoration:none; color:var(--ink); font-size:14px}
+nav a:hover{background:var(--surface)} nav a.on{background:var(--surface); font-weight:700; box-shadow:inset 3px 0 0 var(--mes)}
+nav a small{color:var(--muted); font-variant-numeric:tabular-nums}
+nav .grp{font-size:11px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:14px 10px 4px}
+main{min-width:0; display:grid; gap:14px; padding-bottom:80px}
+.panel{background:var(--surface); border:1px solid var(--rule); border-radius:12px; padding:16px 20px}
+.panel h2{font-size:20px; margin:0 0 6px} .panel p{margin:.4em 0} .lead{color:var(--muted)}
+.grid2{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+label{display:block; font-size:13px; font-weight:700; margin:10px 0 4px}
+.hintl{font-weight:400; color:var(--muted)}
+input[type=text],textarea,select{width:100%; font:inherit; color:inherit; background:var(--paper); border:1px solid var(--rule); border-radius:8px; padding:8px 10px}
+textarea{min-height:110px; resize:vertical; font-family:var(--body); font-size:15px; line-height:1.55}
+textarea.short{min-height:54px}
+.card{background:var(--surface); border:1px solid var(--rule); border-left:6px solid var(--rule); border-radius:12px; padding:14px 18px; display:grid; gap:6px}
+.card.done{border-left-color:var(--mes)}
+.meta{display:flex; flex-wrap:wrap; gap:6px 12px; align-items:center; font-size:12.5px; color:var(--muted)}
+.tag{font-size:11px; font-weight:800; letter-spacing:.07em; text-transform:uppercase; border-radius:5px; padding:2px 7px; background:var(--mes-wash); color:var(--mes)}
+.tag.q{background:var(--sky-wash); color:var(--sky)} .tag.s{background:#fbeee4; color:var(--dusk)}
+details.model{background:var(--mes-wash); border-radius:8px; padding:8px 12px}
+details.model summary{cursor:pointer; font-weight:700; font-size:13.5px}
+.mbody{font-family:var(--body); font-size:15px; line-height:1.55; margin-top:6px}
+.mbody p{margin:0 0 .5em} .mbody ul{margin:0 0 .5em; padding-left:1.2em}
+.mbody .src{font-size:13px; color:var(--muted); font-style:italic}
+.opts{display:grid; gap:6px} .opt{display:grid; grid-template-columns:auto 1fr; gap:8px; align-items:center}
+.opt input[type=radio]{width:18px; height:18px}
+.opt .let{font-weight:800; width:1.2em}
+.note{font-size:13px; color:var(--dusk)}
+.tips li{margin:.25em 0}
+.check{display:flex; gap:10px; align-items:flex-start; font-weight:400; font-size:14px}
+.check input{margin-top:3px}
+.err{color:var(--warn); font-size:13px}
+@media (max-width:860px){ .layout{grid-template-columns:1fr} nav{position:static; max-height:none} .grid2{grid-template-columns:1fr} }
+.sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap">
+    <h1>Build a regional edition · <span>Environmental Biology</span></h1>
+    <div class="prog"><div class="bar" aria-hidden="true"><i id="bar"></i></div><span class="count" id="count">Loading…</span></div>
+    <button class="btn" id="openBtn" type="button">Open a saved file</button>
+    <button class="btn primary" id="saveBtn" type="button">Download my edition file</button>
+    <input type="file" id="fileIn" accept=".json,application/json" class="sr" aria-label="Open a saved edition file">
+    <span class="status" id="status" role="status"></span>
+  </div>
+</header>
+<div class="layout">
+  <nav id="nav" aria-label="Chapters"></nav>
+  <main id="main">
+    <section class="panel" id="intro">
+      <h2>Make the textbook local to your region</h2>
+      <p class="lead">The Arizona Edition of Matthew R. Fisher’s <i>Environmental Biology</i> has green boxes, review questions and activities about southeastern Arizona. On this page you write your own versions for your region. Your edition keeps the shared core text and its yearly updates, and gets its own website and PDF once the editor adds it.</p>
+      <ul class="tips">
+        <li><b>Start anywhere, finish any time.</b> Your work saves in this browser as you type. To move to another computer, or to keep a backup, use <b>Download my edition file</b> and later <b>Open a saved file</b>.</li>
+        <li><b>Blank means left out.</b> Any box, question or activity you leave empty is simply left out of your edition, so you can start with a few chapters.</li>
+        <li><b>The Arizona version is shown as a model</b> above each space. You don’t have to match its topic; pick the best local example of the same idea.</li>
+        <li><b>Formatting:</b> leave a blank line between paragraphs; <code>**bold**</code> for key terms; <code>*italics*</code> for scientific names; start lines with <code>- </code> for a list.</li>
+      </ul>
+      <details><summary><b>Tips for a good local box</b></summary>
+        <ul class="tips">
+          <li>Tie a place students can visit or see to the idea in that section, and say how they connect.</li>
+          <li>Use current facts from reliable sources (agency data, peer-reviewed studies, local news for recent events), and list them in <b>Sources</b>.</li>
+          <li>Aim for 120–300 words. Write for college students; keep the scientific vocabulary.</li>
+          <li>End with a question or a “Try it” activity when it fits.</li>
+          <li>Photos: send them to the editor separately with the photographer, date and license (your own photos, or openly licensed ones such as CC BY or public domain).</li>
+        </ul>
+      </details>
+    </section>
+    <section class="panel" id="details">
+      <h2>1. Your edition</h2>
+      <div class="grid2">
+        <div><label for="d-region">Region name <span class="hintl">(as in “… Edition”)</span></label><input type="text" id="d-region" placeholder="e.g., Pacific Northwest"></div>
+        <div><label for="d-label">Green box label <span class="hintl">(automatic; change if you like)</span></label><input type="text" id="d-label" placeholder="e.g., Pacific Northwest connection"></div>
+        <div><label for="d-instructor">Your name</label><input type="text" id="d-instructor"></div>
+        <div><label for="d-college">College or university</label><input type="text" id="d-college"></div>
+        <div><label for="d-course">Course <span class="hintl">(optional)</span></label><input type="text" id="d-course" placeholder="e.g., BIO 105 Environmental Biology"></div>
+        <div><label for="d-contact">Your email <span class="hintl">(so the editor can reach you; not published)</span></label><input type="text" id="d-contact"></div>
+      </div>
+      <label for="d-about">About this edition <span class="hintl">(a short paragraph for the preface)</span></label>
+      <textarea id="d-about" class="short" placeholder="e.g., This edition is used in BIO 105 at … and draws its examples from …"></textarea>
+      <label for="d-key">What the green boxes cover <span class="hintl">(one sentence for the preface key)</span></label>
+      <input type="text" id="d-key" placeholder="e.g., Green boxes add local examples from the Willamette Valley and the Oregon Coast.">
+      <label class="check"><input type="checkbox" id="d-license"> <span>I wrote this material (or have the right to share it), and I agree that my contributions are licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>, like the rest of the book.</span></label>
+    </section>
+    <div id="chapters"></div>
+    <section class="panel" id="send">
+      <h2>Send your edition to the editor</h2>
+      <p>When you are ready (it doesn’t have to be complete), click <b>Download my edition file</b> at the top. Then send the file:</p>
+      <ul class="tips">
+        <li><a id="issueLink" href="https://github.com/stevemerkley/envbio-arizona/issues/new?template=regional-edition.yml" target="_blank" rel="noopener">Submit it on GitHub</a> (free account; attach the file to the form), or</li>
+        <li id="mailItem" hidden>email it to <a id="mailLink" href="#"></a>.</li>
+      </ul>
+      <p class="lead">The editor checks each submission, builds a preview for you, and publishes your edition on the book’s website. You can send updated files later; your edition is rebuilt each time.</p>
+    </section>
+  </main>
+</div>
+<script>
+'use strict';
+// The editor's email for submissions (leave '' to show only the GitHub option).
+const EDITOR_EMAIL = '';
+const KEY = 'envbio-region-draft-v1';
+const $ = id => document.getElementById(id);
+let DATA = null, draft = {format: 1, details: {}, slots: {}}, saveTimer = null;
+
+function esc(s){ return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function inline(s){
+  return esc(s).replace(/\[([^\]]*)\]\{[^}]*\}/g, '<i>$1</i>')
+    .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+    .replace(/\*\*\*([^*]+)\*\*\*/g, '<b><i>$1</i></b>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
+    .replace(/\*([^*]+)\*/g, '<i>$1</i>').replace(/~(\d)~/g, '<sub>$1</sub>').replace(/\\([.$#*_\[\]()<>-])/g, '$1');
+}
+function md(s){
+  return String(s || '').trim().split(/\n\s*\n/).map(block => {
+    const lines = block.split('\n');
+    if (lines.every(l => /^\s*(-|\d+\\?\.)\s+/.test(l)))
+      return '<ul>' + lines.map(l => '<li>' + inline(l.replace(/^\s*(-|\d+\\?\.)\s+/, '')) + '</li>').join('') + '</ul>';
+    if (/^!\[/.test(block)) return '<p class="src">[photo]</p>';
+    return '<p>' + inline(block.replace(/\n/g, ' ')) + '</p>';
+  }).join('');
+}
+function setStatus(t){ $('status').textContent = t; }
+function persist(){
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => {
+    try { localStorage.setItem(KEY, JSON.stringify(draft)); setStatus('Saved in this browser'); }
+    catch(e){ setStatus('Not saved here: download your file to keep it'); }
+  }, 400);
+}
+function slotFilled(s, v){
+  if (!v) return false;
+  if (s.kind === 'question') return !!(v.stem && (v.options||[]).filter(o => o && o.trim()).length === 5 && v.answer);
+  return !!(v.body && v.body.trim());
+}
+function progress(){
+  let n = 0, f = 0;
+  for (const c of DATA.chapters){
+    let cf = 0;
+    for (const s of c.slots){ n++; if (slotFilled(s, draft.slots[s.id])) { f++; cf++; } }
+    const a = document.querySelector(`nav a[href="#${c.id}"] small`); if (a) a.textContent = `${cf}/${c.slots.length}`;
+  }
+  $('bar').style.width = (n ? 100*f/n : 0) + '%';
+  $('count').textContent = `${f} of ${n} written`;
+}
+function regionName(){ return (draft.details.region || '').trim(); }
+function boxLabel(){ return (draft.details.label || '').trim() || (regionName() ? regionName() + ' connection' : 'Local connection'); }
+
+function slotHTML(c, s){
+  const v = draft.slots[s.id] || {};
+  const m = s.model || {};
+  const kindTag = {box:'Green box', summary:'Chapter summary', apply:'Apply it locally', section:'Whole section', question:'Review question'}[s.kind];
+  const tagCls = s.kind === 'question' ? 'tag q' : s.kind === 'section' ? 'tag s' : 'tag';
+  let model = '', fields = '';
+  if (s.kind === 'question'){
+    model = `<p><b>${inline(m.stem)}</b></p><ul>${(m.options||[]).map((o,i) => `<li>${'ABCDE'[i]}. ${inline(o)}${'ABCDE'[i]===m.answer?' <b>(correct)</b>':''}</li>`).join('')}</ul>`;
+    const opts = [0,1,2,3,4].map(i => `<div class="opt"><span class="let">${'ABCDE'[i]}</span><input type="text" data-k="options" data-i="${i}" aria-label="Choice ${'ABCDE'[i]}" value="${esc((v.options||[])[i]||'')}"></div>`).join('');
+    fields = `<label>Question <span class="hintl">(the section tag “(Section ${esc(s.section)})” is added for you)</span></label>
+      <textarea class="short" data-k="stem">${esc(v.stem||'')}</textarea>
+      <label>Choices</label><div class="opts">${opts}</div>
+      <label for="ans-${s.id}">Correct answer</label>
+      <select id="ans-${s.id}" data-k="answer"><option value="">Choose…</option>${'ABCDE'.split('').map(L => `<option ${v.answer===L?'selected':''}>${L}</option>`).join('')}</select>
+      <div class="err" data-err></div>`;
+  } else {
+    const t = m.title ? `<p><b>${inline(m.title)}</b></p>` : '';
+    model = t + md(m.body) + (m.sources ? `<p class="src">Sources: ${inline(m.sources)}</p>` : '');
+    const titled = s.kind === 'box' || s.kind === 'section';
+    fields = (titled ? `<label>Title <span class="hintl">${s.kind==='box' ? '(appears after “' + esc(boxLabel()) + ':”)' : '(“Case Study: …”)'}</span></label><input type="text" data-k="title" value="${esc(v.title||'')}">` : '')
+      + `<label>${s.kind === 'apply' ? 'Activities (one per line, starting with “- ”)' : s.kind === 'summary' ? 'Summary of your local connections in this chapter' : 'Text'}</label>
+         <textarea data-k="body">${esc(v.body||'')}</textarea>`
+      + (titled ? `<label>Sources <span class="hintl">(one line; separate with semicolons)</span></label><input type="text" data-k="sources" value="${esc(v.sources||'')}">` : '');
+  }
+  const note = m.note ? `<div class="note">${esc(m.note)}</div>` : '';
+  return `<article class="card ${slotFilled(s, v) ? 'done' : ''}" id="slot-${s.id}" data-slot="${s.id}">
+    <div class="meta"><span class="${tagCls}">${kindTag}</span><span>Section ${esc(s.section)}</span><span>${esc(s.id)}</span></div>
+    ${note}
+    <details class="model"><summary>Arizona version (model)</summary><div class="mbody">${model}</div></details>
+    ${fields}</article>`;
+}
+function render(){
+  const nav = ['<div class="grp">Start</div><a href="#intro">How it works</a><a href="#details">Your edition</a><div class="grp">Chapters</div>'];
+  const out = [];
+  for (const c of DATA.chapters){
+    nav.push(`<a href="#${c.id}"><span>${c.number}. ${esc(c.title)}</span><small></small></a>`);
+    out.push(`<section class="panel" id="${c.id}"><h2>Chapter ${c.number}: ${esc(c.title)}</h2>
+      <p class="lead">${c.slots.filter(s=>s.kind==='box').length} green boxes, ${c.slots.filter(s=>s.kind==='question').length} local review questions, a chapter summary and “Apply it locally” activities${c.slots.some(s=>s.kind==='section') ? ', and one whole local section' : ''}.</p></section>`);
+    out.push(c.slots.map(s => slotHTML(c, s)).join(''));
+  }
+  nav.push('<div class="grp">Finish</div><a href="#send">Send your edition</a>');
+  $('nav').innerHTML = nav.join('');
+  $('chapters').innerHTML = out.join('');
+  progress();
+}
+function fillDetails(){
+  for (const k of ['region','label','instructor','college','course','contact','about','key']) $('d-' + k).value = draft.details[k] || '';
+  $('d-license').checked = !!draft.details.license;
+  $('d-label').placeholder = regionName() ? regionName() + ' connection' : 'e.g., Pacific Northwest connection';
+}
+function findSlot(id){ for (const c of DATA.chapters) for (const s of c.slots) if (s.id === id) return s; }
+
+document.addEventListener('input', e => {
+  const el = e.target;
+  if (el.id && el.id.startsWith('d-')){
+    const k = el.id.slice(2); draft.details[k] = el.type === 'checkbox' ? el.checked : el.value;
+    if (k === 'region') { $('d-label').placeholder = regionName() ? regionName() + ' connection' : ''; }
+    persist(); return;
+  }
+  const card = el.closest('[data-slot]'); if (!card) return;
+  const id = card.dataset.slot, s = findSlot(id), v = draft.slots[id] = draft.slots[id] || {};
+  if (el.dataset.k === 'options'){ v.options = v.options || ['','','','','']; v.options[+el.dataset.i] = el.value; }
+  else v[el.dataset.k] = el.value;
+  card.classList.toggle('done', slotFilled(s, v));
+  if (s.kind === 'question'){
+    const any = (v.stem||'').trim() || (v.options||[]).some(o => o && o.trim());
+    card.querySelector('[data-err]').textContent = any && !slotFilled(s, v) ? 'A question needs the question, all five choices and the correct answer, or leave it all blank.' : '';
+  }
+  progress(); persist();
+});
+document.addEventListener('change', e => { if (e.target.matches('select, input[type=checkbox]')) e.target.dispatchEvent(new Event('input', {bubbles:true})); });
+
+function slugify(s){ return String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''); }
+$('saveBtn').addEventListener('click', () => {
+  const d = draft.details, name = regionName();
+  if (!name){ setStatus('Add your region name first'); $('d-region').focus(); return; }
+  const slots = {};
+  for (const c of DATA.chapters) for (const s of c.slots){
+    const v = draft.slots[s.id]; if (!v) continue;
+    if (s.kind === 'question'){ if (slotFilled(s, v)) slots[s.id] = {stem: v.stem.trim(), options: v.options.map(o => o.trim()), answer: v.answer}; }
+    else if (slotFilled(s, v)) slots[s.id] = Object.fromEntries(Object.entries(v).map(([k, x]) => [k, String(x).trim()]));
+  }
+  const out = {format: 1, slug: slugify(name), region: name, label: boxLabel(), instructor: (d.instructor||'').trim(), college: (d.college||'').trim(),
+    course: (d.course||'').trim(), contact: (d.contact||'').trim(), about: (d.about||'').trim(), key_text: (d.key||'').trim(),
+    license_agreed: !!d.license, saved: new Date().toISOString(), slots};
+  const blob = new Blob([JSON.stringify(out, null, 1)], {type: 'application/json'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `regional-edition-${out.slug}.json`;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  setStatus(`Downloaded (${Object.keys(slots).length} parts written)`);
+});
+$('openBtn').addEventListener('click', () => $('fileIn').click());
+$('fileIn').addEventListener('change', async e => {
+  const f = e.target.files[0]; if (!f) return;
+  try {
+    const x = JSON.parse(await f.text());
+    if (!x || x.format !== 1 || typeof x.slots !== 'object') throw new Error('format');
+    draft = {format: 1, details: {region: x.region||'', label: x.label||'', instructor: x.instructor||'', college: x.college||'', course: x.course||'',
+      contact: x.contact||'', about: x.about||'', key: x.key_text||'', license: !!x.license_agreed}, slots: x.slots};
+    fillDetails(); render(); persist(); setStatus('Opened ' + f.name);
+  } catch(err){ setStatus('That file could not be opened'); }
+  e.target.value = '';
+});
+// highlight the chapter in view
+function onScroll(){
+  let cur = 'intro';
+  for (const s of document.querySelectorAll('#intro, #details, #chapters > section.panel, #send'))
+    if (s.getBoundingClientRect().top < 140) cur = s.id;
+  document.querySelectorAll('nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + cur));
+}
+window.addEventListener('scroll', () => requestAnimationFrame(onScroll), {passive: true});
+
+(async () => {
+  try { const saved = localStorage.getItem(KEY); if (saved) draft = Object.assign(draft, JSON.parse(saved)); } catch(e){}
+  if (EDITOR_EMAIL){ $('mailItem').hidden = false; $('mailLink').href = 'mailto:' + EDITOR_EMAIL + '?subject=' + encodeURIComponent('Regional edition submission'); $('mailLink').textContent = EDITOR_EMAIL; }
+  try {
+    const r = await fetch('slots.json', {cache: 'no-store'}); DATA = await r.json();
+  } catch(e){ $('count').textContent = 'Could not load the book’s parts. Reload the page.'; return; }
+  fillDetails(); render();
+  onScroll();
+  setStatus(Object.keys(draft.slots||{}).length ? 'Your saved work is loaded' : '');
+})();
+</script>
+</body>
+</html>

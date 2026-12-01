@@ -8,7 +8,7 @@
 
 Earth is home to an impressive array of life forms. From single-celled organisms to creatures made of many trillions of cells, life has taken on many wonderful shapes and evolved countless strategies for survival. Recall that cell theory dictates that all living things are made of one or more cells. Some organisms are made of just a single cell, and are thus referred to as **unicellular**. Organisms containing more than one cell are said to be **multicellular.** Despite the wide range of organisms, there exist only two fundamental cell plans: prokaryotic and eukaryotic. The main difference between these two cell plans is that eukaryotic cells have internal, membrane-bound structures called organelles (see Section 2.3). Thus, if you were to microscopically analyze the cells of any organism on Earth, you would find either prokaryotic or eukaryotic cells depending on the type of organism. Biologists name, group, and classify organisms based on similarities in genetics and morphology. This branch of biological science is known as **taxonomy**. Taxonomists group organisms into categories that range from very broad to very specific (Figure 1). The broadest category is called **domain** and the most specific are **species** and subspecies (notice the similarities between the words *specific* and *species*). Currently, taxonomists recognize three domains: Bacteria, Archaea, and Eukarya. All life forms are classified within these three domains.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-g01"}
 ## Arizona connection: Naming new species in the Sky Islands
 
 Taxonomy is not finished, even for large, conspicuous animals in our own backyard. Until 2016, scientists listed 55 species of tarantulas in the genus Aphonopelma in the United States. Then a team led by Chris Hamilton combined body measurements with DNA from nearly 3,000 specimens. They found that many of the old “species” were really one species with different colors, and they cut the list to 29. At the same time they described 14 species that were new to science, including ***Aphonopelma chiricahua*** from the Chiricahua Mountains and **A. peloncillo** from the Peloncillo Mountains on the Arizona–New Mexico line.
@@ -62,7 +62,7 @@ This domain is most familiar to us because it includes humans and other animals,
 
 **Kingdom Fungi** includes multicellular and unicellular, heterotrophic fungi. Fungi are commonly mistaken for plants because some species of fungi grow in the ground. Fungi are fundamentally different from plants in that they do not perform photosynthesis and instead absorb nutrients from other organisms, living or dead. Another misconception is that all fungi are mushrooms. A mushroom is a temporary reproductive structure used by some fungal species, but not all. Some fungi take the form of molds and mildews, which are commonly seen on rotting food. Lastly, **yeast** are unicellular fungi. Many species of yeast are important to humans, especially baker’s and brewer’s yeast. Through their metabolism, these yeast produce CO₂ gas and alcohol. The former makes bread rise and the latter is the source for all alcoholic beverages. **Protists** refer to a highly disparate group that was formerly its own kingdom until recent genetic analysis indicated that it should be split into many kingdoms (Figure 4). As a group, protists are very diverse and include unicellular, multicellular, heterotrophic, and autotrophic organisms. The term ‘protist’ was used as a catchall for any eukaryote that was neither animal, plant, nor fungus. Examples of protists include macroalgae such as kelps and seaweeds, microalgae such as diatoms and dinoflagellates, and important disease-causing microbes such as *Plasmodium*, the parasite that causes malaria.  Sadly, malaria kills hundreds of thousands of people every year. In 2024 the World Health Organization estimated 282 million malaria cases and about 610,000 deaths, most of them young children in Africa.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-g02"}
 ## Arizona connection: Valley fever, a fungus in our soil
 
 Not every fungus is a mushroom, and not every fungus is harmless. ***Coccidioides*** is a fungus that lives in the dry soils of the southwestern deserts, including southern Arizona. In the soil it grows as a mold. When the soil is disturbed by wind, construction, or digging, especially after a wet season followed by dry weather, it releases spores that can be breathed in.
@@ -124,7 +124,7 @@ Darwin never saw evolution happen, but his finches have now been watched evolvin
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-g03"}
 ## Arizona connection: Our own Galápagos, the Sky Islands
 
 Darwin’s islands were separated by ocean; ours are separated by desert. During the last ice age, cool forests stretched across much of southeastern Arizona. As the climate warmed over the past 10,000 years or so, those forests retreated up the mountains, leaving populations of forest animals and plants stranded on separate mountaintops, the **Sky Islands**. Like the finches, these isolated populations have been changing on their own ever since.
@@ -147,7 +147,7 @@ Darwin’s islands were separated by ocean; ours are separated by desert. During
 
 Papers by Darwin and Wallace (Figure 3) presenting the idea of natural selection were read together in 1858 before the Linnean Society in London. The following year Darwin’s book, *On the Origin of Species,* was published, which outlined in considerable detail his arguments for evolution by natural selection. Natural selection can only take place if there is **variation**, or differences, among individuals in a population. Importantly, these differences must have some genetic basis. Otherwise, natural selection would not lead to change in the next generation because there would be no way to transmit those traits from one generation to the next. Genetic diversity in a population comes from two main sources: mutation and sexual reproduction. Mutation, a permanent change in DNA sequence, is the ultimate source of new genetic variation in any population. An individual that has a mutated gene might have a different trait than other individuals in the population. Without variation in traits, nature would not be able to select the traits that are best adapted for the organisms' environment at that particular time.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-g04"}
 ## Arizona connection: Dark mice on dark rocks
 
 Rock pocket mice live in rocky places across southern Arizona and New Mexico. Most are sandy-colored and blend in with light rocks, but on old black lava flows nearly all of the mice are dark. Owls and other predators catch mice that stand out from their background, so the color of the mice matches the color of the rocks.
@@ -280,7 +280,7 @@ Modern pharmaceutical science also recognizes the importance of these plant comp
 
 In recent years, animal venoms and poisons have excited intense research for their medicinal potential. By 2007, the FDA had approved five drugs based on animal toxins to treat diseases such as hypertension, chronic pain, and diabetes. Another five drugs are undergoing clinical trials and at least six drugs are being used in other countries. Other toxins under investigation come from mammals, snakes, lizards, various amphibians, fish, snails, octopuses, and scorpions.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-g05"}
 ## Arizona connection: A diabetes drug from a Cochise County lizard
 
 The Gila monster, one of the world’s few venomous lizards, lives in the desert grasslands and rocky foothills of southern Arizona, including Cochise County. It spends most of its life underground and may eat only a few large meals a year, yet it keeps its blood sugar steady between them.
@@ -311,7 +311,7 @@ Potatoes are only one example of agricultural diversity. Every plant, animal, an
 
 The ability to create new crop varieties relies on the diversity of varieties available and the availability of wild forms related to the crop plant. These wild forms are often the source of new gene variants that can be bred with existing varieties to create varieties with new attributes. Loss of wild species related to a crop will mean the loss of potential in crop improvement. Maintaining the genetic diversity of wild species related to domesticated species ensures our continued supply of food.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-g06"}
 ## Arizona connection: Wild relatives of our crops
 
 Some of the wild species that plant breeders depend on grow in southeastern Arizona. These **crop wild relatives** carry genes for tolerating heat, drought, and disease that their domesticated cousins have lost.
@@ -349,7 +349,7 @@ Honey bees are not native to the Americas; they are managed livestock brought fr
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-g07"}
 ## Arizona connection: A world record for bees
 
 The San Bernardino Valley, on the border east of Douglas, holds the highest density of bee species measured anywhere on Earth. Over several years, entomologist Robert Minckley and refuge manager Bill Radke collected more than 70,000 bees in an area of only about 16 square kilometers (about 6 square miles). The area lies in the Chihuahuan Desert, in San Bernardino National Wildlife Refuge and the neighboring Cuenca Los Ojos lands in Sonora. They found nearly 500 species, about 14 percent of all the bee species known from the United States.
@@ -421,7 +421,7 @@ How is it possible to determine if a wood product, such as flooring, was harvest
 
 Habitat destruction can affect ecosystems other than forests. Rivers and streams are important ecosystems and are frequently the target of habitat modification. Damming of rivers affects flow and access to habitat. Altering a flow regime can reduce or eliminate populations that are adapted to seasonal changes in flow. For example, an estimated 91% of riverways in the United States have been modified with damming or stream bank modification. Many fish species in the United States, especially rare species or species with restricted distributions, have seen declines caused by river damming and habitat loss. Research has confirmed that species of amphibians that must carry out parts of their life cycles in both aquatic and terrestrial habitats are at greater risk of population declines and extinction. The reason is the increased likelihood that one of their habitats or access between them will be lost. This is of particular concern because amphibians have been declining in numbers and going extinct more rapidly than many other groups for a variety of possible reasons.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-g08"}
 ## Arizona connection: Walls, corridors, and jaguars
 
 Habitat loss does not always mean that habitat disappears; it can also be cut into pieces. **Habitat fragmentation** happens when roads, fences, canals, or developments divide a landscape, so animals can no longer move between the patches they need for food, water, and mates.
@@ -462,7 +462,7 @@ Coral reefs are extremely diverse marine ecosystems that face peril from several
 
 Most exotic species introductions probably fail because of the low number of individuals introduced or poor adaptation to the ecosystem they enter. Some species, however, have characteristics that can make them especially successful in a new ecosystem. These exotic species often undergo dramatic population increases in their new habitat and reset the ecological conditions in the new environment, threatening the species that exist there. When this happens, the exotic species also becomes an **invasive species**. Invasive species can threaten other species through competition for resources, predation, or disease.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-g09"}
 ## Arizona connection: Grasses from Africa
 
 Two of the most important invasive plants in southern Arizona are grasses from Africa that were brought here on purpose.
@@ -504,7 +504,7 @@ Early evidence suggests that another fungal pathogen, *Pseudogymnoascus destruct
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-g10"}
 ## Arizona connection: Both diseases have reached Cochise County
 
 Chytrid fungus is one of the reasons the Chiricahua leopard frog disappeared from most of its range, and invasive bullfrogs can carry the fungus without getting sick (see Section 4.4).
@@ -630,7 +630,7 @@ Establishment of wildlife and ecosystem preserves is one of the key tools in con
 
 A **biodiversity hotspot** is a conservation concept developed by Norman Myers in 1988. Hotspots are geographical areas that contain high numbers of endemic species. The purpose of the concept was to identify important locations on the planet for conservation efforts, a kind of conservation triage. By protecting hotspots, governments are able to protect a larger number of species. The original criteria for a hotspot included the presence of 1500 or more species of endemic plants and 70 percent of the area disturbed by human activity. There are now 36 biodiversity hotspots (Figure 5) that contain large numbers of endemic species, which include half of Earth’s endemic plants.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-g11"}
 ## Arizona connection: We live in a biodiversity hotspot
 
 One of the 36 global biodiversity hotspots reaches into Cochise County. The **Madrean Pine-Oak Woodlands** hotspot covers the mountain chains of Mexico, from the Sierra Madre Occidental south to Oaxaca. Its northernmost outposts are the **Madrean Sky Islands**, about 40 mountaintops in southern Arizona and New Mexico, including the Chiricahua, Huachuca, Dragoon, Mule, and Peloncillo mountains.
@@ -657,7 +657,7 @@ Climate change will create inevitable problems with the location of preserves as
 
 Finally, an argument can be made that conservation preserves reinforce the cultural perception that humans are separate from nature, can exist outside of it, and can only operate in ways that do damage to biodiversity. Creating preserves reduces the pressure on human activities outside the preserves to be sustainable and non-damaging to biodiversity. Ultimately, the political, economic, and human demographic pressures will degrade and reduce the size of conservation preserves if the activities outside them are not altered to be less damaging to biodiversity.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-g12"}
 ## Arizona connection: Preserves and working ranches in Cochise County
 
 Cochise County has some of the most important protected lands in the Southwest, and also one of the best-known examples of conservation on private working land.
@@ -694,7 +694,7 @@ Other large-scale restoration experiments underway involve dam removal. In the U
 
 Zoos have sought to play a role in conservation efforts both through captive breeding programs and education (Figure 7). The transformation of the missions of zoos from collection and exhibition facilities to organizations that are dedicated to conservation is ongoing. In general, it has been recognized that, except in some specific targeted cases, captive breeding programs for endangered species are inefficient and often prone to failure when the species are reintroduced to the wild. Zoo facilities are far too limited to contemplate captive breeding programs for the numbers of species that are now at risk. Education, on the other hand, is a potential positive impact of zoos on conservation efforts, particularly given the global trend to urbanization and the consequent reduction in contacts between people and wildlife. A number of studies have been performed to look at the effectiveness of zoos on people’s attitudes and actions regarding conservation and at present, the results tend to be mixed.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-g13"}
 ## Arizona connection: Captive breeding success stories from Arizona
 
 Fisher notes that captive breeding is often inefficient, but for some species it has made the difference between extinction and recovery.
@@ -736,7 +736,7 @@ Biodiversity exists at multiple levels of organization, and is measured in diffe
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-summary"}
 ## Summary of local connections
 
 Cochise County sits in a global biodiversity hotspot. Its Sky Islands are isolated mountaintops where tarantulas, talus snails, and the Chiricahua fox squirrel have evolved on their own, and where new species are still being named. Desert life shows evolution and its products at work: dark pocket mice on dark lava, a diabetes drug from Gila monster venom, wild potatoes in the Chiricahuas, and the highest density of bee species ever measured, in the San Bernardino Valley. A soil fungus here causes Valley fever.
@@ -1056,7 +1056,7 @@ Answers to questions 1–10 are in Fisher’s Appendix: 1. E, 2. D, 3. C, 4. D, 
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch05-apply"}
 ## Apply it locally
 
 - **Count the pollinators.** Watch one flowering plant (a desert willow, mesquite, or garden flower) for 15 minutes on a warm morning. Record every visitor: bees, flies, butterflies, hummingbirds. How many different kinds did you see? Post your photos to iNaturalist.

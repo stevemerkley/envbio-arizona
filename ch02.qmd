@@ -34,7 +34,7 @@ Because the half-life of 14C is long, it is used to age formerly living object
 
 *Figure 2. The age of remains that contain carbon and are less than about 50,000 years old, such as this pygmy mammoth, can be determined using carbon dating. (credit: Bill Faulkner/NPS; OpenStax, [Concepts of Biology]{.ital}, Fig. 2.4. CC BY 4.0. Access for free at openstax.org.)*
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch02-g01"}
 ## Arizona connection: Packrat middens, radiocarbon time capsules
 
 Some of the best records of Ice Age plant life in the desert Southwest were built by rodents. Packrats (woodrats, genus *Neotoma*) collect twigs, leaves, seeds, and bones within about 100 meters of their dens in rock crevices and caves. They cement the piles with their urine, which hardens into an amber-like substance. Sheltered from rain, these **middens** can survive for more than 40,000 years.
@@ -67,7 +67,7 @@ When oxygen and hydrogen bond, for example, the shared electrons are pulled more
 
 Do you ever wonder why scientists spend time looking for water on other planets? It is because water is essential to life; even minute traces of it on another planet can indicate that life could or did exist on that planet. Water is one of the more abundant molecules in living cells and the one most critical to life as we know it. Approximately 60–70 percent of your body is made up of water. Without it, life simply would not exist.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch02-g02"}
 ## Arizona connection: Arizona’s asteroid mission
 
 The search for water and life’s ingredients beyond Earth has a strong Arizona connection. NASA’s OSIRIS-REx mission, led by the University of Arizona, collected about 121 grams of rock and dust from the asteroid Bennu and returned it to Earth in September 2023. Studies published in 2025 found that the samples contain 14 of the 20 amino acids that life on Earth uses to build proteins, all five of the bases used in DNA and RNA, and salts. The salts formed when salty water (brine) evaporated on Bennu’s parent body about 4.5 billion years ago.
@@ -82,7 +82,7 @@ These findings do not mean Bennu ever had life. They show that the chemical buil
 
 - **Water stabilizes temperature.** The hydrogen bonds in water allow it to absorb and release heat energy more slowly than many other substances. Temperature is a measure of the motion (kinetic energy) of molecules. As the motion increases, energy is higher and thus temperature is higher. Water absorbs a great deal of energy before its temperature rises. Increased energy disrupts the hydrogen bonds between water molecules. Because these bonds can be created and disrupted rapidly, water absorbs an increase in energy and temperature changes only minimally. This means that water moderates temperature changes within organisms and in their environments.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch02-g03"}
 ## Arizona connection: Why desert nights get cold
 
 You can feel water’s ability to stabilize temperature every day in Cochise County. In the dry months before the monsoon, Sierra Vista’s afternoon high and overnight low often differ by 25 to 30 °F. In coastal San Diego, where the air is humid and the ocean absorbs and releases heat slowly, the daily range is often less than 10 °F.
@@ -99,7 +99,7 @@ Dry desert soil and air hold little water, so they heat up quickly in the sun an
 
 - **Water is cohesive.** Have you ever filled up a glass of water to the very top and then slowly added a few more drops? Before it overflows, the water actually forms a dome-like shape above the rim of the glass. This water can stay above the glass because of the property of cohesion. In cohesion, water molecules are attracted to each other (because of hydrogen bonding), keeping the molecules together at the liquid-air (gas) interface, although there is no more room in the glass. Cohesion gives rise to surface tension, the capacity of a substance to withstand rupture when placed under tension or stress. When you drop a small scrap  of paper onto a droplet of water, the paper floats on top of the water droplet, although the object is denser (heavier) than the water. This occurs because of the surface tension that is created by the water molecules. Cohesion and surface tension keep the water molecules intact and the item floating on the top. It is even possible to “float” a steel needle on top of a glass of water if you place it gently, without breaking the surface tension. These cohesive forces are also related to the water’s property of adhesion, or the attraction between water molecules and other molecules. This is observed when water “climbs” up a straw placed in a glass of water. You will notice that the water appears to be higher on the sides of the straw than in the middle. This is because the water molecules are attracted to the straw and therefore adhere to it. Cohesive and adhesive forces are important for sustaining life. For example, because of these forces, water can flow up from the roots to the tops of plants to feed the plant.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch02-g04"}
 ## Arizona connection: Cottonwoods and the water table
 
 Cohesion and adhesion help a 60-foot Fremont cottonwood along the San Pedro River lift water from its roots to its highest leaves. As water evaporates from the leaves, it pulls an unbroken column of water molecules, held together by hydrogen bonds, up through the tree.
@@ -122,7 +122,7 @@ The **pH** of a solution is a measure of its **acidity** or **alkalinity**. The 
 
 How is it that we can ingest or inhale acidic or basic substances and not die? **Buffers** are the key. Buffers readily absorb excess H+ or OH–, keeping the pH of the body carefully maintained in a narrow range (about 7.35 to 7.45 in human blood). Carbon dioxide is part of a prominent buffer system in the human body; it keeps the pH within the proper range. This buffer system involves carbonic acid (H~2~CO~3~) and bicarbonate (HCO~3~–) anion. If too much H+ enters the body, bicarbonate will combine with the H+ to create carbonic acid and limit the decrease in pH. Likewise, if too much OH– is introduced into the system, carbonic acid will combine with it to create bicarbonate and limit the increase in pH. While carbonic acid is an important product in this reaction, its presence is fleeting because the carbonic acid is released from the body as carbon dioxide gas each time we breathe. Without this buffer system, the pH in our bodies would fluctuate too much and we would fail to survive.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch02-g05"}
 ## Arizona connection: Acids, bases, and a living cave
 
 At Kartchner Caverns State Park near Benson, you can see acid–base chemistry at work. Rainwater absorbs carbon dioxide from the air and soil, forming weak **carbonic acid** (H₂CO₃), the same molecule as in your blood’s buffer system. As this slightly acidic water seeps through cracks in limestone (calcium carbonate), it slowly dissolves the rock. Over hundreds of thousands of years, this carved out the caverns in the Whetstone Mountains.
@@ -206,7 +206,7 @@ Fisher’s light-bulb example shows the second law of thermodynamics clearly. An
 
 An important concept in physical systems is that of order and disorder. The more energy that is lost by a system to its surroundings, the less ordered and more random the system is. Scientists refer to the measure of randomness or disorder within a system as **entropy**. High entropy means high disorder, with less of the energy available to do useful work. Molecules and chemical reactions have varying entropy as well. For example, entropy increases as molecules at a high concentration in one place diffuse and spread out. The second law of thermodynamics says that energy will always be lost as heat in energy transfers or transformations. Living things are highly ordered, requiring constant energy input to be maintained in a state of low entropy.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch02-g06"}
 ## Arizona connection: Sunlight to sugar vs. sunlight to electricity
 
 Southern Arizona receives some of the strongest sunshine in the United States, and people and plants both put it to work. Because of the second law of thermodynamics, neither does so perfectly. Even under ideal conditions, photosynthesis can store at most about 4.6% of the energy in sunlight as sugar in most plants (C3 plants) and about 6% in C4 plants such as corn and many desert grasses (see Section 2.4). Real crops over a full growing season usually capture about 1% or less. Most of the rest is reflected, lost as heat, or used by the plant itself.
@@ -223,7 +223,7 @@ Commercial solar panels convert roughly 20% of sunlight into electricity. In 201
 
 When an object is in motion, there is energy associated with that object. Think of a wrecking ball. Even a slow-moving wrecking ball can do a great deal of damage to other objects. Energy associated with objects in motion is called **kinetic energy**. A speeding bullet, a walking person, and the rapid movement of molecules in the air all have kinetic energy. Now what if that same motionless wrecking ball is lifted two stories above ground with a crane? If the suspended wrecking ball is not moving, is there energy associated with it? The answer is yes. The energy that was required to lift the wrecking ball did not disappear, but is now stored in the wrecking ball by virtue of its position and the force of gravity acting on it. This type of energy is called **potential energy** (Figure 3 below). If the ball were to fall, the potential energy would be transformed into kinetic energy until all of the potential energy was exhausted when the ball rested on the ground. Wrecking balls also swing like a pendulum. Through the swing, there is a constant change of potential energy (highest at the top of the swing) to kinetic energy (highest at the bottom of the swing). Other examples of potential energy include the energy of water held behind a dam or a person about to skydive out of an airplane.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch02-g07"}
 ## Arizona connection: Potential energy and a shrinking Lake Powell
 
 Fisher’s example of water held behind a dam has become front-page news in Arizona. Glen Canyon Dam, near Page, holds back Lake Powell on the Colorado River. The higher the water stands behind the dam, the more potential energy each gallon has as it falls through the dam’s turbines. At its peak, the dam can generate about 1,320 megawatts of electricity, power marketed to utilities serving millions of people across the Southwest.
@@ -260,7 +260,7 @@ In most multicellular organisms, cells combine to make tissues, which are grou
 
 All the individuals of a species living within a specific area are collectively called a population. A community is the set of different populations inhabiting a common area. For instance, all of the trees, flowers, insects, and other populations in a forest form the forest’s community. The forest itself is an ecosystem. An ecosystem consists of all the living things in a particular area together with the abiotic, or non-living, parts of that environment such as nitrogen in the soil or rainwater. At the highest level of organization, the biosphere is the collection of all ecosystems, and it represents the zones of life on Earth. It includes land, water, and portions of the atmosphere.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch02-g08"}
 ## Arizona connection: Levels of organization along the San Pedro
 
 Instead of Central Park, picture the San Pedro Riparian National Conservation Area east of Sierra Vista, created by Congress in 1988 to protect about 40 miles of the upper San Pedro River.
@@ -303,7 +303,7 @@ A **prokaryotic cell** is a simple, single-celled (unicellular) organism that la
 
 Unlike Archaea and eukaryotes, bacteria have a cell wall made of peptidoglycan (molecules comprised of sugars and amino acids) and many have a polysaccharide capsule. The cell wall acts as an extra layer of protection, helps the cell maintain its shape, and prevents dehydration. The capsule enables the cell to attach to surfaces in its environment. Some prokaryotes have flagella, pili, or fimbriae. Flagella are used for locomotion. Pili are used to exchange genetic material during a process called conjugation. Conjugation is a form of gene transfer, not reproduction; prokaryotes reproduce by dividing in two. Fimbriae are protein appendages used by bacteria to attach to other cells.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch02-g09"}
 ## Arizona connection: The living skin of the desert
 
 Prokaryotes are not just inside us or in distant oceans; they cover the ground in Cochise County. In open spaces between desert shrubs and grass clumps, the soil surface is often bound together by a dark, bumpy **biological soil crust**. Its main builders are cyanobacteria, photosynthetic prokaryotes that grow long, sticky filaments. The filaments glue sand and silt grains together, which reduces erosion by wind and water. Many cyanobacteria also take nitrogen gas from the air and convert it into forms plants can use (see Section 3.2). Lichens and mosses join the crust over time.
@@ -408,7 +408,7 @@ Although the equation looks simple, the many steps that take place during photos
 
 Photosynthesis takes place in two stages: the light-dependent reactions and the Calvin cycle. In the **light-dependent reactions** chlorophyll absorbs energy from sunlight and then converts it into chemical energy with the aid of water. The light-dependent reactions release **oxygen** as a byproduct from the splitting of water. In the **Calvin cycle**, the chemical energy derived from the light-dependent reactions drives both the capture of carbon in **carbon dioxide** molecules and the subsequent assembly of sugar molecules.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch02-g10"}
 ## Arizona connection: Photosynthesis in the desert: C4 grasses and CAM plants
 
 Photosynthesis has a built-in problem in hot, dry places. To take in carbon dioxide, a leaf must open tiny pores called **stomata**, and every open pore lets water escape. Most plants use the basic pathway described above, called **C3 photosynthesis**. Two other pathways help many Cochise County plants make sugar while saving water.
@@ -467,7 +467,7 @@ A cell is the smallest unit of life. Most cells are so small that they cannot be
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch02-summary"}
 ## Summary of local connections
 
 The chemistry of life is on display in Cochise County. Carbon-14 dates packrat middens that record 36,000 years of plant history in the Peloncillo Mountains, and the University of Arizona–led OSIRIS-REx mission found life’s building blocks in samples from the asteroid Bennu. Water’s properties explain cold desert nights and how San Pedro cottonwoods lift water from a shallow water table, while carbonic acid carved Kartchner Caverns.
@@ -789,7 +789,7 @@ Answers to questions 1–10 are in Fisher’s Appendix: 1. B, 2. B, 3. C, 4. B, 
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch02-apply"}
 ## Apply it locally
 
 - **Test the pH.** Use pH paper or a test kit to measure rainwater, tap water, and a slurry of local soil mixed with distilled water. Which is most alkaline? Relate your results to caliche and to Kartchner Caverns.

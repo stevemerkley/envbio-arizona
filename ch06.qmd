@@ -46,7 +46,7 @@ WHO warns that cuts to international health funding that began in 2025 could rev
 
 **Chemical agents** also have significant effects on human health. Toxic heavy metals, dioxins, pesticides, and endocrine disrupters are examples of these chemical agents. Heavy metals (e.g., mercury, lead, & cadmium) are released into the environment by mining, smelting, burning coal, and manufacturing. Some of them biomagnify (become more concentrated in species with increasing food chain level). Mercury does, in the form of methylmercury: mercury from polluted water can accumulate in swordfish to levels toxic to humans. Lead and cadmium build up in individual organisms but generally do not become more concentrated at each step up a food chain. When toxic heavy metals get into the body, they accumulate in tissues and may  eventually cause sickness or death. Children with higher lead levels in their blood are more likely to have lower IQ scores, attention problems, and behavior problems, and no safe blood lead level in children has been identified. Lead can also damage brain cells and affect muscular coordination.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch06-g01"}
 ## Arizona connection: Mercury in our fishing lakes
 
 You don’t have to eat swordfish to be exposed to mercury. Mercury is the most common contaminant that the Arizona Department of Environmental Quality (ADEQ) finds in fish caught in the state. **Parker Canyon Lake**, on the west side of the Huachuca Mountains in Cochise County, has had a mercury fish consumption advisory for more than 20 years. In 2022 it was one of three southern Arizona lakes, with Peña Blanca Lake and Arivaca Lake, where the state advised people not to eat certain fish at all.
@@ -69,7 +69,7 @@ ADEQ and Arizona Game and Fish use a color code. **Green** means eat normal amou
 
 The pesticide DDT was widely used for decades. It was seen as an ideal pesticide because it is inexpensive and breaks down slowly in the environment. Unfortunately, the latter characteristic allows this chemical agent to biomagnify through the food chain. Populations of bird species at the top of the food chain, e.g., eagles and pelicans, are greatly affected by DDT in the environment. In these birds, DDE, a breakdown product of DDT, makes eggshells so thin that many eggs break during incubation, and few chicks hatch. After the EPA banned nearly all uses of DDT in the United States in 1972, affected bird populations recovered. The peregrine falcon was removed from the endangered species list in 1999, the bald eagle in 2007, and the brown pelican in 2009.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch06-g02"}
 ## Arizona connection: DDT, cotton fields, and Arizona’s eagles
 
 In the 1950s and 1960s, Arizona’s cotton fields were sprayed heavily with DDT. In 1969 **Arizona and Michigan became the first states to ban DDT**. Arizona’s moratorium came three years before the national ban. University of Arizona scientists then tracked how slowly the chemical disappeared: DDT residues were still showing up in cattle fat and in milk years later.
@@ -116,7 +116,7 @@ Environmental health risks can be grouped into two broad categories. **Traditio
 
 **Modern hazards**, caused by technological development, prevail in industrialized countries where exposure to traditional hazards is low. The contribution of modern environmental risks to the disease burden in most developing countries is similar to – and in quite a few countries, greater than – that in rich countries. Urban air pollution, for example, is now worst in South Asia (especially India, Pakistan, and Bangladesh) and parts of Africa and the Middle East. China’s cities, once among the most polluted, have cleaned their air considerably since 2013. Poor people increasingly experience a “**double burden**” of traditional and modern environmental health risks. Their total burden of illness and death from all causes per million people is about twice that in rich countries, and the disease burden from environmental risks is 10 times greater.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch06-g03"}
 ## Arizona connection: Extreme heat, Arizona’s deadliest environmental hazard
 
 Heat is a “modern” environmental hazard in Fisher’s sense: it is made worse by climate change and by cities full of pavement and buildings that soak up heat. But it falls hardest on people facing “traditional” risks such as poverty and homelessness, which makes it a clear example of the **double burden**.
@@ -182,7 +182,7 @@ It seems likely that a wide variety of infectious diseases have affected human p
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch06-g04"}
 ## Arizona connection: Mosquito-borne diseases at our doorstep
 
 Two very different mosquitoes carry disease in southeastern Arizona. ***Culex*** mosquitoes breed in standing water such as ponds, ditches, and neglected pools, and they bite mostly from dusk to dawn. They spread **West Nile virus**, which they pick up from birds. ***Aedes aegypti***, the yellow fever mosquito, lays its eggs in small containers such as flowerpot saucers, tires, and buckets, and it bites during the day. It spreads **dengue**, Zika, and chikungunya from person to person. Monsoon rains fill these breeding sites every summer.
@@ -197,7 +197,7 @@ Two very different mosquitoes carry disease in southeastern Arizona. ***Culex***
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch06-g05"}
 ## Arizona connection: An old disease finds a new tick
 
 Rocky Mountain spotted fever (RMSF) is caused by the bacterium ***Rickettsia rickettsii***. Before 2002 it was rare in Arizona. Then in 2002–2003, deadly cases appeared on tribal lands in eastern Arizona. Investigators traced them to an unexpected vector: the **brown dog tick**, which lives on dogs and around homes rather than in the wild. The disease thrived where many dogs roamed free and were heavily infested with ticks.
@@ -317,7 +317,7 @@ The contamination of the air, water, or soil with potentially harmful substances
 
 Most arsenic gets into the body through ingestion of food or water. Arsenic in drinking water is a problem in many countries around the world, including Bangladesh, Chile, China, Vietnam, Taiwan, India, and the United States. Arsenic may also be found in foods, including rice and some fish, where it is present due to uptake from soil and water. It can also enter the body by breathing dust containing arsenic. Researchers are finding that arsenic, even at low levels, can interfere with the body’s endocrine system. Arsenic is also a known human carcinogen associated with skin, lung, bladder, kidney, and liver cancer. Since 2006, U.S. public water systems have had to keep arsenic below 10 parts per billion (ppb), down from the old limit of 50 ppb.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch06-g06"}
 ## Arizona connection: Arsenic in our groundwater
 
 Arizona’s arsenic is mostly natural. It comes from volcanic rocks and the sediments eroded from them that fill our desert basins, and it dissolves into groundwater, especially in deep wells where there is little oxygen. The Arizona Department of Health Services says arsenic is present in almost all of the state’s groundwater. When EPA lowered the drinking water limit from 50 to 10 ppb, state regulators estimated that nearly a third of Arizona’s water systems did not meet the new standard.
@@ -358,7 +358,7 @@ Some animal studies suggest that infants and children may be the most vulnerable
 
 **Phthalates** are a group of synthetic chemicals used to soften and increase the flexibility of plastic and vinyl. Polyvinyl chloride is made softer and more flexible by the addition of phthalates. Phthalates are used in hundreds of consumer products. Phthalates are used in cosmetics and personal care products, including perfume, hair spray, soap, shampoo, nail polish, and skin moisturizers. They are used in consumer products such as flexible plastic and vinyl toys, shower curtains, wallpaper, vinyl miniblinds, food packaging, and plastic wrap. Exposure to low levels of phthalates may come from eating food packaged in plastic that contains phthalates or breathing dust in rooms with vinyl miniblinds, wallpaper, or recently installed flooring that contain phthalates. We can be exposed to phthalates by drinking water that contains phthalates. Phthalates are suspected to be endocrine disruptors. Since 2009, federal law has limited phthalates in children’s toys and child-care articles (eight are now restricted), and in 2022 the FDA withdrew its approval of 25 phthalates for food-contact uses that industry had abandoned.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch06-g07"}
 ## Arizona connection: “Forever chemicals” near Fort Huachuca
 
 **PFAS** (per- and polyfluoroalkyl substances) are thousands of synthetic chemicals built around carbon–fluorine bonds, among the strongest bonds in chemistry. That makes them useful in nonstick pans, stain- and water-resistant fabrics, food wrappers, and firefighting foam, but it also means they almost never break down, so they are called “forever chemicals.” Some PFAS build up in the body and are linked to kidney and testicular cancer, high cholesterol, weaker responses to vaccines, and lower birth weight.
@@ -377,7 +377,7 @@ Some animal studies suggest that infants and children may be the most vulnerable
 
 Lead and lead compounds are listed as "reasonably anticipated to be a human carcinogen". It can affect almost every organ and system in your body. It can be equally harmful if breathed or swallowed. The part of the body most sensitive to lead exposure is the central nervous system, especially in children, who are more vulnerable to lead poisoning than adults.  A child who swallows large amounts of lead can develop brain damage that can cause convulsions and death; the child can also develop blood anemia, kidney damage, colic, and muscle weakness. Repeated low levels of exposure to lead can alter a child's normal mental and physical growth and result in learning or behavioral problems. Exposure to high levels of lead for pregnant women can cause miscarriage, premature births, and smaller babies. Repeated or chronic exposure can cause lead to accumulate in your body, leading to lead poisoning.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch06-g08"}
 ## Arizona connection: Bisbee’s smelter legacy
 
 Bisbee’s copper was smelted in town from the 1880s until 1908, when smelting moved to Douglas. Smoke from the smelters settled on the surrounding hills and neighborhoods, leaving soils with high levels of **lead and arsenic**, along with copper and manganese. More than a century later, those metals are still in the ground, because metals do not break down.
@@ -435,7 +435,7 @@ Probably one of the most useful and interesting examples of the use of prokaryot
 
 There are a number of cost/efficiency advantages to bioremediation, which can be employed in areas that are inaccessible without excavation. For example, hydrocarbon spills (specifically, oil spills) or certain chlorinated solvents may contaminate groundwater, which can be easier to treat using bioremediation than more conventional approaches.  This is typically much less expensive than excavation followed by disposal elsewhere, incineration, or other off-site treatment strategies.  It also reduces or eliminates the need for "pump and treat", a practice common at sites where hydrocarbons have contaminated clean groundwater. Using prokaryotes for bioremediation of hydrocarbons also has the advantage of breaking down contaminants at the molecular level, as opposed to simply chemically dispersing the contaminant.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch06-g09"}
 ## Arizona connection: Wetlands that clean groundwater near St. David
 
 One of the best examples of bioremediation in the Southwest is in Cochise County. Since 1922, a plant near St. David, first the **Apache Powder Company** and now Apache Nitrogen Products, has made explosives, fertilizers, ammonium nitrate, and nitric acid. Before 1971, its wastewater drained into dry washes that ran to the San Pedro River; after that, it went into unlined evaporation ponds. Nitrate seeped into the shallow aquifer, reaching more than 1,000 milligrams per liter in some groundwater (the drinking water limit is 10), and nearby households had to switch to bottled water in 1989. EPA added the site to the Superfund National Priorities List in 1990.
@@ -450,7 +450,7 @@ By 2010 the wetland had treated more than 408 million gallons of groundwater and
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch06-g10"}
 ## Arizona connection: Plants that hold mine waste in place
 
 Arizona has thousands of acres of **mine tailings**, the finely ground rock left after metals are extracted. Many tailings piles are bare, acidic, and loaded with arsenic, lead, and zinc. With nothing growing on them, desert winds blow toxic dust into nearby towns, and rains wash it into streams.
@@ -500,7 +500,7 @@ The Love Canal tragedy helped to create Superfund, which has analyzed tens of th
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch06-g11"}
 ## Arizona connection: The Río Sonora spill, 2014
 
 Just 25 miles south of the Arizona border, the town of Cananea, Sonora, is home to **Buenavista del Cobre**, Mexico’s largest copper mine, owned by Grupo México. Copper is pulled from low-grade ore by trickling sulfuric acid through crushed rock and collecting the acidic, metal-rich solution in holding ponds. On **August 6, 2014**, about **40,000 cubic meters (10.6 million gallons)** of that acidified copper sulfate solution escaped from a poorly designed holding dam. It flowed down Arroyo Tinajas into the Río Bacanuchi and the **Río Sonora**, turning the river orange for up to 272 km (170 miles).
@@ -542,7 +542,7 @@ Emerging and reemerging diseases have been defined as infectious diseases of hum
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch06-summary"}
 ## Summary of local connections
 
 Environmental hazards are not just a problem for faraway places. In southeastern Arizona, extreme heat is the deadliest environmental hazard. West Nile virus reached Sierra Vista in 2026, dengue is spreading in neighboring Sonora, and Rocky Mountain spotted fever emerged on Arizona tribal lands after a new tick became its carrier. Mercury from the air builds up in fish at Parker Canyon Lake, while bald eagles have rebounded since Arizona became one of the first states to ban DDT in 1969.
@@ -864,7 +864,7 @@ Answers to questions 1–10 are in Fisher’s Appendix: 1. C, 2. C, 3. B, 4. B, 
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch06-apply"}
 ## Apply it locally
 
 - **Check before you eat your catch.** Look up a lake you fish or would like to visit (Parker Canyon, Patagonia, Peña Blanca, or another) on ADEQ’s online fish consumption advisory map. Which species are “green light,” and which have limits? What contaminant is the concern?

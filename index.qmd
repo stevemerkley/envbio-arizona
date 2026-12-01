@@ -24,6 +24,10 @@ Green boxes add local examples from southeastern Arizona and Cochise County.
 
 Each chapter ends with Fisher's review questions (1–10) followed by new Arizona Edition review questions, an answer key, and "Apply it locally" activities. A full list of changes from Fisher's original, chapter by chapter, is in the appendix, [Changes from Fisher's original](changes.qmd).
 
+## Regional editions
+
+Instructors in other places can make their own edition of this book, with green boxes, review questions and "Apply it locally" activities about their region, while sharing the core text and its yearly updates. [Build a regional edition](https://stevemerkley.github.io/envbio-arizona/builder/) or [see the regional editions](https://stevemerkley.github.io/envbio-arizona/regions/).
+
 ## License and attribution
 
 This edition is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). You may share and adapt it for noncommercial purposes, as long as you give credit and indicate any changes.

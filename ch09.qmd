@@ -16,7 +16,7 @@ The word "**soil**" has been defined differently by different scientific discipl
 
 In common usage, the term soil is sometimes restricted to only the dark topsoil in which we plant our seeds or vegetables. In a broader definition, civil engineers use the term soil for any unconsolidated (soft when wet) material that is not considered bedrock. Under this definition, soil can be as much as several hundred feet thick! Ancient soils, sometimes buried and preserved in the subsurface, are referred to as **paleosols** (Figure 2) and reflect past climatic and environmental conditions.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch09-g01"}
 ## Arizona connection: Reading the past in San Pedro Valley soils
 
 Some of the most famous buried soils in North America lie along the San Pedro River, a short drive from Sierra Vista. At the **Murray Springs Clovis Site** in Curry Draw, now part of the San Pedro Riparian National Conservation Area, Clovis hunters camped beside a spring about 13,000 years ago and butchered mammoths and bison. Soon afterward the water table rose. A thin, dark, organic-rich layer called the **“black mat,”** probably formed by algae in a spring-fed marsh, buried the bones, the stone tools, and even mammoth footprints. A similar dark clay covers the Clovis mammoth kill at the **Lehner site** near Hereford, excavated by Emil Haury in the 1950s.
@@ -70,7 +70,7 @@ The fundamental factors that affect soil genesis can be categorized into five el
 
 The role of climate in soil development includes aspects of temperature and precipitation. Soils in very cold areas with permafrost conditions tend to be shallow and weakly developed due to the short growing season. Organic rich surface horizons are common in low-lying areas due to limited decomposition. In warm, tropical soils, soils tend to be thicker, with extensive leaching and mineral alteration. In such climates, organic matter decomposition and chemical weathering occur at an accelerated rate. In dry climates, such as the deserts and desert grasslands of the southwestern United States, soils tend to be thin and very low in organic matter. Because little water soaks through them, salts and calcium carbonate are not washed away but build up a short distance below the surface, sometimes forming a hard layer called caliche.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch09-g02"}
 ## Arizona connection: Desert soils, caliche, and living crusts
 
 Across Arizona’s deserts and desert grasslands, the most common soils are **Aridisols** (dry soils with little organic matter) and **Entisols** (young soils, such as fresh river and alluvial-fan deposits, with few horizons). Arizona’s state soil, the **Casa Grande** series, is an Aridisol that formed in old alluvium near Casa Grande; it is salty and alkaline, and Hohokam farmers irrigated it about 1,000 years ago.
@@ -144,7 +144,7 @@ Several elements obtained from soil are considered essential for plant growth. *
 
 Micronutrients and macronutrients are desirable in particular concentrations and can be detrimental to plant growth when concentrations in soil solution are either too low (limiting) or too high (toxicity). Mineral nutrients are useful to plants only if they are in an extractable form in soil solutions, such as a dissolved ion rather than in solid mineral.  Nutrients reach the surface of roots in two main ways: by mass flow, carried along with the water that the plant draws in, and by diffusion from areas of high to low concentration. Root cells then absorb most nutrient ions by active transport, using energy to pump selected ions across their membranes, which allows concentrations inside the plant to become much higher than in the soil.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch09-g03"}
 ## Arizona connection: Alkaline soils, yellow leaves, and salty water
 
 Most Arizona soils are **alkaline**, with a pH between 7 and 8.5, because little rain falls to wash away calcium carbonate (see the caliche box in Section 9.1). Desert soils usually contain plenty of iron and zinc, but at high pH these nutrients form compounds that do not dissolve, so roots cannot absorb them. Zinc, for example, becomes about 100 times less soluble with each one-unit rise in pH.
@@ -159,7 +159,7 @@ The result is a common sight in Cochise County yards: **iron chlorosis**, in whi
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch09-g04"}
 ## Arizona connection: Mesquite roots move water through the soil
 
 Section 3.2 described velvet mesquite (*Prosopis velutina*) as a nitrogen-fixing legume that builds “islands of fertility” and has spread into many former grasslands. Its roots are just as remarkable. A deep taproot can reach groundwater many meters down, while shallow lateral roots spread out to catch monsoon rain.
@@ -188,7 +188,7 @@ The prevailing agricultural system, variously called "**conventional farming**,"
 
 Conventional farming systems vary from farm to farm and from country to country. However, they share many characteristics such as rapid technological innovation, large capital investments in equipment and technology, large-scale farms, single crops (**monocultures**); uniform high-yield hybrid crops, dependency on agribusiness, mechanization of farm work, and extensive use of pesticides, fertilizers, and herbicides. In the case of livestock, most production comes from systems where animals are highly concentrated and confined.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch09-g05"}
 ## Arizona connection: Farming in Cochise County
 
 Cochise County is one of Arizona’s major farm counties. The 2022 Census of Agriculture counted **1,002 farms and ranches** covering about **1 million acres**, most of it rangeland. They sold **\$340 million** worth of products, more than double the 2017 total of \$145 million, ranking fourth among Arizona’s 15 counties. Ranches held about 162,000 cattle.
@@ -209,7 +209,7 @@ Agriculture profoundly affects many ecological systems. Negative effects of curr
 
 Decline in soil productivity can be due to wind and water erosion of exposed topsoil, soil compaction, loss of soil organic matter, water holding capacity, and biological activity; and **salinization** (increased salinity) of soils in highly-irrigated farming areas. Converting land to desert (**desertification)** can be caused by overgrazing of livestock and is a growing problem, especially in parts of Africa.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch09-g06"}
 ## Arizona connection: Dust on I-10
 
 Wind erosion of bare farmland is not just a loss of topsoil; it can be deadly. In spring 2016, about 200 acres of desert just south of Interstate 10 between **Bowie and San Simon** were stripped of all vegetation to prepare for planting orchards. Strong winds that speed up as they blow down off the Chiricahua Mountains lifted the loose soil, and visibility dropped to near zero. In a single day, 13 vehicles were involved in three separate crashes, and a state trooper’s patrol car was crushed by a semitrailer while he was directing traffic outside it.
@@ -271,7 +271,7 @@ Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 
 
 **Pests** are organisms that occur where they are not wanted or that cause damage to crops or humans or other animals. Thus, the term "pest" is a highly subjective term. A **pesticide** is a term for any substance intended for preventing, destroying, repelling, or mitigating any pest. Though often misunderstood to refer only to insecticides, the term pesticide also applies to herbicides, fungicides, and various other substances used to control pests. By their very nature, most pesticides create some risk of harm—pesticides can cause harm to humans, animals, and/or the environment because they are designed to kill or otherwise adversely affect living things. At the same time, pesticides are useful to society because they can kill potential disease-causing organisms and control insects, weeds, worms, and fungi.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch09-g07"}
 ## Arizona connection: Who decides what is a pest? The prairie dog
 
 Black-tailed prairie dogs once lived across more than a million acres of southeastern Arizona’s grasslands, including parts of Cochise County. Ranchers saw them as **pests** that competed with cattle for grass and dug holes that could injure livestock, and government programs poisoned their colonies for decades. By about **1960** the black-tailed prairie dog was gone from Arizona, wiped out mainly by systematic poisoning.
@@ -292,7 +292,7 @@ Ecologists now see the same animal very differently. Prairie dogs are a **keysto
 
 The management of pests is an essential part of agriculture, public health, and maintenance of power lines and roads. Chemical pest management has helped to reduce losses in agriculture and to limit human exposure to disease vectors, such as mosquitoes, saving many lives. Chemical pesticides can be effective, fast acting, adaptable to all crops and situations. When first applied, pesticides can result in impressive production gains of crops. However, despite these initial gains, excessive use of pesticides can be ecologically unsound, leading to the destruction of natural enemies, the increase of pesticide resistance, and outbreaks of secondary pests.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch09-g08"}
 ## Arizona connection: The boll weevil, a pest Arizona eliminated
 
 The boll weevil in Figure 1 crossed from Mexico into Texas in the 1890s and spread across the cotton fields of the South, where it became one of the most destructive insects in U.S. history. In Arizona it caused only scattered outbreaks until **1978**, when growers were again allowed to keep “stub” cotton (plants cut back and regrown for a second year). Stub cotton gave weevils food all year, and by 1982 more than 44,000 acres of Arizona cotton needed treatment.
@@ -401,7 +401,7 @@ Organic production, with the corresponding practices to maintain soil fertility 
 
 The IPM approach regards pesticides as mainly short-term corrective measures when more ecologically based control measures are not working adequately (sometimes referred to as using pesticides as the “last resort”). In those cases when pesticides are used, they should be selected and applied in such a manner as to minimize the amount of disruption that they cause to the environment. This includes using products that are non-persistent and applying them in the most targeted way possible.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch09-g09"}
 ## Arizona connection: How Arizona cotton growers cut insecticide use by 95%
 
 In 1995 Arizona cotton fields were sprayed with broadly toxic insecticides an average of **12.5 times** a season to fight three key pests: the pink bollworm, the silverleaf whitefly, and the *Lygus* bug, a native plant bug. Heavy spraying killed the predators that normally eat these pests, which made outbreaks worse, and the whitefly was becoming resistant.
@@ -424,7 +424,7 @@ By 2006 growers were spraying only about **1.3 times** a season, and the amount 
 
 **Biological control** (biocontrol) is the use of one biological species to reduce populations of a different species. There has been a substantial increase in commercialization of biocontrol products, such as beneficial insects, cultivated predators and natural or non-toxic pest control products. Biocontrol is being mainstreamed to major agricultural commodities, such as cotton, corn and most commonly vegetable crops. Biocontrol is also slowly emerging in vector control in public health and in areas that for a long time mainly focused on chemical vector control in mosquito/malaria—and black fly/onchocerciasis—control programs. Successful and commercialized examples of biocontrol include ladybugs to depress aphid populations, parasitic wasps to reduce moth populations, use of the bacterium *Bacillus thuringiensis* to kill mosquito and moth larvae, and introduction of fungi, such as Trichoderma, to suppress fungal-caused plant diseases, leaf beetle (*Galerucella calmariensis*) to suppress purple loosestrife, a noxious weed (Figure 1). In all of these cases, the idea is not to completely destroy the pathogen or pest, but rather to reduce the damage below economically significant values.
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch09-g10"}
 ## Arizona connection: Biocontrol can surprise us: the tamarisk beetle
 
 The **tamarisk leaf beetle** (*Diorhabda*) in Figure 1 was brought to North America to control an invasive plant. Tamarisk, or saltcedar, is a shrubby tree from Eurasia that has crowded out native cottonwoods and willows along many southwestern rivers. After years of testing to make sure the beetles would eat only tamarisk, USDA began releasing them in Nevada and other western states in 2001.
@@ -515,7 +515,7 @@ In agriculture and horticulture, soil generally refers to the medium for plant g
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch09-summary"}
 ## Summary of local connections
 
 The soils of southeastern Arizona tell stories. At Murray Springs, a dark “black mat” buried Clovis tools and mammoth bones about 12,900 years ago. Our dry soils build hard caliche layers and are protected by living biological crusts, and their high pH leaves many garden plants yellow from iron chlorosis. Mesquite roots move water up and down through the soil, and mesquite bosques along the San Pedro depend on groundwater.
@@ -839,7 +839,7 @@ Answers to questions 1–10 are in Fisher’s Appendix: 1. D, 2. B, 3. A, 4. B, 
 
 :::
 
-::: {.callout-tip}
+::: {.callout-tip slot="ch09-apply"}
 ## Apply it locally
 
 - **Be a soil detective.** Find a fresh arroyo bank or road cut (or, with permission, dig a small pit). Sketch the horizons you see and note their colors, textures, and any white caliche. Look nearby for dark, lumpy biological soil crust, but do not step on it. Which soil-forming factors best explain what you see?
