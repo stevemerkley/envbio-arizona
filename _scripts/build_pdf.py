@@ -165,7 +165,7 @@ def build_html(info, toc_pages=None):
     rows = ''.join(
         f'<li><span class="n">{html.escape(n)}</span><span class="t">{html.escape(t)}</span>'
         f'<span class="p">{(toc_pages or {}).get(m, "")}</span></li>' for n, t, m in toc)
-    hero = (f'<figure class="hero book-hero"><img src="{print_copy(BANNER)}" alt="">'
+    hero = (f'<figure class="hero book-hero"><img src="{print_copy(BANNER)}" alt="{html.escape(E["banner_alt"], quote=True)}">'
             f'<div class="ttl"><div class="kick">{html.escape(E["edition"])} · {html.escape(info["subtitle"])}</div>'
             f'<h1 class="title">Environmental Biology</h1></div></figure>'
             f'<p class="hero-cap">{E["banner_caption"]}<span class="credit">{E["banner_credit"]}</span></p>') if BANNER else (
@@ -229,6 +229,8 @@ def main():
     w = PdfWriter(clone_from=tmp_pdf)
     w.add_metadata({'/Title': f'{info["title"]} ({info["subtitle"]})', '/Author': info['editor'],
                     '/Subject': info['description']})
+    # Accessibility (PDF/UA): PDF viewers show the document title, not the file name
+    w.create_viewer_preferences().display_doctitle = True
     w.write(PDF)
     os.remove(tmp_pdf)
     try:  # optional: smaller file with object streams (pip install pikepdf)

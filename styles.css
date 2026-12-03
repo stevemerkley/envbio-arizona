@@ -166,3 +166,9 @@ div.callout > div.callout-header { opacity: 1 !important; }
 /* visible keyboard focus on the answer-key toggles */
 div.callout-header[role="button"] { cursor: pointer; }
 div.callout-header[role="button"]:focus-visible { outline: 3px solid var(--az-sky); outline-offset: 2px; border-radius: 6px; }
+/* "Skip to main content": hidden until a keyboard user presses Tab */
+a.az-skip { position: absolute; left: 12px; top: -60px; z-index: 2000; padding: 8px 14px;
+  background: var(--az-ink); color: var(--az-paper); font-family: var(--az-display); font-weight: 600;
+  border-radius: 6px; text-decoration: none; }
+a.az-skip:focus { top: 12px; outline: 3px solid var(--az-sky); outline-offset: 2px; }
+main#quarto-document-content:focus { outline: none; }

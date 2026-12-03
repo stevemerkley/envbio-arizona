@@ -278,6 +278,16 @@ def style_page(path):
                      "t.addEventListener('hidden.bs.collapse',function(){h.setAttribute('aria-expanded','false');});}});")
         body.append(js)
 
+    # Accessibility: a "Skip to main content" link, the first stop for keyboard users,
+    # so they don't have to tab through the whole sidebar on every page.
+    main = soup.find('main', id='quarto-document-content')
+    if main is not None and not soup.select_one('a.az-skip'):
+        main['tabindex'] = '-1'
+        skip = soup.new_tag('a', href='#quarto-document-content')
+        skip['class'] = ['az-skip']
+        skip.string = 'Skip to main content'
+        body.insert(0, skip)
+
     body['class'] = body.get('class', []) + [MARK]
     out = str(soup)
     # light/dark toggle: on a first visit, follow the reader's system setting
