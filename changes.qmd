@@ -153,7 +153,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **4.5** | “Apply it locally” box with five prompts (nearest-neighbor spacing, crane count, town age pyramid, four interactions on iNaturalist, Chiricahua burn scar). | Local addition |
 | **4.5** | Attributions: dead cnx.org link replaced; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
 | **Whole chapter** | Readability: long sentences split (wording kept). | Edit |
-| **Figures** | Figures placed. Section 4.3 Figures 1 and 2 are new Arizona Edition charts (world population 1000–2100; years between each billion) and Figure 4 a 2023 growth-rate map; a beaver on the San Pedro River (Steve Merkley) in the keystone box. Other figures from OpenStax *Concepts of Biology*. | Replace |
+| **Figures** | Figures placed. Opener: common carp removal on Utah Lake, January 2011 (Steve Merkley; replaces the OpenStax Asian carp photo). Section 4.3 Figures 1 and 2 are new Arizona Edition charts (world population 1000–2100; years between each billion) and Figure 4 a 2023 growth-rate map; a beaver on the San Pedro River (Steve Merkley) in the keystone box. Other figures from OpenStax *Concepts of Biology*. | Replace |
 
 ## Chapter 5: Conservation & Biodiversity
 
