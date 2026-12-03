@@ -41,7 +41,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **1.6** | “Apply it locally” box with four short-answer prompts (Sky Island zones, design an experiment, ecological footprint, reading the landscape). | Local addition |
 | **1.6** | Attributions: dead cnx.org links replaced; Arizona Edition attribution line added (CC BY-NC 4.0). | Correction |
 | **Whole chapter** | Readability: long sentences split (wording kept); CO~2~ subscripted. | Edit |
-| **Figures** | Figures placed. Opener “Environmental Protection” (CC0); Section 1.2 figures from OpenStax *Concepts of Biology*; 1.3 Figure 1 a current Our World in Data chart; 1.4 Figure 1 Chiricahua National Park hoodoos; 1.5 Figure 1 Nora Ootenna, about 1907 (public domain). Videos are plain links. | Replace |
+| **Figures** | Figures placed. Opener: Coronado National Memorial, August 2021 (Elizabeth Merkley; local swap for “Environmental Protection,” CC0); Section 1.2 figures from OpenStax *Concepts of Biology*; 1.3 Figure 1 a current Our World in Data chart; 1.4 Figure 1 Chiricahua National Park hoodoos; 1.5 Figure 1 Nora Ootenna, about 1907 (public domain). Videos are plain links. | Replace |
 
 ## Chapter 2: Matter, Energy, & Life
 

@@ -1,8 +1,8 @@
 # Chapter 1: Environmental Science
 
-![](images/ch01/ch01_opener_environmental-protection_ejaugsburg-CC0.jpg){fig-alt="A small green tree growing inside a cracked glass sphere of soil, set on a blurred background framed by leaves." slot="ch01-opener"}
+![](images/ch01/ch01_opener_coronado-national-memorial_ElizabethMerkley-CC-BY-NC-4.0.jpg){fig-alt="View east from a grassy mountainside over green, rocky hills and the broad San Pedro Valley, which stretches to distant mountain ranges under a blue sky with white clouds." slot="ch01-opener"}
 
-*“Environmental Protection” by ejaugsburg (Pixabay), public domain (CC0).*
+*Looking east from Coronado National Memorial in the Huachuca Mountains over the monsoon-green San Pedro Valley and the border between Arizona and Sonora, August 2021. The San Pedro River (Section 7.6) flows north through this valley from Mexico. (credit: Elizabeth Merkley, CC BY-NC 4.0)*
 
 ## 1.1 The Earth, Humans, & the Environment
 
