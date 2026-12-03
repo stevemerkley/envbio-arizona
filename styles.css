@@ -79,7 +79,7 @@ figure.fig figcaption, main figcaption {
   color: var(--az-muted); margin: 10px 0 0; text-align: left;
 }
 figure.fig figcaption b { color: var(--az-ink); }
-.credit { display: block; margin-top: 4px; font-size: 12.5px; opacity: .9; }
+.credit { display: block; margin-top: 4px; font-size: 12.5px; }
 .callout figure.fig { margin: 1rem 0; }
 
 /* ---------- callouts: Updated (blue) and Arizona connection (green) ---------- */
@@ -150,3 +150,19 @@ figure.book-hero img { object-position: center 40%; }
 /* review questions: a gap before each question; choices indented and a little smaller */
 main p.rq { margin: 1.5em 0 .45em; }
 main p.rq-opt { margin: 0 0 .25em 1.75em; font-size: .9em; line-height: 1.45; }
+
+/* ---------- accessibility (WCAG 2.1 AA), Dec 2026 ---------- */
+/* Quarto fades callout headers to 85%; keep box labels at full strength for 4.5:1 contrast */
+div.callout > div.callout-header { opacity: 1 !important; }
+/* Quarto's grey (#6c757d) fails contrast on our paper colors; use the theme's muted ink */
+.nav-page .nav-page-text, .nav-page .chapter-title,
+.quarto-title-breadcrumbs .breadcrumb-item a, .quarto-title-breadcrumbs .breadcrumb-item,
+.quarto-page-breadcrumbs .breadcrumb-item a, .quarto-page-breadcrumbs .breadcrumb-item,
+#quarto-sidebar .sidebar-item-container .chapter-title { color: var(--az-muted); }
+.quarto-title-breadcrumbs .breadcrumb li a { color: var(--az-muted) !important; }
+#quarto-sidebar .sidebar-link.active .chapter-title { color: var(--az-ink); }
+/* chapter number on the green highlight of the current chapter */
+#quarto-sidebar .sidebar-link.active .cn { color: var(--az-dusk-strong); }
+/* visible keyboard focus on the answer-key toggles */
+div.callout-header[role="button"] { cursor: pointer; }
+div.callout-header[role="button"]:focus-visible { outline: 3px solid var(--az-sky); outline-offset: 2px; border-radius: 6px; }

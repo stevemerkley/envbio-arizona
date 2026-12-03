@@ -259,6 +259,25 @@ def style_page(path):
                     tc.append(h)
             c['class'] = c.get('class', []) + (['az'] if is_az else ['upd'] if is_upd else [])
 
+    # Accessibility: Quarto's collapsible callouts (answer keys) toggle on a <div>
+    # that only responds to the mouse. Make each one a focusable button that
+    # opens with Enter or Space, and keep aria-expanded in step.
+    toggles = soup.select('div.callout-header[data-bs-toggle="collapse"]')
+    for t in toggles:
+        t['role'] = 'button'
+        t['tabindex'] = '0'
+        # the visible title names the button; Quarto's generic "Toggle callout" would hide it
+        if t.get_text(strip=True) and t.has_attr('aria-label'):
+            del t['aria-label']
+    if toggles:
+        js = soup.new_tag('script')
+        js.string = ("document.querySelectorAll('div.callout-header[role=\"button\"]').forEach(function(h){"
+                     "h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();h.click();}});"
+                     "var t=document.querySelector(h.getAttribute('data-bs-target'));"
+                     "if(t){t.addEventListener('shown.bs.collapse',function(){h.setAttribute('aria-expanded','true');});"
+                     "t.addEventListener('hidden.bs.collapse',function(){h.setAttribute('aria-expanded','false');});}});")
+        body.append(js)
+
     body['class'] = body.get('class', []) + [MARK]
     out = str(soup)
     # light/dark toggle: on a first visit, follow the reader's system setting

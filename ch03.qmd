@@ -446,11 +446,11 @@ The Arctic has warmed nearly four times faster than the planet as a whole since 
 
 :::
 
-#### Suggested Supplementary Reading
+### Suggested Supplementary Reading
 
 HHMI. 2018. *Biome Viewer*. \[Interactive Website\]. Howard Hughes Medical Institute. <https://www.hhmi.org/biointeractive/biomeviewer>
 
-#### Attribution
+### Attribution
 
 Terrestrial Biomes by OpenStax is licensed under CC BY 4.0.
 

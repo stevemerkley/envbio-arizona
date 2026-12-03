@@ -61,7 +61,7 @@ ADEQ and Arizona Game and Fish use a color code. **Green** means eat normal amou
 
 :::
 
-#### ENVIRONMENTAL PERSISTENCE OF DDT
+### ENVIRONMENTAL PERSISTENCE OF DDT
 
 ![](images/ch06/ch06_6-1_fig1_ddt-spraying_Fisher-OpenStax.jpg){fig-alt="An old metal can of insect spray labeled “containing 50% DDT” and “destroys many common insects,” for use on potatoes, peas, corn, fruits, and ornamentals."}
 
@@ -84,7 +84,7 @@ Arizona’s birds have recovered along with the state’s rivers. In 1978 biolog
 
 :::
 
-#### Attribution
+### Attribution
 
 Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0
 
@@ -465,7 +465,7 @@ In greenhouse trials, native **buffalo grass, mesquite, catclaw acacia**, and qu
 
 :::
 
-#### Attribution
+### Attribution
 
 "Bioremediation" is licensed under CC BY 4.0. "Prokaryotic Diversity" by OpenStax is licensed under CC BY 4.0. Modified from originals by Matthew R. Fisher.
 
@@ -515,7 +515,7 @@ About **22,000 people** in river towns such as Arizpe, Banámichi, Huépac, Acon
 
 :::
 
-#### Attribution
+### Attribution
 
 Essentials of Environmental Science by Kamala Doršner is licensed under CC BY 4.0. Modified from the original by Matthew R. Fisher.
 
