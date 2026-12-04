@@ -80,6 +80,10 @@ One thing is common to all forms of science: an ultimate goal to know. Curiosity
 
 Fisher’s example of deductive reasoning has been tested on a mountain near us. In 1963, ecologist Robert Whittaker and a colleague recorded which plants grew at each elevation along the Catalina Highway. The highway climbs from desert near Tucson to the top of Mount Lemmon in the Santa Catalina Mountains.
 
+![](images/ch01/ch01_1-2_box_santa-catalina-mountains-from-saguaro-west_WClarke-CC-BY-SA-4.0.jpg){fig-alt="Cholla, prickly pear, and a saguaro fill the desert foreground under a clear blue sky, with a long, rugged, gray-blue mountain range rising across the valley behind them."}
+
+*The Santa Catalina Mountains rise above the cholla, prickly pear, and saguaros of the Sonoran Desert, seen from the west side of Saguaro National Park near Tucson. Mount Lemmon (9,157 feet) is the range’s highest peak. Whittaker’s transect followed the Catalina Highway from desert like this to the forested summit, more than a mile higher. (credit: “View of the Santa Catalina Mountains from West Saguaro National Park” by WClarke, November 2016, via Wikimedia Commons, CC BY-SA 4.0; cropped)*
+
 The reasoning ran like this. **General principle:** each plant species can live only within a certain range of temperatures. **Prediction:** if the Southwest warms, mountain plants should shift upslope. **Test:** about 50 years later, University of Arizona researchers surveyed the same route. **Result:** of the 27 most common species, about three-quarters had shifted upslope or now grew in a narrower band of elevations, some by as much as 1,000 feet. Over the same period, average temperatures rose and rainfall declined. The result supports the prediction, but as Fisher explains, it cannot prove it.
 
 **Think about it.** Plants and animals living near the tops of the Chiricahua and Huachuca Mountains have nowhere higher to go. What might happen to them if warming continues?
