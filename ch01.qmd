@@ -119,6 +119,10 @@ One of the longest-running ecology experiments in the world is in Cochise County
 
 - **Rodent removal plots** have no gates; any rodent caught inside is released outside.
 
+![](images/ch01/ch01_1-2_box_merriams-kangaroo-rat_Bcexp-CC-BY-SA-4.0.jpg){fig-alt="A small tan-and-white kangaroo rat crouches on sandy desert ground at night. It has large dark eyes, long whiskers, big white hind feet, and a very long tail that ends in a dark, bushy tuft."}
+
+*A Merriam’s kangaroo rat at night in the Chihuahuan Desert of New Mexico. Merriam’s kangaroo rat is one of the kangaroo rats trapped at the Portal Project. Its long hind feet and tufted tail are built for hopping, and its broad head holds the enlarged ear chambers that keep it out of the exclosures. (credit: “Merriam’s Kangaroo Rat, Chihuahuan Desert, New Mexico” by Bcexp, via Wikimedia Commons, CC BY-SA 4.0; cropped)*
+
 The **experimental variable** is whether kangaroo rats are present. Because the control plots are fenced too, any difference cannot be blamed on the fence itself, so fencing is a **controlled variable**. In 1990, Brown and Edward Heske reported that after about 12 years without kangaroo rats, grass cover on the exclosures had roughly tripled, and those plots looked more like grassland than desert scrub. Kangaroo rats dig up soil and eat large seeds, so removing them changed the whole plant community. Ecologists call a species with such an outsized effect a **keystone** species (see Chapter 4).
 
 The project is still running. Researchers trap rodents on every plot about once a month, and all the data are posted free online, so anyone, including you, can analyze nearly 50 years of observations.

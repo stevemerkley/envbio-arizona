@@ -12,6 +12,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **1.2** | Francis Bacon sentence and Figure 3 caption softened (“often credited”); Ibn al-Haytham added. Figure 3 flagged: its image link is broken. **Resolved (Nov 2026):** Figure 3 now comes from OpenStax *Concepts of Biology* (Fig. 1.17). | Correction |
 | **1.2** | Green box: Sky Island plants moving upslope, as a real test of Fisher’s deductive-reasoning example (Brusca et al. 2013). | Local addition |
 | **1.2** | Green box: the Portal Project, a controlled experiment running since 1977 near Portal (kangaroo rat exclosures, control plots). | Local addition |
+| **1.2** | Green box photo: Merriam’s kangaroo rat, Chihuahuan Desert, New Mexico (Bcexp, via Wikimedia Commons, CC BY-SA 4.0; cropped). | Local addition |
 | **1.2** | Figure 5 caption and blue box: the complete human genome (T2T, 2022), the draft pangenome (2023), and sequencing costs. | Update |
 | **1.2** | Green box: Walnut Gulch Experimental Watershed (Tombstone) as an example of basic research leading to applied science. | Local addition |
 | **1.2** | Blue box: judging science in the news (preprints, retractions, AI-generated content). | Update |
