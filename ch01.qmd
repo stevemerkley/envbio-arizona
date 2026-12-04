@@ -361,6 +361,10 @@ The average American’s footprint is about 8 gha, compared with about 1.5 gha o
 
 Cochise County offers a real test of what “sustainable” means. Fort Huachuca, the county’s largest employer, depends on the same aquifer that feeds the San Pedro River. Starting in the 1990s, the fort installed water-efficient fixtures and irrigation, replaced grass fields with artificial turf, reused treated wastewater, and recharged effluent back into the aquifer. By about 2010, it had cut its groundwater pumping by more than 60% (from about 3,000 to about 1,100 acre-feet a year). The Army and its partners also bought conservation easements on nearby farms and ranches, retiring about 1,000 acre-feet a year of irrigation pumping.
 
+![](images/ch01/ch01_1-3_box_fort-huachuca-reservoir-hill_SteveMerkley-CC-BY-NC-4.0.jpg){fig-alt="Looking down from a wooded hill at sunset over the buildings, roads, and trees of Fort Huachuca, with oak-dotted hills and the Huachuca Mountains behind under orange-lit clouds."}
+
+*Fort Huachuca at sunset from Reservoir Hill, with the Huachuca Mountains behind the post. (credit: Steve Merkley, August 2020, CC BY-NC 4.0)*
+
 Has it been enough? The Arizona Department of Water Resources reported in 2024 that the gap between pumping and natural recharge in the Sierra Vista area had shrunk. It fell from about 33,000 acre-feet a year in 1990 to about 20,000 acre-feet a year, mostly because farms stopped pumping. But a gap remains, monitoring wells near the river keep declining, and conservation groups argue in court that the fort and the community it supports are still drying the river. Using water more efficiently is not the same as living within the aquifer’s means.
 
 **Think about it.** Apply Fisher’s definition of sustainable development to the Sierra Vista area. What would it take for the region to stop drawing down its aquifer? (See also Section 7.6.)
