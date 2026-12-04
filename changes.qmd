@@ -8,6 +8,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 |---|---|---|
 | **Front** | Change log added. | New |
 | **1.1** | Green box added: Cochise County as an outdoor laboratory (Sky Islands, where mountain chains and deserts meet; plant and bird diversity; links to later chapters). | Local addition |
+| **1.1** | Green box photo: a male coppery-tailed (elegant) trogon in southeastern Arizona (Steve Merkley, August 2023, CC BY-NC 4.0). | Local addition |
 | **1.2** | Typos corrected: “an proposed,” “psychology,biology,” “relies of,” “Mlodinov.” Figure reference corrected (Figure 3 → Figure 4). Parallel wording fixed (“finding a cure,” “saving animals”). | Correction |
 | **1.2** | Francis Bacon sentence and Figure 3 caption softened (“often credited”); Ibn al-Haytham added. Figure 3 flagged: its image link is broken. **Resolved (Nov 2026):** Figure 3 now comes from OpenStax *Concepts of Biology* (Fig. 1.17). | Correction |
 | **1.2** | Green box: Sky Island plants moving upslope, as a real test of Fisher’s deductive-reasoning example (Brusca et al. 2013). | Local addition |
