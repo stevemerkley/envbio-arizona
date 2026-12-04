@@ -197,6 +197,10 @@ Since 1953, scientists with the U.S. Department of Agriculture’s Southwest Wat
 
 Much of the work began as **basic science**: How much rain falls in a monsoon thunderstorm, and how much does it vary across just a few miles? How much water soaks in, and how much runs off? How do shrubs and grasses affect erosion? About 60% of the watershed’s roughly 12 inches (312 mm) of yearly precipitation falls during the summer monsoon, often in short, intense storms.
 
+![](images/ch01/ch01_1-2_box_monsoon-storm-near-tombstone_JorgeDuarte-CC-BY-SA-3.0.jpg){fig-alt="A dark, flat-bottomed thunderstorm cloud hangs over flat desert scrub, with gray streaks of rain falling from its base onto the distant valley and low mountains on the horizon."}
+
+*A monsoon thunderstorm drops a narrow curtain of rain on the desert just north of Tombstone, July 2018. A storm like this can soak one area while ground a few miles away stays dry, which is why Walnut Gulch needs so many rain gauges. (credit: “Monsoon storm over the Arizona desert” by Jorge Duarte, via Imaggeo, European Geosciences Union, CC BY-SA 3.0; cropped)*
+
 That knowledge became **applied science**. Data from Walnut Gulch have been used to build computer models that predict runoff, flooding, and soil erosion on rangelands, to guide rangeland management, and to test satellite instruments that measure soil moisture from space.
 
 *Sources: USDA-ARS Long-Term Agroecosystem Research network, Walnut Gulch Experimental Watershed site page; Moran, M. S., et al. (2008), Water Resources Research 44, W05S01; USDA, Walnut Gulch precipitation dataset (data.gov).*
