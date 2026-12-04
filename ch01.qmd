@@ -587,6 +587,10 @@ In an ideal world, there would be no hazardous waste facilities, but we do not l
 
 For most of the 20th century, the copper smelter just west of Douglas processed ore from Bisbee and Mexico. It released huge amounts of sulfur dioxide (SO₂), a gas that irritates the lungs and forms acid rain (see Section 10.3). In 1984, the Douglas smelter emitted about 330,000 tons of SO₂. Douglas, a mostly Hispanic border town, and its sister city of Agua Prieta, Sonora, breathed air that failed federal standards. Together with smelters at Cananea and Nacozari in Sonora, the region became known as the **Gray Triangle**.
 
+![](images/ch01/ch01_1-5_box_douglas-smelter-1972_CorneliusKeyes-EPA-PD.jpg){fig-alt="Two tall smokestacks pour thick plumes of gray-white smoke across the sky above the low buildings of a copper smelter, with desert scrub in the foreground and mountains on the horizon."}
+
+*The Phelps Dodge smelter at Douglas in June 1972. (credit: Cornelius M. Keyes, U.S. EPA DOCUMERICA, National Archives, public domain)*
+
 Because pollution crossed the border in both directions, solving it took international cooperation. Under the 1983 La Paz Agreement on the border environment, the United States and Mexico signed a 1987 annex requiring smelter pollution controls. Rather than install expensive equipment, Phelps Dodge shut the Douglas smelter in January 1987, and sulfur dioxide levels dropped dramatically. The closure also cost the town hundreds of jobs, a reminder that environmental justice decisions involve economic trade-offs too.
 
 Other Arizona examples include lead and arsenic in Bisbee yards near old mines (Section 6.3). They also include the more than 500 abandoned uranium mines on the Navajo Nation, left from Cold War mining, which still contaminate land and water.
