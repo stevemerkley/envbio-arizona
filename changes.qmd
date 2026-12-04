@@ -37,6 +37,7 @@ Every change from Fisher's original text is listed below, chapter by chapter. "C
 | **1.4** | Green box: Aldo Leopold’s Arizona years (Apache National Forest 1909, the “fierce green fire,” his 1924 southern Arizona grass-and-fire paper, the Gila Wilderness, Mexican wolf reintroduction). | Local addition |
 | **1.4** | Green box photo: a Mexican gray wolf (Jim Clark, U.S. Fish and Wildlife Service, public domain). | Local addition |
 | **1.4** | Green box: tragedy of the commons on the San Pedro (1880s cattle boom, 1891–93 drought die-off, arroyo cutting, grazing permits and the Taylor Grazing Act). | Local addition |
+| **1.4** | Green box photo: an arroyo in Curry Draw at Murray Springs (Ammodramus, CC0). | Local addition |
 | **1.5** | Corrections: commission name (“Racism” → “Racial Justice”); “citing” → “siting”; “Emelle County” → “Emelle, in Sumter County”; “Inupiat Eskimo” → “Iñupiat.” | Correction |
 | **1.5** | The claim that siting disparities reflected “insensitivity rather than racism” is now presented as one argument that later research tested, with a blue box summarizing that research (Warren County 1982, UCC 1987, Mohai & Saha 2015) and federal policy changes (EO 12898 revoked in 2025). | Correction / Update |
 | **1.5** | Green box: the “Gray Triangle” smelter pollution in Douglas and Agua Prieta, the La Paz Agreement, and the 1987 smelter closure; Bisbee soils and Navajo uranium mines. | Local addition |
